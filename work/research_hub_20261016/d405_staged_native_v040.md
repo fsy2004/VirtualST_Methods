@@ -176,5 +176,64 @@ of within-phase unique returned storages. They do NOT measure hardware I/O,
 process peak allocation or full-panel memory admission. Tensor views can include
 already resident whole-provider backing storage; copying/Alias providers behave
 differently. The root's separate full-information paired-H resource probe is NOT
-launched here. No gate was relaxed from this arithmetic, and no callback was added.
+launched here. No gate was relaxed from this arithmetic, and no callback was added in that preserved source version.
 This is an exact software/resource enabler, not scientific innovation or efficacy.
+
+## Optional accepted-state publication callback (current source)
+
+Public fitting APIs now accept `on_accept=None`: `fit_teacher_conditional`,
+`fit_native_complement`, `fit_staged` and `fit_profiled_native`. The hook is
+`on_accept(kind, payload)`. Scientific acceptance and its original/deadline guard
+happen BEFORE the hook. Inner trial refits always have no hook: neither rejected
+nor expired uncommitted proposals are published. Callback work is postaccept
+administration and has no mathematical acceptance authority.
+
+Kinds and indices:
+
+- `teacher_gem`: accepted GEM iteration index0,...; state_kind=teacher_private_fit.
+- `native_initial`: coherent accepted first native head/state, index-1.
+- `native_outer`: accepted profiled native outer index0,...; both native kinds use
+  state_kind=native_h_only_prediction.
+
+Payload schema `d405.accepted_state_callback.v040` contains kind, accepted_index,
+scientific_acceptance=True, state_kind, source_identity, partition, ancestry,
+state, report and explicit checkpoint/publication contracts. Source identity
+hashes this producer and direct numeric/frontend dependencies; the caller's frozen
+invocation remains authoritative for its COMPLETE execution closure.
+
+Teacher state schema `d405.accepted_teacher_private.v040` contains a strict
+full197 frontend snapshot, detached global unknown-emission matrix and ordered
+auxiliary IDs. It is private fitting state. Native state is the complete existing
+`d405.staged_native.v040` H-only prediction state, including route identity,
+means/A, native coefficients and both full frontends. No raw H/counts, masks,
+providers, q/target arrays or optimizer objects are exposed. Report is the current
+accepted event and current certificate/native report, not duplicated full history.
+All snapshot tensors are CPU detached; producer and future accepted states do not
+alias callback-owned tensors. These checkpoints are explicitly NOT trainer resume.
+
+Normal callback return records CALLBACK_COMPLETED (callback acknowledgement, not
+independent disk verification). TimeoutError records CALLBACK_INCOMPLETE; another
+Exception records CALLBACK_FAILED. These are administrative outcomes: accepted
+models remain accepted, with no rollback caused by publication failure or later
+clock expiry. A supplied guard can stop subsequent work after a publisher sets its
+own stop/expiry flag. Publication summaries are in `acceptance_callbacks` within
+the teacher/fixed-native report or profiled-native profile_report. The driver must
+inspect those outcomes and preserve/verify its previous durable atomic file itself.
+This source does not write or overwrite the driver's lastaccepted.pt/metadata.
+
+Current affected check: `--callback-only`, **13 assertions PASS in60.922 seconds**,
+same constructed full197 fixture and actual ORIGINAL14/checkpointed tail. Two real
+GEM decisions emit exactly teacher_gem0/1; the first snapshot remains byte-identical
+after later EM work. Direct native initial/outer callbacks match accepted indices.
+Deliberately changing callback-owned initial coefficients/A does not change the
+returned native state, which exactly matches a separate on_accept=None trajectory.
+The last native callback reconstructs the returned model's unseen H predictions.
+
+A TimeoutError plus expired clock AFTER accepted native_outer preserves that
+accepted event/state; a teacher publication timeout likewise preserves its GEM.
+An expired RETURNED BUT UNCOMMITTED native trial emits no outer callback. OSError
+publication failure is recorded separately and still returns the accepted native
+model. No actual filesystem publisher, fresh-process grid, real RNA fit or new
+resource probe was run for this change. Earlier46/16 suites and probe evidence
+remain historical at their exact prior source versions; callback copying/drain
+cost is not automatically covered by the older resource measurements.

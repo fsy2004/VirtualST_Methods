@@ -1,0 +1,195 @@
+{
+  "status": "PASS_PURE_CONTEXT_OPERATION_ONLY",
+  "checks": [
+    "external teacher bundle physically reused without mutation",
+    "same complete frozen teacher identity across enabled variants",
+    "clean native removal shares initialization but excludes teacher ancestry",
+    "warm-only offers unrestricted native opportunity",
+    "native simplex f directly receives count-posterior node supervision",
+    "all privileged teacher channels present",
+    "native head objective matches independent source/mask scalar oracle",
+    "native certificate covers every gene and per-output ridge",
+    "K8 generic simplex and typed pair channels execute",
+    "query node responds to other full-domain H through context",
+    "teacher inference Trap never called by distinct query operator",
+    "full-context inference then exact ID slicing",
+    "weights-only persistence restores exact H-only predictions",
+    "private teacher targets rejected in query state",
+    "observed count change invalidates same-teacher claim",
+    "native-only hyperparameter changes do not alter teacher identity",
+    "pure fixture process stays below .8GiB"
+  ],
+  "source_pins": {
+    "d405_countfield_context_v040.py": "138e4e27cad040fc8ecdb9459673e35388482175e8d8bb88929e616082104288",
+    "d405_countfield_context_v040_check.py": "4bf4d7e6987a14b84da7ff770d20b3025792f2453a7b332a1724b8831552abbf",
+    "d405_countfield_whole_v040.py": "0dfb6779cf2a4c7196dcb9a687ca9988b5a9d8dcd70323643e52821585978849"
+  },
+  "scope": "PURE_CPU64_ONLY; no originalweights/prefix/data arrays; no scientific gain",
+  "scientific_goals": "ACTIVE_UNPROVEN",
+  "default_instantiated_parameters": {
+    "context_network": 272266,
+    "native_13538": 108304,
+    "total": 380570,
+    "scope": "pure generic constructor parameter count only; no ORIGINAL14 or real descriptors read"
+  },
+  "elapsed_seconds": 1.0319999999992433,
+  "peak_RSS_bytes": 443101184,
+  "parameters": 2588,
+  "report": {
+    "mode": "anchored",
+    "distill": [
+      {
+        "before": 1.6765229855736385,
+        "accepted": true,
+        "trials": [
+          {
+            "accepted": true,
+            "after": 1.6205019278111825
+          }
+        ],
+        "channels": {
+          "node": 0.5031035851555116,
+          "conditional_node": 0.341574731849899,
+          "pair": 0.8079080950661284,
+          "tree": 0.023936573502099656
+        },
+        "gradient_norm": 1.720002787717587,
+        "parameter_delta_L2": 0.03440005575435173
+      }
+    ],
+    "native": {
+      "initial": 0.8794287711903905,
+      "final": 0.861495592869379,
+      "events": [
+        {
+          "outer": 0,
+          "accepted": true,
+          "after": 0.861495592869379,
+          "trials": [
+            {
+              "accepted": true,
+              "objective": 0.861495592869379,
+              "composite_H_prior_KL": 0.04059265097429867
+            }
+          ],
+          "gradient_norm": 0.8159032062003025,
+          "parameter_delta_L2": 0.016318064124006045
+        }
+      ],
+      "certificate": {
+        "outputs": 3,
+        "guarded_excess": 1.4020540075917237e-15,
+        "reference_energy": 3.360124015419941,
+        "normalized_sum": 4.1726257755891127e-16,
+        "worst_output": 1.685463590653894e-15,
+        "effective_ridge": 0.0033333333333333335
+      },
+      "head_refits": 2,
+      "final_partial_gradient_norm": 1.289180172557275,
+      "gradient_scope": "fixed-current-head partial gradient, not convergence proof"
+    },
+    "trust": {
+      "kind": "marginal COMPOSITE KL, NOT full joint",
+      "baseline": 0.0380107882777173,
+      "delta": 0.05
+    },
+    "parameters": 2588,
+    "network_parameters": {
+      "types": 16,
+      "input.weight": 24,
+      "input.bias": 8,
+      "blocks.0.qkv.weight": 192,
+      "blocks.0.qkv.bias": 24,
+      "blocks.0.attn_out.weight": 64,
+      "blocks.0.attn_out.bias": 8,
+      "blocks.0.relative.0.weight": 32,
+      "blocks.0.relative.0.bias": 16,
+      "blocks.0.relative.2.weight": 32,
+      "blocks.0.relative.2.bias": 2,
+      "blocks.0.message.0.weight": 208,
+      "blocks.0.message.0.bias": 8,
+      "blocks.0.message.2.weight": 64,
+      "blocks.0.message.2.bias": 8,
+      "blocks.0.merge.weight": 128,
+      "blocks.0.merge.bias": 8,
+      "blocks.0.norm1.weight": 8,
+      "blocks.0.norm1.bias": 8,
+      "blocks.0.norm2.weight": 8,
+      "blocks.0.norm2.bias": 8,
+      "blocks.0.ff.0.weight": 128,
+      "blocks.0.ff.0.bias": 16,
+      "blocks.0.ff.2.weight": 128,
+      "blocks.0.ff.2.bias": 8,
+      "blocks.1.qkv.weight": 192,
+      "blocks.1.qkv.bias": 24,
+      "blocks.1.attn_out.weight": 64,
+      "blocks.1.attn_out.bias": 8,
+      "blocks.1.relative.0.weight": 32,
+      "blocks.1.relative.0.bias": 16,
+      "blocks.1.relative.2.weight": 32,
+      "blocks.1.relative.2.bias": 2,
+      "blocks.1.message.0.weight": 208,
+      "blocks.1.message.0.bias": 8,
+      "blocks.1.message.2.weight": 64,
+      "blocks.1.message.2.bias": 8,
+      "blocks.1.merge.weight": 128,
+      "blocks.1.merge.bias": 8,
+      "blocks.1.norm1.weight": 8,
+      "blocks.1.norm1.bias": 8,
+      "blocks.1.norm2.weight": 8,
+      "blocks.1.norm2.bias": 8,
+      "blocks.1.ff.0.weight": 128,
+      "blocks.1.ff.0.bias": 16,
+      "blocks.1.ff.2.weight": 128,
+      "blocks.1.ff.2.bias": 8,
+      "f.weight": 16,
+      "f.bias": 2,
+      "conditional.weight": 32,
+      "conditional.bias": 2,
+      "tree.weight": 16,
+      "tree.bias": 2,
+      "pair.0.weight": 208,
+      "pair.0.bias": 8,
+      "pair.2.weight": 32,
+      "pair.2.bias": 4
+    },
+    "teacher_bundle_identity": "f71f318807a6e4222618afbd3218ca8b873f711321096c6cfed2cab530d8a31a",
+    "teacher_prepared_here": false,
+    "teacher_cost_charged": true,
+    "native_active_parameters": 2284,
+    "normalization": {
+      "source_support_weights": [
+        0.16666666666666666,
+        0.25
+      ],
+      "source_entry_weights": {
+        "patient0": 0.0625,
+        "patient1": 0.08333333333333333
+      },
+      "observed_entries": 14,
+      "observed_zeros": 3
+    },
+    "candidate_reuse_blocker": "Count fit_core currently lacks bundle input; no claim candidate actually consumed this SAME frozen bundle",
+    "scientific_status": "ACTIVE_UNPROVEN"
+  },
+  "adapter_executed": false,
+  "source_bytes_unchanged": true,
+  "prior_attempts": [
+    {
+      "status": "PASS_PURE_CONTEXT_OPERATION_ONLY",
+      "source_pins": {
+        "d405_countfield_context_v040.py": "1a8a50083dc5abea9ef3419a67da0d04b24111a33e0fb3dbedf5592fc174a977",
+        "d405_countfield_context_v040_check.py": "4dbd522b19d42a7522a0f59767dad5c43f831e20baa534cafdb22f0278adbf48",
+        "d405_countfield_whole_v040.py": "0dfb6779cf2a4c7196dcb9a687ca9988b5a9d8dcd70323643e52821585978849"
+      }
+    },
+    {
+      "status": "PASS_PURE_CONTEXT_OPERATION_ONLY",
+      "source_pins": {
+        "d405_countfield_context_v040.py": "0bf7a2f7016867800e78bdf49acbe99ca4ce6fd1699d893af23a173b5eb66d25",
+        "d405_countfield_context_v040_check.py": "4bf4d7e6987a14b84da7ff770d20b3025792f2453a7b332a1724b8831552abbf",
+        "d405_countfield_whole_v040.py": "0dfb6779cf2a4c7196dcb9a687ca9988b5a9d8dcd70323643e52821585978849"
+      }
+    }
+  ]
+}

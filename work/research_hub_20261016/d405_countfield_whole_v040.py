@@ -1,0 +1,560 @@
+"""Bounded Poisson count-field teacher -> KL-constrained native student.
+
+Pure CPU64 core; actual frozen ORIGINAL14/full2314 adapter is lazy. No import
+I/O, fitting, NB-equivalence, real-data admission or scientific success claim.
+Shared positive scale grid/prior are FIXED with E[d]=1. All state totals remain
+free. Each undirected tree has its OWN normalizer and mixture identity.
+"""
+from dataclasses import dataclass,asdict
+import copy
+import math
+import torch
+from work.research_hub_20261016.d405_native_certificates_v040 import quadratic_box_certificate
+
+
+@dataclass(frozen=True)
+class CountFieldSpec:
+    states:int=2
+    metrics:tuple=((1.,1.),(2.,.5))
+    dgrid:tuple=(.5,1.,1.5)
+    dprior:tuple=(.25,.5,.25)
+    edge_length:float=1.
+    theta_bound:float=2.
+    interaction_family:str='full_symmetric_centered'
+    interaction_bound:float=2.
+    interaction_residual_ridge:float=0.
+    emission_lower:float=1e-5
+    emission_upper:float=10000.
+    gamma_shape:float=1.01
+    gamma_rate:float=1e-4
+    gamma_policy:str='anchored_gene_MODE'
+    gamma_epsilon:float=.01
+    theta_ridge:float=1e-5
+    teacher_steps:int=4
+    teacher_h_steps:int=2
+    teacher_step:float=.1
+    backtracks:int=12
+    native_steps:int=3
+    native_h_step:float=.05
+    native_qp_steps:int=256
+    gene_block:int=64
+    native_upper:float=10000.
+    native_ridge:float=.01
+    native_kl_delta:float=.05
+    seed:int=405
+
+    def validate(self):
+        for key in ('states','teacher_steps','teacher_h_steps','backtracks','native_steps','native_qp_steps','gene_block'):
+            if type(getattr(self,key))!=int or not 1<=getattr(self,key)<=10000:raise ValueError('bounded integer '+key)
+        if self.states>32:raise ValueError('at most32 discrete states')
+        if self.interaction_family not in ('potts','full_symmetric_centered'):raise ValueError('explicit interaction family')
+        for key in ('interaction_bound','interaction_residual_ridge'):
+            if not math.isfinite(getattr(self,key)) or getattr(self,key)<0:raise ValueError('nonnegative finite '+key)
+        if self.gamma_policy not in ('anchored_gene_MODE','legacy_fixed'):raise ValueError('explicit Gamma prior policy')
+        if not math.isfinite(self.gamma_epsilon) or self.gamma_epsilon<=0:raise ValueError('positive fixed Gamma epsilon for proper anchored prior')
+        for key in ('edge_length','theta_bound','emission_lower','emission_upper','gamma_rate','teacher_step','native_h_step','native_upper','native_ridge'):
+            if not math.isfinite(getattr(self,key)) or getattr(self,key)<=0:raise ValueError('positive finite '+key)
+        if self.emission_lower>=self.emission_upper or self.gamma_shape<1 or not math.isfinite(self.gamma_shape) or self.theta_ridge<0 or not math.isfinite(self.theta_ridge):raise ValueError('emission/Gamma/ridge bounds')
+        if self.native_kl_delta<0 or math.isnan(self.native_kl_delta):raise ValueError('nonnegative KL delta or infinity')
+        if type(self.seed)!=int or not 0<=self.seed<2**63:raise ValueError('seed')
+        if not self.metrics or len(self.metrics)>16 or any(len(m)!=2 or any(not math.isfinite(v) or v<=0 for v in m) for m in self.metrics):raise ValueError('fixed positive geometry metrics')
+        d=torch.tensor(self.dgrid,dtype=torch.float64);p=torch.tensor(self.dprior,dtype=torch.float64)
+        if d.ndim!=1 or d.numel()<1 or d.numel()>32 or d.shape!=p.shape or not bool(torch.isfinite(d).all()&torch.isfinite(p).all()) or bool((d<=0).any()|(p<=0).any()) or abs(float(p.sum())-1)>1e-12 or abs(float(d@p)-1)>1e-12:raise ValueError('FIXED positive scale law must sum1 and E[d]=1')
+
+
+def finite64(name,x):
+    if not isinstance(x,torch.Tensor) or x.dtype!=torch.float64 or x.device.type!='cpu' or not bool(torch.isfinite(x).all()):raise ValueError(name+' finite CPU64 required')
+
+
+@dataclass(frozen=True)
+class CoreH:
+    ids:tuple
+    positions:torch.Tensor
+    x:torch.Tensor
+
+    def validate(self):
+        finite64('positions',self.positions);finite64('descriptor',self.x)
+        n=len(self.ids)
+        if n<1 or len(set(self.ids))!=n or any(not isinstance(s,str) or not s for s in self.ids) or self.positions.shape!=(n,2) or self.x.ndim!=2 or self.x.shape[0]!=n or self.x.shape[1]<1:raise ValueError('all native H supports and descriptors')
+
+
+@dataclass(frozen=True)
+class CoreCounts:
+    h:CoreH
+    source:str
+    y:torch.Tensor
+    mask:torch.Tensor
+    assay_id:str=''
+
+    def validate(self):
+        self.h.validate()
+        if not isinstance(self.assay_id,str) or not self.assay_id:raise ValueError('explicit COMPLETE-H-field/slide assay_id required for shared scale')
+        if not self.source or self.y.dtype!=torch.float64 or self.y.device.type!='cpu' or self.y.ndim!=2 or self.y.shape[0]!=len(self.h.ids) or self.y.shape[1]<1 or self.mask.shape!=self.y.shape or self.mask.dtype!=torch.bool or self.mask.device.type!='cpu':raise ValueError('native count/mask/source contract')
+        v=self.y[self.mask]
+        if not bool(torch.isfinite(v).all()) or bool((v<0).any()|(v!=v.floor()).any()):raise ValueError('observed nonnegative integer counts')
+
+
+def geometry_trees(h,spec):
+    """O(R*n²) frontier Prim; same (distance,parentID,nodeID) historical ties.
+
+    Distance storage is O(n²), frontier O(n). No all-admitted cross product is
+    rescanned each iteration, and no count-adaptive topology search occurs.
+    """
+    h.validate();trees=[];n=len(h.ids)
+    for metric in spec.metrics:
+        dist=((h.positions[:,None]-h.positions[None])*h.positions.new_tensor(metric)).square().sum(2)
+        root=min(range(n),key=lambda i:h.ids[i]);edges=[]
+        frontier={j:(float(dist[root,j]),h.ids[root],h.ids[j],root,j) for j in range(n) if j!=root}
+        while frontier:
+            _,_,_,i,j=min(frontier.values())
+            edges.append((min(i,j),max(i,j)));del frontier[j]
+            for remaining in frontier:
+                candidate=(float(dist[j,remaining]),h.ids[j],h.ids[remaining],j,remaining)
+                if candidate<frontier[remaining]:frontier[remaining]=candidate
+        trees.append(tuple(sorted(edges)))
+    return tuple(trees)
+
+
+def tree_sum_product(unary,pair,edges,root=0):
+    """Exact log partition and node/edge marginals; differentiable messages."""
+    n,K=unary.shape
+    if not 0<=root<n or len(edges)!=n-1 or pair.shape!=(len(edges),K,K):raise ValueError('tree/potential shapes')
+    adjacency=[[] for _ in range(n)]
+    for e,(i,j) in enumerate(edges):
+        if not 0<=i<j<n:raise ValueError('canonical undirected edges')
+        adjacency[i].append((j,e));adjacency[j].append((i,e))
+    parent={root:None};order=[root]
+    for i in order:
+        for j,e in adjacency[i]:
+            if j==parent[i]:continue
+            if j in parent:raise ValueError('cyclic tree')
+            parent[j]=i;order.append(j)
+    if len(order)!=n:raise ValueError('disconnected tree')
+    messages={}
+    def cavity(i,excluded):
+        total=unary[i]
+        for j,_ in adjacency[i]:
+            if j!=excluded:total=total+messages[j,i]
+        return total
+    def send(i,j,e):
+        matrix=pair[e] if edges[e][0]==i else pair[e].T
+        messages[i,j]=torch.logsumexp(cavity(i,j)[:,None]+matrix,0)
+    for i in order[:0:-1]:
+        j=parent[i];e=next(e for other,e in adjacency[i] if other==j);send(i,j,e)
+    logZ=torch.logsumexp(cavity(root,None),0)
+    for i in order:
+        for j,e in adjacency[i]:
+            if parent.get(j)==i:send(i,j,e)
+    nodes=torch.stack([torch.softmax(cavity(i,None),0) for i in range(n)])
+    beliefs=[]
+    for e,(i,j) in enumerate(edges):
+        v=cavity(i,j)[:,None]+cavity(j,i)[None,:]+pair[e]
+        beliefs.append(torch.softmax(v.reshape(-1),0).reshape(K,K))
+    edge=torch.stack(beliefs) if beliefs else unary.new_empty((0,K,K))
+    return dict(logZ=logZ,nodes=nodes,edges=edge)
+
+
+def potentials(h,theta,edges,spec):
+    x=torch.cat((h.x,torch.ones(len(h.ids),1,dtype=torch.float64)),1)
+    unary=x@theta['unary']
+    K=unary.shape[1];centered=torch.eye(K,dtype=torch.float64)-torch.ones(K,K,dtype=torch.float64)/K
+    # H-only computational support-distance unit, NOT physical capture size.
+    # This keeps pixel coordinate units from silently annihilating all edges.
+    distances=torch.cdist(h.positions,h.positions)
+    positive=torch.where(distances>0,distances,torch.full_like(distances,float('inf')))
+    nearest=positive.min(1).values;nearest=nearest[torch.isfinite(nearest)]
+    pitch=nearest.median() if len(nearest) else unary.new_tensor(1.)
+    features=[]
+    for i,j in edges:
+        d=(h.positions[i]-h.positions[j]).square().sum().sqrt()/(pitch*spec.edge_length)
+        decay=torch.exp(-d)
+        features.append(torch.stack((decay,decay*d,decay*torch.tanh((h.x[i]-h.x[j]).abs().mean()))))
+    f=torch.stack(features) if features else unary.new_empty((0,3))
+    if spec.interaction_family=='potts':
+        if theta['edge'].shape!=(3,):raise ValueError('explicit Potts coefficients required')
+        pair=(f@theta['edge'])[:,None,None]*centered[None]
+    else:
+        if theta['edge'].shape!=(3,K,K):raise ValueError('full symmetric centered matrices required; no implicit Potts cast')
+        pair=torch.einsum('eh,hkl->ekl',f,theta['edge'])
+    return unary,pair
+
+
+def prior_field(h,theta,spec,trees=None):
+    trees=geometry_trees(h,spec) if trees is None else trees
+    parts=[]
+    for edges in trees:
+        u,b=potentials(h,theta,edges,spec);part=tree_sum_product(u,b,edges)
+        parts.append(dict(part,unary=u,pair=b,topology=edges))
+    alpha=torch.softmax(theta['mix'],0)
+    gamma=sum(a*t['nodes'] for a,t in zip(alpha,parts))
+    return dict(parts=parts,alpha=alpha,gamma=gamma)
+
+
+def emission_terms(field,c,spec):
+    """ONE NKG contraction per current emission table, reused over every r/q."""
+    y=torch.where(field.mask,field.y,0.);m=field.mask.double()
+    A=y@c.log().T;B=m@c.T;N=y.sum(1);constant=torch.lgamma(y+1).sum(1)
+    d=c.new_tensor(spec.dgrid)
+    return A[None]+N[None,:,None]*d.log()[:,None,None]-d[:,None,None]*B[None]-constant[None,:,None]
+
+
+def count_posterior(field,theta,c,spec,trees=None):
+    base=prior_field(field.h,theta,spec,trees);ell=emission_terms(field,c,spec)
+    components=[];scores=[]
+    for r,part in enumerate(base['parts']):
+        row=[]
+        for q in range(len(spec.dgrid)):
+            post=tree_sum_product(part['unary']+ell[q],part['pair'],part['topology']);row.append(post)
+            scores.append(base['alpha'][r].log()+math.log(spec.dprior[q])+post['logZ']-part['logZ'])
+        components.append(row)
+    scores=torch.stack(scores).reshape(len(spec.metrics),len(spec.dgrid));loglike=torch.logsumexp(scores.reshape(-1),0)
+    weights=torch.softmax(scores.reshape(-1),0).reshape_as(scores)
+    return dict(prior=base,components=components,weights=weights,loglike=loglike,emission_contractions=1)
+
+
+def detached(value):
+    if isinstance(value,torch.Tensor):return value.detach().clone()
+    if isinstance(value,dict):return {k:detached(v) for k,v in value.items()}
+    if isinstance(value,(tuple,list)):return type(value)(detached(v) for v in value)
+    return value
+
+
+def expected_prior_nll(post,h,theta,spec,trees):
+    """Count-posterior q(r,z), D marginalized, retaining tree identity."""
+    candidate=prior_field(h,theta,spec,trees);value=h.x.new_zeros(())
+    for r,part in enumerate(candidate['parts']):
+        for q,component in enumerate(post['components'][r]):
+            value=value+post['weights'][r,q]*(part['logZ']-candidate['alpha'][r].log()-(component['nodes']*part['unary']).sum()-(component['edges']*part['pair']).sum())
+    return value
+
+
+def augmented_prior_kl(reference,h,theta,spec,trees):
+    """EXACT KL over (tree identity, complete Z), not discarded-tree mixture KL."""
+    candidate=prior_field(h,theta,spec,trees);value=h.x.new_zeros(())
+    for a,old,new in zip(reference['alpha'],reference['parts'],candidate['parts']):
+        value=value+a*((old['nodes']*(old['unary']-new['unary'])).sum()+(old['edges']*(old['pair']-new['pair'])).sum()-old['logZ']+new['logZ'])
+    value=value+(reference['alpha']*(reference['alpha'].log()-candidate['alpha'].log())).sum()
+    return value
+
+
+def source_weights(fields):
+    sources=sorted({f.source for f in fields})
+    supports={s:sum(len(f.h.ids) for f in fields if f.source==s) for s in sources}
+    entries={s:sum(int(f.mask.sum()) for f in fields if f.source==s) for s in sources}
+    if any(v<=0 for v in entries.values()):raise ValueError('each native source needs observed counts')
+    return [1/(len(sources)*supports[f.source]) for f in fields],{s:1/(len(sources)*entries[s]) for s in sources}
+
+
+def centered_identity(K):
+    return torch.eye(K,dtype=torch.float64)-torch.ones(K,K,dtype=torch.float64)/K
+
+
+def project_interactions(value,spec):
+    """Exact Euclidean projection: symmetric centered subspace, radial ball."""
+    K=spec.states
+    if spec.interaction_family=='potts':
+        if value.shape!=(3,):raise ValueError('Potts interaction shape')
+        return value.clamp(-spec.interaction_bound,spec.interaction_bound) if K>1 else torch.zeros_like(value)
+    if value.shape!=(3,K,K):raise ValueError('full interaction shape')
+    if K==1:return torch.zeros_like(value)
+    C=centered_identity(K);symmetric=(value+value.transpose(1,2))/2
+    centered=C[None]@symmetric@C[None]
+    norm=centered.square().sum((1,2)).sqrt();radius=spec.interaction_bound*math.sqrt(K-1)
+    scale=torch.minimum(torch.ones_like(norm),radius/torch.where(norm>0,norm,torch.ones_like(norm)))
+    return centered*scale[:,None,None]
+
+
+def project_theta(theta,spec):
+    return {k:project_interactions(v,spec) if k=='edge' else v.clamp(-spec.theta_bound,spec.theta_bound) for k,v in theta.items()}
+
+
+def interaction_residual(B):
+    K=B.shape[-1]
+    if K==1:return torch.zeros_like(B)
+    C=centered_identity(K);a=(B*C[None]).sum((1,2))/(K-1)
+    return B-a[:,None,None]*C[None]
+
+
+def theta_penalty(theta,spec):
+    ordinary=theta['unary'].square().mean()+theta['mix'].square().mean()
+    if spec.states==1:edge=theta['edge'].sum()*0;extra=edge
+    elif spec.interaction_family=='potts':edge=theta['edge'].square().mean();extra=edge*0
+    else:
+        edge=theta['edge'].square().sum()/(3*(spec.states-1))
+        extra=spec.interaction_residual_ridge*interaction_residual(theta['edge']).square().sum()/(3*(spec.states-1))
+    return spec.theta_ridge*(ordinary+edge)+extra
+
+
+def prepare_gamma_prior(fields,weights,spec):
+    """ONE fitting-only prior record in the SAME teacher source/support units.
+
+    Anchored mu is the Gamma penalty MODE, not its distributional mean. Positive
+    epsilon yields proper shape1+tau*mu/rate tau priors. No EM refresh, per-entry
+    reweighting or state-responsibility-dependent anchor is performed.
+    """
+    G=fields[0].y.shape[1];exposure=torch.zeros(G,dtype=torch.float64);total=exposure.clone()
+    for begin in range(0,G,spec.gene_block):
+        end=min(G,begin+spec.gene_block)
+        for f,a in zip(fields,weights):
+            mask=f.mask[:,begin:end]
+            exposure[begin:end]+=a*mask.sum(0).to(torch.float64)
+            total[begin:end]+=a*torch.where(mask,f.y[:,begin:end],0.).sum(0)
+    if bool((exposure<=0).any()):raise ValueError('every reported gene needs positive teacher-weighted fitting exposure')
+    mu=total/exposure
+    tau=spec.gamma_epsilon*exposure/spec.states if spec.gamma_policy=='anchored_gene_MODE' else torch.full_like(exposure,spec.gamma_rate)
+    log_power=tau*mu if spec.gamma_policy=='anchored_gene_MODE' else torch.full_like(mu,spec.gamma_shape-1)
+    for name,value in (('prior exposure',exposure),('prior mode anchor',mu),('prior rate',tau),('prior log power',log_power)):finite64(name,value)
+    if bool((tau<=0).any()):raise ValueError('proper fixed Gamma rates must remain positive in float64')
+    return dict(policy=spec.gamma_policy,epsilon=spec.gamma_epsilon,exposure=exposure.detach(),pooled_mean=mu.detach(),
+        tau=tau.detach(),log_power=log_power.detach(),zero_gene=(total==0),
+        weighting='fixed per-source/native-support teacher weights, unchanged across EM/trials',
+        field_weights=tuple(dict(assay_id=f.assay_id,patient_source=f.source,native_supports=len(f.h.ids),teacher_weight=float(a)) for f,a in zip(fields,weights)),
+        anchor_interpretation=('empirical penalty MODE, not Gamma mean' if spec.gamma_policy=='anchored_gene_MODE' else 'legacy fixed Gamma mode=(shape-1)/rate; pooled mean is diagnostic only'),computed_once_before_EM=True)
+
+
+def gamma_penalty(c,spec,prior):return (prior['tau'][None]*c-prior['log_power'][None]*c.log()).sum()
+
+
+def teacher_objective(fields,theta,c,spec,trees,weights,prior):
+    return sum(a*(-count_posterior(f,theta,c,spec,t)['loglike']) for f,t,a in zip(fields,trees,weights))+gamma_penalty(c,spec,prior)+theta_penalty(theta,spec)
+
+
+def emission_proposal(fields,posts,weights,c,spec,prior):
+    numerator=torch.zeros_like(c);denominator=torch.zeros_like(c);d=c.new_tensor(spec.dgrid)
+    for field,post,a in zip(fields,posts,weights):
+        # r_ikq = sum_tree posterior(tree,q)*posterior(z_i|tree,q,Y)
+        responsibility=sum(post['weights'][r,:,None,None]*torch.stack([v['nodes'] for v in row]) for r,row in enumerate(post['components']))
+        y=torch.where(field.mask,field.y,0.);m=field.mask.double()
+        numerator+=a*responsibility.sum(0).T@y
+        denominator+=a*(responsibility*d[:,None,None]).sum(0).T@m
+    return ((numerator+prior['log_power'][None])/(denominator+prior['tau'][None])).clamp(spec.emission_lower,spec.emission_upper)
+
+
+def initial_parameters(fields,spec,prior,weights):
+    D=fields[0].h.x.shape[1];K=spec.states;G=fields[0].y.shape[1]
+    generator=torch.Generator().manual_seed(spec.seed)
+    theta=dict(unary=.02*torch.randn(D+1,K,dtype=torch.float64,generator=generator),
+        edge=.02*torch.randn(3,dtype=torch.float64,generator=generator),mix=torch.zeros(len(spec.metrics),dtype=torch.float64))
+    theta['unary']=theta['unary'].clamp(-spec.theta_bound,spec.theta_bound)
+    theta['mix']=theta['mix'].clamp(-spec.theta_bound,spec.theta_bound)
+    scalar=theta['edge'].clamp(-spec.interaction_bound,spec.interaction_bound)
+    if K==1:scalar=torch.zeros_like(scalar)
+    theta['edge']=(scalar[:,None,None]*centered_identity(K)[None] if spec.interaction_family=='full_symmetric_centered' else scalar)
+    sums=torch.zeros(K,G,dtype=torch.float64);numbers=torch.zeros_like(sums)
+    direction=torch.randn(D,dtype=torch.float64,generator=generator)
+    for f,a in zip(fields,weights):
+        order=torch.argsort(f.h.x@direction,stable=True);labels=torch.empty(len(order),dtype=torch.long)
+        labels[order]=torch.arange(len(order))*K//len(order)
+        for k in range(K):
+            rows=labels==k;sums[k]+=a*torch.where(f.mask[rows],f.y[rows],0.).sum(0);numbers[k]+=a*f.mask[rows].sum(0).to(torch.float64)
+    c=((sums+prior['log_power'][None])/(numbers+prior['tau'][None])).clamp(spec.emission_lower,spec.emission_upper)
+    c=(c*torch.exp(.03*torch.randn(K,G,dtype=torch.float64,generator=generator))).clamp(spec.emission_lower,spec.emission_upper)
+    if spec.gamma_policy=='anchored_gene_MODE':c[:,prior['zero_gene']]=spec.emission_lower
+    return theta,c
+
+
+def fit_teacher(fields,theta,c,spec,trees,weights,prior):
+    events=[];objective=float(teacher_objective(fields,theta,c,spec,trees,weights,prior));initial=objective
+    if not math.isfinite(objective):raise FloatingPointError('nonfinite initial teacher objective')
+    for iteration in range(spec.teacher_steps):
+        posts=[detached(count_posterior(f,theta,c,spec,t)) for f,t in zip(fields,trees)]
+        oldc=c;proposal=emission_proposal(fields,posts,weights,c,spec,prior);attempts=[]
+        for trial in range(spec.backtracks):
+            proposed=oldc+(.5**trial)*(proposal-oldc)
+            value=float(teacher_objective(fields,theta,proposed,spec,trees,weights,prior))
+            accepted=math.isfinite(value) and value<=objective
+            attempts.append(dict(block='emission',trial=trial,accepted=accepted,objective=value))
+            if accepted:c=proposed.detach();objective=value;break
+        for inner in range(spec.teacher_h_steps):
+            active={k:v.detach().requires_grad_() for k,v in theta.items()}
+            surrogate=sum(a*expected_prior_nll(p,f.h,active,spec,t) for f,p,t,a in zip(fields,posts,trees,weights))+theta_penalty(active,spec)
+            gradients=torch.autograd.grad(surrogate,tuple(active.values()),allow_unused=True)
+            gradients=tuple(torch.zeros_like(v) if g is None else g for v,g in zip(active.values(),gradients))
+            if any(not bool(torch.isfinite(g).all()) for g in gradients):raise FloatingPointError('teacher H gradient')
+            for trial in range(spec.backtracks):
+                candidate=project_theta({k:(theta[k]-spec.teacher_step*(.5**trial)*g).detach() for k,g in zip(theta,gradients)},spec)
+                after_s=sum(a*expected_prior_nll(p,f.h,candidate,spec,t) for f,p,t,a in zip(fields,posts,trees,weights))+theta_penalty(candidate,spec)
+                value=float(teacher_objective(fields,candidate,c,spec,trees,weights,prior))
+                accepted=bool(after_s<=surrogate.detach()) and math.isfinite(value) and value<=objective
+                attempts.append(dict(block='H',inner=inner,trial=trial,accepted=accepted,objective=value,surrogate=float(after_s),gradient_norm=sum(float(g.square().sum()) for g in gradients)**.5))
+                if accepted:theta=candidate;objective=value;break
+        events.append(dict(iteration=iteration,after=objective,trials=attempts))
+    return theta,c,dict(initial=initial,final=objective,events=events,weighting='same fixed source/support weights for BOTH teacher GEM blocks; H never divided by G',fixed_scale_prior=True)
+
+
+def native_objective(fields,theta,c,spec,trees,weights):
+    value=c.new_zeros(())
+    for f,t in zip(fields,trees):
+        gamma=prior_field(f.h,theta,spec,t)['gamma']
+        for start in range(0,c.shape[1],spec.gene_block):
+            end=start+spec.gene_block;mask=f.mask[:,start:end]
+            error=(gamma@c[:,start:end]-torch.where(mask,f.y[:,start:end],0.))[mask]
+            value=value+weights[f.source]*error.square().sum()
+    return value+(spec.native_ridge/c.shape[1])*c.square().sum()
+
+
+@torch.no_grad()
+def refit_native(fields,theta,spec,trees,weights,warm=None):
+    G=fields[0].y.shape[1];K=spec.states;lam=spec.native_ridge/G
+    gammas=[prior_field(f.h,theta,spec,t)['gamma'] for f,t in zip(fields,trees)]
+    coefficients=torch.zeros(K,G,dtype=torch.float64) if warm is None else warm.clone();summaries=[]
+    for begin in range(0,G,spec.gene_block):
+        end=min(G,begin+spec.gene_block);B=end-begin
+        H=lam*torch.eye(K,dtype=torch.float64).repeat(B,1,1);rhs=torch.zeros(B,K,dtype=torch.float64);constant=torch.zeros(B,dtype=torch.float64);observed=torch.zeros(B,dtype=torch.long)
+        for f,z in zip(fields,gammas):
+            mask=f.mask[:,begin:end];y=torch.where(mask,f.y[:,begin:end],0.);w=mask.double()*weights[f.source]
+            H+=torch.einsum('ng,ni,nj->gij',w,z,z);rhs+=torch.einsum('ng,ni->gi',w*y,z);constant+=(w*y.square()).sum(0);observed+=mask.sum(0)
+        if bool((observed==0).any()):raise ValueError('every reported native gene needs measurements')
+        a=coefficients[:,begin:end].T.clone()
+        def quad(x):return torch.einsum('gi,gij,gj->g',x,H,x)-2*(rhs*x).sum(1)+constant
+        solved=torch.linalg.solve(H,rhs[:,:,None]).squeeze(-1);feasible=(solved>=0).all(1)&(solved<=spec.native_upper).all(1)
+        take=feasible&(quad(solved)<=quad(a));a=torch.where(take[:,None],solved,a)
+        alpha=1/(2*torch.linalg.eigvalsh(H)[:,-1])
+        for _ in range(spec.native_qp_steps):
+            g=2*(torch.einsum('gij,gj->gi',H,a)-rhs)
+            candidate=(a-alpha[:,None]*g).clamp(0,spec.native_upper)
+            a=torch.where((quad(candidate)<=quad(a))[:,None],candidate,a)
+        cert=quadratic_box_certificate(a,H,rhs,constant,0.,spec.native_upper,reference_amplitude=1.,observed_entries=observed,ridge_lower_bound=torch.full((B,),lam,dtype=torch.float64))
+        coefficients[:,begin:end]=a.T;summaries.append({k:float(v) if isinstance(v,torch.Tensor) else v for k,v in cert['summary'].items()})
+    return coefficients,dict(outputs=G,observed_entries=sum(s['observed_entries_sum'] for s in summaries),
+        guarded_excess_upper_bound=sum(s['numerator_sum'] for s in summaries),reference_energy=sum(s['reference_energy_sum'] for s in summaries),
+        maximum_output_normalized=max(s['maximum_output_normalized'] for s in summaries),effective_penalty=lam,
+        scope='fixed current H-only gamma bounded convex raw-native coefficient solve')
+
+
+def fit_core(fields,panel,*,spec=CountFieldSpec(),teacher_enabled=True):
+    spec.validate();fields=tuple(fields)
+    if not fields:raise ValueError('fitting fields required')
+    for f in fields:f.validate()
+    if len({f.assay_id for f in fields})!=len(fields):raise ValueError('one complete field per assay_id; join assay fragments before inference')
+    G=fields[0].y.shape[1];D=fields[0].h.x.shape[1]
+    if len(panel)!=G or len(set(panel))!=G or any(not isinstance(g,str) or not g for g in panel) or any(f.y.shape[1]!=G or f.h.x.shape[1]!=D for f in fields):raise ValueError('shared complete ordered panel/descriptor schema')
+    support_weights,entry_weights=source_weights(fields);trees=[geometry_trees(f.h,spec) for f in fields]
+    prior=prepare_gamma_prior(fields,support_weights,spec)
+    prior['panel']=tuple(panel)
+    theta,cT=initial_parameters(fields,spec,prior,support_weights)
+    if teacher_enabled:theta,cT,teacher_report=fit_teacher(fields,theta,cT,spec,trees,support_weights,prior)
+    else:teacher_report=dict(status='DIRECT_NATIVE_REMOVAL_NO_TEACHER',events=[])
+    frozen=detached(theta);reference=[detached(prior_field(f.h,frozen,spec,t)) for f,t in zip(fields,trees)]
+    cN,certificate=refit_native(fields,theta,spec,trees,entry_weights)
+    value=float(native_objective(fields,theta,cN,spec,trees,entry_weights));events=[];initial=value
+    for outer in range(spec.native_steps):
+        active={k:v.detach().requires_grad_() for k,v in theta.items()}
+        loss=native_objective(fields,active,cN.detach(),spec,trees,entry_weights)
+        gradients=torch.autograd.grad(loss,tuple(active.values()),allow_unused=True)
+        gradients=tuple(torch.zeros_like(v) if g is None else g for v,g in zip(active.values(),gradients))
+        if any(not bool(torch.isfinite(g).all()) for g in gradients):raise FloatingPointError('native H gradient')
+        trials=[];committed=False
+        for trial in range(spec.backtracks):
+            candidate=project_theta({k:(theta[k]-spec.native_h_step*(.5**trial)*g).detach() for k,g in zip(theta,gradients)},spec)
+            kl=sum(a*augmented_prior_kl(r,f.h,candidate,spec,t) for f,r,t,a in zip(fields,reference,trees,support_weights))
+            held=float(native_objective(fields,candidate,cN,spec,trees,entry_weights))
+            acceptable=math.isfinite(held) and held<=value and (not teacher_enabled or float(kl)<=spec.native_kl_delta)
+            proposed_certificate=None
+            if acceptable:
+                proposed,proposed_certificate=refit_native(fields,candidate,spec,trees,entry_weights,warm=cN)
+                after=float(native_objective(fields,candidate,proposed,spec,trees,entry_weights))
+                acceptable=math.isfinite(after) and after<=value
+            else:after=held
+            trials.append(dict(trial=trial,accepted=acceptable,native_objective=after,augmented_teacher_KL_per_support=float(kl),coefficient_certificate=proposed_certificate))
+            if acceptable:theta=candidate;cN=proposed;certificate=proposed_certificate;value=after;committed=True;break
+        events.append(dict(outer=outer,accepted=committed,after=value,trials=trials))
+        if not committed:break
+    schema='d405.poisson_countfield_native_fullpair.v040' if spec.interaction_family=='full_symmetric_centered' else 'd405.poisson_countfield_native_potts.v040'
+    state=dict(schema=schema,panel=tuple(panel),theta=detached(theta),cN=cN.detach(),spec=asdict(spec),adapter=None,
+        provenance=dict(variant='frozen-original full2314 descriptor linear-unary/'+spec.interaction_family+' tree mixture',teacher_enabled=teacher_enabled,fixed_scale_prior=True,
+            edge_distance_unit='H-only median nearest-positive native support distance; no physical capture interpretation',
+            scale_unit='ONE shared D per COMPLETE H field/slide; patient source is a separate weighting/grouping unit'))
+    report=dict(teacher=teacher_report,native=dict(initial=initial,final=value,events=events,certificate=certificate),
+        independent_sources=len(entry_weights),native_nodes=sum(len(f.h.ids) for f in fields),all_genes=G,
+        observed_entries=sum(int(f.mask.sum()) for f in fields),observed_zeros=sum(int((f.y[f.mask]==0).sum()) for f in fields),
+        unobserved_rows=sum(int((~f.mask.any(1)).sum()) for f in fields),teacher_native_emissions_separate=True,
+        assay_scale_units=[dict(assay_id=f.assay_id,patient_source=f.source,native_supports=len(f.h.ids)) for f in fields],
+        scale_scope='one complete-assay D draw; no fragment-independent scales; multiple assays may share a source weight',
+        interaction=dict(family=spec.interaction_family,bound=spec.interaction_bound,
+            base_penalty='theta_ridge * sum_l Frobenius(B_l)^2 / [3*(K-1)]; exactly matched Potts embedding',
+            independent_edge_parameters=3*spec.states*(spec.states-1)//2 if spec.interaction_family=='full_symmetric_centered' else (3 if spec.states>1 else 0),
+            orthogonal_residual_ridge=spec.interaction_residual_ridge),
+        gamma_prior=dict(policy=prior['policy'],epsilon=prior['epsilon'],computed_once=True,interpretation=prior['anchor_interpretation'],
+            zero_genes=int(prior['zero_gene'].sum()),zero_gene_numerical_floor_mass_per_support=int(prior['zero_gene'].sum())*spec.emission_lower,
+            teacher_zero_gene_mass_min_state=float(cT[:,prior['zero_gene']].sum(1).min()),teacher_zero_gene_mass_max_state=float(cT[:,prior['zero_gene']].sum(1).max())),
+        scientific_status='Both goals ACTIVE_UNPROVEN; same-teacher contextual GNN/reference remains a scientific-freeze dependency')
+    return dict(model=CountFieldNative(state),state=state,report=report,
+        private_teacher_checkpoint=dict(theta=frozen,cT=cT.detach(),spec=asdict(spec),fixed_gamma_prior=detached(prior)))
+
+
+class CountFieldNative:
+    def __init__(self,state):
+        schemas={'d405.poisson_countfield_native.v040':'potts','d405.poisson_countfield_native_potts.v040':'potts','d405.poisson_countfield_native_fullpair.v040':'full_symmetric_centered'}
+        if state.get('schema') not in schemas:raise ValueError('native predictor schema')
+        declared=copy.deepcopy(state['spec']);family=schemas[state['schema']]
+        if state['schema']=='d405.poisson_countfield_native.v040':
+            declared.setdefault('interaction_family','potts');declared.setdefault('interaction_bound',declared['theta_bound'])
+            declared.setdefault('gamma_policy','legacy_fixed')
+        if declared.get('interaction_family')!=family:raise ValueError('schema/family mismatch; no implicit coefficient-to-matrix conversion')
+        self._state=copy.deepcopy(state);self.spec=CountFieldSpec(**declared);self.spec.validate()
+        self._state['spec']=asdict(self.spec)
+        if not state['panel'] or len(set(state['panel']))!=len(state['panel']) or any(not isinstance(g,str) or not g for g in state['panel']):raise ValueError('nonempty unique ordered panel')
+        finite64('native cN',state['cN'])
+        if state['cN'].shape!=(self.spec.states,len(state['panel'])) or bool((state['cN']<0).any()|(state['cN']>self.spec.native_upper).any()):raise ValueError('bounded native table')
+        for v in state['theta'].values():finite64('student theta',v)
+        theta=state['theta']
+        expected=(3,) if family=='potts' else (3,self.spec.states,self.spec.states)
+        if set(theta)!= {'unary','edge','mix'} or theta['unary'].ndim!=2 or theta['unary'].shape[0]<2 or theta['unary'].shape[1]!=self.spec.states or theta['edge'].shape!=expected or theta['mix'].shape!=(len(self.spec.metrics),):raise ValueError('student potential shapes')
+        if any(bool((theta[k].abs()>self.spec.theta_bound).any()) for k in ('unary','mix')):raise ValueError('student unary/mix bounds')
+        tolerance=256*torch.finfo(torch.float64).eps*self.spec.states*(1+self.spec.interaction_bound)
+        if not torch.allclose(theta['edge'],project_interactions(theta['edge'],self.spec),atol=tolerance,rtol=0):raise ValueError('interaction symmetry/centering/norm constraint')
+        self._front=None
+
+    def state(self):return copy.deepcopy(self._state)
+
+    def predict(self,h,target_ids=None):
+        if self._state['adapter'] is not None:
+            from work.research_hub_20261016 import d405_full_h_v039 as H
+            from work.research_hub_20261016.d405_full_descriptor_ridge_v040 import _features
+            if type(h) is not H.FullHField:raise ValueError('H-only actual FullHField required')
+            if self._front is None:self._front=_restore_adapter(self._state['adapter'])
+            with torch.no_grad():x=_features(self._front,h,'whole_field_relative_xy')
+            h=CoreH(h.support_ids,h.positions,x)
+        if type(h) is not CoreH:raise ValueError('H-only query excludes count/posterior input')
+        h.validate()
+        if h.x.shape[1]+1!=self._state['theta']['unary'].shape[0]:raise ValueError('query descriptor schema differs')
+        with torch.no_grad():prediction=prior_field(h,self._state['theta'],self.spec)['gamma']@self._state['cN']
+        finite64('native prediction',prediction)
+        ids=h.ids if target_ids is None else tuple(target_ids);lookup={s:i for i,s in enumerate(h.ids)}
+        if not ids or len(set(ids))!=len(ids) or not set(ids)<=set(lookup):raise ValueError('native ID subset')
+        return prediction[torch.tensor([lookup[s] for s in ids])]
+
+
+def _adapter_state(front):
+    return dict(config=asdict(front.full_config),original={k:v.detach().clone() for k,v in front.original_state.items()},origin=front.origin.to_dict(),
+        mean=front.derived_mean.detach().clone(),scale=front.derived_scale.detach().clone(),recipe=copy.deepcopy(front.raw_recipe),recipe_hash=front.raw_recipe_hash,
+        scaler_fields=front.scaler_fitting_fields,scaler_signatures=front.scaler_fitting_raw_signatures)
+
+
+def _restore_adapter(state):
+    from work.research_hub_20261016 import d405_full_h_v039 as H
+    with torch.random.fork_rng(devices=[]):front=H.FullHEncoder(H.FullHConfig(**state['config']),state['original'],state['origin'])
+    front.derived_mean.copy_(state['mean']);front.derived_scale.copy_(state['scale']);front.raw_recipe=copy.deepcopy(state['recipe']);front.raw_recipe_hash=state['recipe_hash']
+    front.scaler_fitting_fields=tuple(state['scaler_fields']);front.scaler_fitting_raw_signatures=tuple(state['scaler_signatures'])
+    if H.plain_hash(front.raw_recipe)!=front.raw_recipe_hash:raise ValueError('saved recipe identity')
+    return front
+
+
+def fit_full_countfield(fields,contract,original_shared_front,*,spec=CountFieldSpec(),teacher_enabled=True):
+    """Complete actual full197 adapter; only explicit invocation consumes H.
+
+    FROZEN original tail BY DESIGN; this is not a trained-tail production claim.
+    Precomputes full2314 once per fitting field; no original arrays in state.
+    """
+    from dataclasses import replace
+    from work.research_hub_20261016.d405_full_descriptor_ridge_v040 import _features,_check_original
+    fields=tuple(fields);contract.validate(fields);front=copy.deepcopy(original_shared_front)
+    front.full_config=replace(front.full_config,tail_trainable=False,checkpoint_tail=False);front.tail.requires_grad_(False);_check_original(front)
+    if front.scaler_fitting_fields!=tuple(f.h.field_id for f in fields) or front.scaler_fitting_raw_signatures!=tuple(f.h.signature() for f in fields):raise ValueError('original normalization/fitting boundary')
+    converted=[]
+    with torch.no_grad():
+        for f in fields:converted.append(CoreCounts(CoreH(f.h.support_ids,f.h.positions,_features(front,f.h,'whole_field_relative_xy')),f.source_id,f.counts,f.observed,assay_id=f.h.field_id))
+    out=fit_core(converted,contract.panel,spec=spec,teacher_enabled=teacher_enabled)
+    out['state']['adapter']=_adapter_state(front);out['model']=CountFieldNative(out['state']);out['report']['full197_adapter_executed']=True
+    return out

@@ -1,27 +1,24 @@
 {
   "schema": "d405.staged_native_constructed_check.v040",
-  "status": "PASS_PAIRED_INPUT_WHOLE_GRADIENT_ONLY",
+  "status": "PASS_ACCEPTED_STATE_CALLBACK_BOUNDARIES_ONLY",
   "checks": [
-    "independent provider restored and local cache cleared BEFORE backward",
-    "shared provider restored and local cache cleared BEFORE backward",
-    "complete full197 outputs equal across raw sharing",
-    "raw source-entry objective exactly unchanged",
-    "all teacher AND native full197 parameter gradients equal at declared FP32 tolerance",
-    "both actual ORIGINAL14 tail gradient routes remain nonzero",
-    "underlying copying reads halved with unchanged logical model batches",
-    "checkpoint retained inputs share raw197 storage after cache lifetime",
-    "all raw roles immutable and original provider signatures unchanged",
-    "deployed native predictions exactly unchanged by sharing",
-    "NoGrad bypasses paired cache",
-    "single-gradient route bypasses paired cache",
-    "exception restores exact provider instance method and clears cache",
-    "ephemeral raw tensor mutation rejected and provider restored",
-    "parameter mutation forbids reuse across changed model state",
-    "source raw tensors unmodified after all negative cases"
+    "teacher callbacks exactly match accepted GEM decisions",
+    "teacher snapshots retain private emissions and frontend only",
+    "teacher snapshot remains unchanged through later EM work",
+    "last teacher callback matches returned emissions",
+    "native callbacks exactly match initial and committed outer decisions",
+    "postaccept publication timeout preserves scientific acceptance",
+    "incomplete publication is distinct from completed callbacks",
+    "None callback math identical despite mutated callback-owned initial payload",
+    "last native callback is self-contained H-only query state",
+    "zero callback for expired uncommitted native proposal",
+    "teacher publication expiry never rolls back accepted GEM",
+    "publisher failure is administrative and retains native accepted state",
+    "callbacks contain accepted snapshot contract and never trainer resume"
   ],
   "source_pins": {
-    "d405_staged_native_v040.py": "2944a7765661e4466422fed9ae82a5f6cad79f160d80f7894feb24d633c004bd",
-    "d405_staged_native_v040_check.py": "694d06cea7366f8be861c2a87b43d0b38384385520178676c5eda1cf81e53555",
+    "d405_staged_native_v040.py": "e8e74860739d3aab15d54dca0a37582752f73c8711a6b17ef00fa4e82fb9bfcb",
+    "d405_staged_native_v040_check.py": "9e6375edda97e403ec792c3750cef84d869f5680cf19e2be516ad3ad7ea43d65",
     "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
     "d405_full_h_fit_v039.py": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
     "d405_full_h_original14_v039.py": "6162697b30425ddad6a76dfb1095b6a7f7534cba915cde1bb0fdfc95e712cd63",
@@ -34,73 +31,130 @@
   "prior_complete_source_commit": "58abdd1",
   "legacy_failed_H_source_commit": "3f22565",
   "legacy_fixed_source_commit": "1103cc4",
-  "executed_scope": "PAIRED_INPUT_ONLY_NO_MODEL_FIT",
+  "previous_paired_source_sha256": "2944a7765661e4466422fed9ae82a5f6cad79f160d80f7894feb24d633c004bd",
+  "executed_scope": "ACCEPTANCE_CALLBACK_BOUNDARIES_ONLY",
   "original14": {
     "selected_members": 14,
     "initial_tail_identity": "49d56553767d448045ff70a678b7e1ef99856da07c1300e22824325a8dd663e0"
   },
-  "independent": {
-    "objective": 15.101371773362194,
-    "underlying_copying_provider_calls": 6,
-    "copying_provider_returned_payload_bytes": 12120000,
-    "logical_model_raw_batches": 6,
-    "checkpoint_raw_argument_saves": 12,
-    "checkpoint_unique_raw197_storages": 12,
-    "checkpoint_unique_raw197_storage_bytes": 12103680,
-    "ledger": {
-      "scope": "paired full-tail autograd forward reads only; outside reads excluded; no hardware IO or peak-allocation claim",
-      "enabled_field_pairs": 0,
-      "logical_reads": 0,
-      "logical_returns": 0,
-      "underlying_provider_reads": 0,
-      "underlying_provider_returns": 0,
-      "reused_reads": 0,
-      "logical_tensor_payload_bytes": 0,
-      "underlying_returned_tensor_payload_bytes": 0,
-      "reused_tensor_payload_bytes": 0,
-      "phase_unique_storages": 0,
-      "phase_storage_bytes": 0,
-      "phase_entries_cleared": 0,
-      "active_entries_after_context": 0,
-      "mutation_rejections": 0,
-      "storage_semantics": "unique underlying role storages WITHIN each field pair, summed across phases; TensorRoleProvider views can include whole resident backing storage"
-    }
+  "teacher_callback_receipts": {
+    "attempted": 2,
+    "completed": 2,
+    "incomplete": 0,
+    "failed": 0,
+    "receipts": [
+      {
+        "kind": "teacher_gem",
+        "accepted_index": 0,
+        "scientific_acceptance_retained": true,
+        "administrative_only": true,
+        "durable_publication": "caller responsibility",
+        "status": "CALLBACK_COMPLETED"
+      },
+      {
+        "kind": "teacher_gem",
+        "accepted_index": 1,
+        "scientific_acceptance_retained": true,
+        "administrative_only": true,
+        "durable_publication": "caller responsibility",
+        "status": "CALLBACK_COMPLETED"
+      }
+    ],
+    "semantics": "postaccept administration; no callback is emitted for uncommitted/rejected/expired proposals"
   },
-  "shared": {
-    "objective": 15.101371773362194,
-    "underlying_copying_provider_calls": 3,
-    "copying_provider_returned_payload_bytes": 6060000,
-    "logical_model_raw_batches": 6,
-    "checkpoint_raw_argument_saves": 12,
-    "checkpoint_unique_raw197_storages": 6,
-    "checkpoint_unique_raw197_storage_bytes": 6051840,
-    "ledger": {
-      "scope": "paired full-tail autograd forward reads only; outside reads excluded; no hardware IO or peak-allocation claim",
-      "enabled_field_pairs": 2,
-      "logical_reads": 6,
-      "logical_returns": 6,
-      "underlying_provider_reads": 3,
-      "underlying_provider_returns": 3,
-      "reused_reads": 3,
-      "logical_tensor_payload_bytes": 12120000,
-      "underlying_returned_tensor_payload_bytes": 6060000,
-      "reused_tensor_payload_bytes": 6060000,
-      "phase_unique_storages": 15,
-      "phase_storage_bytes": 6060000,
-      "phase_entries_cleared": 3,
-      "active_entries_after_context": 0,
-      "mutation_rejections": 0,
-      "storage_semantics": "unique underlying role storages WITHIN each field pair, summed across phases; TensorRoleProvider views can include whole resident backing storage"
-    }
+  "teacher_callback_trace": [
+    [
+      "teacher_gem",
+      0
+    ],
+    [
+      "teacher_gem",
+      1
+    ]
+  ],
+  "native_callback_trace": [
+    [
+      "native_initial",
+      -1
+    ],
+    [
+      "native_outer",
+      0
+    ]
+  ],
+  "native_callback_receipts": {
+    "attempted": 2,
+    "completed": 1,
+    "incomplete": 1,
+    "failed": 0,
+    "receipts": [
+      {
+        "kind": "native_initial",
+        "accepted_index": -1,
+        "scientific_acceptance_retained": true,
+        "administrative_only": true,
+        "durable_publication": "caller responsibility",
+        "status": "CALLBACK_COMPLETED"
+      },
+      {
+        "kind": "native_outer",
+        "accepted_index": 0,
+        "scientific_acceptance_retained": true,
+        "administrative_only": true,
+        "durable_publication": "caller responsibility",
+        "status": "CALLBACK_INCOMPLETE",
+        "error_type": "TimeoutError",
+        "error": "constructed incomplete publication"
+      }
+    ],
+    "semantics": "postaccept administration; no callback is emitted for uncommitted/rejected/expired proposals"
   },
-  "gradient_comparison": {
-    "atol": 2e-05,
-    "rtol": 2e-05,
-    "maximum_absolute_difference": 0.0,
-    "maximum_scaled_tolerance_fraction": 0.0,
-    "parameter_tensors": 116
+  "native_status_after_publication_timeout": "BUDGET_STOPPED_LAST_ACCEPTED_STATE_RETAINED",
+  "expired_uncommitted_trace": [
+    [
+      "native_initial",
+      -1
+    ]
+  ],
+  "teacher_incomplete_receipts": {
+    "attempted": 1,
+    "completed": 0,
+    "incomplete": 1,
+    "failed": 0,
+    "receipts": [
+      {
+        "kind": "teacher_gem",
+        "accepted_index": 0,
+        "scientific_acceptance_retained": true,
+        "administrative_only": true,
+        "durable_publication": "caller responsibility",
+        "status": "CALLBACK_INCOMPLETE",
+        "error_type": "TimeoutError",
+        "error": "teacher publication incomplete"
+      }
+    ],
+    "semantics": "postaccept administration; no callback is emitted for uncommitted/rejected/expired proposals"
   },
-  "elapsed_seconds": 11.328000000001339,
+  "failed_publication_receipts": {
+    "attempted": 1,
+    "completed": 0,
+    "incomplete": 0,
+    "failed": 1,
+    "receipts": [
+      {
+        "kind": "native_initial",
+        "accepted_index": -1,
+        "scientific_acceptance_retained": true,
+        "administrative_only": true,
+        "durable_publication": "caller responsibility",
+        "status": "CALLBACK_FAILED",
+        "error_type": "OSError",
+        "error": "constructed publisher failure, prior durable file untouched by source"
+      }
+    ],
+    "semantics": "postaccept administration; no callback is emitted for uncommitted/rejected/expired proposals"
+  },
+  "elapsed_seconds": 60.92199999999866,
   "source_bytes_unchanged": true,
   "prior_attempts": [
     {
@@ -243,6 +297,35 @@
       },
       "error": "AttributeError(\"'FullTrainingField' object has no attribute 'provider'\")",
       "check_count": 1
+    },
+    {
+      "status": "PASS_PAIRED_INPUT_WHOLE_GRADIENT_ONLY",
+      "source_pins": {
+        "d405_staged_native_v040.py": "2944a7765661e4466422fed9ae82a5f6cad79f160d80f7894feb24d633c004bd",
+        "d405_staged_native_v040_check.py": "694d06cea7366f8be861c2a87b43d0b38384385520178676c5eda1cf81e53555",
+        "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+        "d405_full_h_fit_v039.py": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
+        "d405_full_h_original14_v039.py": "6162697b30425ddad6a76dfb1095b6a7f7534cba915cde1bb0fdfc95e712cd63",
+        "d405_native_certificates_v040.py": "a5bf44d4492332030662c0493dd8115e1918a86cea9b7bde9659fd70a54e3f13",
+        "d405_fit_only_qualification_v039.py": "fadd068482aa0ede3de12ec912fef4955e0852be0e9381a7c79355052fa4e41b",
+        "d405_conditional_gate_solver_v040.py": "f2a4b9f633a0a76b43a849f303e6fa8af2817498355eeda7f56030358fc84e6c"
+      },
+      "check_count": 16
+    },
+    {
+      "status": "FAILED_CONSTRUCTED_SEAM",
+      "source_pins": {
+        "d405_staged_native_v040.py": "e8e74860739d3aab15d54dca0a37582752f73c8711a6b17ef00fa4e82fb9bfcb",
+        "d405_staged_native_v040_check.py": "03387dfb817a6ed88c27c5ad4c019297866821646954519222c4b0b3ff727c0f",
+        "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+        "d405_full_h_fit_v039.py": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
+        "d405_full_h_original14_v039.py": "6162697b30425ddad6a76dfb1095b6a7f7534cba915cde1bb0fdfc95e712cd63",
+        "d405_native_certificates_v040.py": "a5bf44d4492332030662c0493dd8115e1918a86cea9b7bde9659fd70a54e3f13",
+        "d405_fit_only_qualification_v039.py": "fadd068482aa0ede3de12ec912fef4955e0852be0e9381a7c79355052fa4e41b",
+        "d405_conditional_gate_solver_v040.py": "f2a4b9f633a0a76b43a849f303e6fa8af2817498355eeda7f56030358fc84e6c"
+      },
+      "error": "AssertionError('teacher callbacks exactly match accepted GEM decisions')",
+      "check_count": 0
     }
   ]
 }

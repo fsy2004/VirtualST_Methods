@@ -281,8 +281,116 @@ def paired_input_check(result):
     result['elapsed_seconds']=time.monotonic()-started;guard()
 
 
+def callback_check(result):
+    """Affected accepted-state boundaries only; same constructed full197 fixture."""
+    torch.set_num_threads(2);started=time.monotonic()
+    def guard():
+        if time.monotonic()-started>180:raise TimeoutError('callback constructed CPU180s deadline')
+    def ck(name,condition):
+        if not bool(condition):raise AssertionError(name)
+        result['checks'].append(name)
+    def digest(x):
+        if isinstance(x,torch.Tensor):return H.tensor_hash(x)
+        if isinstance(x,dict):return H.plain_hash({k:digest(v) for k,v in x.items()})
+        if isinstance(x,(tuple,list)):return H.plain_hash([digest(v) for v in x])
+        return x
+    def validate_payload(kind,payload):
+        if payload['kind']!=kind or payload['schema']!='d405.accepted_state_callback.v040' or not payload['scientific_acceptance']:
+            raise AssertionError('typed accepted payload')
+        forbidden={'counts','observed','targets','provider','optimizer','q'}
+        def walk(x):
+            if isinstance(x,dict):
+                if forbidden&set(x):raise AssertionError('training input exposed in callback')
+                for v in x.values():walk(v)
+            elif isinstance(x,(tuple,list)):
+                for v in x:walk(v)
+            elif isinstance(x,torch.Tensor):
+                if x.device.type!='cpu' or x.requires_grad or x.grad_fn is not None:raise AssertionError('nonowned callback tensor')
+            elif x is not None and not isinstance(x,(str,int,float,bool)):raise AssertionError('nonplain callback object')
+        walk(payload)
+    fields,contract,aux=constructed_fixture();original,origin,receipt=load_original14()
+    result['original14']=dict(selected_members=receipt['selected_members'],initial_tail_identity=receipt['initial_tail_identity'])
+    config=H.FullHConfig(representation=2,unit_batch=2,checkpoint_tail=True,tail_trainable=True,
+        allow_constructed=True,device='cpu',attention_backend='sdpa')
+    shared=F.make_shared_front(fields,contract,original,origin,config=config,seed=405040)
+    spec=S.StagedSpec(teacher_steps=2,h_steps=1,backtracks=1,h_step=.1,native_gene_block=2,native_steps=32)
+    teacher_payloads=[];teacher_hashes=[]
+    def teacher_callback(kind,payload):
+        validate_payload(kind,payload);teacher_payloads.append(payload);teacher_hashes.append(digest(payload['state']))
+    teacher=S.fit_teacher_conditional(fields,contract,shared,aux,spec=spec,guard=guard,on_accept=teacher_callback)
+    result['teacher_callback_receipts']=teacher['report']['acceptance_callbacks']
+    expected=[('teacher_gem',e['iteration']) for e in teacher['report']['events'] if e['accepted']]
+    actual=[(p['kind'],p['accepted_index']) for p in teacher_payloads]
+    ck('teacher callbacks exactly match accepted GEM decisions',actual==expected and len(actual)>=1)
+    ck('teacher snapshots retain private emissions and frontend only',all(p['state_kind']=='teacher_private_fit' and p['state']['schema']=='d405.accepted_teacher_private.v040' for p in teacher_payloads))
+    ck('teacher snapshot remains unchanged through later EM work',all(digest(p['state'])==h for p,h in zip(teacher_payloads,teacher_hashes)))
+    ck('last teacher callback matches returned emissions',torch.equal(teacher_payloads[-1]['state']['emissions'],teacher['emissions']))
+    result['teacher_callback_trace']=actual;result['teacher_callback_receipts']=teacher['report']['acceptance_callbacks']
+    # Clock expiry/publication timeout is administrative AFTER committed native
+    # outer acceptance; mutate initial payload to prove it cannot alter math.
+    native_payloads=[];expired={'value':False}
+    profile_spec=replace(spec,teacher_steps=1,backtracks=6,profile_steps=1)
+    def publication_guard():
+        guard()
+        if expired['value']:raise TimeoutError('constructed postaccept publication drain expired')
+    def native_callback(kind,payload):
+        validate_payload(kind,payload);native_payloads.append(payload)
+        if kind=='native_initial':
+            payload['state']['coefficients'].add_(17.)
+            payload['state']['projection'].add_(1.)
+        elif kind=='native_outer':
+            expired['value']=True;raise TimeoutError('constructed incomplete publication')
+    native=S.fit_profiled_native(fields,contract,shared,aux,mode='DIRECT_NATIVE_TWO_ROUTES',spec=profile_spec,
+        guard=publication_guard,on_accept=native_callback)
+    accepted=[('native_initial',-1)]+[('native_outer',e['outer']) for e in native['profile_report']['events'] if e['accepted']]
+    trace=[(p['kind'],p['accepted_index']) for p in native_payloads]
+    ck('native callbacks exactly match initial and committed outer decisions',trace==accepted and ('native_outer',0) in trace)
+    ck('postaccept publication timeout preserves scientific acceptance',native['profile_report']['status'].startswith('BUDGET_STOPPED') and native['profile_report']['events'][0]['accepted'])
+    ck('incomplete publication is distinct from completed callbacks',native['profile_report']['acceptance_callbacks']['incomplete']==1 and native['profile_report']['acceptance_callbacks']['completed']==1)
+    baseline=S.fit_profiled_native(fields,contract,shared,aux,mode='DIRECT_NATIVE_TWO_ROUTES',spec=profile_spec,guard=guard,on_accept=None)
+    ck('None callback math identical despite mutated callback-owned initial payload',digest(native['state'])==digest(baseline['state']))
+    query=raw_field('callback_unseen_H_no_RNA',2,shift=5.)
+    from_callback=S.SavedNative(native_payloads[-1]['state']);returned=S.SavedNative(native['state'])
+    ck('last native callback is self-contained H-only query state',native_payloads[-1]['state_kind']=='native_h_only_prediction' and torch.equal(from_callback.predict(query),returned.predict(query)))
+    result['native_callback_trace']=trace;result['native_callback_receipts']=native['profile_report']['acceptance_callbacks']
+    result['native_status_after_publication_timeout']=native['profile_report']['status']
+    # Deadline AFTER a returned trial but BEFORE scientific commitment: exactly
+    # one initial callback, never a native_outer proposal callback.
+    expired_trace=[]
+    def stop_before_commit():
+        guard();frame=__import__('inspect').currentframe().f_back
+        if frame.f_code.co_name=='refit' and frame.f_locals.get('warm') is not None and 'result' in frame.f_locals:
+            raise TimeoutError('constructed expired uncommitted refit')
+    interrupted=S.fit_profiled_native(fields,contract,shared,aux,mode='DIRECT_NATIVE_TWO_ROUTES',spec=profile_spec,
+        guard=stop_before_commit,on_accept=lambda kind,payload:expired_trace.append((kind,payload['accepted_index'])))
+    ck('zero callback for expired uncommitted native proposal',expired_trace==[('native_initial',-1)] and not interrupted['profile_report']['events'][0]['accepted'])
+    # Teacher publication expiry must retain the accepted GEM and private state.
+    teacher_expired={'value':False};late_teacher=[]
+    def teacher_guard():
+        guard()
+        if teacher_expired['value']:raise TimeoutError('teacher callback clock expired')
+    def late_teacher_callback(kind,payload):
+        validate_payload(kind,payload);late_teacher.append(payload);teacher_expired['value']=True
+        raise TimeoutError('teacher publication incomplete')
+    late=S.fit_teacher_conditional(fields,contract,shared,aux,spec=replace(spec,teacher_steps=1),
+        guard=teacher_guard,on_accept=late_teacher_callback)
+    ck('teacher publication expiry never rolls back accepted GEM',late['report']['events'][0]['accepted'] and
+        late['report']['acceptance_callbacks']['incomplete']==1 and torch.equal(late_teacher[-1]['state']['emissions'],late['emissions']))
+    failed=[]
+    def failed_publication(kind,payload):
+        validate_payload(kind,payload);failed.append((kind,payload['accepted_index']))
+        raise OSError('constructed publisher failure, prior durable file untouched by source')
+    fixed=S.fit_native_complement(fields,contract,shared,spec=spec,guard=guard,on_accept=failed_publication)
+    ck('publisher failure is administrative and retains native accepted state',failed==[('native_initial',-1)] and fixed['report']['acceptance_callbacks']['failed']==1 and bool(torch.isfinite(S.SavedNative(fixed['state']).predict(query)).all()))
+    ck('callbacks contain accepted snapshot contract and never trainer resume',all('NOT trainer resume'in p['checkpoint_contract'] for p in teacher_payloads+native_payloads))
+    result['expired_uncommitted_trace']=expired_trace;result['teacher_incomplete_receipts']=late['report']['acceptance_callbacks']
+    result['failed_publication_receipts']=fixed['report']['acceptance_callbacks']
+    result['elapsed_seconds']=time.monotonic()-started;guard()
+
+
 if __name__=='__main__':
     paired_only='--paired-input-only'in sys.argv
+    callback_only='--callback-only'in sys.argv
     pins={n:hashlib.sha256((BASE/n).read_bytes()).hexdigest() for n in (
         'd405_staged_native_v040.py','d405_staged_native_v040_check.py',
         'd405_full_h_v039.py','d405_full_h_fit_v039.py','d405_full_h_original14_v039.py',
@@ -291,10 +399,11 @@ if __name__=='__main__':
     result=dict(schema='d405.staged_native_constructed_check.v040',status='RUNNING',checks=[],source_pins=pins,
         scope='CPU bounded constructed full197 roles/counts plus verified ORIGINAL14; no real prefix/count/held data or real fitting/card release',
         scientific_goals='BOTH ACTIVE_UNPROVEN',prior_complete_source_commit='58abdd1',legacy_failed_H_source_commit='3f22565',legacy_fixed_source_commit='1103cc4',
-        executed_scope='PAIRED_INPUT_ONLY_NO_MODEL_FIT' if paired_only else 'FULL_CONSTRUCTED_OPERATION')
+        previous_paired_source_sha256='2944a7765661e4466422fed9ae82a5f6cad79f160d80f7894feb24d633c004bd',
+        executed_scope='ACCEPTANCE_CALLBACK_BOUNDARIES_ONLY' if callback_only else 'PAIRED_INPUT_ONLY_NO_MODEL_FIT' if paired_only else 'FULL_CONSTRUCTED_OPERATION')
     try:
-        (paired_input_check if paired_only else main)(result)
-        result['status']='PASS_PAIRED_INPUT_WHOLE_GRADIENT_ONLY' if paired_only else 'PASS_CONSTRUCTED_COMPLETE_OPERATION_ONLY'
+        (callback_check if callback_only else paired_input_check if paired_only else main)(result)
+        result['status']='PASS_ACCEPTED_STATE_CALLBACK_BOUNDARIES_ONLY' if callback_only else 'PASS_PAIRED_INPUT_WHOLE_GRADIENT_ONLY' if paired_only else 'PASS_CONSTRUCTED_COMPLETE_OPERATION_ONLY'
     except BaseException as exc:
         result.update(status='FAILED_CONSTRUCTED_SEAM',error=repr(exc),traceback=traceback.format_exc())
     result['source_bytes_unchanged']=all(hashlib.sha256((BASE/n).read_bytes()).hexdigest()==s for n,s in pins.items())

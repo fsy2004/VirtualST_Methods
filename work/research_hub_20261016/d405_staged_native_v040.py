@@ -76,6 +76,61 @@ def _restore_front(state):
     return model.encoder
 
 
+def _callback_source_identity():
+    from pathlib import Path
+    base=Path(__file__).parent
+    names=('d405_staged_native_v040.py','d405_full_h_v039.py','d405_full_h_fit_v039.py',
+           'd405_native_certificates_v040.py','d405_conditional_gate_solver_v040.py')
+    return dict(producer_and_direct_dependencies={n:H.file_hash(base/n) for n in names},
+                complete_execution_closure='caller frozen invocation remains authoritative')
+
+
+def _accepted_payload(kind,index,contract,ancestry,state,report,*,state_kind,owned_state=False):
+    # No raw fields/providers, q/targets, counts or optimizer/resume state.
+    return dict(schema='d405.accepted_state_callback.v040',kind=kind,accepted_index=index,
+        scientific_acceptance=True,state_kind=state_kind,source_identity=_callback_source_identity(),
+        partition=asdict(contract),ancestry=copy.deepcopy(ancestry),state=state if owned_state else copy.deepcopy(state),
+        report=copy.deepcopy(report),checkpoint_contract='accepted-state snapshot only; NOT trainer resume',
+        publication_contract='postaccept administrative callback; prior durable file preservation belongs to publisher')
+
+
+def _teacher_accepted_payload(index,contract,ancestry,front,pi,auxiliary,event,policy):
+    state=dict(schema='d405.accepted_teacher_private.v040',front=_front_state(front,ancestry),
+        emissions=pi.detach().cpu().clone(),auxiliary=list(auxiliary),
+        role='private global unknown-emission fitting state; no source-private targets or raw inputs')
+    return _accepted_payload('teacher_gem',index,contract,ancestry,state,
+        dict(accepted_event=event,teacher_h_policy=policy),state_kind='teacher_private_fit',owned_state=True)
+
+
+def _notify_accepted(callback,kind,index,payload_factory):
+    """AFTER commitment only: callback/publication failure cannot reject a model.
+
+    Normal callback return acknowledges callback completion, not independent disk
+    verification. Publishers raise TimeoutError for incomplete drain, other
+    Exceptions for failure; source records these and never rolls back acceptance.
+    No deadline check occurs in this postaccept administrative operation.
+    """
+    if callback is None:return None
+    receipt=dict(kind=kind,accepted_index=index,scientific_acceptance_retained=True,
+        administrative_only=True,durable_publication='caller responsibility')
+    try:
+        payload=payload_factory()
+        callback(kind,payload)
+        receipt['status']='CALLBACK_COMPLETED'
+    except TimeoutError as exc:
+        receipt.update(status='CALLBACK_INCOMPLETE',error_type=type(exc).__name__,error=str(exc)[:500])
+    except Exception as exc:
+        receipt.update(status='CALLBACK_FAILED',error_type=type(exc).__name__,error=str(exc)[:500])
+    return receipt
+
+
+def _callback_report(receipts):
+    return dict(attempted=len(receipts),completed=sum(r['status']=='CALLBACK_COMPLETED' for r in receipts),
+        incomplete=sum(r['status']=='CALLBACK_INCOMPLETE' for r in receipts),
+        failed=sum(r['status']=='CALLBACK_FAILED' for r in receipts),receipts=receipts,
+        semantics='postaccept administration; no callback is emitted for uncommitted/rejected/expired proposals')
+
+
 def _h_weights(fields):
     sources=sorted({t.source_id for t in fields})
     sizes={s:sum(len(t.h.support_ids) for t in fields if t.source_id==s) for s in sources}
@@ -104,7 +159,7 @@ def _front_penalty(front,spec):
     return spec.teacher_front_ridge*(tail/max(nt,1)+adapter/max(na,1))
 
 
-def _fit_teacher_legacy(fields,contract,shared,auxiliary,*,spec=StagedSpec(),guard=lambda:None,prior_start_prepared=False):
+def _fit_teacher_legacy(fields,contract,shared,auxiliary,*,spec=StagedSpec(),guard=lambda:None,prior_start_prepared=False,on_accept=None):
     """One fixed nonsymmetric start; exact E and pseudocount emission M.
 
     Allocation NLL omits parameter-independent multinomial coefficient. Complete
@@ -132,7 +187,9 @@ def _fit_teacher_legacy(fields,contract,shared,auxiliary,*,spec=StagedSpec(),gua
             lp=front(t.h)[mask]
             value=value-w*torch.logsumexp(lp+y@pi.log(),1).sum()
         return value
-    trace=[]
+    trace=[];publications=[]
+    callback_ancestry=F._ancestry(shared,fields,contract,spec,'conditional_unknown_emission_saturated_K_teacher_v040') if on_accept is not None else None
+    if callback_ancestry is not None:callback_ancestry['auxiliary']=list(auxiliary)
     initial=float(objective().detach())
     for iteration in range(spec.teacher_steps):
         guard();old={k:v.detach().clone() for k,v in front.state_dict().items()};oldpi=pi.clone()
@@ -173,6 +230,10 @@ def _fit_teacher_legacy(fields,contract,shared,auxiliary,*,spec=StagedSpec(),gua
         accepted=math.isfinite(after) and after<=before
         if not accepted:front.load_state_dict(old);pi=oldpi
         trace.append(dict(iteration=iteration,before=before,after=after if accepted else before,accepted=accepted,h_steps=steps))
+        if accepted:
+            receipt=_notify_accepted(on_accept,'teacher_gem',iteration,
+                lambda:_teacher_accepted_payload(iteration,contract,callback_ancestry,front,pi,auxiliary,trace[-1],spec.teacher_h_policy))
+            if receipt is not None:publications.append(receipt)
     guard()
     final_value=objective();final_gradient=torch.autograd.grad(final_value,params,allow_unused=True)
     terminal=[p.detach().clone() for p in params]
@@ -197,6 +258,7 @@ def _fit_teacher_legacy(fields,contract,shared,auxiliary,*,spec=StagedSpec(),gua
         final_front_projected_mapping_max=final_mapping,mapping_step=spec.h_step,
         final_front_bound_occupancy=occupancy,
         frontend_work=copy.deepcopy(front.work),
+        acceptance_callbacks=_callback_report(publications),
         certificate_scope='local raw frontend projected mapping only, emissions held fixed; finite EM budget not joint convergence',
         ridge_recipe='lambdaH*(mean squared delta-to-originaltail + mean squared projection/context parameters)'),ancestry=ancestry)
 
@@ -289,7 +351,7 @@ def _profile_gate(front,fields,rows,qs,spec,guard):
             with torch.no_grad():gate.weight.copy_(oldW);gate.bias.copy_(oldb)
 
 
-def _fit_teacher_profiled(fields,contract,shared,auxiliary,*,spec,guard,prior_start_prepared):
+def _fit_teacher_profiled(fields,contract,shared,auxiliary,*,spec,guard,prior_start_prepared,on_accept=None):
     fields=tuple(fields);contract.validate(fields);spec.validate()
     if len(auxiliary)<2 or len(set(auxiliary))!=len(auxiliary) or not set(auxiliary)<=set(contract.panel):
         raise ValueError('ordered unique full-A block inside panel')
@@ -313,7 +375,9 @@ def _fit_teacher_profiled(fields,contract,shared,auxiliary,*,spec,guard,prior_st
             positive=y.sum(1)>0
             value=value-w*(q[positive]*front(t.h)[mask][positive]).sum()
         return value
-    guard();initial=float(objective().detach());events=[];head_receipts=[]
+    guard();initial=float(objective().detach());events=[];head_receipts=[];publications=[]
+    callback_ancestry=F._ancestry(shared,fields,contract,spec,'profiled_affine_conditional_teacher_v040') if on_accept is not None else None
+    if callback_ancestry is not None:callback_ancestry['auxiliary']=list(auxiliary)
     head_attempted=head_completed=up_attempted=up_completed=0
     has_information=any(bool((y.sum(1)>0).any()) for m,y,w in rows)
     status='FINITE_GEM_BUDGET' if has_information else ('PRIOR_ONLY_NO_CONDITIONAL_INFORMATION' if spec.teacher_front_ridge else 'NO_CONDITIONAL_INFORMATION')
@@ -375,6 +439,10 @@ def _fit_teacher_profiled(fields,contract,shared,auxiliary,*,spec,guard,prior_st
                     after=actual if accepted else baseline,gradient_norm=norm,trials=trials))
             guard();after=float(objective().detach());guard();committed=math.isfinite(after) and after<=before
             events.append(dict(iteration=iteration,before=before,after=after if committed else before,accepted=committed,h_steps=steps))
+            if committed:
+                receipt=_notify_accepted(on_accept,'teacher_gem',iteration,
+                    lambda:_teacher_accepted_payload(iteration,contract,callback_ancestry,front,pi,auxiliary,events[-1],spec.teacher_h_policy))
+                if receipt is not None:publications.append(receipt)
         except TimeoutError as exc:
             status='BUDGET_STOPPED_LAST_ACCEPTED_GEM_RETAINED';events.append(dict(iteration=iteration,accepted=False,before=before,after=before,reason=str(exc)))
         finally:
@@ -412,16 +480,18 @@ def _fit_teacher_profiled(fields,contract,shared,auxiliary,*,spec,guard,prior_st
         zero_N_policy='integrated latent Z: omit N0 H CE with ORIGINAL complete-row denominator; no renormalization',
         final_front_projected_mapping_max=final_mapping,mapping_step=spec.h_step,
         frontend_work=copy.deepcopy(front.work),tail_trainable=front.full_config.tail_trainable,
+        acceptance_callbacks=_callback_report(publications),
         initialization='same frozen single pooled/nonsymmetric start, no spectral/panel retry',
         objective='original source-equal complete-A NLL + unchanged emission/front penalties',
         certificate_scope='FP64 fixed-hidden ideal head receipt plus actual FP32 head/full original GEM acceptance; no continuous FP32 or joint convergence claim',
         upstream_policy='finite raw-gradient steps excluding final affine; reprofile head with FIXED q every trial; full GGN NOT IMPLEMENTED'))
 
 
-def fit_teacher_conditional(fields,contract,shared,auxiliary,*,spec=StagedSpec(),guard=lambda:None,prior_start_prepared=False):
+def fit_teacher_conditional(fields,contract,shared,auxiliary,*,spec=StagedSpec(),guard=lambda:None,prior_start_prepared=False,on_accept=None):
     spec.validate()
+    if on_accept is not None and not callable(on_accept):raise TypeError('on_accept must be callable or None')
     operation=_fit_teacher_legacy if spec.teacher_h_policy=='legacy_full_gradient' else _fit_teacher_profiled
-    return operation(fields,contract,shared,auxiliary,spec=spec,guard=guard,prior_start_prepared=prior_start_prepared)
+    return operation(fields,contract,shared,auxiliary,spec=spec,guard=guard,prior_start_prepared=prior_start_prepared,on_accept=on_accept)
 
 
 def _features(teacher_front,native_front,fields):
@@ -456,13 +526,14 @@ def _feature_geometry(tcs,xcs,weights):
 
 
 def fit_native_complement(fields,contract,shared,*,teacher=None,spec=StagedSpec(),guard=lambda:None,
-                          native_front_override=None,initial_coefficients=None):
+                          native_front_override=None,initial_coefficients=None,on_accept=None):
     """All genes, frozen two full197 feature routes, full-rank ridge C.
 
     Removal has the identical dimensions/solver/masks and TWO clean clones. It
     never inherits the conditional teacher's fitted tail or teacher-selected start.
     """
     fields=tuple(fields);contract.validate(fields);spec.validate()
+    if on_accept is not None and not callable(on_accept):raise TypeError('on_accept must be callable or None')
     if shared['front'].full_config.representation<2:
         raise ValueError('at least two native simplex coordinates required')
     if teacher is not None:
@@ -555,7 +626,7 @@ def fit_native_complement(fields,contract,shared,*,teacher=None,spec=StagedSpec(
         projection_weighting='equal source; equal ALL H supports within source; epsilon ridge',
         target_weighting='equal source; original observed native entries within source, no per-gene renormalization',
         query='full H domain -> centered Tc=p[:-1]-savedmean, Xc=p_clean[:-1]-savedmean -> [1,Tc,Xc-Tc@A] coefficients -> max(0,.) -> ID subset')
-    return dict(state=state,report=dict(blocks=blocks,native_preclip_risk=beforeclip,native_deployed_risk=afterclip,
+    result=dict(state=state,report=dict(blocks=blocks,native_preclip_risk=beforeclip,native_deployed_risk=afterclip,
         penalty=float((coef.square()*penalty).sum()),objective=beforeclip+float((coef.square()*penalty).sum()),
         effective_teacher_penalty=spec.lambda_teacher/divisor,effective_residual_penalty=spec.lambda_residual/divisor,
         native_penalty_normalization=spec.native_penalty_normalization,
@@ -564,11 +635,19 @@ def fit_native_complement(fields,contract,shared,*,teacher=None,spec=StagedSpec(
         feature_geometry=_feature_geometry(tcs,xcs,hweights),
         fitting_scope='STAGED_FIXED_NATIVE_X; clean native route frozen; teacher stage separate; clean frozen removal is not strongest native-trained two-route generic',
         parameter_dimensions=dict(teacher_K=K,native_X=D,fullridge_coefficients=G*L,projection=(K-1)*D,two_fullfronts=True)))
+    publications=[]
+    if on_accept is not None:
+        guard()  # final scientific decision BEFORE postaccept publication
+        receipt=_notify_accepted(on_accept,'native_initial',-1,
+            lambda:_accepted_payload('native_initial',-1,contract,ancestry,state,result['report'],state_kind='native_h_only_prediction'))
+        publications.append(receipt)
+    result['report']['acceptance_callbacks']=_callback_report(publications)
+    return result
 
 
-def fit_staged(fields,contract,shared,auxiliary,*,spec=StagedSpec(),teacher_enabled=True,guard=lambda:None):
-    teacher=fit_teacher_conditional(fields,contract,shared,auxiliary,spec=spec,guard=guard) if teacher_enabled else None
-    result=fit_native_complement(fields,contract,shared,teacher=teacher,spec=spec,guard=guard)
+def fit_staged(fields,contract,shared,auxiliary,*,spec=StagedSpec(),teacher_enabled=True,guard=lambda:None,on_accept=None):
+    teacher=fit_teacher_conditional(fields,contract,shared,auxiliary,spec=spec,guard=guard,on_accept=on_accept) if teacher_enabled else None
+    result=fit_native_complement(fields,contract,shared,teacher=teacher,spec=spec,guard=guard,on_accept=on_accept)
     result['teacher_report']=teacher['report'] if teacher else {'conditional_fitting':'EXCLUDED_CLEAN_REMOVAL'}
     # Fitting-only unknown global emissions, not a deployment dependency.
     result['teacher_emissions_fitting_only']=teacher['emissions'] if teacher else None
@@ -739,7 +818,7 @@ def _profile_partial(front_t,front_x,fields,coefficient,spec,*,train_teacher,
 
 
 def fit_profiled_native(fields,contract,shared,auxiliary,*,mode='STAGED_LEARNED_NATIVE_X',
-                        spec=StagedSpec(),guard=lambda:None):
+                        spec=StagedSpec(),guard=lambda:None,on_accept=None):
     """Complete finite profiled native learning with atomic refit transactions.
 
     STAGED fixes the conditionally fitted route T and native-trains route X.
@@ -750,6 +829,7 @@ def fit_profiled_native(fields,contract,shared,auxiliary,*,mode='STAGED_LEARNED_
     """
     if mode not in ('STAGED_LEARNED_NATIVE_X','DIRECT_NATIVE_TWO_ROUTES'):
         raise ValueError('explicit learned-native learning mode')
+    if on_accept is not None and not callable(on_accept):raise TypeError('on_accept must be callable or None')
     from work.research_hub_20261016.d405_fit_only_qualification_v039 import host_memory
     fields=tuple(fields);contract.validate(fields);spec.validate();guard();memory_start=host_memory()
     shared_t,shared_x=initialize_route_pair(fields,contract,shared,spec=spec)
@@ -768,7 +848,7 @@ def fit_profiled_native(fields,contract,shared,auxiliary,*,mode='STAGED_LEARNED_
         original_normalization_work=shared['initial_work'],
         actual_initial_max_probability_difference=initial_function_difference,initial_feature_geometry=initial_geometry,
         initialization_frontend_work=dict(teacher=copy.deepcopy(shared_t['front'].work),native=copy.deepcopy(shared_x['front'].work)))
-    teacher=(fit_teacher_conditional(fields,contract,shared_t,auxiliary,spec=spec,guard=guard,prior_start_prepared=True)
+    teacher=(fit_teacher_conditional(fields,contract,shared_t,auxiliary,spec=spec,guard=guard,prior_start_prepared=True,on_accept=on_accept)
              if mode=='STAGED_LEARNED_NATIVE_X' else None)
     ft=teacher['front'] if teacher else copy.deepcopy(shared_t['front'])
     fx=copy.deepcopy(shared_x['front']);ft.work={k:0 for k in ft.work};fx.work={k:0 for k in fx.work}
@@ -793,7 +873,18 @@ def fit_profiled_native(fields,contract,shared,auxiliary,*,mode='STAGED_LEARNED_
         refits.append(summary)
         guard()  # counted returned work, but no commit of expired proposal
         return result,summary
-    incumbent,certificate=refit();events=[];status='FINITE_PROFILE_BUDGET_EXHAUSTED'
+    def seal(result):
+        result['state'].update(learning_mode=mode,route_initialization=initialization,
+            teacher_enabled=not train_t,route='two distinct initialized full197 routes; conditional T fixed + learned native X' if not train_t else 'two clean distinct full197 routes BOTH native-trained')
+        if train_t:result['state']['ancestry']['teacher_fitting_ancestry']='EXCLUDED_DIRECT_NATIVE_TWO_ROUTES'
+        result['report']['fitting_scope']=mode
+        return result
+    publications=[]
+    incumbent,certificate=refit();seal(incumbent);events=[];status='FINITE_PROFILE_BUDGET_EXHAUSTED'
+    receipt=_notify_accepted(on_accept,'native_initial',-1,
+        lambda:_accepted_payload('native_initial',-1,contract,incumbent['state']['ancestry'],incumbent['state'],
+            dict(native=incumbent['report'],conditional_certificate=certificate),state_kind='native_h_only_prediction'))
+    if receipt is not None:publications.append(receipt)
     for outer in range(spec.profile_steps):
         old=[p.detach().clone() for p in parameters];before=incumbent['report']['objective'];trials=[]
         committed=False
@@ -821,9 +912,15 @@ def fit_profiled_native(fields,contract,shared,auxiliary,*,mode='STAGED_LEARNED_
                     conditional_gap_uncertainty=uncertainty,accepted=acceptable))
                 guard()  # atomic decision AFTER actual head refit and all work
                 if acceptable:
-                    incumbent,certificate=proposed,proposed_certificate;committed=True;break
+                    incumbent,certificate=seal(proposed),proposed_certificate;committed=True;break
             events.append(dict(outer=outer,before=before,after=incumbent['report']['objective'],
                 accepted=committed,gradient_norm=norm,gradient_factor=factor,trials=trials))
+            if committed:
+                receipt=_notify_accepted(on_accept,'native_outer',outer,
+                    lambda:_accepted_payload('native_outer',outer,contract,incumbent['state']['ancestry'],incumbent['state'],
+                        dict(accepted_event=events[-1],native=incumbent['report'],conditional_certificate=certificate),
+                        state_kind='native_h_only_prediction'))
+                if receipt is not None:publications.append(receipt)
         except TimeoutError as exc:
             status='BUDGET_STOPPED_LAST_ACCEPTED_STATE_RETAINED'
             events.append(dict(outer=outer,accepted=False,before=before,after=before,reason=str(exc),
@@ -854,10 +951,6 @@ def fit_profiled_native(fields,contract,shared,auxiliary,*,mode='STAGED_LEARNED_
         guard()
     except TimeoutError:
         status='BUDGET_STOPPED_LAST_ACCEPTED_STATE_RETAINED'
-    incumbent['state'].update(learning_mode=mode,route_initialization=initialization,
-        teacher_enabled=not train_t,route='two distinct initialized full197 routes; conditional T fixed + learned native X' if not train_t else 'two clean distinct full197 routes BOTH native-trained')
-    if train_t:incumbent['state']['ancestry']['teacher_fitting_ancestry']='EXCLUDED_DIRECT_NATIVE_TWO_ROUTES'
-    incumbent['report']['fitting_scope']=mode
     incumbent['profile_report']=dict(status=status,events=events,refits=refits,
         route_initialization=initialization,final_partial_gradient_norm=final_norm,
         final_projected_mapping_max=final_mapping,mapping_step=spec.profile_initial_step,
@@ -867,6 +960,7 @@ def fit_profiled_native(fields,contract,shared,auxiliary,*,mode='STAGED_LEARNED_
         head_refit_committed=1+sum(e['accepted'] for e in events),gradient_attempts=gradient_attempts,gradient_returned=gradient_returns,
         process_memory=dict(start=memory_start,end=host_memory(),scope='OS process peak includes prior activity in this process; not isolated model allocation'),
         paired_input_sharing=input_sharing,
+        acceptance_callbacks=_callback_report(publications),
         full_parameter_count=sum(p.numel() for f in (ft,fx) for p in f.parameters()),
         trainable_native_parameter_count=sum(p.numel() for p in parameters))
     incumbent['teacher_report']=teacher['report'] if teacher else {'conditional_fitting':'EXCLUDED_CLEAN_NATIVE_TWO_ROUTES'}

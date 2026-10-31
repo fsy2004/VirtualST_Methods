@@ -5,6 +5,7 @@ before --execute is permitted. This module is safe for --help and DRAFT reject.
 No query prediction, held input/score, scientific ranking or automatic next run.
 """
 import argparse
+import ast
 import hashlib
 import json
 import math
@@ -16,6 +17,7 @@ import sys
 import threading
 import time
 import traceback
+import uuid
 
 ROOT=Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:sys.path.insert(0,str(ROOT))
@@ -39,22 +41,208 @@ def checked_sha(path,deadline):
 
 
 def host_requirement(card,arm):
-    """Proposal, NOT a measured two-front training upper bound."""
-    p=card['budget']['postbinding_host_gate'];n=card['expected_native_nodes'];g=card['panel_gene_count']
-    if p['old_single_front_increment_bytes']!=1921064960 or p['two_front_multiplier']<2:
-        raise ValueError('do not borrow the old one-front host gate')
-    image=p['old_single_front_increment_bytes']*p['two_front_multiplier']
-    states=p['additional_state_slots']*p['state_slot_bytes']
-    arrays=p['additional_native_float64_arrays']*n*g*8
-    descriptor=2314*g*8+p['original14_upper_bytes'] if arm==ARMS[2] else 0
-    required=image+states+arrays+p['solver_workspace_bytes']+p['unmeasured_reserve_bytes']+descriptor
-    if p['additional_state_slots']<8 or p['state_slot_bytes']<128*1024**2 or p['additional_native_float64_arrays']<4 or p['unmeasured_reserve_bytes']<GIB:
-        raise ValueError('explicit conservative extras/reserve omitted')
-    return dict(required_free_bytes=required,two_front_image_increment_estimate=image,
-        additional_state_bytes=states,additional_native_array_bytes=arrays,
-        descriptor_artifact_extra_bytes=descriptor,solver_workspace_bytes=p['solver_workspace_bytes'],
-        reserve_bytes=p['unmeasured_reserve_bytes'],resident_counts_masks_added_again_bytes=0,
-        measured_bound=False,interpretation='conservative proposal; may fail actual admission; no reusable-RSS credit')
+    """Matched paired/full-G graph + explicit training extras, common envelope."""
+    p=card['budget']['postbinding_host_gate']
+    measured=p['paired_peak_RSS_bytes']-min(p['binding_RSS_bytes'],p['original14_RSS_bytes'])
+    required=measured+p['additional_state_slots']*p['state_slot_bytes']+p['solver_workspace_bytes']+p['OS_reserve_bytes']
+    if (measured!=2131652608 or p['additional_state_slots']!=8 or p['state_slot_bytes']!=128*1024**2
+            or p['solver_workspace_bytes']!=64*1024**2 or p['OS_reserve_bytes']!=int(1.5*GIB)
+            or required!=4883116032 or p['required_postbinding_free_bytes']!=required
+            or p['additional_native_float64_arrays']!=0):raise ValueError('matched paired training gate arithmetic differs')
+    return dict(required_free_bytes=required,matched_paired_fullG_increment_bytes=measured,
+        additional_state_bytes=8*128*1024**2,solver_workspace_bytes=64*1024**2,reserve_bytes=int(1.5*GIB),
+        additional_native_array_bytes=0,resident_counts_masks_added_again_bytes=0,reusable_RSS_credit_bytes=0,
+        common_envelope_arm=arm,descriptor_extra_added_bytes=0,measured_training_bound=False,
+        interpretation='actual synthetic fullG masked SSE graph already measured; 8state slots also envelope serial ridge beta copies, not simultaneous arm graphs; no adequacy/admission guarantee')
+
+
+def validate_paired_resource_scope(card):
+    e=card['resource_evidence'];result=Q.read_json(Q.owned(e['paired_result']['path']));supervisor=Q.read_json(Q.owned(e['paired_supervisor']['path']))
+    if (result['status']!='PASS_ONE_CACHED_PAIRED_H_RESOURCE_ONLY' or supervisor['returncode']!=0
+            or supervisor['timed_out'] or result['card_sha256']!=e['frozen_probe_card_sha256']
+            or supervisor['card_sha256']!=result['card_sha256'] or result['RNA_values_read'] is not False
+            or result['optimizer_steps']!=0 or not result['all_actual_gradients_finite']
+            or not result['parameters_and_buffers_unchanged'] or result['synthetic_count_rows']!=952):
+        raise ValueError('actual paired probe scope differs')
+    proof=e['gradient_path_ast_proof'];tree=ast.parse(Q.owned(proof['path']).read_text(encoding='utf-8-sig'))
+    functions={n.name:n for n in tree.body if isinstance(n,(ast.FunctionDef,ast.AsyncFunctionDef))}
+    for name,record in proof['functions'].items():
+        digest=hashlib.sha256(ast.dump(functions[name],include_attributes=False).encode()).hexdigest()
+        if not record['equal'] or digest!=record['baseline_ast_sha256'] or digest!=record['current_ast_sha256']:
+            raise ValueError('measured paired graph AST differs: '+name)
+    if not proof['all_equal']:raise ValueError('unmatched paired graph')
+
+
+class AtomicAcceptedPublisher:
+    """ONE owned accepted-state file + SHA metadata, no tensor-to-JSON dump.
+
+    UUID candidate/rollback files are transient and bounded. Metadata is the
+    commit record; a hard-kill window can leave one prior rollback file that the
+    supervisor recovers by metadata SHA without decoding model values.
+    """
+    def __init__(self,directory,*,arm,card_sha,partition,source_hashes,deadline,limit,serializer,tensor_size,inject=None):
+        self.directory=Path(directory).resolve()
+        if not self.directory.is_relative_to(ROOT/'work'):raise ValueError('owned work directory required')
+        self.arm,self.card_sha,self.partition=arm,card_sha,partition
+        self.sources,self.deadline,self.limit=source_hashes,deadline,limit
+        self.serializer,self.tensor_size,self.inject=serializer,tensor_size,inject
+        self.target=self.directory/'lastaccepted_state.pt';self.meta=self.directory/'lastaccepted_state.json'
+        self.last=None;self.fatal=None;self.receipts=[]
+    def check(self):
+        if time.monotonic()>=self.deadline:raise TimeoutError('original hard deadline in accepted-state publication')
+    def validate(self,kind,payload):
+        if (payload.get('schema')!='d405.accepted_state_callback.v040' or payload.get('kind')!=kind
+                or payload.get('scientific_acceptance') is not True or payload.get('partition')!=self.partition
+                or not payload.get('ancestry') or payload.get('accepted_index') is None):raise ValueError('typed accepted snapshot/card partition mismatch')
+        expected='teacher_private_fit' if kind=='teacher_gem' else 'native_h_only_prediction'
+        if kind not in ('teacher_gem','native_initial','native_outer') or payload.get('state_kind')!=expected:
+            raise ValueError('accepted kind/state kind mismatch')
+        if payload.get('card_sha256',self.card_sha)!=self.card_sha or type(payload['accepted_index']) is not int:
+            raise ValueError('accepted card/index mismatch')
+        if self.arm==ARMS[2] and kind!='native_initial' or self.arm==ARMS[1] and kind=='teacher_gem':
+            raise ValueError('accepted kind not admitted for this arm')
+        if kind=='native_initial' and payload['accepted_index']!=-1:raise ValueError('native initial index must be -1')
+        schemas={'teacher_gem':'d405.accepted_teacher_private.v040'}
+        schema=schemas.get(kind,'d405.full_descriptor_ridge.v040' if self.arm==ARMS[2] else 'd405.staged_native.v040')
+        if payload['state'].get('schema')!=schema:raise ValueError('accepted state schema mismatch')
+        identities=payload.get('source_identity',{}).get('producer_and_direct_dependencies',{})
+        if not identities or any(self.sources.get(n)!=sha for n,sha in identities.items()):raise ValueError('accepted source/card source pins mismatch')
+        producer='d405_full_descriptor_ridge_v040.py' if self.arm==ARMS[2] else 'd405_staged_native_v040.py'
+        if identities.get(producer)!=self.sources.get(producer):raise ValueError('accepted producer identity missing')
+    def __call__(self,kind,payload):
+        transaction=uuid.uuid4().hex
+        temporary=self.directory/(self.target.name+'.'+transaction+'.candidate.tmp')
+        meta_temporary=self.directory/(self.meta.name+'.'+transaction+'.tmp')
+        rollback=self.directory/(self.target.name+'.'+transaction+'.previous.tmp')
+        old=None;replaced=False;committed=False;restored=False
+        try:
+            self.check();self.validate(kind,payload)
+            if self.tensor_size(payload)+1024**2>self.limit:raise MemoryError('accepted state pre-serialization cap')
+            if self.target.exists() or self.meta.exists():
+                if not self.target.is_file() or not self.meta.is_file():raise ValueError('unknown partial prior state; recovery required')
+                old=Q.read_json(self.meta)
+                if old['arm']!=self.arm or old['card_sha256']!=self.card_sha or checked_sha(self.target,self.deadline)!=old['sha256']:
+                    raise ValueError('refuse overwrite of unknown/nonvalid prior checkpoint')
+            envelope=dict(schema='d405.fit_only.accepted_publication.v040',card_sha256=self.card_sha,arm=self.arm,payload=payload)
+            with temporary.open('xb') as f:
+                publisher=self
+                class BoundedWriter:
+                    def write(self,data):
+                        view=memoryview(data);written=0
+                        for begin in range(0,len(view),1024**2):
+                            publisher.check();written+=f.write(view[begin:begin+1024**2]);publisher.check()
+                        return written
+                    def flush(self):f.flush()
+                    def tell(self):return f.tell()
+                self.serializer(envelope,BoundedWriter());self.check();f.flush();os.fsync(f.fileno())
+            self.check()
+            if temporary.stat().st_size>self.limit:raise MemoryError('accepted serialized state cap')
+            digest=checked_sha(temporary,self.deadline)
+            metadata=dict(schema='d405.fit_only.accepted_metadata.v040',arm=self.arm,card_sha256=self.card_sha,
+                path=self.target.name,sha256=digest,bytes=temporary.stat().st_size,kind=kind,
+                accepted_index=payload['accepted_index'],state_kind=payload['state_kind'],
+                partition_sha256=hashlib.sha256(json.dumps(self.partition,sort_keys=True).encode()).hexdigest(),
+                transaction=transaction,trainer_resume=False)
+            with meta_temporary.open('xb') as f:
+                f.write((json.dumps(metadata,indent=2)+'\n').encode());f.flush();os.fsync(f.fileno())
+            if old is not None:
+                # Cheap same-filesystem rollback link; failure happens BEFORE
+                # replacement, so unsupported links cannot destroy prior state.
+                os.link(self.target,rollback)
+            self.check()
+            if self.inject:self.inject('before_replace')
+            os.replace(temporary,self.target);replaced=True
+            if self.inject:self.inject('after_state_replace')
+            os.replace(meta_temporary,self.meta);committed=True
+            self.last=metadata;self.receipts.append({k:metadata[k] for k in ('kind','accepted_index','state_kind','sha256','bytes')})
+            return dict(status='PUBLISHED',**metadata)
+        except BaseException as exc:
+            self.fatal=dict(type=type(exc).__name__,error=str(exc)[:500],scientific_acceptance_retained=True)
+            if replaced and not committed:
+                if old is not None and rollback.exists():os.replace(rollback,self.target);restored=True
+                elif old is None and self.target.exists():os.replace(self.target,temporary);restored=True
+            raise
+        finally:
+            # Only this transaction's checked paths are cleanup targets. On a
+            # hard kill they remain evidence/recovery material for supervisor.
+            for path in (temporary,meta_temporary,rollback):
+                if path.parent==self.directory and path.exists() and (committed or not replaced or restored):
+                    path.unlink()
+
+
+def recover_accepted_publication(directory,deadline):
+    directory=Path(directory);target=directory/'lastaccepted_state.pt';meta=directory/'lastaccepted_state.json'
+    if not meta.exists():return dict(status='NO_DURABLE_ACCEPTED_METADATA')
+    record=Q.read_json(meta)
+    if target.exists() and checked_sha(target,deadline)==record['sha256']:return dict(status='VALID',metadata=record)
+    for previous in directory.glob('lastaccepted_state.pt.*.previous.tmp'):
+        if previous.is_file() and checked_sha(previous,deadline)==record['sha256']:
+            os.replace(previous,target);return dict(status='RECOVERED_PRIOR_VALID',metadata=record)
+    return dict(status='NO_MATCHING_VALID_ACCEPTED_FILE',metadata=record)
+
+
+def publisher_self_check():
+    """Small synthetic tensor serialization only; no model/data/weight loads."""
+    import tempfile
+    import torch
+    checks=[];started=time.monotonic();partition=dict(panel=['invented'],sources=['unit'])
+    def ck(name,condition):
+        if not condition:raise AssertionError(name)
+        checks.append(name)
+    def tensor_size(value):
+        if isinstance(value,torch.Tensor):return value.numel()*value.element_size()
+        if isinstance(value,dict):return sum(tensor_size(v) for v in value.values())
+        if isinstance(value,(tuple,list)):return sum(tensor_size(v) for v in value)
+        return 0
+    def payload(value,index):
+        kind='native_initial' if index==-1 else 'native_outer'
+        return dict(schema='d405.accepted_state_callback.v040',kind=kind,accepted_index=index,
+            state_kind='native_h_only_prediction',scientific_acceptance=True,partition=partition,
+            ancestry=dict(scope='synthetic unit'),source_identity=dict(producer_and_direct_dependencies={'d405_staged_native_v040.py':'1'*64}),
+            state=dict(schema='d405.staged_native.v040',beta=torch.tensor([value],dtype=torch.float64)),report=dict(unit_only=True))
+    base=Q.owned('work/research_hub_20261016')
+    with tempfile.TemporaryDirectory(prefix='staged_publisher_unit_',dir=base) as temporary:
+        directory=Path(temporary).resolve()
+        if not directory.is_relative_to(base):raise ValueError('unit directory escaped owned work')
+        p=AtomicAcceptedPublisher(directory,arm=ARMS[0],card_sha='0'*64,partition=partition,
+            source_hashes={'d405_staged_native_v040.py':'1'*64},deadline=time.monotonic()+30,limit=2*1024**2,
+            serializer=torch.save,tensor_size=tensor_size)
+        first=p('native_initial',payload(1.,-1))
+        ck('initial publication has exact serialized SHA/metadata',first['sha256']==Q.sha(p.target) and Q.read_json(p.meta)['sha256']==first['sha256'] and first['kind']=='native_initial')
+        second=p('native_outer',payload(2.,0));old_bytes=p.target.read_bytes();old_meta=p.meta.read_bytes()
+        ck('one fixed state file replaced and acknowledgement follows metadata',len(list(directory.glob('*.pt')))==1 and Q.read_json(p.meta)['sha256']==second['sha256'] and p.last['accepted_index']==0)
+        def failed(phase):
+            if phase=='after_state_replace':raise OSError('injected metadata publication failure')
+        p.inject=failed
+        try:p('native_outer',payload(3.,1))
+        except OSError:pass
+        else:raise AssertionError('injected publication failure')
+        ck('failed publication restores exact prior state and metadata',p.target.read_bytes()==old_bytes and p.meta.read_bytes()==old_meta)
+        ck('publication fatal flag does not revoke prior accepted record',p.fatal['scientific_acceptance_retained'] and p.last['accepted_index']==0)
+        def expired(phase):
+            if phase=='before_replace':raise TimeoutError('injected original publication deadline')
+        p.inject=expired
+        try:p('native_outer',payload(4.,2))
+        except TimeoutError:pass
+        else:raise AssertionError('injected publication expiry')
+        ck('incomplete publication preserves prior valid bytes',p.target.read_bytes()==old_bytes and p.meta.read_bytes()==old_meta)
+        p.inject=None;bad=payload(5.,3);bad['source_identity']['producer_and_direct_dependencies']['d405_staged_native_v040.py']='2'*64
+        try:p('native_outer',bad)
+        except ValueError:pass
+        else:raise AssertionError('source identity rejection')
+        ck('source mismatch rejected before any checkpoint overwrite',p.target.read_bytes()==old_bytes)
+        rollback=directory/('lastaccepted_state.pt.'+uuid.uuid4().hex+'.previous.tmp');os.link(p.target,rollback)
+        candidate=directory/('unit.'+uuid.uuid4().hex+'.tmp')
+        with candidate.open('xb') as f:f.write(b'injected post-replace hard-kill window');f.flush();os.fsync(f.fileno())
+        os.replace(candidate,p.target)
+        recovered=recover_accepted_publication(directory,time.monotonic()+5)
+        ck('metadata commit record recovers prior valid file after interrupted pair',recovered['status']=='RECOVERED_PRIOR_VALID' and p.target.read_bytes()==old_bytes)
+        # Reading ONLY our synthetic unit artifact, never a model or raw input.
+        saved=torch.load(p.target,map_location='cpu',weights_only=True)
+        ck('synthetic tensor payload remains weights-only readable',saved['payload']['state']['beta'].item()==2.)
+        ck('no accumulating transaction snapshots',not list(directory.glob('*.tmp')) and len(list(directory.glob('*.pt')))==1)
+    return dict(status='PASS_SYNTHETIC_PUBLISHER_ONLY',checks=checks,elapsed_seconds=time.monotonic()-started,
+        model_imports=0,real_numeric_inputs_read=0,source_sha256=Q.sha(Path(__file__)))
 
 
 def validate_card(card,path,expected,deadline):
@@ -77,8 +265,10 @@ def validate_card(card,path,expected,deadline):
     if (card['expected_native_nodes'],card['expected_count_rows'],card['panel_gene_count'],card['expected_observed_native_entries'])!=(952,947,13538,12820486):
         raise ValueError('full native universe cannot shrink')
     b=card['budget']
-    if any(type(b[k]) is not int or b[k]<=0 for k in ('global_hardwall_seconds','per_arm_hardwall_seconds')) or b['per_arm_hardwall_seconds']>b['global_hardwall_seconds'] or b['free_RAM_min_bytes']<5*GIB or b['free_GPU_min_bytes']<4*GIB:
-        raise ValueError('ROOT-reviewed finite hardwalls and initial5/4GiB gates')
+    if (b['global_hardwall_seconds']!=5400 or b['free_RAM_min_bytes']!=int(4.75*GIB)
+            or b['free_GPU_min_bytes']<4*GIB or b['live_OS_reserve_bytes']!=int(1.5*GIB)
+            or [a['wallshare_seconds'] for a in card['arms']]!=[2400,2400,600]
+            or b['failure_save_reserve_seconds']!=15):raise ValueError('proposed5400/2400/2400/600 and4.75/4GiB plus1.5GiB live reserve contract')
     if b['unit_batch']!=4 or b['checkpoint_tail'] is not True or b['device']!='cuda:0' or b['cuda_allocator_fraction']!=.6:
         raise ValueError('full197 FP32 cuda0 unit4 checkpoint policy')
     if tuple(a['id'] for a in card['arms'])!=ARMS or card['route_seeds']!=[405,406] or card['representation']!=8:
@@ -132,6 +322,7 @@ def validate_card(card,path,expected,deadline):
     ignore=(ROOT/'.gitignore').read_text(encoding='utf-8-sig')
     if '/work/' not in ignore or '*.pt' not in ignore:raise ValueError('private runtime arrays/weights must remain Git ignored')
     for arm in ARMS:host_requirement(card,arm)
+    validate_paired_resource_scope(card)
     return expected
 
 
@@ -139,15 +330,18 @@ def specific_diagnostics(outcome,arm):
     """Typed per-operation accounting; never recursively mix residual units."""
     if arm==ARMS[2]:return dict(direct_ridge=outcome['receipt'],adequacy='ROOT_NUMERIC_RULES_PENDING_EVALUATION')
     p=outcome['profile_report'];t=outcome['teacher_report'];r=outcome['report']
+    gap=sum(b['certificate']['numerator_sum'] for b in r['blocks']);energy=sum(b['certificate']['reference_energy_sum'] for b in r['blocks'])
     return dict(profile={k:p[k] for k in ('status','head_refit_attempts','head_refit_returned','head_refit_committed',
         'gradient_attempts','gradient_returned','final_partial_gradient_norm','final_projected_mapping_max','final_certificate')},
+        profile_local_partial_gradient_scope='raw mapping is local/inexact-envelope diagnostic, NOT automatic convergence',
+        acceptance_publication=p.get('acceptance_callbacks'),paired_input_sharing=p.get('paired_input_sharing'),
         conditional_teacher={k:t[k] for k in ('status','head_attempted','head_completed','head_committed',
             'upstream_attempted','upstream_completed','upstream_committed','conditional_head_committed',
             'final_front_projected_mapping_max') if k in t},
         native_retained_head=dict(blocks=len(r['blocks']),outputs=sum(b['stop']-b['begin'] for b in r['blocks']),
             observed_entries=sum(b['certificate']['observed_entries_sum'] for b in r['blocks']),
-            guarded_gap_sum=sum(b['certificate']['numerator_sum'] for b in r['blocks']),
-            reference_energy_sum=sum(b['certificate']['reference_energy_sum'] for b in r['blocks']),
+            guarded_gap_sum=gap,reference_energy_sum=energy,
+            normalized_gap_sum=gap/energy if energy>0 else 0. if gap==0 else None,
             maximum_output_normalized=max(b['certificate']['maximum_output_normalized'] for b in r['blocks'])),
         adequacy='NOT_INFERRED_FROM_STEP_COUNTS_OR_COMPLETION')
 
@@ -175,7 +369,7 @@ def worker(args,card,card_sha,directory):
     from work.research_hub_20261016.d405_full_h_original14_v039 import load_original14
     from work.research_hub_20261016.d405_full_panel_data_v039 import load_fitting_counts
     started=time.monotonic();phase='runtime';artifacts=[];last_pulse=[0.];arm=args._arm
-    hard=args._deadline;soft=hard-card['budget']['failure_save_reserve_seconds']
+    hard=args._deadline;soft=hard-card['budget']['failure_save_reserve_seconds'];publisher=None
     def memory():
         free,total=torch.cuda.mem_get_info(0)
         return dict(host=Q.host_memory(),GPU_free_bytes=free,GPU_total_bytes=total,
@@ -183,9 +377,12 @@ def worker(args,card,card_sha,directory):
     def pulse(status='RUNNING'):
         last_pulse[0]=time.monotonic()
         Q.atomic_json(directory/'progress.json',dict(status=status,phase=phase,arm=arm,owned_pid=os.getpid(),
-            card_sha256=card_sha,elapsed_worker_seconds=time.monotonic()-started,memory=memory(),artifacts=artifacts),hard)
+            card_sha256=card_sha,elapsed_worker_seconds=time.monotonic()-started,memory=memory(),artifacts=artifacts,
+            lastaccepted=publisher.last if publisher else None),hard)
     def guard():
+        if publisher is not None and publisher.fatal:raise TimeoutError('postaccept publication fatal flag; stop NEXT scientific work, retain acceptance')
         if time.monotonic()>=soft:raise TimeoutError('original per-arm/global work deadline; no extension')
+        if Q.host_memory()['free_bytes']<card['budget']['live_OS_reserve_bytes']:raise MemoryError('continuous1.5GiB system reserve breached')
         if time.monotonic()-last_pulse[0]>=15:pulse()
     def stage(name):
         nonlocal phase
@@ -209,7 +406,7 @@ def worker(args,card,card_sha,directory):
         if not torch.cuda.is_available():raise RuntimeError('cuda0 required; no fallback')
         torch.cuda.init();torch.cuda.set_device(0);torch.cuda.set_per_process_memory_fraction(.6,0)
         torch.cuda.reset_peak_memory_stats(0);torch.set_num_threads(card['runtime']['torch_threads'])
-        stage('initial_5GiB_RAM_4GiB_GPU_gate');m=memory()
+        stage('initial_4p75GiB_RAM_4GiB_GPU_gate');m=memory()
         if m['host']['free_bytes']<card['budget']['free_RAM_min_bytes'] or m['GPU_free_bytes']<card['budget']['free_GPU_min_bytes']:raise MemoryError('initial resource admission failed')
         stage('original14_only');original,origin,original_receipt=load_original14()
         Q.atomic_json(directory/'original14_receipt.json',original_receipt,hard)
@@ -221,7 +418,8 @@ def worker(args,card,card_sha,directory):
                 expected_recovery_sha256=metadata['recovery']['sha256'],F_audit_path=metadata['F_audit']['path'],
                 expected_F_audit_sha256=metadata['F_audit']['sha256'],case_id=case,target_manifest=card['target_bank_manifest'])
             read=h.provider.read_rows
-            def checked_read(start,stop,original_read=read):guard();return original_read(start,stop)
+            def checked_read(start,stop,original_read=read):
+                guard();value=original_read(start,stop);guard();return value
             h.provider.read_rows=checked_read
             fields.append(load_fitting_counts(h,case,allowed_training_cases=TRIO,panel_path=metadata['panel']['path'],
                 expected_panel_sha256=metadata['panel']['sha256'],audit_path=metadata['F_audit']['path'],
@@ -248,20 +446,36 @@ def worker(args,card,card_sha,directory):
             initial_work=shared['initial_work'],normalization_mean=H.tensor_hash(shared['front'].derived_mean),
             normalization_scale=H.tensor_hash(shared['front'].derived_scale))
         Q.atomic_json(directory/'shared_initial_identity.json',shared_identity,hard)
+        from dataclasses import asdict
+        sources={Path(p['path']).name:p['sha256'] for p in card['source_pins']}
+        cap=card['artifact_caps']['full2314_state_bytes'] if arm==ARMS[2] else card['artifact_caps']['staged_state_bytes']
+        def tensor_size(value):
+            if isinstance(value,torch.Tensor):return value.numel()*value.element_size()
+            if isinstance(value,dict):return sum(tensor_size(v) for v in value.values())
+            if isinstance(value,(tuple,list)):return sum(tensor_size(v) for v in value)
+            return 0
+        publisher=AtomicAcceptedPublisher(directory,arm=arm,card_sha=card_sha,partition=asdict(contract),
+            source_hashes=sources,deadline=hard,limit=cap,serializer=torch.save,tensor_size=tensor_size)
         stage(arm+'.fit')
         if arm==ARMS[2]:
             model=R.fit_full_descriptor_ridge(fields,contract,shared['front'],ridge=card['direct_ridge']['ridge'],
                 position_mode='whole_field_relative_xy',gene_chunk=card['direct_ridge']['gene_chunk'])
             outcome=dict(receipt=model.receipt);state=model.state();reports=dict(direct_ridge=model.receipt,ancestry=model.ancestry)
-            cap=card['artifact_caps']['full2314_state_bytes']
+            guard()  # one returned RIDGE acceptance, before administrative publication
+            publisher('native_initial',dict(schema='d405.accepted_state_callback.v040',kind='native_initial',accepted_index=-1,
+                scientific_acceptance=True,state_kind='native_h_only_prediction',partition=asdict(contract),ancestry=model.ancestry,
+                source_identity=dict(producer_and_direct_dependencies={'d405_full_descriptor_ridge_v040.py':sources['d405_full_descriptor_ridge_v040.py']}),
+                state=state,report=reports,checkpoint_contract='accepted returned RIDGE state, NOT trainer resume'))
         else:
-            spec=S.StagedSpec(**card['staged_spec'])
-            outcome=S.fit_profiled_native(fields,contract,shared,auxiliary,mode=arm,spec=spec,guard=guard)
+            arm_card=next(a for a in card['arms'] if a['id']==arm)
+            spec=S.StagedSpec(**dict(card['staged_spec'],**arm_card['spec_overrides']))
+            outcome=S.fit_profiled_native(fields,contract,shared,auxiliary,mode=arm,spec=spec,guard=guard,on_accept=publisher)
             state=outcome['state'];reports={k:outcome[k] for k in ('report','profile_report','teacher_report')}
-            cap=card['artifact_caps']['staged_state_bytes']
         # Persist accepted RETURNED state; never manufacture a prediction array.
         phase='persist_returned_accepted_state_and_reports'
-        record=save('accepted_prediction_state.pt',state,cap)
+        if publisher.fatal:raise RuntimeError('postaccept publication failed/incomplete; accepted model retained but prior durable file is authoritative')
+        if publisher.last is None or publisher.last['state_kind']!='native_h_only_prediction':raise RuntimeError('no durable accepted native state returned')
+        record=publisher.last;artifacts.append(record)
         report_record=save('fitting_reports.pt',reports,card['artifact_caps']['reports_bytes'])
         diagnostics=specific_diagnostics(outcome,arm)
         diagnostics['numeric_rule_evaluation']=evaluate_numeric_rules(diagnostics,card['numeric_rules'][arm])
@@ -277,22 +491,28 @@ def worker(args,card,card_sha,directory):
     except BaseException as exc:
         failure=dict(status='FAILED_NO_NEXT_ARM',arm=arm,phase=phase,owned_pid=os.getpid(),
             error=repr(exc),traceback=traceback.format_exc(),artifacts=artifacts,
-            in_memory_unreturned_states='NOT_CERTIFIED_ACCEPTED',held_numeric_reads=0,next_stage='NONE_AUTOMATIC')
-        try:failure['partial_unverified']=Q.capture_partial(exc,directory,arm,card_sha,torch)
-        except BaseException as saving:failure['partial_save_failure']=repr(saving)
-        Q.atomic_json(directory/'failure.json',failure)
-        Q.atomic_json(directory/'progress.json',dict(failure,phase='TERMINAL'));return 1
+            in_memory_unreturned_states='NO_UNCOMMITTED_MODEL_SAVED',lastaccepted=publisher.last if publisher else None,
+            publication_failure=publisher.fatal if publisher else None,held_numeric_reads=0,next_stage='NONE_AUTOMATIC')
+        if time.monotonic()<hard:
+            Q.atomic_json(directory/'failure.json',failure,hard)
+            Q.atomic_json(directory/'progress.json',dict(failure,phase='TERMINAL'),hard)
+        return 1
 
 
 def terminate_owned_tree(child):
-    if child.poll() is not None:return
+    if child.poll() is not None:return True
+    stop=time.monotonic()+5.
     if os.name=='nt':
         # Popen handle is still live, hence exact owned PID cannot be reused.
-        subprocess.run(['taskkill','/PID',str(child.pid),'/T','/F'],stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL,timeout=10,creationflags=subprocess.CREATE_NO_WINDOW)
+        try:
+            subprocess.run(['taskkill','/PID',str(child.pid),'/T','/F'],stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,timeout=4,creationflags=subprocess.CREATE_NO_WINDOW)
+        except subprocess.TimeoutExpired:pass
     else:os.killpg(child.pid,signal.SIGKILL)
-    try:child.wait(timeout=5)
-    except subprocess.TimeoutExpired:child.kill();child.wait(timeout=5)
+    if child.poll() is None:child.kill()
+    try:child.wait(timeout=max(.001,stop-time.monotonic()))
+    except subprocess.TimeoutExpired:return False
+    return child.poll() is not None
 
 
 def supervisor(args,card,card_sha,started):
@@ -310,7 +530,8 @@ def supervisor(args,card,card_sha,started):
     for arm in ARMS:
         if time.monotonic()>=deadline:return finish('GLOBAL_HARDWALL_NO_NEXT_ARM',124)
         directory=output/arm;directory.mkdir(exist_ok=False)
-        arm_deadline=min(deadline,time.monotonic()+card['budget']['per_arm_hardwall_seconds'])
+        arm_card=next(a for a in card['arms'] if a['id']==arm)
+        arm_deadline=min(deadline,time.monotonic()+arm_card['wallshare_seconds'])
         auth=dict(supervisor_pid=os.getpid(),arm=arm,deadline=arm_deadline,global_deadline=deadline,card_sha256=card_sha)
         Q.atomic_json(directory/'owned_worker.json',auth)
         cmd=[sys.executable,str(Path(__file__)), '--card',str(Q.owned(args.card)),'--execute',
@@ -323,15 +544,32 @@ def supervisor(args,card,card_sha,started):
             with (d/'owned_stdout.log').open('x',encoding='utf-8') as log:
                 for line in stream:log.write(line);log.flush()
         reader=threading.Thread(target=drain,daemon=True);reader.start()
-        while child.poll() is None and time.monotonic()<arm_deadline:time.sleep(.2)
-        timed_out=child.poll() is None
-        if timed_out:terminate_owned_tree(child)
+        resource_stop=None
+        while child.poll() is None and time.monotonic()<arm_deadline:
+            available=Q.host_memory()['free_bytes']
+            if available<card['budget']['live_OS_reserve_bytes']:
+                resource_stop=dict(available_bytes=available,reserve_bytes=card['budget']['live_OS_reserve_bytes']);break
+            time.sleep(.2)
+        needs_termination=child.poll() is None
+        timed_out=needs_termination and resource_stop is None
+        termination_confirmed=terminate_owned_tree(child) if needs_termination else True
         reader.join(timeout=2)
         rec=dict(arm=arm,owned_pid=child.pid,returncode=child.returncode,timed_out=timed_out,
+            resource_stop=resource_stop,termination_confirmed=termination_confirmed,
             original_arm_deadline=arm_deadline,elapsed_global_seconds=time.monotonic()-started)
+        if time.monotonic()<arm_deadline:
+            try:rec['accepted_checkpoint']=recover_accepted_publication(directory,min(arm_deadline,time.monotonic()+5))
+            except (OSError,TimeoutError,ValueError) as exc:rec['accepted_checkpoint']=dict(status='RECOVERY_DEFERRED',error=repr(exc))
+        else:rec['accepted_checkpoint']=dict(status='RECOVERY_DEFERRED_NO_ORIGINAL_TIME_RESERVE')
         receipts.append(rec);Q.atomic_json(directory/'supervisor.json',rec)
-        if timed_out or child.returncode:return finish('WORKER_STOPPED_NO_NEXT_ARM',124 if timed_out else child.returncode)
+        if not termination_confirmed:return finish('OWNED_TERMINATION_UNCONFIRMED_NO_NEXT_ARM',1)
+        if resource_stop:return finish('RESOURCE_RESERVE_STOPPED_NO_NEXT_ARM',1)
+        if needs_termination or child.returncode:return finish('WORKER_STOPPED_NO_NEXT_ARM',124 if timed_out else child.returncode)
+        if rec['accepted_checkpoint']['status'] not in ('VALID','RECOVERED_PRIOR_VALID'):
+            return finish('ACCEPTED_CHECKPOINT_NOT_VERIFIED_NO_NEXT_ARM',1)
         result=Q.read_json(directory/'result.json')
+        if result['state']['sha256']!=rec['accepted_checkpoint']['metadata']['sha256']:
+            return finish('RETURNED_DURABLE_STATE_IDENTITY_MISMATCH_NO_NEXT_ARM',1)
         identity={k:result[k] for k in ('binding','A8','shared_initial_identity')}
         if first is None:first=identity
         elif identity!=first:return finish('INPUT_A8_INITIAL_IDENTITY_MISMATCH_NO_NEXT_STAGE',1)
@@ -347,9 +585,13 @@ def main():
     started=time.monotonic();p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--card',default=DEFAULT_CARD);p.add_argument('--expected-card-sha')
     p.add_argument('--execute',action='store_true');p.add_argument('--validate-only',action='store_true')
+    p.add_argument('--publisher-self-check',action='store_true',help='small synthetic tensor publisher check only; no model/data inputs')
     p.add_argument('--_worker',action='store_true',help=argparse.SUPPRESS)
     p.add_argument('--_arm',choices=ARMS,help=argparse.SUPPRESS);p.add_argument('--_deadline',type=float,help=argparse.SUPPRESS)
-    args=p.parse_args();path=Q.owned(args.card);card=Q.read_json(path)
+    args=p.parse_args()
+    if args.publisher_self_check:
+        print(json.dumps(publisher_self_check(),indent=2));return 0
+    path=Q.owned(args.card);card=Q.read_json(path)
     if not args.execute and not args.validate_only:
         print(json.dumps(dict(status='DRAFT_NOT_RUN',card_status=card.get('status'),numeric_arrays_read=0,model_imports=0)));return 0
     deadline=args._deadline if args._worker else started+card['budget']['global_hardwall_seconds']

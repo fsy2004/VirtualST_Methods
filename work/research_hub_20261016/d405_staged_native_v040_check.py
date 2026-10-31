@@ -21,14 +21,7 @@ from work.research_hub_20261016.d405_full_h_original14_v039 import load_original
 BASE=Path(__file__).parent
 
 
-def main(result):
-    torch.set_num_threads(2)
-    started=time.monotonic()
-    def guard():
-        if time.monotonic()-started>180:raise TimeoutError('bounded constructed CPU180s deadline')
-    def ck(name,condition):
-        if not bool(condition):raise AssertionError(name)
-        result['checks'].append(name)
+def constructed_fixture():
     fields=[];panel=('aux0','native','aux1');aux=('aux0','aux1')
     for j,n in enumerate((2,3)):
         h=raw_field('staged_constructed_'+str(j),n,shift=.3+j)
@@ -39,6 +32,18 @@ def main(result):
     fields=tuple(fields)
     contract=F.FullPartitionContract(panel,'full197:'+H.plain_hash(fields[0].h.provider.recipe),
         tuple(t.source_id for t in fields),('excluded_invented_source',),'constructed source groups')
+    return fields,contract,aux
+
+
+def main(result):
+    torch.set_num_threads(2)
+    started=time.monotonic()
+    def guard():
+        if time.monotonic()-started>180:raise TimeoutError('bounded constructed CPU180s deadline')
+    def ck(name,condition):
+        if not bool(condition):raise AssertionError(name)
+        result['checks'].append(name)
+    fields,contract,aux=constructed_fixture();panel=contract.panel
     original,origin,receipt=load_original14()
     result['original14']=dict(selected_members=receipt['selected_members'],initial_tail_identity=receipt['initial_tail_identity'])
     config=H.FullHConfig(representation=2,unit_batch=2,checkpoint_tail=False,tail_trainable=True,
@@ -153,7 +158,131 @@ print(json.dumps(m.predict(raw_field('unseen_constructed_H_no_RNA',2,shift=5.)).
     guard()
 
 
+def paired_input_check(result):
+    """Only the affected two-route whole-gradient/checkpoint seam; no fitting."""
+    torch.set_num_threads(2);started=time.monotonic()
+    def guard():
+        if time.monotonic()-started>180:raise TimeoutError('paired constructed CPU180s deadline')
+    def ck(name,condition):
+        if not bool(condition):raise AssertionError(name)
+        result['checks'].append(name)
+    fields,contract,aux=constructed_fixture()
+    original,origin,receipt=load_original14()
+    result['original14']=dict(selected_members=receipt['selected_members'],initial_tail_identity=receipt['initial_tail_identity'])
+    config=H.FullHConfig(representation=2,unit_batch=2,checkpoint_tail=True,tail_trainable=True,
+        allow_constructed=True,device='cpu',attention_backend='sdpa')
+    shared=F.make_shared_front(fields,contract,original,origin,config=config,seed=405040)
+    route_t,route_x=S.initialize_route_pair(fields,contract,shared)
+    ft,fx=route_t['front'],route_x['front']
+    named=[(role+'.'+n,p) for role,f in [('teacher',ft),('native',fx)] for n,p in f.named_parameters() if p.requires_grad]
+    params=tuple(p for n,p in named)
+    # Fixed lawful coefficient fixture; no head/teacher/native model fit occurs.
+    coefficient=torch.tensor([[5.,.4,-.6],[7.,-.3,.8],[3.,.6,.5]],dtype=torch.float64)
+    spec=S.StagedSpec();original_signatures=[t.h.signature() for t in fields]
+    originals=[];active={'reads':0,'payload':0,'wrapped_seen':False}
+    for field in fields:
+        provider=field.h.provider;had='read_rows'in provider.__dict__;previous=provider.__dict__.get('read_rows');bound=provider.read_rows
+        def copying_read(start,stop,original=bound,provider=provider):
+            active['reads']+=1;active['wrapped_seen']|=bool(getattr(provider,'_d405_paired_input_scope',False))
+            values={k:v.clone() for k,v in original(start,stop).items()}
+            active['payload']+=sum(v.numel()*v.element_size() for v in values.values())
+            return values
+        provider.read_rows=copying_read;originals.append((provider,had,previous,copying_read))
+    def restored():return all(p.read_rows is copied and not getattr(p,'_d405_paired_input_scope',False) for p,h,old,copied in originals)
+    def reset_counter():active.update(reads=0,payload=0,wrapped_seen=False)
+    def run(share):
+        reset_counter();ledger=S.new_input_sharing_ledger();capture=[];saved_raw=[]
+        for f in (ft,fx):f.work={k:0 for k in f.work}
+        def pack(x):
+            if x.dtype==torch.float32 and x.ndim==3 and tuple(x.shape[1:])==(197,768):
+                st=x.untyped_storage();saved_raw.append((st.data_ptr(),st.nbytes()))
+            return x
+        handles=[f.register_forward_hook(lambda module,args,out,role=role:capture.append((role,out.detach().clone()))) for role,f in [('teacher',ft),('native',fx)]]
+        try:
+            with torch.autograd.graph.saved_tensors_hooks(pack,lambda x:x):
+                value=S._profile_partial(ft,fx,fields,coefficient,spec,train_teacher=True,
+                    share_inputs=share,input_ledger=ledger,guard=guard)
+                ck(('shared' if share else 'independent')+' provider restored and local cache cleared BEFORE backward',restored() and ledger['active_entries_after_context']==0)
+                gradients=torch.autograd.grad(value,params,allow_unused=True)
+        finally:
+            for h in handles:h.remove()
+        metadata=dict(objective=float(value.detach()),underlying_copying_provider_calls=active['reads'],
+            copying_provider_returned_payload_bytes=active['payload'],logical_model_raw_batches=sum(f.work['raw_batches'] for f in (ft,fx)),
+            checkpoint_raw_argument_saves=len(saved_raw),checkpoint_unique_raw197_storages=len(set(saved_raw)),
+            checkpoint_unique_raw197_storage_bytes=sum(size for ptr,size in set(saved_raw)),ledger=ledger)
+        return capture,gradients,metadata
+    try:
+        guard();uncached,gu,mu=run(False);guard();cached,gc,mc=run(True)
+        result['independent']=mu;result['shared']=mc
+        ck('complete full197 outputs equal across raw sharing',all(a[0]==b[0] and torch.equal(a[1],b[1]) for a,b in zip(uncached,cached)))
+        ck('raw source-entry objective exactly unchanged',mu['objective']==mc['objective'])
+        atol=2e-5;rtol=2e-5;max_abs=0.;scaled_error=0.
+        for (name,p),a,b in zip(named,gu,gc):
+            if (a is None)!=(b is None):raise AssertionError('gradient presence '+name)
+            if a is not None:
+                if not torch.allclose(a,b,atol=atol,rtol=rtol):raise AssertionError('whole parameter gradient '+name)
+                max_abs=max(max_abs,float((a-b).abs().max()))
+                scaled_error=max(scaled_error,float(((a-b).abs()/(atol+rtol*a.abs())).max()))
+        ck('all teacher AND native full197 parameter gradients equal at declared FP32 tolerance',True)
+        ck('both actual ORIGINAL14 tail gradient routes remain nonzero',all(any(n.startswith(role+'.tail.') and g is not None and bool((g!=0).any()) for (n,p),g in zip(named,gc)) for role in ('teacher','native')))
+        result['gradient_comparison']=dict(atol=atol,rtol=rtol,maximum_absolute_difference=max_abs,maximum_scaled_tolerance_fraction=scaled_error,parameter_tensors=len(named))
+        ck('underlying copying reads halved with unchanged logical model batches',mc['underlying_copying_provider_calls']*2==mu['underlying_copying_provider_calls'] and mc['logical_model_raw_batches']==mu['logical_model_raw_batches'])
+        ck('checkpoint retained inputs share raw197 storage after cache lifetime',mc['checkpoint_unique_raw197_storages']*2==mu['checkpoint_unique_raw197_storages'] and mc['checkpoint_raw_argument_saves']==mu['checkpoint_raw_argument_saves'])
+        ck('all raw roles immutable and original provider signatures unchanged',original_signatures==[t.h.signature() for t in fields] and mc['ledger']['mutation_rejections']==0)
+        # Predictions reconstructed from the actual full197 output tensors, with
+        # unchanged source-equal means/projection/native coefficients.
+        def prediction(capture):
+            ps=[v.exp() for role,v in capture if role=='teacher'];xs=[v.exp()[:,:-1] for role,v in capture if role=='native']
+            wh=S._h_weights(fields);ts=[p[:,:-1] for p in ps]
+            mt=sum((w[:,None]*t).sum(0) for t,w in zip(ts,wh));mx=sum((w[:,None]*x).sum(0) for x,w in zip(xs,wh))
+            tc=[t-mt for t in ts];xc=[x-mx for x in xs];A=S._projection(tc,xc,wh,spec.projection_ridge)
+            return torch.cat([torch.cat((torch.ones(len(t),1,dtype=torch.float64),t,x-t@A),1)@coefficient.T for t,x in zip(tc,xc)]).clamp_min(0)
+        ck('deployed native predictions exactly unchanged by sharing',torch.equal(prediction(uncached),prediction(cached)))
+        for no_grad,train_teacher in ((True,True),(False,False)):
+            reset_counter();ledger=S.new_input_sharing_ledger()
+            with torch.set_grad_enabled(not no_grad):
+                value=S._profile_partial(ft,fx,fields,coefficient,spec,train_teacher=train_teacher,input_ledger=ledger,guard=guard)
+            ck(('NoGrad' if no_grad else 'single-gradient route')+' bypasses paired cache',ledger['enabled_field_pairs']==0 and not active['wrapped_seen'] and restored())
+            del value
+        provider=fields[0].h.provider;copy_method=provider.read_rows
+        ledger=S.new_input_sharing_ledger()
+        try:
+            with S.paired_role_inputs(fields[0].h,ft,fx,ledger=ledger,guard=guard):
+                provider.read_rows(0,2);raise RuntimeError('constructed mid-pair exception')
+        except RuntimeError as exc:
+            if str(exc)!='constructed mid-pair exception':raise
+        ck('exception restores exact provider instance method and clears cache',provider.read_rows is copy_method and ledger['active_entries_after_context']==0 and ledger['phase_entries_cleared']==1)
+        ledger=S.new_input_sharing_ledger()
+        try:
+            with S.paired_role_inputs(fields[0].h,ft,fx,ledger=ledger,guard=guard):
+                data=provider.read_rows(0,2);data['local'].add_(1);provider.read_rows(0,2)
+        except RuntimeError as exc:
+            if 'mutated'not in str(exc):raise
+        else:raise AssertionError('shared raw mutation rejection')
+        ck('ephemeral raw tensor mutation rejected and provider restored',restored() and ledger['mutation_rejections']>0)
+        ledger=S.new_input_sharing_ledger();bias=ft.context.gate[-1].bias;old_bias=bias.detach().clone()
+        try:
+            try:
+                with S.paired_role_inputs(fields[0].h,ft,fx,ledger=ledger,guard=guard):
+                    provider.read_rows(0,2)
+                    with torch.no_grad():bias.add_(.001)
+                    provider.read_rows(0,2)
+            except RuntimeError as exc:
+                if 'mutation'not in str(exc):raise
+            else:raise AssertionError('parameter mutation reuse rejection')
+        finally:
+            with torch.no_grad():bias.copy_(old_bias)
+        ck('parameter mutation forbids reuse across changed model state',restored() and ledger['mutation_rejections']>0)
+        ck('source raw tensors unmodified after all negative cases',original_signatures==[t.h.signature() for t in fields])
+    finally:
+        for provider,had,previous,copied in originals:
+            if had:provider.read_rows=previous
+            else:del provider.read_rows
+    result['elapsed_seconds']=time.monotonic()-started;guard()
+
+
 if __name__=='__main__':
+    paired_only='--paired-input-only'in sys.argv
     pins={n:hashlib.sha256((BASE/n).read_bytes()).hexdigest() for n in (
         'd405_staged_native_v040.py','d405_staged_native_v040_check.py',
         'd405_full_h_v039.py','d405_full_h_fit_v039.py','d405_full_h_original14_v039.py',
@@ -161,9 +290,11 @@ if __name__=='__main__':
         'd405_conditional_gate_solver_v040.py')}
     result=dict(schema='d405.staged_native_constructed_check.v040',status='RUNNING',checks=[],source_pins=pins,
         scope='CPU bounded constructed full197 roles/counts plus verified ORIGINAL14; no real prefix/count/held data or real fitting/card release',
-        scientific_goals='BOTH ACTIVE_UNPROVEN',prior_complete_source_commit='3f22565',legacy_fixed_source_commit='1103cc4')
+        scientific_goals='BOTH ACTIVE_UNPROVEN',prior_complete_source_commit='58abdd1',legacy_failed_H_source_commit='3f22565',legacy_fixed_source_commit='1103cc4',
+        executed_scope='PAIRED_INPUT_ONLY_NO_MODEL_FIT' if paired_only else 'FULL_CONSTRUCTED_OPERATION')
     try:
-        main(result);result['status']='PASS_CONSTRUCTED_COMPLETE_OPERATION_ONLY'
+        (paired_input_check if paired_only else main)(result)
+        result['status']='PASS_PAIRED_INPUT_WHOLE_GRADIENT_ONLY' if paired_only else 'PASS_CONSTRUCTED_COMPLETE_OPERATION_ONLY'
     except BaseException as exc:
         result.update(status='FAILED_CONSTRUCTED_SEAM',error=repr(exc),traceback=traceback.format_exc())
     result['source_bytes_unchanged']=all(hashlib.sha256((BASE/n).read_bytes()).hexdigest()==s for n,s in pins.items())

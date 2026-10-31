@@ -5,6 +5,7 @@ two-route direct native profile learning. Projection is coordinates with explici
 directional ridge; no learned reduced-rank or exact-envelope claim.
 """
 from dataclasses import dataclass, asdict
+from contextlib import contextmanager,nullcontext
 import copy
 import math
 import torch
@@ -616,16 +617,108 @@ def initialize_route_pair(fields,contract,shared,*,spec=StagedSpec()):
     return tuple(routes)
 
 
-def _profile_partial(front_t,front_x,fields,coefficient,spec,*,train_teacher):
+def _paired_input_signature(field,front_t,front_x):
+    return (H._FullCacheMixin._field_versions(field),tuple(
+        (H.plain_hash(asdict(f.full_config)),f.raw_recipe_hash,
+         tuple((name,id(p),p._version) for name,p in f.named_parameters()),
+         tuple((name,id(b),b._version) for name,b in f.named_buffers()),
+         tuple((name,id(x),x._version) for name,x in f.original_state.items()))
+        for f in (front_t,front_x)))
+
+
+def _role_tensor_versions(values):
+    return tuple((name,id(x),x._version,tuple(x.shape),str(x.dtype)) for name,x in sorted(values.items()))
+
+
+def new_input_sharing_ledger():
+    return dict(scope='paired full-tail autograd forward reads only; outside reads excluded; no hardware IO or peak-allocation claim',
+        enabled_field_pairs=0,logical_reads=0,logical_returns=0,
+        underlying_provider_reads=0,underlying_provider_returns=0,reused_reads=0,
+        logical_tensor_payload_bytes=0,underlying_returned_tensor_payload_bytes=0,
+        reused_tensor_payload_bytes=0,phase_unique_storages=0,phase_storage_bytes=0,
+        phase_entries_cleared=0,active_entries_after_context=0,mutation_rejections=0,
+        storage_semantics='unique underlying role storages WITHIN each field pair, summed across phases; TensorRoleProvider views can include whole resident backing storage')
+
+
+@contextmanager
+def paired_role_inputs(field,front_t,front_x,*,ledger=None,guard=lambda:None):
+    """Ephemeral exact raw-role sharing; no feature/parameter/query cache.
+
+    Public provider type/signature is unchanged. Every first verified original
+    read is returned unchanged to BOTH full197 routes; independent parameters
+    and graphs remain separate. The dictionary clears after paired forwards;
+    checkpoint autograd can retain those same input objects for backward replay.
+    """
+    ledger=ledger if ledger is not None else new_input_sharing_ledger()
+    provider=field.provider
+    if getattr(provider,'_d405_paired_input_scope',False):raise ValueError('nested paired raw-input scope')
+    had_override='read_rows' in provider.__dict__;previous=provider.__dict__.get('read_rows')
+    original=provider.read_rows;signature=_paired_input_signature(field,front_t,front_x)
+    cache={};versions={};storages=set();provider._d405_paired_input_scope=True
+    ledger['enabled_field_pairs']+=1
+    def unchanged():
+        if provider.read_rows is not wrapped or signature!=_paired_input_signature(field,front_t,front_x):
+            raise RuntimeError('paired raw-input scope upstream/H/provider mutation')
+    def account(values,reused):
+        size=sum(x.numel()*x.element_size() for x in values.values())
+        ledger['logical_tensor_payload_bytes']+=size
+        ledger['reused_tensor_payload_bytes' if reused else 'underlying_returned_tensor_payload_bytes']+=size
+        for x in values.values():
+            storage=x.untyped_storage();key=(str(x.device),storage.data_ptr(),storage.nbytes())
+            if key not in storages:
+                storages.add(key);ledger['phase_unique_storages']+=1;ledger['phase_storage_bytes']+=storage.nbytes()
+    def wrapped(start,stop):
+        guard();unchanged();ledger['logical_reads']+=1;key=(start,stop)
+        if key in cache:
+            values=cache[key]
+            if versions[key]!=_role_tensor_versions(values):raise RuntimeError('immutable shared raw-role tensor mutated')
+            ledger['reused_reads']+=1;account(values,True)
+        else:
+            ledger['underlying_provider_reads']+=1
+            values=original(start,stop);ledger['underlying_provider_returns']+=1
+            H._raw_roles(values,stop-start);guard();unchanged()
+            cache[key]=values;versions[key]=_role_tensor_versions(values);account(values,False)
+        ledger['logical_returns']+=1
+        return values
+    provider.read_rows=wrapped
+    try:
+        yield ledger
+    finally:
+        import sys
+        existing_exception=sys.exc_info()[0] is not None
+        invalid=None
+        try:
+            unchanged()
+            for key,values in cache.items():
+                if versions[key]!=_role_tensor_versions(values):raise RuntimeError('immutable shared raw-role tensor mutated')
+        except BaseException as exc:invalid=exc;ledger['mutation_rejections']+=1
+        finally:
+            ledger['phase_entries_cleared']+=len(cache);cache.clear();versions.clear();storages.clear()
+            ledger['active_entries_after_context']=len(cache)
+            if had_override:provider.read_rows=previous
+            else:del provider.read_rows
+            del provider._d405_paired_input_scope
+        if invalid is not None and not existing_exception:raise invalid
+
+
+def _profile_partial(front_t,front_x,fields,coefficient,spec,*,train_teacher,
+                     share_inputs=True,input_ledger=None,guard=lambda:None):
     """Differentiate means AND projection solve in fixed candidate coordinates.
 
     The head is detached. This is an approximate variable-projection direction
     when the inner solve has nonzero residual; it is not an exact envelope claim.
     """
-    ts=[];xs=[]
+    ts=[];xs=[];ambient_grad=torch.is_grad_enabled()
+    enabled=(share_inputs and train_teacher and ambient_grad
+        and front_t.full_config.tail_trainable and front_x.full_config.tail_trainable
+        and any(p.requires_grad for p in front_t.tail.parameters())
+        and any(p.requires_grad for p in front_x.tail.parameters())
+        and front_t.full_config.unit_batch==front_x.full_config.unit_batch)
     for field in fields:
-        with torch.set_grad_enabled(train_teacher):p=front_t(field.h).exp()
-        t=p[:,:-1];x=front_x(field.h).exp()[:,:-1]
+        context=paired_role_inputs(field.h,front_t,front_x,ledger=input_ledger,guard=guard) if enabled else nullcontext()
+        with context:
+            with torch.set_grad_enabled(ambient_grad and train_teacher):p=front_t(field.h).exp()
+            t=p[:,:-1];x=front_x(field.h).exp()[:,:-1]
         ts.append(t);xs.append(x)
     wh=_h_weights(fields)
     mt=sum((w[:,None]*t).sum(0) for t,w in zip(ts,wh))
@@ -683,6 +776,7 @@ def fit_profiled_native(fields,contract,shared,auxiliary,*,mode='STAGED_LEARNED_
     parameters=tuple(p for f in ((ft,fx) if train_t else (fx,)) for p in f.parameters() if p.requires_grad)
     ancestry=F._ancestry(shared_t,fields,contract,spec,'profiled_native_current_route_T')
     refits=[];refit_attempts=0;gradient_attempts=0;gradient_returns=0
+    input_sharing=new_input_sharing_ledger()
     def refit(warm=None):
         nonlocal refit_attempts
         guard()
@@ -705,7 +799,7 @@ def fit_profiled_native(fields,contract,shared,auxiliary,*,mode='STAGED_LEARNED_
         committed=False
         try:
             guard();coefficient=incumbent['state']['coefficients'].detach();gradient_attempts+=1
-            value=_profile_partial(ft,fx,fields,coefficient,spec,train_teacher=train_t)
+            value=_profile_partial(ft,fx,fields,coefficient,spec,train_teacher=train_t,input_ledger=input_sharing,guard=guard)
             gradients=torch.autograd.grad(value,parameters,allow_unused=True)
             gradient_returns+=1
             if any(g is not None and not bool(torch.isfinite(g).all()) for g in gradients):
@@ -743,7 +837,7 @@ def fit_profiled_native(fields,contract,shared,auxiliary,*,mode='STAGED_LEARNED_
     final_mapping=None;final_norm=None
     try:
         if status.startswith('BUDGET_STOPPED'):raise TimeoutError('no post-budget gradient work')
-        guard();gradient_attempts+=1;value=_profile_partial(ft,fx,fields,incumbent['state']['coefficients'].detach(),spec,train_teacher=train_t)
+        guard();gradient_attempts+=1;value=_profile_partial(ft,fx,fields,incumbent['state']['coefficients'].detach(),spec,train_teacher=train_t,input_ledger=input_sharing,guard=guard)
         gradients=torch.autograd.grad(value,parameters,allow_unused=True)
         gradient_returns+=1
         final_norm=math.sqrt(sum(float(g.double().square().sum()) for g in gradients if g is not None))
@@ -772,6 +866,7 @@ def fit_profiled_native(fields,contract,shared,auxiliary,*,mode='STAGED_LEARNED_
         head_refit_attempts=refit_attempts,head_refit_returned=len(refits),
         head_refit_committed=1+sum(e['accepted'] for e in events),gradient_attempts=gradient_attempts,gradient_returned=gradient_returns,
         process_memory=dict(start=memory_start,end=host_memory(),scope='OS process peak includes prior activity in this process; not isolated model allocation'),
+        paired_input_sharing=input_sharing,
         full_parameter_count=sum(p.numel() for f in (ft,fx) for p in f.parameters()),
         trainable_native_parameter_count=sum(p.numel() for p in parameters))
     incumbent['teacher_report']=teacher['report'] if teacher else {'conditional_fitting':'EXCLUDED_CLEAN_NATIVE_TWO_ROUTES'}

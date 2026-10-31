@@ -49,7 +49,9 @@ Training counts, source-private targets and fitting emission arrays are excluded
 
 ## Final constructed evidence and honest failure
 
-46 assertions PASS in81.031 seconds on CPU, eight relevant source hashes unchanged.
+Preserved Git58abdd1 evidence:46 assertions PASS in81.031 seconds on CPU, eight
+then-executed source hashes unchanged. The current raw-sharing change reruns only
+the affected whole-gradient seam below, not that unrelated teacher/native suite.
 All inputs are five constructed full197 H nodes, two unequal source sizes, three
 native genes and one missing auxiliary entry, plus verified ORIGINAL14 only.
 Actual initial prior-function maximum difference is0.11774994, beyond different
@@ -126,3 +128,53 @@ The next scientific frontier is adequate upstream/native optimization plus fair
 complete grouped evidence. Any paired-route raw-input storage sharing/resource
 probe is separate future authorization; the older single-route probe is not a
 two-route memory certificate.
+
+## Exact paired raw-input sharing (current affected-only verification)
+
+`paired_role_inputs` wraps only the existing provider INSTANCE read_rows method
+for one field's two gradient-route forwards. First original reads remain verified;
+the second route receives the SAME immutable raw-role tensor objects. Context
+exit clears the dictionary and restores the exact previous method, including on
+exceptions. Actual nonreentrant checkpoint inputs retain the shared references
+for backward AFTER this local cache is gone. Provider type/signature, raw values,
+complete H support, independent route parameters and query behavior are unchanged.
+Field/raw tensor versions, model parameters/buffers/config and original-tail
+state are checked; changes forbid reuse. There is no feature cache or cross-phase
+cache. NoGrad, frozen-tail and single-gradient route cases bypass the mechanism;
+matching route batch layouts are required to enable sharing.
+
+Current check: `d405_staged_native_v040_check.py --paired-input-only`;
+**16 assertions PASS in11.328 seconds**, actual ORIGINAL14, full197 roles,
+checkpoint_tail=True, both tail gradients and the existing five-node/two-source
+constructed fixture. No model fitting or real arrays were used. Read copying was
+explicitly added to the TensorRoleProvider INSTANCE because its normal views
+already share storage and cannot expose duplicate materialization. Public types
+remain unchanged. Both paths return identical full197 outputs/native predictions
+and identical source-entry objective15.101371773362194. All116 teacher/native
+parameter-tensor gradients match (maximum absolute difference0; declared
+FP32 comparison atol=rtol=2e-5), and both original-tail gradient routes are nonzero.
+
+| Constructed copying-read seam | Independent | Shared |
+|---|---:|---:|
+| Logical model raw batches | 6 | 6 |
+| Underlying provider calls | 6 | 3 |
+| Returned role payload bytes | 12,120,000 | 6,060,000 |
+| Checkpoint raw197 argument saves | 12 | 12 |
+| Unique raw197 storages retained | 12 | 6 |
+| Raw197 storage bytes represented | 12,103,680 | 6,051,840 |
+
+The shared ledger counts2 field-pair contexts,3 cache hits,3 cleared entries,
+15 phase-unique role storages across ALL five roles and0 entries after exit.
+Methods are restored before backward; whole gradients still agree afterward.
+Exception restoration, raw-copy mutation rejection, parameter-change rejection,
+NoGrad/single-gradient bypass and unchanged original raw signatures are verified.
+The initial typed FullTrainingField-vs-FullHField adapter failure is retained in
+attempt history; it was repaired at the .h boundary.
+
+Counters describe logical model batches, underlying provider calls and the sum
+of within-phase unique returned storages. They do NOT measure hardware I/O,
+process peak allocation or full-panel memory admission. Tensor views can include
+already resident whole-provider backing storage; copying/Alias providers behave
+differently. The root's separate full-information paired-H resource probe is NOT
+launched here. No gate was relaxed from this arithmetic, and no callback was added.
+This is an exact software/resource enabler, not scientific innovation or efficacy.

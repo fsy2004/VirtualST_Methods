@@ -1,32 +1,34 @@
 # VirtualST research plan
 
-Version21.16 / D407 LOCAL small real methodological increment first.
-Both full scientific goals and confirmation/manuscript/repro remain UNPROVEN.
-Engineering/source/toy/qualification/resource/graph passage is not our increment.
-Current sole frontier: smallest discriminating LOCAL paired-real-data experiment,
-not allF3/full13538 qualification or server preparation. User permits a smaller
-honest input/panel while preserving key operation, group boundary, raw units,
-missing/zero semantics and strong distinct plus mechanism-removal controls.
+Version21.17 / D407 LOCAL small real increment after substantive learning repair.
+Both full scientific goals/confirmation/manuscript/repro remain ACTIVE_UNPROVEN.
+Same graph182/owner epoch3, root41/app31 and nextreviews45/35 unchanged.
 
-Current bounded option: existing frozen pooled768 H+relative geometry and a complete6x6-grid ROI
-per patient (36H each); hash-fixed256 export/QC panel genes; B1/D1 fitting,
-A1 complete ROI H query.
-Full Count tree/molecular-teacher/native operation and5-arm contrast retained.
-Actual LOCAL first attempt is TERMINAL_OPTIMIZATION_INCOMPLETE (teacher budget),
-not resource failure or method loss: no queryRNA or candidate/reference score.
-Next OPEN operation is finite teacher learning reconstruction; server routes
-remain blocked in SAME graph146. No old card restart or budget-only rerun.
-No new encoder/prefix/Hprepare/allF3 normalization, no query RNA before all5
-predictions seal. Input variant limitations are explicit, final full goal unchanged.
+Construction/necessary checks -> minimum LOCAL real increment -> expansion only
+on actual advantage; exact-minimum fallback only on actual resource inability.
+OldallF3/full13538/99min qualification stays HELD, not automatic prerequisites.
 
-Server expansion requires actual credible local methodological advantage;
-server fallback requires actual resource evidence for this minimum itself.
-OldfullF3 failures do not qualify. Negative/no gain returns to mechanism/learning;
-no automatic larger run or seed/patient/panel swapping. ServerOFFLINE/unapproved.
-Requirement protocols/d407_local_increment_requirement_v042.json; same graph
-epoch3 local minimum node OPEN, server routes blocked by separate typed edges.
-Counter41/app31 and nextreviews45/35 unchanged. Historical paragraphs below are
-provenance where superseded by D407, not an execution queue.
+Fixed minimum: H-only-selected complete6x6-grid ROIs36H each, hash256 genes,
+frozen pooled768+2 geometry, B1/D1 train72H/A1 query36H, seed405,5 arms.
+Raw count/mask/zeros/FP64, train2-only scaler and all ROI supports retained.
+Small adaptive input variant does not discharge full-input/final evidence.
+
+State-curvature original-coordinate block proximal learning + exact moments
+was actually constructed/implemented/checked without objective/constraint/
+threshold change. Teacher andC qualified; ridge returned on this same minimum.
+C0 then hit actual OS2GiB reserve despite stable~1.55GB private memory. A
+separate remaining-only cold controller waited within original remaining451s,
+then ended with no numeric child atavailable1.235GB. No queryRNA/score/gain.
+
+Current numerical jobs ALL TERMINAL, cards consumed. Preserve returned
+qualified teacher/C/R; do not restart or load partial C0 state. Finish only
+missing C0/GU/G0 plus saved-query/score at a fresh, safely admitted resource
+opportunity. User cannot free local memory now: no app closure/floor change.
+Server expansion still blocked by absent gain. Exact-minimum fallback has
+actual resource evidence but is HELD without explicit connection/transfer/
+compute authorization; no automatic request/queue. No install/new encoder/
+prefix, no C1/EH or old44/S0. See STATE and current source/resource records.
+Historical L3 below is provenance where superseded by current D407 frontier.
 
 ## L0 — Two connected outcomes, still UNPROVEN
 D406 latest direct human extends discovery engineering from prompts to actual

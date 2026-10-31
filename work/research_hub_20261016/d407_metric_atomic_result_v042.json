@@ -1,0 +1,409 @@
+{
+  "status": "PASS",
+  "seconds": 0.5,
+  "source_sha256": "26921489cfa93694b0ee661e25bccc0886c4c05202b7b795a04e532a1c3a3913",
+  "count_sha256": "4c1c284147086014fbcf3eb317f0c2acf68c1349f0c354ca51d266a8d798921c",
+  "atomic_interruption": "initial_theta_and_emission_retained",
+  "report": {
+    "initial": 6.231052613748247,
+    "final": 5.384435653557439,
+    "events": [
+      {
+        "iteration": 0,
+        "after": 5.80178777284025,
+        "trials": [
+          {
+            "block": "emission",
+            "accepted": true,
+            "original_outer_commit": true
+          },
+          {
+            "block": "H",
+            "accepted": true,
+            "original_outer_commit": true,
+            "inner": 0,
+            "route": "STATE_VARIANCE_ORIGINAL_BLOCK",
+            "parameter_block": "unary",
+            "before": 0.8940832460780781,
+            "after": 0.8293387803122172,
+            "armijo_trial": 0,
+            "eta": 1.0,
+            "ADMM": {
+              "sweeps": 60,
+              "primal": 0.0,
+              "dual": 2.5730988540538876e-08,
+              "converged": true,
+              "linear_residual": 7.850462293418876e-17,
+              "cap_hit": false
+            },
+            "provisional": true
+          },
+          {
+            "block": "H",
+            "accepted": true,
+            "original_outer_commit": true,
+            "inner": 1,
+            "route": "STATE_VARIANCE_ORIGINAL_BLOCK",
+            "parameter_block": "unary",
+            "before": 0.8293387803122172,
+            "after": 0.7928927952680678,
+            "armijo_trial": 1,
+            "eta": 0.75,
+            "ADMM": {
+              "sweeps": 43,
+              "primal": 0.0,
+              "dual": 2.4431799997776766e-08,
+              "converged": true,
+              "linear_residual": 7.110250420355456e-17,
+              "cap_hit": false
+            },
+            "provisional": true
+          },
+          {
+            "block": "H",
+            "accepted": true,
+            "original_outer_commit": true,
+            "inner": 2,
+            "route": "STATE_VARIANCE_ORIGINAL_BLOCK",
+            "parameter_block": "unary",
+            "before": 0.7928927952680678,
+            "after": 0.7901240076164312,
+            "armijo_trial": 0,
+            "eta": 1.125,
+            "ADMM": {
+              "sweeps": 48,
+              "primal": 0.0,
+              "dual": 2.5145041169496472e-08,
+              "converged": true,
+              "linear_residual": 6.245004513516506e-17,
+              "cap_hit": false
+            },
+            "provisional": true
+          }
+        ],
+        "attempts": [
+          {
+            "block": "outer_guard",
+            "fallback": 0,
+            "accepted": true,
+            "objective": 5.80178777284025,
+            "frozen_q_surrogate_change": -0.17978190040699915
+          }
+        ],
+        "H": {
+          "initial": 0.8940832460780781,
+          "final": 0.7901240076164312,
+          "events": [
+            {
+              "inner": 0,
+              "route": "STATE_VARIANCE_ORIGINAL_BLOCK",
+              "parameter_block": "unary",
+              "before": 0.8940832460780781,
+              "after": 0.8293387803122172,
+              "armijo_trial": 0,
+              "eta": 1.0,
+              "ADMM": {
+                "sweeps": 60,
+                "primal": 0.0,
+                "dual": 2.5730988540538876e-08,
+                "converged": true,
+                "linear_residual": 7.850462293418876e-17,
+                "cap_hit": false
+              },
+              "provisional": true
+            },
+            {
+              "inner": 1,
+              "route": "STATE_VARIANCE_ORIGINAL_BLOCK",
+              "parameter_block": "unary",
+              "before": 0.8293387803122172,
+              "after": 0.7928927952680678,
+              "armijo_trial": 1,
+              "eta": 0.75,
+              "ADMM": {
+                "sweeps": 43,
+                "primal": 0.0,
+                "dual": 2.4431799997776766e-08,
+                "converged": true,
+                "linear_residual": 7.110250420355456e-17,
+                "cap_hit": false
+              },
+              "provisional": true
+            },
+            {
+              "inner": 2,
+              "route": "STATE_VARIANCE_ORIGINAL_BLOCK",
+              "parameter_block": "unary",
+              "before": 0.7928927952680678,
+              "after": 0.7901240076164312,
+              "armijo_trial": 0,
+              "eta": 1.125,
+              "ADMM": {
+                "sweeps": 48,
+                "primal": 0.0,
+                "dual": 2.5145041169496472e-08,
+                "converged": true,
+                "linear_residual": 6.245004513516506e-17,
+                "cap_hit": false
+              },
+              "provisional": true
+            }
+          ],
+          "status": "INNER_CAP_INCOMPLETE",
+          "gap": {
+            "gap": 0.09088035322363895,
+            "parts": {
+              "unary": 0.07594772793762344,
+              "mix": 0.0,
+              "edge": 0.01493262528601551
+            },
+            "scope": "fixed_q_convex_H_only_NO_global_GEM_certificate",
+            "floating_not_interval": true
+          },
+          "memory_pairs": 0,
+          "dense_hessian": false,
+          "metric": "per-state diagonal-node categorical-variance Gram; NOT full tree Fisher; original boxes",
+          "metric_refreshes": 1,
+          "schedule": "largest original block FW gap with8-step significant-block starvation guard",
+          "accepted_steps": 3
+        },
+        "diagnostics": {
+          "gap": 1.0481206239893912,
+          "parts": {
+            "unary": 0.6326269847861101,
+            "mix": 0.0,
+            "edge": 0.415493639203281
+          },
+          "scope": "fixed_q_convex_H_only_NO_global_GEM_certificate",
+          "floating_not_interval": true,
+          "normalized_gap": 1.0481206239893912,
+          "fresh_q": true,
+          "emission_surrogate_gain": 0.16348052847961791,
+          "emission_relative_gain": 0.028177612639489303,
+          "emission_max_displacement": 0.5786646539874023,
+          "outer_GEM_nonconvex": true,
+          "criterion": "unchanged_FW1e-3_and_emission1e-4",
+          "additional_bound_used": false
+        }
+      },
+      {
+        "iteration": 1,
+        "after": 5.384435653557439,
+        "trials": [
+          {
+            "block": "emission",
+            "accepted": true,
+            "original_outer_commit": true
+          },
+          {
+            "block": "H",
+            "accepted": true,
+            "original_outer_commit": true,
+            "inner": 0,
+            "route": "STATE_VARIANCE_ORIGINAL_BLOCK",
+            "parameter_block": "unary",
+            "before": 0.6097885235434622,
+            "after": 0.46991048021817783,
+            "armijo_trial": 0,
+            "eta": 1.0,
+            "ADMM": {
+              "sweeps": 61,
+              "primal": 0.0,
+              "dual": 2.674854365705458e-08,
+              "converged": true,
+              "linear_residual": 2.0122792321330962e-16,
+              "cap_hit": false
+            },
+            "provisional": true
+          },
+          {
+            "block": "H",
+            "accepted": true,
+            "original_outer_commit": true,
+            "inner": 1,
+            "route": "STATE_VARIANCE_ORIGINAL_BLOCK",
+            "parameter_block": "unary",
+            "before": 0.46991048021817783,
+            "after": 0.45659329943637805,
+            "armijo_trial": 0,
+            "eta": 1.5,
+            "ADMM": {
+              "sweeps": 56,
+              "primal": 0.0,
+              "dual": 2.2931298766163613e-08,
+              "converged": true,
+              "linear_residual": 1.0591761858187545e-16,
+              "cap_hit": false
+            },
+            "provisional": true
+          },
+          {
+            "block": "H",
+            "accepted": true,
+            "original_outer_commit": true,
+            "inner": 2,
+            "route": "STATE_VARIANCE_ORIGINAL_BLOCK",
+            "parameter_block": "edge_mix",
+            "before": 0.45659329943637805,
+            "after": 0.456089542639441,
+            "armijo_trial": 0,
+            "eta": 1.0,
+            "ADMM": {},
+            "provisional": true
+          }
+        ],
+        "attempts": [
+          {
+            "block": "outer_guard",
+            "fallback": 0,
+            "accepted": true,
+            "objective": 5.384435653557439,
+            "frozen_q_surrogate_change": -0.31717950938363915
+          }
+        ],
+        "H": {
+          "initial": 0.6097885235434622,
+          "final": 0.456089542639441,
+          "events": [
+            {
+              "inner": 0,
+              "route": "STATE_VARIANCE_ORIGINAL_BLOCK",
+              "parameter_block": "unary",
+              "before": 0.6097885235434622,
+              "after": 0.46991048021817783,
+              "armijo_trial": 0,
+              "eta": 1.0,
+              "ADMM": {
+                "sweeps": 61,
+                "primal": 0.0,
+                "dual": 2.674854365705458e-08,
+                "converged": true,
+                "linear_residual": 2.0122792321330962e-16,
+                "cap_hit": false
+              },
+              "provisional": true
+            },
+            {
+              "inner": 1,
+              "route": "STATE_VARIANCE_ORIGINAL_BLOCK",
+              "parameter_block": "unary",
+              "before": 0.46991048021817783,
+              "after": 0.45659329943637805,
+              "armijo_trial": 0,
+              "eta": 1.5,
+              "ADMM": {
+                "sweeps": 56,
+                "primal": 0.0,
+                "dual": 2.2931298766163613e-08,
+                "converged": true,
+                "linear_residual": 1.0591761858187545e-16,
+                "cap_hit": false
+              },
+              "provisional": true
+            },
+            {
+              "inner": 2,
+              "route": "STATE_VARIANCE_ORIGINAL_BLOCK",
+              "parameter_block": "edge_mix",
+              "before": 0.45659329943637805,
+              "after": 0.456089542639441,
+              "armijo_trial": 0,
+              "eta": 1.0,
+              "ADMM": {},
+              "provisional": true
+            }
+          ],
+          "status": "INNER_CAP_INCOMPLETE",
+          "gap": {
+            "gap": 0.12481952047138775,
+            "parts": {
+              "unary": 0.05068768191372385,
+              "mix": 0.0,
+              "edge": 0.0741318385576639
+            },
+            "scope": "fixed_q_convex_H_only_NO_global_GEM_certificate",
+            "floating_not_interval": true
+          },
+          "memory_pairs": 0,
+          "dense_hessian": false,
+          "metric": "per-state diagonal-node categorical-variance Gram; NOT full tree Fisher; original boxes",
+          "metric_refreshes": 1,
+          "schedule": "largest original block FW gap with8-step significant-block starvation guard",
+          "accepted_steps": 3
+        },
+        "diagnostics": {
+          "gap": 0.5452641481850371,
+          "parts": {
+            "unary": 0.3437954826467926,
+            "mix": 0.0,
+            "edge": 0.2014686655382445
+          },
+          "scope": "fixed_q_convex_H_only_NO_global_GEM_certificate",
+          "floating_not_interval": true,
+          "normalized_gap": 0.5452641481850371,
+          "fresh_q": true,
+          "emission_surrogate_gain": 0.009810026851163944,
+          "emission_relative_gain": 0.0018219229427846471,
+          "emission_max_displacement": 0.1990338383694672,
+          "outer_GEM_nonconvex": true,
+          "criterion": "unchanged_FW1e-3_and_emission1e-4",
+          "additional_bound_used": false,
+          "H_movement_squared": 13.019343143534831,
+          "supported_stationary_initialization": false
+        }
+      }
+    ],
+    "diagnostics": {
+      "gap": 0.5452641481850371,
+      "parts": {
+        "unary": 0.3437954826467926,
+        "mix": 0.0,
+        "edge": 0.2014686655382445
+      },
+      "scope": "fixed_q_convex_H_only_NO_global_GEM_certificate",
+      "floating_not_interval": true,
+      "normalized_gap": 0.5452641481850371,
+      "fresh_q": true,
+      "emission_surrogate_gain": 0.009810026851163944,
+      "emission_relative_gain": 0.0018219229427846471,
+      "emission_max_displacement": 0.1990338383694672,
+      "outer_GEM_nonconvex": true,
+      "criterion": "unchanged_FW1e-3_and_emission1e-4",
+      "additional_bound_used": false,
+      "H_movement_squared": 13.019343143534831,
+      "supported_stationary_initialization": false
+    },
+    "status": "OPTIMIZATION_INCOMPLETE",
+    "weighting": "same fixed source/support weights for BOTH teacher GEM blocks; H never divided by G",
+    "fixed_scale_prior": true,
+    "optimizer": {
+      "mode": "gram_metric_moments",
+      "source_sha256": "26921489cfa93694b0ee661e25bccc0886c4c05202b7b795a04e532a1c3a3913",
+      "max_pairs": 8,
+      "max_quadratic_steps": 30,
+      "atomic_original_commits": true,
+      "old_initializer_supported": false,
+      "trainer_resume": false
+    },
+    "solver_work": {
+      "original_objective_calls": 3,
+      "posterior_field_inferences": 6,
+      "count_tree_sum_products": 48,
+      "emission_statistic_fields": 6,
+      "surrogate_value_calls": 18,
+      "surrogate_gradient_calls": 11,
+      "prior_tree_inferences": 72,
+      "emission_proposals": 2,
+      "state_metric_factorizations": 4,
+      "state_metric_proposals": 7,
+      "state_gram_matvecs": 652,
+      "projections": 321,
+      "state_metric_linear_solves": 628,
+      "total_budgeted_calls": 1778
+    },
+    "cost_scope": "explicit algorithm call counts; count_tree_sum_products includes R*(1+Q) per original field inference; no kernel FLOP claim"
+  },
+  "real_data_reads": 0,
+  "real_fits": 0,
+  "goals": "BOTH_ACTIVE_UNPROVEN"
+}

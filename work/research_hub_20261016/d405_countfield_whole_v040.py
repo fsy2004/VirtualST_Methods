@@ -57,10 +57,10 @@ class CountFieldSpec:
     seed:int=405
 
     def validate(self):
-        if self.teacher_h_solver not in ('legacy','compact_pqn'):raise ValueError('explicit teacher H solver')
+        if self.teacher_h_solver not in ('legacy','compact_pqn','gram_metric_moments'):raise ValueError('explicit teacher H solver')
         for name,cap in [('teacher_h_inner_steps',64),('teacher_h_memory',8),('teacher_h_quadratic_steps',30),('teacher_h_armijo_trials',20),('teacher_h_max_calls',2000000)]:
             if type(getattr(self,name)) is not int or not 1<=getattr(self,name)<=cap:raise ValueError('finite new teacher cap '+name)
-        if self.teacher_h_solver=='compact_pqn' and self.teacher_steps>40:raise ValueError('new teacher outer cap40')
+        if self.teacher_h_solver in ('compact_pqn','gram_metric_moments') and self.teacher_steps>40:raise ValueError('new teacher outer cap40')
         for key in ('states','teacher_steps','teacher_h_steps','backtracks','native_steps','native_qp_steps','gene_block'):
             if type(getattr(self,key))!=int or not 1<=getattr(self,key)<=10000:raise ValueError('bounded integer '+key)
         if self.states>32:raise ValueError('at most32 discrete states')
@@ -491,7 +491,7 @@ def _fit_teacher_controlled(fields,theta,c,spec,trees,weights,prior,control):
 
 @controlled_fit
 def fit_teacher(fields,theta,c,spec,trees,weights,prior,control=None):
-    if spec.teacher_h_solver=='compact_pqn':
+    if spec.teacher_h_solver in ('compact_pqn','gram_metric_moments'):
         from work.research_hub_20261016.d406_teacher_H_solver_v041 import fit_teacher_atomic
         return fit_teacher_atomic(__import__(__name__,fromlist=['']),fields,theta,c,spec,trees,weights,prior,control)
     if control is not None:return _fit_teacher_controlled(fields,theta,c,spec,trees,weights,prior,control)
@@ -637,9 +637,12 @@ def teacher_relevant_spec(spec):
     """
     spec.validate()
     result={k:v for k,v in asdict(spec).items() if not k.startswith('native_') and k!='gene_block'}
-    if spec.teacher_h_solver=='compact_pqn':
+    if spec.teacher_h_solver in ('compact_pqn','gram_metric_moments'):
         from work.research_hub_20261016.d406_teacher_H_solver_v041 import source_sha
         result['teacher_optimizer_source_sha256']=source_sha()
+        if spec.teacher_h_solver=='gram_metric_moments':
+            for name in ('d407_exact_h_moments_v042.py','d407_gram_h_solver_v042.py'):
+                result[name+'_sha256']=hashlib.sha256(Path(__file__).with_name(name).read_bytes()).hexdigest()
     return result
 
 
@@ -713,7 +716,7 @@ def prepare_teacher_bundle(fields,panel,*,spec=CountFieldSpec(),control=None,ini
             EM_E_field_posteriors=len(report['events'])*len(fields),
             final_H_diagnostic_surrogate_evaluations=len(report['events']),
             control_checks_so_far=control.checks,cooperative_checks=True)
-    if spec.teacher_h_solver=='compact_pqn':
+    if spec.teacher_h_solver in ('compact_pqn','gram_metric_moments'):
         work.update(report['solver_work'])
         work['original_marginal_objective_evaluations']=report['solver_work'].get('original_objective_calls',0)
         work['EM_E_field_posteriors']=report['solver_work'].get('posterior_field_inferences',0)

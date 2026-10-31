@@ -1,0 +1,22 @@
+{
+  "status": "PROPOSED_UNEXECUTED",
+  "operation": "original_coordinate_state_variance_block_proximal_GEM",
+  "objective_changed": false,
+  "constraints_changed": false,
+  "thresholds_changed": false,
+  "primary_paper_read": true,
+  "fit_executed": false,
+  "caps": {
+    "admm_sweeps": 64,
+    "metric_backtracks": 12,
+    "H_accepted_steps": 64
+  },
+  "acceptance": "original atomic GEM plus unchanged fresh FW and emission diagnostics",
+  "next": "root implementation, discriminating checks, same minimum cold LOCAL increment",
+  "full_goals": "ACTIVE_UNPROVEN",
+  "revision": "metric01_followup_state_curvature_not_full_Fisher",
+  "source_url": "https://web.stanford.edu/~boyd/papers/pdf/admm_distr_stats.pdf",
+  "metric_refresh": "initial_and_every4_accepted_unary_updates",
+  "comparator": "fixed_Gram_block_spectral_BB_same_q_valid_secants",
+  "evidence_scope": "root_supplied_terminal_metric01_fitting_diagnostics_only"
+}

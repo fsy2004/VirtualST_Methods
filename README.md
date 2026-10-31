@@ -1,6 +1,6 @@
 ## D407 current priority (2026-10-31)
 
-PLAN21.16 and protocols/d407_local_increment_requirement_v042.json govern:
+PLAN21.17 and protocols/d407_local_increment_requirement_v042.json govern:
 complete method -> minimum discriminating LOCAL real increment -> scale/server
 only on advantage, or actual resource impossibility of THAT minimum. Smaller
 honest development inputs/panel are permitted; full final goals retained.

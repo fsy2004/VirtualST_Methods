@@ -44,6 +44,15 @@ def compress_posterior(posts,trees):
 
 
 def compressed_surrogate(C,fields,stats,theta,spec,trees,weights,budget=None):
+    if spec.teacher_h_solver=='gram_metric_moments':
+        from work.research_hub_20261016.d407_exact_h_moments_v042 import CompiledH
+        compiled=getattr(budget,'compiled_moment_h',None) if budget is not None else None
+        if compiled is None:
+            compiled=CompiledH(C,fields,spec,trees)
+            if budget is not None:budget.compiled_moment_h=compiled
+        # This caller already charged its scalar value call.
+        if budget:budget.tick('prior_tree_inferences',sum(len(t) for t in trees))
+        return compiled.evaluate(theta,stats,weights,None,gradient=False)[0]
     value=C.theta_penalty(theta,spec)
     for f,rows,t,a in zip(fields,stats,trees,weights):
         if budget:budget.tick('prior_tree_inferences',len(t))
@@ -60,6 +69,13 @@ def compressed_value_gradient(C,fields,stats,theta,spec,trees,weights,budget=Non
     leaves its function scope before the next field; only detached values and
     gradients survive. Logical evaluation/work caps match the all-field path.
     """
+    if spec.teacher_h_solver=='gram_metric_moments':
+        from work.research_hub_20261016.d407_exact_h_moments_v042 import CompiledH
+        compiled=getattr(budget,'compiled_moment_h',None) if budget is not None else None
+        if compiled is None:
+            compiled=CompiledH(C,fields,spec,trees)
+            if budget is not None:budget.compiled_moment_h=compiled
+        return compiled.evaluate(theta,stats,weights,budget)
     if budget:budget.tick('surrogate_value_calls');budget.tick('surrogate_gradient_calls')
     keys=tuple(theta)
     def component(field=None,rows=None,topology=None,weight=None):
@@ -112,6 +128,9 @@ def compact_bfgs(pairs,budget=None):
 
 
 def solve_H(C,fields,stats,theta,spec,trees,weights,budget,*,force_spg=False,step_scale=1.):
+    if spec.teacher_h_solver=='gram_metric_moments':
+        from work.research_hub_20261016.d407_gram_h_solver_v042 import solve_H_metric
+        return solve_H_metric(C,fields,stats,theta,spec,trees,weights,budget,force_spg=force_spg,step_scale=step_scale)
     coord=Coordinates(theta);x=coord.pack(theta).detach();history=[];events=[];accepted_steps=0
     def project(v):budget.tick('projections');return coord.pack(C.project_theta(coord.unpack(v),spec)).detach()
     def evaluate(v,gradient=False):
@@ -252,6 +271,6 @@ def fit_teacher_atomic(C,fields,theta,c,spec,trees,weights,prior,control=None):
     diagnostics['supported_stationary_initialization']=status=='SUPPORTED_STATIONARY_INITIALIZATION'
     return theta,c,dict(initial=initial,final=objective,events=events,diagnostics=diagnostics,status=status,
         weighting='same fixed source/support weights for BOTH teacher GEM blocks; H never divided by G',fixed_scale_prior=True,
-        optimizer=dict(mode='compact_pqn',source_sha256=source_sha(),max_pairs=spec.teacher_h_memory,max_quadratic_steps=spec.teacher_h_quadratic_steps,
+        optimizer=dict(mode=spec.teacher_h_solver,source_sha256=source_sha(),max_pairs=spec.teacher_h_memory,max_quadratic_steps=spec.teacher_h_quadratic_steps,
             atomic_original_commits=True,old_initializer_supported=False,trainer_resume=False),solver_work=dict(budget.work,total_budgeted_calls=budget.total),
         cost_scope='explicit algorithm call counts; count_tree_sum_products includes R*(1+Q) per original field inference; no kernel FLOP claim')

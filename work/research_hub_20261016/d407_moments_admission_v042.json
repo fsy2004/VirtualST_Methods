@@ -1,0 +1,103 @@
+{
+  "node": {
+    "id": "D407_EXACT_COMPILED_H_MOMENTS",
+    "semantic": {
+      "estimand": "native_raw_count_MSE",
+      "information": [
+        "UNCHANGED_FROZEN_Q_H_FIELDS"
+      ],
+      "predictive_operation": "UNCHANGED_COUNT_FIELD",
+      "learning_operation": "ExactCompiledMomentGradient",
+      "truth_conditions": [
+        "same_values_gradients",
+        "same_constraint_penalties",
+        "no_AD_tree_tape"
+      ]
+    },
+    "unresolved_joint": "Exact moment residual gradient and compiled fixed H design replace repeated generic tree AD without changing optimization problem",
+    "owner": {
+      "id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
+      "role": "implementation",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "write_scope": [
+        "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_exact_h_moments_v042.py",
+        "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_exact_h_moments_check_v042.py",
+        "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_exact_h_moments_result_v042.json"
+      ]
+    },
+    "required_inputs": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_minimum_teacher_accepted_diagnostic_v042.json",
+        "sha256": "3558a3cf84de429907e7fd6613c38ea523cfb19df50cb0e4a026d88eacd7a3ce",
+        "bytes": 8859,
+        "scope": "FINITE_TEACHER_LEARNING",
+        "artifact_id": "ACTUAL_DIAGNOSTIC"
+      }
+    ],
+    "source_pins": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_teacher_H_solver_v041.py",
+        "sha256": "ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d",
+        "bytes": 16672,
+        "scope": "EXACT_H_GRADIENT",
+        "artifact_id": "H_KERNEL_PRODUCER"
+      }
+    ],
+    "assumptions": [
+      "EXACT_EXPONENTIAL_FAMILY_MOMENTS"
+    ],
+    "controls": [
+      "EXISTING_AD_GRADIENT",
+      "POTTS_AND_FULLPAIR",
+      "WEIGHTS_PENALTY_ONCE"
+    ],
+    "premise": {
+      "id": "ActualLocalTeacherCost",
+      "version_sha": "7f7fa69c18cb5903caff1a70d61f6ef9c6ecc117580cab5e8def2b3a320ad5d7"
+    },
+    "output_contract": {
+      "kind": "SOURCE_TEST",
+      "scope": "EXACT_H_MOMENT_VALUE_GRADIENT"
+    },
+    "permitted_information": {
+      "numeric_cases": [],
+      "query_inputs": [
+        "H"
+      ]
+    },
+    "budget": {
+      "seconds": 900,
+      "bytes": 3221225472,
+      "fit_calls": 0
+    },
+    "action": "REPAIR_SOURCE",
+    "route": "INTEGRATION",
+    "required": true,
+    "status": "OPEN"
+  },
+  "admission": {
+    "kind": "ACTION_ADMITTED",
+    "attempt": {
+      "id": "9c2e444e86a1f920920e661d73462cc1111e324b320948ac4046ed01729c4308",
+      "admission_event_id": "D407.moments.begin",
+      "node_id": "D407_EXACT_COMPILED_H_MOMENTS",
+      "node_version": "278fef7eaf834780cb805fbb089a4c59e7d2143a0b30fd73e2d9371306eb115c",
+      "semantic_key": "aa4b77da2cf8795e048c7099ecf870d833e415baf6127edc6ea8c430d86a9c6f",
+      "premise_key": "feb3d1634f54a93c13f1251bdc55fd2abf7bf9f29f6428e25d71c4ea2ad0e4e0",
+      "job": {
+        "card_sha": "dbec90466c6dfa693b5c103a3ef0be20e12a1d57614200e7c6e28942e211f25d",
+        "source_sha": "ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d",
+        "input_sha": "3558a3cf84de429907e7fd6613c38ea523cfb19df50cb0e4a026d88eacd7a3ce",
+        "config_sha": "985e0ce0026f8e4beca7045d52d7f7469b6723bd6c73d87a99da3979394bdd31"
+      },
+      "job_key": "61fe3d7574a96c4b42570337f1a3c50df958e62e957ebbe070051867a5eda5bd",
+      "ordinal": 1,
+      "status": "RESERVED",
+      "real_fit": false,
+      "parent_versions": {}
+    },
+    "dispatch_allowed": true,
+    "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+  }
+}

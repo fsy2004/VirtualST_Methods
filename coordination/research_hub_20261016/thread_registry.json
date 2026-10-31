@@ -28,10 +28,13 @@
   "authorized_internal_messages": true,
   "scientific_environment_jobs_pending": false,
   "current_scientific_process": {
-    "status": "NONE_TERMINAL_LOCAL_MINIMUM",
-    "exec_session": 70357,
-    "parent_pid": 26960,
-    "worker_pid": 18348,
+    "status": "NONE_ALL_CURRENT_LOCAL_HANDLES_TERMINAL",
+    "terminated_handles": [
+      70357,
+      17014,
+      74671,
+      64680
+    ],
     "restart": false
   },
   "resource_repair_queue": "CANCELLED_BY_DIRECT_USER_D363_RESET",
@@ -392,10 +395,10 @@
     "prior_global4x_failures": "UNCHANGED"
   },
   "pending_resource_choice": {
-    "status": "NO_SERVER_BASIS_LOCAL_OPTIMIZATION_REPAIR_FIRST",
+    "status": "EXACT_MINIMUM_RESOURCE_FALLBACK_EVIDENCE_ELIGIBLE_BUT_HELD",
     "server_authorized": false,
-    "requirement": "protocols/d407_local_increment_requirement_v042.json",
-    "actual_minimum": "work/research_hub_20261016/d407_minimum_real_finish_v042.json"
+    "user_cannot_release_local_memory_now": true,
+    "minimum_expansion_allowed": false
   },
   "local_construction_frontier": {
     "operation": "exact accepted-postobjective encoder graph reuse",
@@ -657,9 +660,9 @@
     "next_epoch": 3,
     "review40_30": "work/research_hub_20261016/hub041_integrated_review.json",
     "current_attempt": null,
-    "current_status": "D407_LOCAL_MINIMUM_OPTIMIZATION_FAILURE_REPAIR_OPEN",
+    "current_status": "MINIMUM_QUALIFIED_C_TEACHER_R_ACTUAL_RESOURCE_BLOCK_REMAINDER",
     "Count_control": "VERIFIED_SCOPED11_CHECKS_NO_REAL_GAIN",
-    "revision": 146,
+    "revision": 182,
     "context_control": "VERIFIED_SCOPED10_CHECKS_NO_REAL_GAIN",
     "owner": "01a1917d-0459-71d1-9e6c-2128341ea36b",
     "epoch": 3
@@ -745,12 +748,12 @@
       "role": "implementation"
     }
   ],
-  "current_priority": "FINITE_LEARNING_RECONSTRUCTION_AFTER_ACTUAL_LOCAL_MINIMUM",
+  "current_priority": "COMPLETE_SAME_MINIMUM_MISSING_COLD_ARMS_AFTER_ACTUAL_RESOURCE_CHANGE",
   "server_expansion_requires": "Actual measured local methodological advantage",
   "server_fallback_requires": "Actual resource inability of D407 minimum itself",
   "server_authorized": false,
   "minimum_local_actual": {
-    "status": "OPTIMIZATION_INCOMPLETE",
+    "status": "SUBSTANTIVE_REPAIR_QUALIFIED_PARTS_ACTUAL_RESOURCE_BLOCK",
     "input_bytes": 865618,
     "trainH": 72,
     "queryH": 36,
@@ -758,8 +761,47 @@
     "feature_width": 770,
     "query_RNA_reads": 0,
     "server_reason": false,
-    "finish": "work/research_hub_20261016/d407_minimum_real_finish_v042.json",
+    "finish": "work/research_hub_20261016/d407_current_final_readiness_v042.json",
     "next_open_node": "D407_FINITE_LEARNING_RECONSTRUCTION",
-    "next_open_scientific_node": "D407_LOCAL_MINIMUM_AFTER_SUBSTANTIVE_REPAIR"
+    "next_open_scientific_node": "D407_LOCAL_MINIMUM_AFTER_SUBSTANTIVE_REPAIR",
+    "qualified_returns": [
+      "teacher",
+      "C",
+      "ridge"
+    ],
+    "teacher_fresh_gap": 0.0009313442367759817,
+    "method_gain": "UNKNOWN_NOT_SCORED"
+  },
+  "v042_finite_learning_workers": [
+    {
+      "id": "/root/finite_learning_reconstruction",
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "status": "COMPLETE_STOPPED_TWO_CONSTRUCTIVE_REVISIONS",
+      "write_scope": [
+        "work/research_hub_20261016/d407_finite_learning_reconstruction_v042.md",
+        "work/research_hub_20261016/d407_finite_learning_reconstruction_v042.json"
+      ]
+    }
+  ],
+  "current_resource_status": {
+    "no_live_numeric_jobs": true,
+    "query_RNA_reads": 0,
+    "actual_minimum_resource_boundary": true,
+    "method_gain": "UNKNOWN",
+    "qualified_returns": [
+      "teacher",
+      "C",
+      "ridge"
+    ],
+    "remaining": [
+      "C0",
+      "GU",
+      "G0"
+    ],
+    "local_user_memory_release": "TEMPORARILY_NOT_AVAILABLE",
+    "server_authorized": false,
+    "fallback": "EVIDENCE_ELIGIBLE_BUT_HELD_NO_CONSENT",
+    "readiness": "work/research_hub_20261016/d407_current_final_readiness_v042.json"
   }
 }

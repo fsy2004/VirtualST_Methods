@@ -411,3 +411,19 @@ attempt was run. It ended teacher OPTIMIZATION_INCOMPLETE187.907s total, not
 resource stop; no candidate/reference score. The graph now routes to finite
 learning reconstruction, keeps both server branches blocked, and retains the
 failed card, accepted checkpoint, exact data/source IDs and closed query target.
+
+D407 actual constructive continuation: Astra/low independently constructed
+original-coordinate Gram/ADMM/exact moments, then state-categorical-variance
+block learning from actual fitting-only saturation evidence. Sol/high implemented
+and checked exact gradients/box solves/categorical counterexamples/atomic rollback.
+No objective, original constraints, threshold, seed/ROI/panel change. Metric01
+freshgap.44439 still inadequate; state-curvature teacher reached.000931344
+and emissionrelative4.786e-17, C andridge returned qualified. These are numerical
+qualification, not method gain. Actual C0 OS reserve failure then bounded
+remaining-only nonadmission establish a CURRENT minimum resource obstacle.
+Complete returned artifacts preserved; partial C0 never resumed. QueryRNA0,
+scientific gain UNKNOWN. Same graph182 now distinguishes eligible narrow
+resource fallback from prohibited expansion without advantage. Server remains
+OFFLINE/unapproved; user cannot free local memory now, no repeated question or
+application closure. Exact remaining task/current hashes preserved for safe
+resource change, no old-card replay or new model/seed/panel search.

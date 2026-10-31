@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "family": "full_symmetric_centered",
+      "K": 3,
+      "max_gradient_error": 1.8735013540549517e-16
+    },
+    {
+      "family": "full_symmetric_centered",
+      "K": 1,
+      "max_gradient_error": 1.393117073582618e-17
+    },
+    {
+      "family": "potts",
+      "K": 3,
+      "max_gradient_error": 1.0408340855860843e-16
+    }
+  ],
+  "max_gradient_error": 1.8735013540549517e-16,
+  "seconds": 0.21899999999732245,
+  "source_sha256": "0c7cfbebb5026d415990b4b8a457e16072f0a18e46c66cbb804d159ed4960841",
+  "scope": "TINY_EXACT_VALUE_GRADIENT_GAP_AND_ZERO_TREE_MASS",
+  "real_data_reads": 0,
+  "real_fits": 0,
+  "goals": "BOTH_ACTIVE_UNPROVEN"
+}

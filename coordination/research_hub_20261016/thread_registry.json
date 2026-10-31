@@ -650,10 +650,10 @@
     "next_owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
     "next_epoch": 2,
     "review40_30": "work/research_hub_20261016/hub041_integrated_review.json",
-    "current_attempt": null,
-    "current_status": "FIVE_SCOPED_ACTIONS_COMPLETE_ALL_ACTORS_STOPPED",
+    "current_attempt": "ba7ef412904d12afed53d82838f7b744e5074443c60860f1e4c90a2d1bcaccd5",
+    "current_status": "CURRENT_BODY_DRIVER_ACTUALLY_DISPATCHED_NO_REAL_JOB",
     "Count_control": "VERIFIED_SCOPED11_CHECKS_NO_REAL_GAIN",
-    "revision": 31,
+    "revision": 34,
     "context_control": "VERIFIED_SCOPED10_CHECKS_NO_REAL_GAIN"
   },
   "v041_scopes": [
@@ -704,6 +704,20 @@
           "context_sha": "40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4"
         }
       ]
+    },
+    {
+      "id": "/root/current_qualification",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "status": "ACTIVE_GRAPH_ADMITTED_SOURCE_ONLY_CONSTRUCTED_CHECKS",
+      "write_scope": [
+        "work/research_hub_20261016/d406_count_context_qualification_v041.py",
+        "protocols/d406_count_context_fit_qualification_v041.json",
+        "work/research_hub_20261016/d406_current_qualification_v041_check.py",
+        "work/research_hub_20261016/d406_current_qualification_v041_result.json",
+        "work/research_hub_20261016/d406_current_qualification_v041.md"
+      ],
+      "admission": "work/research_hub_20261016/d406_current_qualification_admission_v041.json"
     }
   ]
 }

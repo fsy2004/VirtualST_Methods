@@ -1,0 +1,28 @@
+{
+  "status": "TERMINAL_NO_NEXT_PHASE",
+  "phases": [
+    {
+      "status": "HARD_RESOURCE_STOP",
+      "returncode": 1,
+      "owned_pid": 45776,
+      "sampled_private_peak_bytes": 2231054336,
+      "error": null,
+      "restart": false,
+      "terminal": true
+    }
+  ],
+  "source_hashes": {
+    "d406_count_context_qualification_v041.py": "b7c71c62ad5e17014048239d1c48f53c524fe99cb88456beb0a2d08e45abf81d",
+    "d405_countfield_whole_v040.py": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
+    "d405_countfield_context_v040.py": "40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4",
+    "d406_fit_control_v041.py": "5c1939fb6c098be8cb02d2fcc602eb2a85afb44559ddd4d189a2ca296dad99f9"
+  },
+  "elapsed_seconds": 9.718999999997322,
+  "held_numeric_reads": 0,
+  "query_predictions": 0,
+  "scores": 0,
+  "adequacy": "ROOT_REVIEW_OF_ACTUAL_FITTING_DIAGNOSTICS_REQUIRED",
+  "ranking": "NONE",
+  "goal_status": "BOTH_ACTIVE_UNPROVEN",
+  "restart": false
+}

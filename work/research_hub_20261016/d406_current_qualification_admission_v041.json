@@ -1,0 +1,155 @@
+{
+  "schema": "d406.actual_current_qualification_admission.v1",
+  "owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
+  "epoch": 2,
+  "node": {
+    "id": "CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041",
+    "semantic": {
+      "estimand": "native_raw_count_MSE",
+      "information": [
+        "F3_FITTING_ONLY",
+        "H_ONLY_QUERY",
+        "FULL2314_ORIGINAL14"
+      ],
+      "predictive_operation": "CurrentCountContextRidge",
+      "learning_operation": "BoundedCurrentBodyQualificationV041",
+      "truth_conditions": [
+        "same_teacher",
+        "all_native_supports_masks",
+        "actual_current_body_resource_and_fit_diagnostics"
+      ]
+    },
+    "unresolved_joint": "Old staged runner does not execute current Count/GNN; need actual current-source bounded fitting-only consumer and explicit resource/input admission.",
+    "owner": {
+      "id": "/root/current_qualification",
+      "role": "implementation",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "write_scope": [
+        "work/research_hub_20261016/d406_count_context_qualification_v041.py",
+        "protocols/d406_count_context_fit_qualification_v041.json",
+        "work/research_hub_20261016/d406_current_qualification_v041_check.py",
+        "work/research_hub_20261016/d406_current_qualification_v041_result.json",
+        "work/research_hub_20261016/d406_current_qualification_v041.md"
+      ]
+    },
+    "required_inputs": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_whole_v040.py",
+        "sha256": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
+        "bytes": 60348,
+        "scope": "ACTUAL_TESTED_COUNT",
+        "artifact_id": "CURRENT_COUNT"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_context_v040.py",
+        "sha256": "40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4",
+        "bytes": 36224,
+        "scope": "ACTUAL_TESTED_CONTEXT",
+        "artifact_id": "CURRENT_CONTEXT"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_fit_control_v041.py",
+        "sha256": "5c1939fb6c098be8cb02d2fcc602eb2a85afb44559ddd4d189a2ca296dad99f9",
+        "bytes": 8675,
+        "scope": "ACTUAL_TESTED_CONTROL",
+        "artifact_id": "CURRENT_CONTROL"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_countfield_adequacy_v040.md",
+        "sha256": "42686a39744036bd7a83cbd3aa678c0f369adc75174012afd789a401e772e4cc",
+        "bytes": 14701,
+        "scope": "FINITE_FITTING_CONTRACT",
+        "artifact_id": "ADEQUACY"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\coordination\\research_hub_20261016\\d406_actions\\current_qualification_driver_v041.json",
+        "sha256": "a813509188321d480d59264b70b057be3ca945d53917c038ad66c4793667656c",
+        "bytes": 3367,
+        "scope": "ROOT_SOURCE_ONLY_AUTHORITY",
+        "artifact_id": "DRIVER_ACTION"
+      }
+    ],
+    "source_pins": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_staged_fit_only_v040.py",
+        "sha256": "23b2455573f6ed1d2666a3b21082c87d2af701762e0837ffd20f0d93cc2490c3",
+        "bytes": 44858,
+        "scope": "HISTORICAL_STAGED_RUNNER_FOR_CONTROL_FLOW_ONLY_NOT_SCIENTIFIC_REUSE",
+        "artifact_id": "CURRENT_QUALIFICATION_RUNNER"
+      }
+    ],
+    "assumptions": [
+      "ONE_ADAPTIVE_COHORT",
+      "UNKNOWN_PRETRAIN_OVERLAP"
+    ],
+    "controls": [
+      "CURRENT_COUNT",
+      "UNRESTRICTED_CONTEXT_SAME_TEACHER",
+      "FULL2314_RIDGE"
+    ],
+    "premise": {
+      "id": "CurrentBodyQualificationConsumerV041",
+      "version_sha": "4009791f09736c7f1c654c8957868342feac9ee94555533199c0319a543bcb72"
+    },
+    "output_contract": {
+      "kind": "SOURCE_TEST",
+      "scope": "ACTUAL_CURRENT_QUALIFICATION_DRIVER_SYNTHETIC_BOUNDARIES"
+    },
+    "permitted_information": {
+      "numeric_cases": [],
+      "query_inputs": [
+        "H"
+      ]
+    },
+    "budget": {
+      "seconds": 2400,
+      "bytes": 8589934592,
+      "fit_calls": 0
+    },
+    "action": "WHOLE_RECONSTRUCTION",
+    "route": "INTEGRATION",
+    "required": true,
+    "status": "OPEN"
+  },
+  "job": {
+    "card_sha": "a813509188321d480d59264b70b057be3ca945d53917c038ad66c4793667656c",
+    "source_sha": "23b2455573f6ed1d2666a3b21082c87d2af701762e0837ffd20f0d93cc2490c3",
+    "input_sha": "d21a28a2a84fed7c56c66cad6c852c81db5d43c138ae26c9cc27d999b1aa5f93",
+    "config_sha": "4009791f09736c7f1c654c8957868342feac9ee94555533199c0319a543bcb72"
+  },
+  "admission": {
+    "kind": "ACTION_ADMITTED",
+    "attempt": {
+      "id": "ba7ef412904d12afed53d82838f7b744e5074443c60860f1e4c90a2d1bcaccd5",
+      "admission_event_id": "V041.begin.CurrentQualificationDriver",
+      "node_id": "CURRENT_COUNT_CONTEXT_QUALIFICATION_DRIVER_V041",
+      "node_version": "247765f33dd0fddca58ff8529bcf7b3dda79d5069aeee51d323c80566a36381b",
+      "semantic_key": "d1bd401b6d4e1b3b26667cd383ae6e7a7953a459aa7ad4e863b5d26a94169b4f",
+      "premise_key": "9fbb5817debbb472aa6679dbef40e7cdd920d4b8e4e2ef9d4ef8bafab03deb27",
+      "job": {
+        "card_sha": "a813509188321d480d59264b70b057be3ca945d53917c038ad66c4793667656c",
+        "source_sha": "23b2455573f6ed1d2666a3b21082c87d2af701762e0837ffd20f0d93cc2490c3",
+        "input_sha": "d21a28a2a84fed7c56c66cad6c852c81db5d43c138ae26c9cc27d999b1aa5f93",
+        "config_sha": "4009791f09736c7f1c654c8957868342feac9ee94555533199c0319a543bcb72"
+      },
+      "job_key": "95c4d72140fce1fca175e87dc9bed326a3f9df1988e25e12c84f88d17abf100d",
+      "ordinal": 1,
+      "status": "RESERVED",
+      "real_fit": false,
+      "parent_versions": {
+        "CONTEXT_BOUNDED_FINITE_CONTROL_V041": "07a0a2cfbf9465bdac789edd1130623e5a22a7829238f5f22f5e4b31ce4b9e01"
+      }
+    },
+    "dispatch_allowed": true,
+    "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+  },
+  "source_before_ref": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_staged_fit_only_v040.py",
+    "sha256": "23b2455573f6ed1d2666a3b21082c87d2af701762e0837ffd20f0d93cc2490c3",
+    "bytes": 44858,
+    "scope": "HISTORICAL_STAGED_RUNNER_FOR_CONTROL_FLOW_ONLY_NOT_SCIENTIFIC_REUSE",
+    "artifact_id": "CURRENT_QUALIFICATION_RUNNER"
+  },
+  "graph_revision": 34
+}

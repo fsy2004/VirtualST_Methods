@@ -1,0 +1,38 @@
+{
+  "schema": "d406.runtime_import_memory.v1",
+  "rows": [
+    {
+      "phase": "stdlib",
+      "seconds": 0,
+      "memory": {
+        "private_bytes": 8552448,
+        "RSS_bytes": 15056896,
+        "peak_RSS_bytes": 15056896
+      }
+    },
+    {
+      "phase": "torch_import",
+      "seconds": 3.1560000000026776,
+      "memory": {
+        "private_bytes": 1449717760,
+        "RSS_bytes": 402944000,
+        "peak_RSS_bytes": 402944000
+      }
+    },
+    {
+      "phase": "current_count_context_import",
+      "seconds": 3.172000000005937,
+      "memory": {
+        "private_bytes": 1451433984,
+        "RSS_bytes": 403927040,
+        "peak_RSS_bytes": 403927040
+      }
+    }
+  ],
+  "process_pid": 2632,
+  "CUDA_initialized": false,
+  "real_data_reads": 0,
+  "model_constructions": 0,
+  "original14_reads": 0,
+  "fit_calls": 0
+}

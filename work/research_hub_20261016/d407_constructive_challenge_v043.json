@@ -1,0 +1,32 @@
+{
+  "id": "D407_CONSTRUCTIVE_CHALLENGE_V043",
+  "status": "OPEN_CONSTRUCTION",
+  "evidence": "independent analytic derivation only",
+  "full_goals": "BOTH_ACTIVE_UNPROVEN",
+  "changes": [
+    "replace per-gene weights by common patient total-entry endpoint weights",
+    "add unpenalized native intercept using weighted centered kernel solve",
+    "train deployed native head on untouched Y rather than biased teacher targets",
+    "retain orientation-sensitive block unless invariance justified"
+  ],
+  "teacher_bias": "excess=a^2 E[(E[Z-Y|H,S])^2] in unrestricted population squared-loss student",
+  "intercept_caveat": "zero cross-kernel fallback is fitted intercept, not necessarily empirical mean",
+  "strongest_reference": "same-information nonlinear outer distribution kernel plus clean full-context multioutput learner; ranking unknown",
+  "finite_algorithm": "FP64 Cholesky of weighted centered Gram plus positive lambda; residual qualification; saved H-only centered cross-kernel query",
+  "unknowns": [
+    "actual token production seam",
+    "finite resource admission",
+    "substantial molecular operation",
+    "patient-grouped useful gain",
+    "independent confirmation"
+  ],
+  "numeric_execution": false,
+  "new_primary_transfer": false,
+  "writes_scoped": true,
+  "scope_corrections": [
+    "Current inherited cN native objective already uses raw Y; blended-teacher identity hypothetical only",
+    "Joint intercept optional; clipped far-limit max(0,beta), not necessarily mean",
+    "Owner fixed-baseline residual formula valid conditional optimum",
+    "Gaussian outer kernel on bounded mean embeddings need not vanish as raw descriptors diverge; baseline limit conditional only"
+  ]
+}

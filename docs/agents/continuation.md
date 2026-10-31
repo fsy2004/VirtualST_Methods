@@ -1,3 +1,9 @@
+CURRENT VERIFIED /2026-11-01: V043 actual01a192cf-2fe8-7b32-b0df-0bfe778c0c84
+sole owner epoch4. V042 and all predecessors permanent ALLSTOP. Actual ACK, final8
+plus7 and journal replay verified in work/research_hub_20261016/hub043_takeover_verified.json.
+PLAN21.20/scientific integration V043 govern current work; historical transfers
+below are provenance. Root42/app32, next45/35; no new compaction/creation event.
+
 # FINAL TRANSFER PREPARED V042 -> V043 / 2026-11-01
 
 Actual successor 01a192cf-2fe8-7b32-b0df-0bfe778c0c84, parent 01a1917d-0459-71d1-9e6c-2128341ea36b.

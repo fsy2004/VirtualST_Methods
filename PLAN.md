@@ -1,6 +1,27 @@
 # VirtualST research plan
 
-Version21.19 / D407 frozen local consistency INCOMPLETE, no stable20percent claim.
+## Current V043 scientific frontier / PLAN21.20
+
+Verified sole owner V043 01a192cf-2fe8-7b32-b0df-0bfe778c0c84, epoch4/revision231.
+Two actual independent Astra/low construction/challenge outputs were integrated.
+The marked-distribution/product-kernel route is an ordinary prospective direct
+comparator, NOT a delivered substantive molecular method. Its endpoint weighting,
+fixed-baseline residual solve, source-only full197 seam and bounded-kernel fallback
+limits are corrected; no array/fit/runtime/utility evidence was generated.
+Graph intake recorded MAINTENANCE, not scientific construction completion.
+D407_POST_CONSISTENCY_SUBSTANTIVE_RECONSTRUCTION remains OPEN: original Methods
+and complete learning/query construction must resolve morphology-predictable
+shared molecular signal versus unpredictable patient/capture variation, with finite
+estimation error and equally informed strong multioutput controls. This is a
+concrete unresolved joint, not a mandated covariance head or chosen final mainline.
+Exact integration: work/research_hub_20261016/d407_scientific_integration_v043.json.
+Both full scientific goals and independent confirmation/manuscript/repro remain
+ACTIVE_UNPROVEN. No new real run released. Frozen A1/B1/D1, C1/EH seals, parked7,
+old44/S0, local-first/resource/server limits and root42/app32 reviews45/35 unchanged.
+
+### Preserved V042 frozen-study checkpoint
+
+Version21.20 / D407 frozen local consistency INCOMPLETE, no stable20percent claim.
 Both full scientific goals/independent confirmation/manuscript/repro ACTIVE_UNPROVEN.
 Same scientific_loop epoch3/revision223; V042 sole owner pending atomic transfer.
 

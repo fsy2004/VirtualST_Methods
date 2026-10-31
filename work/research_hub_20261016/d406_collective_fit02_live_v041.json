@@ -3,7 +3,7 @@
   "verified_utc": "2026-10-31T09:54:55.084814+00:00",
   "exec_session": 59208,
   "supervisor_pid": 42788,
-  "current_phase": "teacher",
+  "current_phase": null,
   "liveness": "Tool59208 still-running; exact supervisor/child WMI query; fit02/supervisor_terminal absent.",
   "card": "protocols/d406_collective_actual_F3_fit02_v041.json",
   "card_sha256": "43f21bef5395e8611fb9c5575f929e3cb826971b25a45a4856b7f1bedea30480",
@@ -16,9 +16,13 @@
     "d406_teacher_H_solver_v041.py": "0ea6ff9b2dbc95756e674bf786b548a1c7b6af911dbdf92fd8066837c4622805",
     "d406_adaptive_native_head_v041.py": "d9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770"
   },
-  "source_writers": "ALL_STOPPED_AND_FROZEN",
+  "source_writers": "ONE_SCOPED_EXACT_H_GRADIENT_STREAMING_REPAIR",
   "oldfit01": "TERMINAL_NEVER_RESTART",
   "held_scores": 0,
   "next": "Follow SAME exec59208/parent42788 to authoritative terminal; do not restart from stale progress or observation timeout. After terminal independently review actual teacher freshFW/emission, all C/G/ridge diagnostics and work; no scientific ranking from qualifier.",
-  "goals": "BOTH_ACTIVE_UNPROVEN"
+  "goals": "BOTH_ACTIVE_UNPROVEN",
+  "status": "AUTHORITATIVELY_TERMINAL_RESOURCE_STOP",
+  "exec_terminal": "59208_EXIT1",
+  "supervisor_pid_gone": true,
+  "terminal": "work/research_hub_20261016/d406_collective_fit02_terminal_v041.json"
 }

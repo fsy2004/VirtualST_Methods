@@ -1,0 +1,133 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "all_uneven_fields_sources_masks_preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "same_full_weighted_loss",
+      "status": "PASS"
+    },
+    {
+      "name": "same_CPU64_exact_sum_gradient",
+      "status": "PASS"
+    },
+    {
+      "name": "same_true_original_FW_gap",
+      "status": "PASS"
+    },
+    {
+      "name": "actual_saved_storage_peak_reduced",
+      "status": "PASS"
+    },
+    {
+      "name": "actual_live_saved_slots_peak_reduced",
+      "status": "PASS"
+    },
+    {
+      "name": "tapes_released_after_each_evaluation",
+      "status": "PASS"
+    },
+    {
+      "name": "global_penalty_value_and_gradient_exactly_once",
+      "status": "PASS"
+    },
+    {
+      "name": "logical_calls_caps_and_prior_tree_counts_unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "public_atomic_teacher_matches_all_field_path",
+      "status": "PASS"
+    },
+    {
+      "name": "normal_outer_original_J_call_count_preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "fresh_diagnostics_uses_same_streamed_FW",
+      "status": "PASS"
+    },
+    {
+      "name": "affected_original_guard_double_block_rollback",
+      "status": "PASS"
+    },
+    {
+      "name": "affected_atomic_cancel_preserves_previous_state",
+      "status": "PASS"
+    },
+    {
+      "name": "driver_exact_source_pins_updated",
+      "status": "PASS"
+    },
+    {
+      "name": "DRAFT_OS2GiB_and_full_caps_unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "all_tested_and_frozen_sources_unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "targeted_checks_under120s",
+      "status": "PASS"
+    }
+  ],
+  "seconds": 1.1560000000026776,
+  "source_hashes": {
+    "d405_countfield_whole_v040.py": "864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2",
+    "d406_teacher_H_solver_v041.py": "ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d",
+    "d406_fit_control_v041.py": "e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c",
+    "d406_count_context_qualification_v041.py": "64cb56758c82bc85968851473cb7a804f2947c8486ca342e11736b7136e88ec6",
+    "d405_countfield_context_v040.py": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69",
+    "d406_adaptive_native_head_v041.py": "d9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770"
+  },
+  "checker_sha256": "4f8e5d01454718da2f04e06732c366b9acd144c8112b76b7bed346b94b88f195",
+  "actual_admission_attempt": "4194ddff16815b766b5d5505543ed83db2d00d6b0445fb1375b3f6a456dde24b",
+  "tape": {
+    "all_field": {
+      "peak_live_unique_saved_storage_bytes": 11544,
+      "peak_live_saved_slots": 189,
+      "final_live_saved_storage_bytes": 0,
+      "final_live_saved_slots": 0,
+      "total_saved_slots": 219
+    },
+    "streamed": {
+      "peak_live_unique_saved_storage_bytes": 6320,
+      "peak_live_saved_slots": 95,
+      "final_live_saved_storage_bytes": 0,
+      "final_live_saved_slots": 0,
+      "total_saved_slots": 219
+    },
+    "measurement": "Actual autograd saved_tensors_hooks; live unique backing-storage bytes retained by saved slots, not process-RSS or full-fit peak"
+  },
+  "errors": {
+    "loss_abs": 0.0,
+    "gradient_max_abs": 2.7755575615628914e-17,
+    "FW_abs": 0.0
+  },
+  "full_fixture": {
+    "field_supports": [
+      3,
+      5,
+      7
+    ],
+    "source_weights": [
+      0.05,
+      0.1,
+      0.05
+    ],
+    "genes": 4,
+    "states": 3,
+    "descriptor_width": 7
+  },
+  "real_data_reads": 0,
+  "original14_reads": 0,
+  "prefix_reads": 0,
+  "real_model_jobs": 0,
+  "real_fit_calls": 0,
+  "full_scientific_suite_runs": 0,
+  "real_fit02": "TERMINAL_RESOURCE_STOP_NO_RESTART_NO_CONVERGENCE_OR_COMPARISON_CONCLUSION",
+  "goals": "BOTH_ACTIVE_UNPROVEN"
+}

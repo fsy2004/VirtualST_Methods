@@ -1,12 +1,13 @@
 # VirtualST research plan
 
-Version21.14 / D406 actual F3feedback -> collective finitelearning execution.
-ONE realNEWfit02 RUNNING exec59208/parent42788 after finalcollective sourcefreeze.
-AtomicweightedGEM+compactPQN/sharedadaptivehead16jointchecks, freshHprep03/CPUprice02
-complete. Allsources/cardsfrozen; watchSAMEhandle, neverrestartoldfit01. Full2goals
-remainACTIVE_UNPROVEN. Exactlimits/provenance inSTATE/livehandle/admission.
-Afterterminal auditactualteacher/native/G/ridge adequacy beforeprospectivegrouped
-comparison; no heldC1/EH scores or20%adjudication. HistoricalL3belowprovenance.
+Version21.14 / D406 actual feedback and exact finite-learning reconstruction.
+CURRENT fit02 is TERMINAL_RESOURCE_STOP, no convergence/comparison evidence;
+all sources stopped. Exact fieldwise H gradient now has18 affected checks with
+unchanged full information/objective/gradient and lower toy AD retention.
+Host available RAM is below frozen startup gate; preserve other apps, wait actual
+resource admission and separately freeze any NEW run. No oldjob restart.
+Full two scientific goals, confirmation/manuscript/repro remain ACTIVE_UNPROVEN.
+See STATE/current source/results; historical L3 below is provenance.
 
 ## L0 — Two connected outcomes, still UNPROVEN
 D406 latest direct human extends discovery engineering from prompts to actual

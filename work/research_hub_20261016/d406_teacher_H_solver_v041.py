@@ -53,6 +53,38 @@ def compressed_surrogate(C,fields,stats,theta,spec,trees,weights,budget=None):
     return value
 
 
+def compressed_value_gradient(C,fields,stats,theta,spec,trees,weights,budget=None):
+    """Exact additive gradient with at most ONE live field autograd tape.
+
+    Global penalty is differentiated once. Each field's graph is consumed and
+    leaves its function scope before the next field; only detached values and
+    gradients survive. Logical evaluation/work caps match the all-field path.
+    """
+    if budget:budget.tick('surrogate_value_calls');budget.tick('surrogate_gradient_calls')
+    keys=tuple(theta)
+    def component(field=None,rows=None,topology=None,weight=None):
+        active={k:v.detach().requires_grad_() for k,v in theta.items()}
+        with torch.enable_grad():
+            if field is None:loss=C.theta_penalty(active,spec)
+            else:
+                if budget:budget.tick('prior_tree_inferences',len(topology))
+                prior=C.prior_field(field.h,active,spec,topology);loss=active['mix'].new_zeros(())
+                for r,(mom,part) in enumerate(zip(rows,prior['parts'])):
+                    loss=loss+weight*(mom['mass']*(part['logZ']-prior['alpha'][r].log())-(mom['nodes']*part['unary']).sum()-(mom['pairs']*part['pair']).sum())
+            if not math.isfinite(float(loss)):raise FloatingPointError('streamed H surrogate')
+            gs=torch.autograd.grad(loss,tuple(active.values()),allow_unused=True)
+        gradient={k:torch.zeros_like(active[k]) if g is None else g.detach() for k,g in zip(keys,gs)}
+        if any(not bool(torch.isfinite(v).all()) for v in gradient.values()):raise FloatingPointError('streamed H gradient')
+        return loss.detach(),gradient
+    value,gradient=component()
+    for f,rows,t,a in zip(fields,stats,trees,weights):
+        contribution,part_gradient=component(f,rows,t,a)
+        value=value+contribution
+        for k in keys:gradient[k]=gradient[k]+part_gradient[k]
+    if not math.isfinite(float(value)) or any(not bool(torch.isfinite(g).all()) for g in gradient.values()):raise FloatingPointError('streamed H accumulated value/gradient')
+    return value,gradient
+
+
 class Coordinates:
     def __init__(self,theta):self.keys=tuple(theta);self.shapes={k:theta[k].shape for k in theta};self.sizes={k:theta[k].numel() for k in theta}
     def pack(self,theta):return torch.cat([theta[k].reshape(-1) for k in self.keys])
@@ -83,14 +115,13 @@ def solve_H(C,fields,stats,theta,spec,trees,weights,budget,*,force_spg=False,ste
     coord=Coordinates(theta);x=coord.pack(theta).detach();history=[];events=[];accepted_steps=0
     def project(v):budget.tick('projections');return coord.pack(C.project_theta(coord.unpack(v),spec)).detach()
     def evaluate(v,gradient=False):
+        if gradient:
+            value,gs=compressed_value_gradient(C,fields,stats,coord.unpack(v),spec,trees,weights,budget)
+            return float(value),coord.pack(gs)
         budget.tick('surrogate_value_calls')
-        active=v.detach().requires_grad_(gradient)
+        active=v.detach()
         value=compressed_surrogate(C,fields,stats,coord.unpack(active),spec,trees,weights,budget)
         if not math.isfinite(float(value)):raise FloatingPointError('H surrogate')
-        if gradient:
-            budget.tick('surrogate_gradient_calls');g=torch.autograd.grad(value,active)[0].detach()
-            if not bool(torch.isfinite(g).all()):raise FloatingPointError('H gradient')
-            return float(value),g
         return float(value)
     value,g=evaluate(x,True);initial=value;status='INNER_CAP_INCOMPLETE'
     for inner in range(spec.teacher_h_inner_steps):
@@ -163,11 +194,7 @@ def emission_value(c,numerator,denominator,prior):
 
 
 def fresh_diagnostics(C,fields,stats,theta,c,spec,trees,weights,prior,original,emission,budget):
-    active={k:v.detach().requires_grad_() for k,v in theta.items()};budget.tick('surrogate_value_calls');budget.tick('surrogate_gradient_calls')
-    loss=compressed_surrogate(C,fields,stats,active,spec,trees,weights,budget)
-    gs=torch.autograd.grad(loss,tuple(active.values()),allow_unused=True)
-    gradient={k:torch.zeros_like(v) if g is None else g for (k,v),g in zip(active.items(),gs)}
-    if any(not bool(torch.isfinite(v).all()) for v in gradient.values()):raise FloatingPointError('fresh H diagnostic')
+    loss,gradient=compressed_value_gradient(C,fields,stats,theta,spec,trees,weights,budget)
     result=C.h_support_gap(theta,gradient,spec);num,den=emission
     proposed=((num+prior['log_power'][None])/(den+prior['tau'][None])).clamp(spec.emission_lower,spec.emission_upper)
     gain=max(0.,float(emission_value(c,num,den,prior)-emission_value(proposed,num,den,prior)))

@@ -1,0 +1,21 @@
+{
+  "schema": "d406.exact_H_gradient_streaming_action.v1",
+  "owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
+  "executor": "/root/current_qualification",
+  "write_scope": [
+    "work/research_hub_20261016/d406_teacher_H_solver_v041.py",
+    "work/research_hub_20261016/d406_count_context_qualification_v041.py",
+    "protocols/d406_count_context_fit_qualification_v041.json",
+    "work/research_hub_20261016/d406_stream_H_gradient_v041_check.py",
+    "work/research_hub_20261016/d406_stream_H_gradient_v041_result.json",
+    "work/research_hub_20261016/d406_stream_H_gradient_v041.md"
+  ],
+  "basis": "fit02 actualHsolver stopped OS2GiB reserve withRSS~0.83GB; hostafterjob2.45GiB available. Preserveall3fields/H and exact objective while retaining atmostONE fieldautogradtape.",
+  "requirements": [
+    "Stream conditional H value/gradient contributions perfield; sum original a_f gradients and add same globaltheta penalty ONCE. No source/data/feature/state/dtype/constraint/accuracy reduction, no new optimizationmodel or altered grouping.",
+    "Use streamed valuegradient in solve_H and fresh_diagnostics, including weighted posterior stats and trueFW gap. ScalarArmijoevaluation mayretainoriginalnograd valuepath. Preserveouter originalJ transaction/rollback, exactq/cache/work semantics.",
+    "Independent synthetic unevenweights/masks/sourcefields equality against existing allfield autograd value/gradient/gap, and actualsaved-tensor/autograd-tape peak demonstration withsamefullfields; no fragiletimingassertions. Public tiny atomic/rollback test only asaffected, notfullsuite.",
+    "Refresh driver/defaultDRAFT sourcepins; rootfrozencards/actualoutputs untouched. Count864/Gab/helperE070/headD9 sourcefiles FROZEN. No realarrays/.pt/original14/models/fit/resourcejob/install/download/server. <=120s synthetictests; STOP."
+  ],
+  "goals": "BOTH_ACTIVE_UNPROVEN"
+}

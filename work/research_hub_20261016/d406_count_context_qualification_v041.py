@@ -46,7 +46,7 @@ PINNED = {
     'd405_countfield_whole_v040.py': '864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2',
     'd405_countfield_context_v040.py': 'ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69',
     'd406_fit_control_v041.py': 'e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c',
-    'd406_teacher_H_solver_v041.py': '0ea6ff9b2dbc95756e674bf786b548a1c7b6af911dbdf92fd8066837c4622805',
+    'd406_teacher_H_solver_v041.py': 'ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d',
     'd406_adaptive_native_head_v041.py': 'd9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770'}
 PHASES = {'bind': 300, 'teacher': 1200, 'count': 900, 'context': 1800, 'ridge': 600}
 GIB = 1024**3

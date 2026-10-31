@@ -34,5 +34,105 @@
   "real_data_reads": 0,
   "model_constructions": 0,
   "original14_reads": 0,
-  "fit_calls": 0
+  "fit_calls": 0,
+  "peak_commit_followup": {
+    "phase": "torch_only_import_no_cuda_or_model",
+    "before": {
+      "private_bytes": 8331264,
+      "RSS_bytes": 14876672,
+      "peak_RSS_bytes": 14876672,
+      "OS_peak_commit_bytes": 8331264
+    },
+    "after": {
+      "private_bytes": 1449308160,
+      "RSS_bytes": 403075072,
+      "peak_RSS_bytes": 403075072,
+      "OS_peak_commit_bytes": 1449308160
+    },
+    "seconds": 3.702999999994063,
+    "CUDA_initialized": false,
+    "data_reads": 0
+  },
+  "exact_worker_import_followup": [
+    {
+      "phase": "torch",
+      "memory": {
+        "private_bytes": 1449521152,
+        "RSS_bytes": 402939904,
+        "peak_RSS_bytes": 402939904,
+        "OS_peak_commit_bytes": 1449521152
+      }
+    },
+    {
+      "phase": "current_imports",
+      "memory": {
+        "private_bytes": 1450975232,
+        "RSS_bytes": 403910656,
+        "peak_RSS_bytes": 403910656,
+        "OS_peak_commit_bytes": 1450975232
+      }
+    },
+    {
+      "phase": "set_num_threads1",
+      "memory": {
+        "private_bytes": 1450975232,
+        "RSS_bytes": 403935232,
+        "peak_RSS_bytes": 403935232,
+        "OS_peak_commit_bytes": 1450975232
+      }
+    }
+  ],
+  "CUDA_context_only_followup": [
+    {
+      "phase": "torch_before_cuda",
+      "memory": {
+        "private_bytes": 1451786240,
+        "available_bytes": 3872251904
+      }
+    },
+    {
+      "phase": "CUDA_context_init_no_model",
+      "memory": {
+        "private_bytes": 1653383168,
+        "available_bytes": 3757412352
+      },
+      "GPU_free_total": [
+        7451181056,
+        8585216000
+      ],
+      "GPU_allocated": 0,
+      "GPU_reserved": 0
+    }
+  ],
+  "exact_H_prep_import_followup": [
+    {
+      "phase": "torch",
+      "memory": {
+        "private_bytes": 1450995712,
+        "available_bytes": 3872456704
+      }
+    },
+    {
+      "phase": "actual_H_frontend_module_import_no_construction",
+      "memory": {
+        "private_bytes": 1484881920,
+        "available_bytes": 3841638400
+      }
+    },
+    {
+      "phase": "H_prep_remaining_imports",
+      "memory": {
+        "private_bytes": 1484881920,
+        "available_bytes": 3841609728
+      }
+    },
+    {
+      "phase": "exact_H_prep_imports_and_CUDA_no_H_or_weights",
+      "memory": {
+        "private_bytes": 1686642688,
+        "available_bytes": 3726262272
+      },
+      "GPU_allocated": 0
+    }
+  ]
 }

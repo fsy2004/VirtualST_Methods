@@ -1,0 +1,155 @@
+{
+  "schema": "d406.actual_F3_fitting_only_admission.v1",
+  "owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
+  "epoch": 2,
+  "node": {
+    "id": "CURRENT_F3_ACTUAL_FITTING_QUALIFICATION_V041_01",
+    "semantic": {
+      "estimand": "native_raw_count_MSE",
+      "information": [
+        "F3_FITTING_COUNTS_ONLY",
+        "PREPARED_ORIGINAL2314_H",
+        "NO_C1_EH"
+      ],
+      "predictive_operation": "CurrentCount_UnrestrictedContext_FullRidge",
+      "learning_operation": "OneBoundedActualFittingQualification",
+      "truth_conditions": [
+        "same_teacher_once",
+        "adequacy_not_iteration_count",
+        "all952H_947countrows_13538genes",
+        "no_held_scores_or_ranking"
+      ]
+    },
+    "unresolved_joint": "Do actual current complete Count/GNN/ridge bodies have executable resource and finite fitting opportunity on full F3 native inputs, sufficient to design a fair grouped real contrast?",
+    "owner": {
+      "id": "01a19081-3bfd-7892-8b14-23aafb13e512",
+      "role": "implementation",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "write_scope": [
+        "work/research_hub_20261016/current_count_context_v041/fit01"
+      ]
+    },
+    "required_inputs": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols\\d406_current_F3_fit_only_v041.json",
+        "sha256": "792d558af2a9ac7265eec10c39def5c114dfb8227780aa5752af7a6f1dffca1f",
+        "bytes": 8522,
+        "scope": "ONE_ROOT_FROZEN_FITTING_ONLY_NO_HELD",
+        "artifact_id": "FROZEN_CURRENT_F3_FIT_CARD"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\coordination\\research_hub_20261016\\d406_actions\\current_F3_fit_only_v041.json",
+        "sha256": "56d1af9cf2106a5a1f72c34b9105d3f4b49d23b8b3183a6343171ab7f852557d",
+        "bytes": 2754,
+        "scope": "BEFORE_OUTCOME_ROOT_FIT_ADMISSION",
+        "artifact_id": "ACTUAL_F3_ROOT_AUTHORITY"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\current_count_context_v041\\resource01\\result.json",
+        "sha256": "d0606901ee6eab0a9e28d0f118f90f1d25b534d0e3aa1c3a234ce9459599d7e5",
+        "bytes": 4000,
+        "scope": "CURRENT_SOURCE_INPUT_RESOURCE_ONLY",
+        "artifact_id": "EXACT_CPU_PRICE"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\current_count_context_v041\\prep02\\prepared.json",
+        "sha256": "21286bfbeb918cbb7b2d874bf49c7eb95b383901543693ecb3873687e1e12940",
+        "bytes": 1165,
+        "scope": "EXACT_F3_H_ONLY_FEATURE_MANIFEST",
+        "artifact_id": "PREPARED_CURRENT_H"
+      }
+    ],
+    "source_pins": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_count_context_qualification_v041.py",
+        "sha256": "088352faeaa74df28470b22624e512c82c6fa2a39d8030ee00ff4d7ce313f4bf",
+        "bytes": 37316,
+        "scope": "EXACT_CURRENT_FROZEN_BODY_CONSUMER",
+        "artifact_id": "CURRENT_F3_REAL_FIT_SOURCE"
+      }
+    ],
+    "assumptions": [
+      "ONE_HISTORICALLY_ADAPTIVE_HER2ST_COHORT",
+      "PRETRAIN_UNKNOWN",
+      "LOCAL_DIAGNOSTICS_NOT_GLOBAL_GNN_EM_OPTIMALITY"
+    ],
+    "controls": [
+      "SAME_TEACHER_UNRESTRICTED_CONTEXT",
+      "FULL2314_RIDGE",
+      "RAW_NATIVE_MASK_ZERO_RULE",
+      "ALL_F3_GROUPS"
+    ],
+    "premise": {
+      "id": "CurrentF3FittingOnlyAfterActualResourceV041",
+      "version_sha": "0b57406f5d598a9d109b69ac8ab28b0b48b09620fa61e927056c76e43a9e4cd4"
+    },
+    "output_contract": {
+      "kind": "RESOURCE",
+      "scope": "ACTUAL_CURRENT_FULL_F3_FITTING_RESOURCE_AND_FINITE_DIAGNOSTICS_ONLY"
+    },
+    "permitted_information": {
+      "numeric_cases": [
+        "A1",
+        "B1",
+        "D1"
+      ],
+      "query_inputs": [
+        "H"
+      ]
+    },
+    "budget": {
+      "seconds": 5400,
+      "bytes": 8589934592,
+      "fit_calls": 4
+    },
+    "action": "REAL_FIT",
+    "route": "REAL_DISCRIMINATION",
+    "required": true,
+    "status": "OPEN"
+  },
+  "job": {
+    "card_sha": "792d558af2a9ac7265eec10c39def5c114dfb8227780aa5752af7a6f1dffca1f",
+    "source_sha": "088352faeaa74df28470b22624e512c82c6fa2a39d8030ee00ff4d7ce313f4bf",
+    "input_sha": "a55b1c5f9ed74f767543dba371e13c42fa675190faa8904c0739b156a8bbe8a1",
+    "config_sha": "d9b84e7ed4ad420419d2ddf32f6405cc262e6423b5bc07626b1f0ec86989a3ed",
+    "protocol_id": "D406_CURRENT_COUNT_CONTEXT_RIDGE_F3_FITTING_ONLY_V041_01"
+  },
+  "admission": {
+    "kind": "ACTION_ADMITTED",
+    "attempt": {
+      "id": "c5087117cd633936803e0ad0cd072cf3bf5c3f900f93bed873a97c3bad95b418",
+      "admission_event_id": "V041.begin.ActualF3FittingOnly01",
+      "node_id": "CURRENT_F3_ACTUAL_FITTING_QUALIFICATION_V041_01",
+      "node_version": "96ee33e730436261e021fcb398ea81ce101a2b351239e37f0169b0b1b002a2ff",
+      "semantic_key": "bbd34a6aa291d029c9907ce0bb642e492f6826394c48da4f2abb1351a8e8e72d",
+      "premise_key": "51a68a903b8440b78cae44eaf00dc995bd1549a31e631bec03e6d0410a798b4a",
+      "job": {
+        "card_sha": "792d558af2a9ac7265eec10c39def5c114dfb8227780aa5752af7a6f1dffca1f",
+        "source_sha": "088352faeaa74df28470b22624e512c82c6fa2a39d8030ee00ff4d7ce313f4bf",
+        "input_sha": "a55b1c5f9ed74f767543dba371e13c42fa675190faa8904c0739b156a8bbe8a1",
+        "config_sha": "d9b84e7ed4ad420419d2ddf32f6405cc262e6423b5bc07626b1f0ec86989a3ed",
+        "protocol_id": "D406_CURRENT_COUNT_CONTEXT_RIDGE_F3_FITTING_ONLY_V041_01"
+      },
+      "job_key": "e118550bea40283fae6c174770f26d7686b92750ace70d78e0515b80129feafa",
+      "ordinal": 1,
+      "status": "RESERVED",
+      "real_fit": true,
+      "parent_versions": {
+        "CURRENT_CPU64_RESOURCE_PRIMITIVES_V041_01": "cc05221f5245676f69f482e70bd60840721d12628c468c1efd53e838b3500944"
+      }
+    },
+    "dispatch_allowed": true,
+    "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+  },
+  "authorization": {
+    "real_fit_protocols": [
+      "D406_CURRENT_COUNT_CONTEXT_RIDGE_F3_FITTING_ONLY_V041_01"
+    ],
+    "card_sha": "792d558af2a9ac7265eec10c39def5c114dfb8227780aa5752af7a6f1dffca1f"
+  },
+  "card": "protocols/d406_current_F3_fit_only_v041.json",
+  "prepared_directory": "work/research_hub_20261016/current_count_context_v041/prep02",
+  "output": "work/research_hub_20261016/current_count_context_v041/fit01",
+  "graph_revision": 53
+}

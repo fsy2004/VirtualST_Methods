@@ -126,5 +126,69 @@ def run():
     return result
 
 
-if __name__=='__main__': run()
+def run_resource_repair_only():
+    """Narrow repair checks, no scientific modules/runtime/model imports."""
+    started=time.monotonic();before=R.source_hashes();checks=[]
+    result_path=Path(__file__).with_name('d406_current_qualification_v041_result.json')
+    prior=json.loads(result_path.read_text(encoding='utf-8-sig'))
+    history=prior.get('prior_source_checks',prior)
+    def ok(name,value):
+        if not value:raise AssertionError(name)
+        checks.append(dict(name=name,status='PASS'))
+    with tempfile.TemporaryDirectory(prefix='d406_current_qualification_v041_tmp_',dir=ROOT/'work/research_hub_20261016') as temporary:
+        tmp=Path(temporary)
+        # No PYTHONPATH: exercise sole-root insertion from this actual script.
+        env=dict(__import__('os').environ);env.pop('PYTHONPATH',None)
+        script=tmp/'stdlib_probe.py'
+        script.write_text('''import builtins,importlib.util,json,sys,time
+from pathlib import Path
+original_import=builtins.__import__
+def guarded(name,*args,**kwargs):
+ if name=='torch' or name.startswith('torch.'):raise ImportError('TEST_BLOCKED_HEAVY_RUNTIME')
+ return original_import(name,*args,**kwargs)
+builtins.__import__=guarded
+spec=importlib.util.spec_from_file_location('runner',sys.argv[1]);R=importlib.util.module_from_spec(spec);spec.loader.exec_module(R)
+out=Path(sys.argv[2]);out.mkdir()
+memory=R.stdlib_memory()
+monitor=out/'monitor';monitor.mkdir()
+terminal=R.supervise([sys.executable,'-c','pass'],monitor,time.monotonic()+5,10**12,0)
+card=dict(source_hashes=R.source_hashes(),_card_sha256='constructed',budget=dict(private_bytes=3*R.GIB,live_available_bytes=2*R.GIB),torch_threads=1)
+code=R.worker(card,out,'prepare',time.monotonic()+10)
+progress=json.loads((out/'prepare'/'progress.json').read_text(encoding='utf-8'))
+failure=json.loads((out/'prepare'/'result.json').read_text(encoding='utf-8'))
+history=json.loads((out/'prepare'/'stage_history.json').read_text(encoding='utf-8'))
+print(json.dumps(dict(Torch_in_modules='torch' in sys.modules,root_in_sys_path=str(R.ROOT) in sys.path,memory=memory,terminal=terminal,worker_code=code,progress=progress,failure=failure,history=history)))
+''',encoding='utf-8')
+        probe=subprocess.run([sys.executable,str(script),str(Path(R.__file__)),str(tmp/'probe')],cwd=tmp,env=env,capture_output=True,text=True,timeout=20)
+        if probe.returncode:raise AssertionError(probe.stderr)
+        data=json.loads(probe.stdout)
+        ok('stdlib_supervisor_no_Torch_import',data['Torch_in_modules'] is False and data['terminal']['returncode']==0)
+        ok('stdlib_available_and_private_sampling',data['memory']['available_bytes']>0 and data['memory']['private_bytes']>0)
+        ok('direct_script_sole_ROOT_without_PYTHONPATH',data['root_in_sys_path'])
+        ok('phase_progress_before_heavy_import',data['progress']['stage']=='IMPORTING_RUNTIME' and data['history'][0]['stage']=='IMPORTING_RUNTIME')
+        ok('heavy_import_failure_terminal_receipt',data['worker_code']==1 and data['failure']['last_stage']=='IMPORTING_RUNTIME' and 'TEST_BLOCKED_HEAVY_RUNTIME' in data['failure']['error'] and data['failure']['accepted']==0)
+        ok('early_marker_has_actual_OS_memory',data['history'][0]['memory']['private_bytes']>0 and data['history'][0]['memory']['available_bytes']>0)
+        monitor=tmp/'hardstop';monitor.mkdir()
+        stop=R.supervise([sys.executable,'-c','import time;time.sleep(5)'],monitor,time.monotonic()+.2,10**12,0,sample=lambda pid:1)
+        ok('stdlib_hard_deadline_owned_child',stop['status']=='HARD_DEADLINE' and stop['terminal'] and not stop['restart'])
+        draft=ROOT/'protocols/d406_count_context_fit_qualification_v041.json';card=json.loads(draft.read_text(encoding='utf-8-sig'))
+        ok('prospective_prep3GiB_fit5GiB_unchanged',card['prep_card_template']['budget']['private_bytes']==3*R.GIB and card['budget']['startup_available_bytes']==5*R.GIB and card['budget']['private_bytes']==8*R.GIB and card['budget']['live_available_bytes']==2*R.GIB)
+        ok('prospective_CPU_primitive3GiB',card['resource_only_callable']['process_private_bytes']==3*R.GIB and card['resource_only_callable']['hard_seconds']==240)
+        try:R.read_card(draft,R.sha(draft),'fit')
+        except ValueError as exc:ok('DRAFT_still_noexecution','DRAFT/no execution authorization' in str(exc))
+        else:raise AssertionError('DRAFT execution')
+        # Source-only markers verify the added exact boundaries; blocked import
+        # test above verifies the actual early runtime boundary without models.
+        source=Path(R.__file__).read_text(encoding='utf-8-sig')
+        ok('Hprep_stage_markers_present',all(x in source for x in ('H_BIND_BEFORE','H_BIND_AFTER','ORIGINAL14_BEFORE','ORIGINAL14_AFTER','FRONT_CONSTRUCT_BEFORE','FRONT_CONSTRUCT_AFTER','DERIVE_FIELD_BEFORE','DERIVE_FIELD_AFTER','FEATURE_SAVE_BEFORE','FRONT_SAVE_AFTER')))
+    ok('current_and_frozen_sources_unchanged',before==R.source_hashes())
+    elapsed=time.monotonic()-started;ok('narrow_checks_under120s',elapsed<120)
+    result=dict(status='PASS',checks=checks,seconds=elapsed,scope='RESOURCE_REPAIR_STDLIB_IMPORT_AND_SUPERVISOR_ONLY',source_hashes=before,source_unchanged=True,
+        prior_source_checks=history,prior_source_commit='46088762f836db5be905b428c01342c66ffc8dd4',prior_runner_sha256='b7c71c62ad5e17014048239d1c48f53c524fe99cb88456beb0a2d08e45abf81d',
+        actual_failure_basis='d406_H_only_prep_terminal_v041.json: prep01 private2231054336>2GiB; preserved; never rerun here',
+        real_data_reads=0,original14_reads=0,prefix_reads=0,real_fit_calls=0,resource_primitive_calls=0,held_numeric_reads=0,query_predictions=0,scores=0,
+        scientific_goals='BOTH_ACTIVE_UNPROVEN',temporary_namespace='owned work/research_hub_20261016/d406_current_qualification_v041_tmp_* cleaned')
+    R.atomic_json(result_path,result);print(json.dumps(dict(status='PASS',checks=len(checks),seconds=elapsed,prior_checks=len(history['checks']))));return result
 
+
+if __name__=='__main__': run_resource_repair_only()

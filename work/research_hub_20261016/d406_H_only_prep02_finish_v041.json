@@ -1,0 +1,35 @@
+{
+  "schema": "d406.actual_H_only_prep02_finish.v1",
+  "result": {
+    "status": {
+      "status": "VERIFIED_SCOPED",
+      "attempt_id": "d110f4e99fd1023a74b0161a8e9af9946c6e885e201a9965303b4310dc61c66f",
+      "reason": "Actual full952H/197 original-tail F3 preparation completed22.812s;1904 tail-role rows, three source-equal normalized2314 fields, no RNA/updates/query scores. Private peak2.421GB and RSS1.081GB; prior2GiB failure preserved."
+    },
+    "credit": "IMPLEMENTATION_RELIABILITY",
+    "goals": {
+      "useful_operation": "ACTIVE_UNPROVEN",
+      "real_gain_ge_20percent": "ACTIVE_UNPROVEN"
+    }
+  },
+  "graph_revision": 46,
+  "prepared_directory": "work/research_hub_20261016/current_count_context_v041/prep02",
+  "prepared_manifest_sha256": "21286bfbeb918cbb7b2d874bf49c7eb95b383901543693ecb3873687e1e12940",
+  "source_hashes": {
+    "d406_count_context_qualification_v041.py": "088352faeaa74df28470b22624e512c82c6fa2a39d8030ee00ff4d7ce313f4bf",
+    "d405_countfield_whole_v040.py": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
+    "d405_countfield_context_v040.py": "40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4",
+    "d406_fit_control_v041.py": "5c1939fb6c098be8cb02d2fcc602eb2a85afb44559ddd4d189a2ca296dad99f9"
+  },
+  "seconds": 22.812000000005355,
+  "H_supports": 952,
+  "descriptor_width": 2314,
+  "peak_private_bytes": 2421047296,
+  "peak_RSS_bytes": 1080700928,
+  "GPU_peak_allocated_bytes": 71345152,
+  "RNA_reads": 0,
+  "model_updates": 0,
+  "held_scores": 0,
+  "fit_admission": false,
+  "goals": "BOTH_ACTIVE_UNPROVEN"
+}

@@ -23,7 +23,7 @@
   "query_predictions": 0,
   "scores": 0,
   "source_hashes": {
-    "d406_count_context_qualification_v041.py": "b7c71c62ad5e17014048239d1c48f53c524fe99cb88456beb0a2d08e45abf81d",
+    "d406_count_context_qualification_v041.py": "088352faeaa74df28470b22624e512c82c6fa2a39d8030ee00ff4d7ce313f4bf",
     "d405_countfield_whole_v040.py": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
     "d405_countfield_context_v040.py": "40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4",
     "d406_fit_control_v041.py": "5c1939fb6c098be8cb02d2fcc602eb2a85afb44559ddd4d189a2ca296dad99f9"
@@ -172,7 +172,7 @@
     "budget": {
       "hard_seconds": 300,
       "startup_available_bytes": 3221225472,
-      "private_bytes": 2147483648,
+      "private_bytes": 3221225472,
       "live_available_bytes": 2147483648,
       "gpu_free_bytes": 4294967296,
       "gpu_fraction": 0.6,
@@ -201,7 +201,7 @@
     "status": "DRAFT_NEVER_INVOKED",
     "separate_ROOT_FROZEN_required": true,
     "hard_seconds": 240,
-    "process_private_bytes": 2147483648,
+    "process_private_bytes": 3221225472,
     "live_available_bytes": 2147483648,
     "synthetic_counts": [
       952,
@@ -213,5 +213,13 @@
     "fit_admission": false
   },
   "startup_gate_rationale": null,
-  "startup_revision_policy": "DRAFT remains5GiB; ROOT may freeze3..5GiB only with byte-pinned actual CURRENT-source/prepared-input resource receipt and explicit before-outcome authorization. No automatic lowering. Primitive price is not an optimizer peak bound."
+  "startup_revision_policy": "DRAFT remains5GiB; ROOT may freeze3..5GiB only with byte-pinned actual CURRENT-source/prepared-input resource receipt and explicit before-outcome authorization. No automatic lowering. Primitive price is not an optimizer peak bound.",
+  "resource_repair_provenance": {
+    "attempt": "91f1b6807568a70f77ffdbccd308bbe9a8edf32677bcaa70a971bbd9e3366569",
+    "status": "SOURCE_REPAIR_ONLY_NO_RERUN",
+    "prior_commit": "46088762f836db5be905b428c01342c66ffc8dd4",
+    "prep01_terminal_private_bytes": 2231054336,
+    "exact_import_CUDA_private_bytes": 1686642688,
+    "interpretation": "Resource nonadmission; no method loss or fit admission. Prep01 and frozen card remain untouched."
+  }
 }

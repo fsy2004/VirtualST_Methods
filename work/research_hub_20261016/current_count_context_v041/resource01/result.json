@@ -1,0 +1,128 @@
+{
+  "status": "RESOURCE_PRIMITIVES_ONLY",
+  "events": [
+    {
+      "primitive": "current_Count_geometry",
+      "seconds": 3.172000000005937,
+      "memory": {
+        "private_bytes": 1645793280,
+        "RSS_bytes": 556879872,
+        "peak_RSS_bytes": 581382144,
+        "OS_peak_commit_bytes": 1666809856,
+        "available_bytes": 3472969728
+      }
+    },
+    {
+      "primitive": "current_Count_gamma_prior_synthetic",
+      "seconds": 0.13999999999941792,
+      "memory": {
+        "private_bytes": 1631408128,
+        "RSS_bytes": 545906688,
+        "peak_RSS_bytes": 581382144,
+        "OS_peak_commit_bytes": 1666809856,
+        "available_bytes": 3484786688
+      }
+    },
+    {
+      "primitive": "current_Count_initial_parameters",
+      "seconds": 0.21899999999732245,
+      "memory": {
+        "private_bytes": 1661362176,
+        "RSS_bytes": 568287232,
+        "peak_RSS_bytes": 581382144,
+        "OS_peak_commit_bytes": 1666809856,
+        "available_bytes": 3468013568
+      }
+    },
+    {
+      "primitive": "current_Count_E_fullG_synthetic",
+      "seconds": 3.187999999994645,
+      "memory": {
+        "private_bytes": 1763209216,
+        "RSS_bytes": 664641536,
+        "peak_RSS_bytes": 715759616,
+        "OS_peak_commit_bytes": 1822568448,
+        "available_bytes": 3353350144
+      }
+    },
+    {
+      "primitive": "current_Count_frozen_q_H_surrogate_backward",
+      "seconds": 1.0780000000086147,
+      "memory": {
+        "private_bytes": 1722925056,
+        "RSS_bytes": 631480320,
+        "peak_RSS_bytes": 715759616,
+        "OS_peak_commit_bytes": 1822568448,
+        "available_bytes": 3359657984
+      }
+    },
+    {
+      "primitive": "current_Count_native_fullG_backward_synthetic",
+      "seconds": 2.327999999994063,
+      "memory": {
+        "private_bytes": 1706516480,
+        "RSS_bytes": 626864128,
+        "peak_RSS_bytes": 807849984,
+        "OS_peak_commit_bytes": 1915666432,
+        "available_bytes": 3361300480
+      }
+    },
+    {
+      "primitive": "current_G_composite_KL_backward_synthetic",
+      "seconds": 0.875,
+      "memory": {
+        "private_bytes": 2003537920,
+        "RSS_bytes": 855609344,
+        "peak_RSS_bytes": 867131392,
+        "OS_peak_commit_bytes": 2023251968,
+        "available_bytes": 3164540928
+      }
+    },
+    {
+      "primitive": "current_G_native_fullG_backward_synthetic",
+      "seconds": 1.5929999999934807,
+      "memory": {
+        "private_bytes": 2131775488,
+        "RSS_bytes": 989499392,
+        "peak_RSS_bytes": 1000513536,
+        "OS_peak_commit_bytes": 2145476608,
+        "available_bytes": 3034308608
+      }
+    }
+  ],
+  "source_hashes": {
+    "d406_count_context_qualification_v041.py": "088352faeaa74df28470b22624e512c82c6fa2a39d8030ee00ff4d7ce313f4bf",
+    "d405_countfield_whole_v040.py": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
+    "d405_countfield_context_v040.py": "40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4",
+    "d406_fit_control_v041.py": "5c1939fb6c098be8cb02d2fcc602eb2a85afb44559ddd4d189a2ca296dad99f9"
+  },
+  "prepared_manifest_sha256": "21286bfbeb918cbb7b2d874bf49c7eb95b383901543693ecb3873687e1e12940",
+  "H_supports": 952,
+  "synthetic_count_shape": [
+    952,
+    13538
+  ],
+  "synthetic_all_true_masks": true,
+  "real_RNA_reads": 0,
+  "optimizer_updates": 0,
+  "head_solves": 0,
+  "stored_models": 0,
+  "scientific_scores": 0,
+  "fit_admission": false,
+  "trajectory_bound": false,
+  "elapsed_seconds": 16.21799999999348,
+  "observed_peaks": {
+    "private_bytes": 2142486528,
+    "RSS_bytes": 995495936,
+    "OS_peak_commit_bytes": 2145476608
+  },
+  "final_memory": {
+    "private_bytes": 2118643712,
+    "RSS_bytes": 977092608,
+    "peak_RSS_bytes": 1000513536,
+    "OS_peak_commit_bytes": 2145476608,
+    "available_bytes": 3045068800
+  },
+  "wrapper_sha256": "510879d10e2cbce4242e5378fd8f056ff903470bf131fcab57689fd3b4a05630",
+  "card_sha256": "e78c2fa79874c37a416a76600fc2a4fc4e21ace7a58662f98e8c89416a06cc80"
+}

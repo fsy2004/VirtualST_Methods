@@ -1,5 +1,12 @@
 # VirtualST research plan
 
+LIVE V041: ONE actual full F3 current Count/shared-teacher unrestricted context/
+full2314ridge FITTING-ONLY qualification now RUNNING, exec45901/parent30964,
+frozen current_F3_fit_only_v041 card and output current_count_context_v041/fit01.
+All bound sources/cards frozen; watch SAME job to authoritative terminal, never
+restart. Hprep02 actual22.812s/currentCPU primitives16.218s admit bounded opportunity
+only; both full scientific goals still ACTIVE_UNPROVEN. See STATE exact limits.
+
 V041 progress: due40/30 integrated review completed with explicit fresh/reused
 primary Methods/source/evidence depth; current Count11/context10 constructed
 controls pass at0d02c7b/40eac3b, shared controller5c1939f. Actual graph epoch2/rev31,

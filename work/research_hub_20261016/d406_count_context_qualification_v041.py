@@ -135,7 +135,7 @@ def read_card(path, expected_sha, mode):
         if c['teacher_steps']>200 or c['teacher_steps']*c['teacher_h_steps']*c['backtracks']>2000 or c['native_steps']*c['backtracks']>2000 or (g['native_steps']+g['distill_steps'])*g['backtracks']>2000 or max(c['native_qp_steps'],g['native_qp_steps'])>4096:
             raise ValueError('finite objective/gradient/head work caps')
     else:
-        if budget != dict(hard_seconds=300, startup_available_bytes=3*GIB, private_bytes=2*GIB, live_available_bytes=2*GIB,
+        if budget != dict(hard_seconds=300, startup_available_bytes=3*GIB, private_bytes=3*GIB, live_available_bytes=2*GIB,
                           gpu_free_bytes=4*GIB, gpu_fraction=.6, reserve_seconds=15): raise ValueError('prep resource contract differs')
         if card['front_config']['unit_batch'] != 4 or card['front_config']['device'] != 'cuda:0' or card['front_config']['tail_trainable']:
             raise ValueError('frozen original14 prep contract')
@@ -168,7 +168,7 @@ def h_fields(card, control):
     return fields
 
 
-def normalize_once(front, records):
+def normalize_once(front, records, mark=None):
     """Exact public source-equal normalization, caching its genuine derived2312.
 
     Instance override is restored even on failure. No altered pooled descriptor,
@@ -179,7 +179,10 @@ def normalize_once(front, records):
     cache = {}; original = front.derived
     had_override = 'derived' in front.__dict__; old_override = front.__dict__.get('derived')
     def cached(h):
-        if h.field_id not in cache: cache[h.field_id] = original(h)
+        if h.field_id not in cache:
+            if mark: mark('DERIVE_FIELD_BEFORE',field_id=h.field_id)
+            cache[h.field_id] = original(h)
+            if mark: mark('DERIVE_FIELD_AFTER',field_id=h.field_id)
         return cache[h.field_id]
     front.derived = cached
     try:
@@ -197,22 +200,29 @@ def normalize_once(front, records):
 
 def prepare_h_only(card, directory, control):
     """Explicit admitted invocation only; no count loader import or RNA reads."""
+    mark=lambda stage,**extra:stage_marker(directory/'prepare',stage,control.deadline,extra)
+    mark('H_IMPORTS_BEFORE')
     import torch
     from types import SimpleNamespace
     from work.research_hub_20261016 import d405_full_h_v039 as H
     from work.research_hub_20261016.d405_full_h_original14_v039 import load_original14
     from work.research_hub_20261016.d405_full_descriptor_ridge_v040 import _check_original
     from work.research_hub_20261016.d405_countfield_whole_v040 import _adapter_state
+    mark('H_IMPORTS_AFTER'); control.check('H.imports.after')
+    mark('CUDA_INIT_BEFORE')
     torch.cuda.init(); torch.cuda.set_device(0); torch.cuda.set_per_process_memory_fraction(.6,0)
+    mark('CUDA_INIT_AFTER');control.check('H.CUDA.after')
     free, _ = torch.cuda.mem_get_info()
     if free < card['budget']['gpu_free_bytes']: raise MemoryError('prep GPU startup gate')
     torch.cuda.reset_peak_memory_stats()
-    fields = h_fields(card, control)
+    mark('H_BIND_BEFORE');fields = h_fields(card, control);mark('H_BIND_AFTER')
     records = [SimpleNamespace(h=h, source_id='HER2ST_2021_'+case[0]) for h,case in zip(fields,CASES)]
-    control.check('original14.before'); original, origin, receipt = load_original14(); control.check('original14.after')
+    mark('ORIGINAL14_BEFORE');control.check('original14.before'); original, origin, receipt = load_original14();mark('ORIGINAL14_AFTER');control.check('original14.after')
+    mark('FRONT_CONSTRUCT_BEFORE')
     with torch.random.fork_rng(devices=[]):
         torch.manual_seed(405); front = H.FullHEncoder(H.FullHConfig(**card['front_config']), original, origin)
-    features = normalize_once(front, records); _check_original(front); control.check('prep.features.complete')
+    mark('FRONT_CONSTRUCT_AFTER');control.check('front.construct.after')
+    mark('NORMALIZE_DERIVE_BEFORE');features = normalize_once(front, records,mark); _check_original(front);mark('NORMALIZE_DERIVE_AFTER'); control.check('prep.features.complete')
     payload = dict(schema='d406.H_only_full2314.v041', source_hashes=card['source_hashes'],
         metadata=card['metadata'], cases=list(CASES), target_bank_manifest=card['target_bank_manifest'],
         fields=[dict(case=case, field_id=h.field_id, ids=h.support_ids, positions=h.positions, x=x,
@@ -220,8 +230,8 @@ def prepare_h_only(card, directory, control):
         normalization_fields=list(front.scaler_fitting_fields), normalization_signatures=list(front.scaler_fitting_raw_signatures),
         raw_recipe_hash=front.raw_recipe_hash, raw_recipe=front.raw_recipe,
         original_identity=front.origin.to_dict(), RNA_reads=0, original_receipt=receipt)
-    feature_record = save_new(directory/'features.pt', payload)
-    front_record = save_new(directory/'front.pt', _adapter_state(front))
+    mark('FEATURE_SAVE_BEFORE');feature_record = save_new(directory/'features.pt', payload);mark('FEATURE_SAVE_AFTER')
+    control.check('prep.front.save.before');mark('FRONT_SAVE_BEFORE');front_record = save_new(directory/'front.pt', _adapter_state(front));mark('FRONT_SAVE_AFTER')
     result = dict(status='PREPARED_H_ONLY', source_hashes=card['source_hashes'], features=feature_record, front=front_record,
         raw_work=front.work, gpu_peak_allocated_bytes=torch.cuda.max_memory_allocated(),
         gpu_peak_reserved_bytes=torch.cuda.max_memory_reserved(), RNA_reads=0, descriptor_derivations=len(fields),
@@ -284,7 +294,7 @@ def run_resource_only(prepared_directory, prepared_manifest_sha256, admission, c
 
     Callable intentionally separate from real fitting CLI. Not trajectory,
     optimization adequacy or startup admission evidence. Never reads real RNA.
-    Caller supplies separately sealed240s/process2GiB/live2GiB admission.
+    Caller supplies separately sealed240s/process3GiB/live2GiB admission.
     """
     import torch
     from work.research_hub_20261016 import d405_countfield_whole_v040 as C
@@ -292,8 +302,8 @@ def run_resource_only(prepared_directory, prepared_manifest_sha256, admission, c
     if admission.get('owner')!=OWNER or admission.get('status')!='ROOT_FROZEN' or admission.get('mode')!='RESOURCE_ONLY_SYNTHETIC_COUNTS' or admission.get('real_RNA_reads')!=0:
         raise ValueError('separate root resource-only admission required')
     checked_sources(admission['source_hashes'])
-    if control.deadline is None or control.deadline>time.monotonic()+240 or control.memory_limit_bytes!=2*GIB or control.min_available_bytes!=2*GIB:
-        raise ValueError('resource-only240s/2GiB/live2GiB guard required')
+    if control.deadline is None or control.deadline>time.monotonic()+240 or control.memory_limit_bytes!=3*GIB or control.min_available_bytes!=2*GIB:
+        raise ValueError('resource-only240s/3GiB/live2GiB guard required')
     directory=Path(prepared_directory)
     if sha(directory/'prepared.json')!=prepared_manifest_sha256: raise ValueError('prepared resource input seal')
     manifest=json.loads((directory/'prepared.json').read_text(encoding='utf-8-sig')); prep=load_private(directory,manifest['features'])
@@ -352,23 +362,26 @@ class AcceptedJournal:
 
 
 def worker(card, directory, phase, deadline, prepared_directory=None):
-    import torch
-    from work.research_hub_20261016.d406_fit_control_v041 import FitControl, FitStopped, process_memory_bytes
-    from work.research_hub_20261016 import d405_countfield_whole_v040 as C
-    from work.research_hub_20261016 import d405_countfield_context_v040 as G
-    torch.set_num_threads(card['torch_threads'])
+    # This receipt must precede Torch, native modules and every model/data import.
+    phase_dir=directory/phase; phase_dir.mkdir()
+    stage_marker(phase_dir,'IMPORTING_RUNTIME',deadline)
+    started=time.monotonic();peak=0;journal=None;FitStopped=None
     identity=dict(source_hashes=card['source_hashes'],card_sha256=card['_card_sha256'],phase=phase,
                   input_sha=card.get('prepared_manifest_sha256'),spec_sha=canonical({k:card.get(k) for k in ('count_spec','context_spec','front_config')}))
-    phase_dir=directory/phase; phase_dir.mkdir()
-    journal=AcceptedJournal(phase_dir,identity,deadline)
-    control=FitControl(deadline=deadline,memory_limit_bytes=card['budget']['private_bytes'],min_available_bytes=card['budget']['live_available_bytes'],
-        checkpoint_path=phase_dir/'current.pt',identity=identity,event_sink=journal,max_events=128,cancel=lambda:(directory/'CANCEL').exists())
-    started=time.monotonic(); peak=0
     def sample():
         nonlocal peak
-        value=process_memory_bytes(); peak=max(peak,value['private_bytes']); return value
-    control.memory_sample=sample
+        value=stdlib_memory(); peak=max(peak,value['private_bytes']); return value
     try:
+        import torch
+        stage_marker(phase_dir,'TORCH_IMPORTED',deadline)
+        from work.research_hub_20261016.d406_fit_control_v041 import FitControl, FitStopped
+        from work.research_hub_20261016 import d405_countfield_whole_v040 as C
+        from work.research_hub_20261016 import d405_countfield_context_v040 as G
+        torch.set_num_threads(card['torch_threads'])
+        stage_marker(phase_dir,'RUNTIME_IMPORTED',deadline)
+        journal=AcceptedJournal(phase_dir,identity,deadline)
+        control=FitControl(deadline=deadline,memory_limit_bytes=card['budget']['private_bytes'],min_available_bytes=card['budget']['live_available_bytes'],
+            checkpoint_path=phase_dir/'current.pt',identity=identity,event_sink=journal,max_events=128,cancel=lambda:(directory/'CANCEL').exists(),memory_sample=sample)
         checked_sources(card['source_hashes']); control.check('worker.start')
         if phase=='prepare': out=prepare_h_only(card,directory,control)
         elif phase=='bind': out=bind_fitting(card,prepared_directory,directory,control)
@@ -395,14 +408,41 @@ def worker(card, directory, phase, deadline, prepared_directory=None):
                    sampled_private_peak_bytes=peak,memory=sample(),held_numeric_reads=0,query_predictions=0,scores=0,adequacy='NOT_ADJUDICATED',next_stage='NONE_AUTOMATIC')
         atomic_json(phase_dir/'result.json',out,deadline); return 0
     except BaseException as exc:
-        terminal=exc.terminal if isinstance(exc,FitStopped) else 'IO_FAILURE' if journal.fatal or isinstance(exc,OSError) else 'FAILED'
+        terminal=exc.terminal if FitStopped is not None and isinstance(exc,FitStopped) else 'IO_FAILURE' if (journal and journal.fatal) or isinstance(exc,OSError) else 'FAILED'
         # Terminal receipt has a bounded administrative reserve; no scientific work.
         atomic_json(phase_dir/'result.json',dict(status=terminal,phase=phase,error=repr(exc),elapsed_seconds=time.monotonic()-started,
-            sampled_private_peak_bytes=peak,accepted=journal.count,source_hashes=card['source_hashes'],next_stage='NONE_AUTOMATIC'))
+            sampled_private_peak_bytes=peak,memory=sample(),accepted=journal.count if journal else 0,source_hashes=card['source_hashes'],
+            last_stage=json.loads((phase_dir/'progress.json').read_text(encoding='utf-8-sig')).get('stage'),next_stage='NONE_AUTOMATIC'))
         return 1
 
 
-def sample_child(pid):
+def host_available_bytes():
+    """Physical host availability via stdlib OS API; never imports Torch."""
+    if os.name=='nt':
+        import ctypes
+        from ctypes import wintypes as W
+        class Status(ctypes.Structure):
+            _fields_=[('length',W.DWORD),('load',W.DWORD)]+[(k,ctypes.c_ulonglong) for k in ('total','available','total_page','available_page','total_virtual','available_virtual','extended')]
+        s=Status();s.length=ctypes.sizeof(s);query=ctypes.windll.kernel32.GlobalMemoryStatusEx
+        query.argtypes=[ctypes.POINTER(Status)];query.restype=W.BOOL
+        if not query(ctypes.byref(s)):raise OSError('GlobalMemoryStatusEx')
+        return int(s.available)
+    return next(int(line.split()[1])*1024 for line in Path('/proc/meminfo').read_text(encoding='ascii').splitlines() if line.startswith('MemAvailable:'))
+
+
+def stdlib_memory():
+    return dict(sample_child(os.getpid(),detail=True),available_bytes=host_available_bytes())
+
+
+def stage_marker(phase_dir,stage,deadline,extra=None):
+    path=phase_dir/'stage_history.json'
+    rows=json.loads(path.read_text(encoding='utf-8-sig')) if path.exists() else []
+    row=dict(stage=stage,monotonic_seconds=time.monotonic(),memory=stdlib_memory(),**(extra or {}))
+    rows.append(row);atomic_json(path,rows[-128:],deadline)
+    atomic_json(phase_dir/'progress.json',dict(status='RUNNING',**row),deadline)
+
+
+def sample_child(pid,detail=False):
     if os.name=='nt':
         import ctypes
         from ctypes import wintypes as W
@@ -415,10 +455,11 @@ def sample_child(pid):
             c=Counters();c.cb=ctypes.sizeof(c)
             fn=ctypes.windll.psapi.GetProcessMemoryInfo;fn.argtypes=[W.HANDLE,ctypes.POINTER(Counters),W.DWORD]
             if not fn(handle,ctypes.byref(c),c.cb): raise OSError('owned child private memory unavailable')
-            return int(c.private)
+            return dict(private_bytes=int(c.private),RSS_bytes=int(c.ws),peak_RSS_bytes=int(c.peak_ws),OS_peak_commit_bytes=int(c.peak_pagefile)) if detail else int(c.private)
         finally:
             kernel.CloseHandle.argtypes=[W.HANDLE];kernel.CloseHandle(handle)
-    return int(Path('/proc/%d/statm'%pid).read_text().split()[1])*os.sysconf('SC_PAGE_SIZE')
+    rss=int(Path('/proc/%d/statm'%pid).read_text(encoding='ascii').split()[1])*os.sysconf('SC_PAGE_SIZE')
+    return dict(private_bytes=rss,RSS_bytes=rss,measurement='Linux_RSS_fallback_not_Windows_private_commit') if detail else rss
 
 
 def terminate_owned(child):
@@ -432,7 +473,6 @@ def terminate_owned(child):
 
 def supervise(command, phase_dir, deadline, private_limit, available_floor, *, sample=None):
     """One owned child, immutable terminal authority, no restart or resume."""
-    from work.research_hub_20261016.d406_fit_control_v041 import process_memory_bytes
     sample=sample or sample_child
     terminal_path=phase_dir/'supervisor.json'
     if terminal_path.exists(): raise ValueError('terminal supervisor already exists')
@@ -445,7 +485,7 @@ def supervise(command, phase_dir, deadline, private_limit, available_floor, *, s
                 if time.monotonic()>=deadline: status='HARD_DEADLINE';break
                 try:
                     private=sample(child.pid); peak=max(peak,private)
-                    if private>private_limit or process_memory_bytes()['available_bytes']<available_floor: status='HARD_RESOURCE_STOP';break
+                    if private>private_limit or host_available_bytes()<available_floor: status='HARD_RESOURCE_STOP';break
                 except BaseException as exc:
                     if child.poll() is not None: break
                     status='SUPERVISOR_IO_FAILURE';detail=repr(exc);break
@@ -462,10 +502,9 @@ def supervise(command, phase_dir, deadline, private_limit, available_floor, *, s
 
 def execute(card_path, expected_sha, mode, output, prepared=None):
     started=time.monotonic(); card=read_card(card_path,expected_sha,mode); card['_card_sha256']=expected_sha
-    from work.research_hub_20261016.d406_fit_control_v041 import process_memory_bytes
     deadline=started+card['budget']['hard_seconds']; directory=owned(output)
     if directory.exists(): raise ValueError('fresh immutable output required; no rerun/resume')
-    if process_memory_bytes()['available_bytes']<card['budget']['startup_available_bytes']: raise MemoryError('startup available RAM gate')
+    if host_available_bytes()<card['budget']['startup_available_bytes']: raise MemoryError('startup available RAM gate')
     directory.mkdir(parents=True)
     atomic_json(directory/'identity.json',dict(card_sha256=expected_sha,source_hashes=card['source_hashes'],mode=mode))
     phases=['prepare'] if mode=='prepare-h-only' else list(PHASES)

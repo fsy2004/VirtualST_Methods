@@ -1,0 +1,32 @@
+{
+  "schema": "d406.current_CPU_resource_authority.v1",
+  "owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
+  "epoch": 2,
+  "status": "ROOT_FROZEN",
+  "mode": "RESOURCE_ONLY_SYNTHETIC_COUNTS",
+  "source_hashes": {
+    "d406_count_context_qualification_v041.py": "088352faeaa74df28470b22624e512c82c6fa2a39d8030ee00ff4d7ce313f4bf",
+    "d405_countfield_whole_v040.py": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
+    "d405_countfield_context_v040.py": "40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4",
+    "d406_fit_control_v041.py": "5c1939fb6c098be8cb02d2fcc602eb2a85afb44559ddd4d189a2ca296dad99f9"
+  },
+  "wrapper_sha256": "510879d10e2cbce4242e5378fd8f056ff903470bf131fcab57689fd3b4a05630",
+  "prepared_directory": "work/research_hub_20261016/current_count_context_v041/prep02",
+  "prepared_manifest_sha256": "21286bfbeb918cbb7b2d874bf49c7eb95b383901543693ecb3873687e1e12940",
+  "output_directory": "work/research_hub_20261016/current_count_context_v041/resource01",
+  "hard_seconds": 240,
+  "private_bytes": 3221225472,
+  "live_available_bytes": 2147483648,
+  "torch_threads": 1,
+  "H_supports": 952,
+  "synthetic_count_shape": [
+    952,
+    13538
+  ],
+  "real_RNA_reads": 0,
+  "optimizer_updates": 0,
+  "head_solves": 0,
+  "fit_admission": false,
+  "basis": "Actual complete F3 H preparation succeeded at frozen current source; now price actual current CPU64 Count E/H+native and G composite/native backward primitives with synthetic alltrue counts, no parameter updates. Not full optimizer/memory trajectory or20percent.",
+  "goals": "BOTH_ACTIVE_UNPROVEN"
+}

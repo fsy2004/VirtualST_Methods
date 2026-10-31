@@ -1,0 +1,20 @@
+{
+  "schema": "d406.live_actual_F3_fitting_qualification.v1",
+  "verified_utc": "2026-10-31T07:26:22.611134+00:00",
+  "exec_session": 45901,
+  "supervisor_pid": 30964,
+  "supervisor_creation": "2026-10-31T15:21:48.332007+08:00",
+  "current_phase": "teacher",
+  "current_worker_pid": 21348,
+  "current_worker_creation": "2026-10-31T15:21:57.437417+08:00",
+  "liveness_basis": "write_stdin45901 returned still-running AND live Win32_Process exact supervisor+child; supervisor_terminal absent",
+  "output": "work/research_hub_20261016/current_count_context_v041/fit01",
+  "card": "protocols/d406_current_F3_fit_only_v041.json",
+  "card_sha256": "792d558af2a9ac7265eec10c39def5c114dfb8227780aa5752af7a6f1dffca1f",
+  "admission": "work/research_hub_20261016/d406_F3_fit_only_admission_v041.json",
+  "real_data_binding": "BOUND_F3_ONLY952H/947rows/13538genes/12820486entries",
+  "seals": "C1/E1/F1/G2/H1 numerical arrays closed; no query scores",
+  "source_writers": "ALL_STOPPED_SOURCES_AND_CARD_FROZEN",
+  "goals": "BOTH_ACTIVE_UNPROVEN",
+  "next": "Poll SAME exec45901 / exact parent30964 and authoritative fit01/supervisor_terminal; never restart on stale RUNNING or observation timeout. After terminal review actual saved reports and all required arms before further science."
+}

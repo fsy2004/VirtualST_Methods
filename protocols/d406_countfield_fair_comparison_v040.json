@@ -1,0 +1,91 @@
+{
+  "schema": "d406.countfield.fair_comparison_contract.v1",
+  "status": "DRAFT_NOT_FROZEN_NO_RUN",
+  "authority": "D406 actual graph cycle and original two scientific goals",
+  "goal_status": "BOTH_ACTIVE_UNPROVEN",
+  "evidence_refs": [
+    "work/research_hub_20261016/d406_actual_loop_consumer_finish_v040.json",
+    "work/research_hub_20261016/d406_kl_separation_v040_result.json",
+    "work/research_hub_20261016/d406_actual_KL_finish_v040.json"
+  ],
+  "estimand": "native_raw_count_MSE",
+  "target_transform": "none",
+  "primary_aggregation": "equal_patient_mean_risk_ratio_gain",
+  "panel": "common_export_available13538_conditional_on_historical_QC_NOT_wholegenome",
+  "observations": "measured_zero_observed_missing_false_allHnativeSupports_retained",
+  "current_sealed_numeric": [
+    "C1",
+    "E1",
+    "F1",
+    "G2",
+    "H1"
+  ],
+  "teacher": {
+    "producer_sha": "2be7204f7244aac02b846fd33662f4064059ff98325f232110bd8d878011240a",
+    "context_sha": "da5ad992a4e52d05e9551739722ee16840c787a0b11f8a977b7943252f143b08",
+    "same_signed_frozen_teacher_required": true,
+    "count_teacher_fit_cost": "charge shared artifact both amortized and per deployed arm",
+    "query": "H_ONLY_no_teacher_inference_in_distinct_context",
+    "actual_proof_scope": "constructed5supports_G3_K3_original14_not_realperformance"
+  },
+  "trust_geometry": {
+    "candidate": "exact augmented_tree_identity_complete_state_Honly_teacher_KL_per_support",
+    "generic": "sum_native_node_conditionalnode_pair_tree_marginal_composite_KL",
+    "equal_numeric_delta_is_equal_constraint": false,
+    "counterexample_ratio": 4,
+    "ratio_scope": "valid independent-node product-tree example ONLY; not universal factor or MSE gain",
+    "automatic_rescale_generic_by4": false,
+    "generic_own_fitting_only_strength_budget": "must freeze before outcomes; baseline_plus_delta and unrestricted are distinct operations"
+  },
+  "mandatory_comparison_roles": [
+    {
+      "id": "COUNT_FIELD_NATIVE",
+      "role": "candidate",
+      "state": "complete_current_source_no_real_gain"
+    },
+    {
+      "id": "CONTEXT_UNCONSTRAINED",
+      "role": "MANDATORY_STRONG_DISTINCT_GENERIC",
+      "must_not_drop_after_outcomes": true,
+      "query_teacher_copy": false
+    },
+    {
+      "id": "CONTEXT_CLEAN",
+      "role": "clean_fullcontext_native_removal",
+      "no_teacher_ancestry": true
+    },
+    {
+      "id": "CONTEXT_ANCHORED",
+      "role": "additional_generic",
+      "trust_units": "COMPOSITE_notjoint"
+    },
+    {
+      "id": "FULL2314_ORIGINAL_RIDGE",
+      "role": "strong_simple_distinct",
+      "native_exact_fixed_feature_convex_fit_required": true
+    },
+    {
+      "id": "POTTS_FIELD_OR_FROZEN_TEACHER",
+      "role": "explicit_operation_removal_or_identity_diagnostic",
+      "must_not_call_identical_estimator_distinct_defeated_reference": true
+    }
+  ],
+  "strongest_reference": "UNKNOWN ranking; freeze credible distinct pool and fitting-only selection OR conservative min_aggregate_risk_envelope; never strongest_possible or handpickedweakloser",
+  "fair_opportunity": "same fullH/native targets/group split/teacher information and reasonable per-model fitting/regularization search; disclose largergenericcapacity and actual completed work",
+  "outcome_rules": [
+    "adequacy not inferred from step count or source passage",
+    "all required source/group/control outcomes retained",
+    "optimizer/IO/resource incomplete separate from scientific loss",
+    "no held outcome feedback for model/panel/reference/threshold changes within frozen study",
+    "adaptive single HER2ST cohort/pretrainingunknown/QC conditioning remain explicit"
+  ],
+  "freeze_dependencies": [
+    "current source/data/helper closure",
+    "adequate finite teacher and native fitting with uncertainty reported",
+    "sameinformation source/parameter/work budgets",
+    "complete prospective fold/score implementation and authorized frozen protocol"
+  ],
+  "real_fits_executed": 0,
+  "held_scores_opened": 0,
+  "no_automatic_run": true
+}

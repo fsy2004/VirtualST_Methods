@@ -1,0 +1,139 @@
+{
+  "schema": "d406.actual_root_loop_admission.v1",
+  "root": "01a18f5c-38a6-7731-953c-439f1de72f06",
+  "graph_directory": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\coordination\\research_hub_20261016\\scientific_loop",
+  "actual_not_fixture": true,
+  "action_brief": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\coordination\\research_hub_20261016\\d406_actions\\count_context_shared_teacher.json",
+    "sha256": "b2093d54e313592f2af154866007ad9775ef38d3cac482744e1b3feb273f2227",
+    "bytes": 3460,
+    "scope": "DIRECT_D406_AUTHORIZED_CONSUMER_REPAIR",
+    "artifact_id": "ROOT_ACTION_BRIEF"
+  },
+  "before_source_ref": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_loop_inputs\\context_before_138e4e27cad040fc8ecdb9459673e35388482175e8d8bb88929e616082104288.py",
+    "sha256": "138e4e27cad040fc8ecdb9459673e35388482175e8d8bb88929e616082104288",
+    "bytes": 22640,
+    "scope": "ONE_IMMUTABLE_BEFORE_REF_GIT_F5F2478",
+    "artifact_id": "CONTEXT_BEFORE_IMMUTABLE"
+  },
+  "ready": {
+    "revision": 13,
+    "actions": [
+      {
+        "kind": "PLANNED_ACTION",
+        "node_id": "CONTEXT_SHARED_CONSUMER",
+        "node_version": "ef9c5ddb405a77a3b28be23f17baa6639c13825faf565317f1f35da19f19738a",
+        "semantic_key": "a80064ef9f00beda4cb8337cf80acf785dc3b170eb5aac45322d542bf46deae0",
+        "unresolved_joint": "GNN still owns old duplicate teacher schema; C and G must consume the EXACT authoritative frozen teacher without refit or query leakage.",
+        "action": "REPAIR_SOURCE",
+        "route": "CONTRACT_MISMATCH",
+        "owner": {
+          "effort": "high",
+          "id": "/root/fit_adequacy",
+          "model": "gpt-6.1-sol",
+          "role": "implementation",
+          "write_scope": [
+            "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_context_v040.py",
+            "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_context_v040_check.py",
+            "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_context_v040_result.json",
+            "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_context_v040.md"
+          ]
+        },
+        "budget": {
+          "bytes": 536870912,
+          "fit_calls": 0,
+          "seconds": 1800
+        },
+        "required_inputs": [
+          {
+            "artifact_id": "COUNT_SOURCE",
+            "bytes": 46873,
+            "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_whole_v040.py",
+            "scope": "COUNT_AUTHORITATIVE_CURRENT_SOURCE",
+            "sha256": "2be7204f7244aac02b846fd33662f4064059ff98325f232110bd8d878011240a"
+          },
+          {
+            "artifact_id": "CONTEXT_CONTRACT",
+            "bytes": 11238,
+            "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_context_reference_v040.md",
+            "scope": "CONTEXT_SAME_INFO_CONTRACT",
+            "sha256": "8a38b21c35a9fe6fb82ffa853ccf3272d26fe5ffdc1fbed6ac5f412b026ab284"
+          },
+          {
+            "artifact_id": "ROOT_ACTION_BRIEF",
+            "bytes": 3460,
+            "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\coordination\\research_hub_20261016\\d406_actions\\count_context_shared_teacher.json",
+            "scope": "DIRECT_D406_AUTHORIZED_CONSUMER_REPAIR",
+            "sha256": "b2093d54e313592f2af154866007ad9775ef38d3cac482744e1b3feb273f2227"
+          },
+          {
+            "artifact_id": "CONTEXT_BEFORE_IMMUTABLE",
+            "bytes": 22640,
+            "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_loop_inputs\\context_before_138e4e27cad040fc8ecdb9459673e35388482175e8d8bb88929e616082104288.py",
+            "scope": "ONE_IMMUTABLE_BEFORE_REF_GIT_F5F2478",
+            "sha256": "138e4e27cad040fc8ecdb9459673e35388482175e8d8bb88929e616082104288"
+          }
+        ],
+        "output_contract": {
+          "kind": "SOURCE_TEST",
+          "scope": "ACTUAL_SAME_TEACHER_CONTEXT_CONSUMER_AND_HONLY_QUERY"
+        },
+        "dispatch_allowed": false,
+        "source_pins": [
+          {
+            "artifact_id": "CONTEXT_SOURCE",
+            "bytes": 22640,
+            "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_context_v040.py",
+            "scope": "PRE_REPAIR_CONTEXT_SOURCE",
+            "sha256": "138e4e27cad040fc8ecdb9459673e35388482175e8d8bb88929e616082104288"
+          }
+        ],
+        "admissible_execution_source_sha": [
+          "138e4e27cad040fc8ecdb9459673e35388482175e8d8bb88929e616082104288",
+          "374ec961d61d259543a4a2f25921886399b881e41a04fe5ce190db6b9a2986a2"
+        ],
+        "instruction": "Root reserves begin, ACTUALLY dispatches using existing tools, then finishes with pinned receipt"
+      }
+    ],
+    "held": [],
+    "goals": {
+      "useful_operation": "ACTIVE_UNPROVEN",
+      "real_gain_ge_20percent": "ACTIVE_UNPROVEN"
+    },
+    "external_dispatch_performed": false
+  },
+  "admission": {
+    "kind": "ACTION_ADMITTED",
+    "attempt": {
+      "id": "c4cb2ba43c7c7702737889137049be252bd75e9dfe6447861573bb233dc53c8a",
+      "admission_event_id": "begin.actual_context_consumer.v1",
+      "node_id": "CONTEXT_SHARED_CONSUMER",
+      "node_version": "ef9c5ddb405a77a3b28be23f17baa6639c13825faf565317f1f35da19f19738a",
+      "semantic_key": "a80064ef9f00beda4cb8337cf80acf785dc3b170eb5aac45322d542bf46deae0",
+      "premise_key": "a2fe3da78215c68d052f59df1c247c267722ce8af549fe8b51ea89861241d22a",
+      "job": {
+        "card_sha": "b2093d54e313592f2af154866007ad9775ef38d3cac482744e1b3feb273f2227",
+        "source_sha": "138e4e27cad040fc8ecdb9459673e35388482175e8d8bb88929e616082104288",
+        "input_sha": "138fd02af305bc2f6f95b27e4dccabbac2866b5288f2b4ba09b8a8fdc58dca7e",
+        "config_sha": "574e6ddfa1b5c9d09e995a44ee83b5611b91fd6b9327e91628f6e655a7c26b6c"
+      },
+      "job_key": "60ca018a7fa36c4f273ef6958ef468cdf62cdeaecff20a81f7b6222e58363a62",
+      "ordinal": 1,
+      "status": "RESERVED",
+      "real_fit": false,
+      "parent_versions": {
+        "COUNT_SHARED_PRODUCER": "b6064a21fe1c24ae524cac26f3fe5dae3b693443dcc8355062e6d6688b2be57f",
+        "CONTEXT_INFORMATION_CONTRACT": "c7dba5c13f18d5d0e1ec5eb34dfcf70e580707839dffd1ed38e1a8bf58322816"
+      }
+    },
+    "dispatch_allowed": true,
+    "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+  },
+  "external_tool_dispatch": "ROOT_MUST_CALL_COLLABORATION_AFTER_THIS_RECEIPT",
+  "no_real_data_fits": true,
+  "scientific_goals": {
+    "useful_operation": "ACTIVE_UNPROVEN",
+    "real_gain_ge_20percent": "ACTIVE_UNPROVEN"
+  }
+}

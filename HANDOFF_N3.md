@@ -1,77 +1,108 @@
-# Current VirtualST continuation — V040 / D405 / PLAN21.10
+# Current VirtualST continuation — V040 / D406 / PLAN21.13
 
-V040 01a18f5c-38a6-7731-953c-439f1de72f06 is sole canonical/source/index/Git
-owner after actual-ID FINAL_ACK. V039 and all predecessors PERMANENT ALLSTOP.
-Final8 canonical+7 parked pins matched. One repo/main; no new checkout. Root39/
-app29, next reviews40/30, prior35/25 done; no new event inferred. Policy: Sol/high
-organization/code/verification; Astra/low deep innovation, fork none/no fallback.
+Owner V040 01a18f5c-38a6-7731-953c-439f1de72f06; V039 and ALL predecessors
+PERMANENT ALLSTOP. Sole Desktop/VirtualST_Methods main. Actual V040 automatic
+compaction observed in current runtime: root40; app29 before ONE successor30.
+Both broad integrated reviews40/30 are DUE after atomic transfer, BEFORE any new
+scientific release. Prior reviews35/25 complete; no new review is claimed here.
+Sol/high organization/implementation/verification, Astra/low deep innovation;
+requested settings are not hidden-runtime attestation. One PLAN/owner.
 
-Both complete scientific goals ACTIVE/UNPROVEN: useful molecular/tissue/native-
-observation-grounded H-only ST algorithm through sustained full innovation and
-substantive repairs, and prospective REAL grouped raw-count MSE reduction >=20%
-against strongest DISTINCT same-information reference plus fair generic/removal
-controls. D405 rejects small/simple constructions. Known foundations eligible.
-Sources, reports, prompts, invented checks and fitting qualification are not gain.
+## Full mandate and direct steering
+Both full scientific goals ACTIVE/UNPROVEN: useful substantial molecular/tissue/
+observation-grounded H-only native-ST algorithm; prospective REAL grouped raw-count
+MSE reduction >=20% against strongest DISTINCT same-information reference plus
+fair generic/removal controls. Known foundations eligible. Deep original Methods,
+complete mechanisms/repairs, independent confirmation, eventual manuscript and
+reproducibility remain required. No code/check/report/loop/framework completes it.
+D406 adds DEEP discovery LOOP/GRAPH engineering beyond prompts and explicitly
+retains ALL previous requirements. DECISIONS D406 preserves the direct wording.
 
-## Actual fitting frontier
-Run02 TERMINAL: both workers exit0,509.266s/900s, no live job. A1/B1/D1 only,
-952 H nodes/947 countrows/13538 genes,12820486 observed entries. No C1/E-H numeric,
-held/query predictions/scores/ranking/20percent. Never restart this finished job.
-Exact preserved metadata reconstruction: d405_fit_adequacy_v040.py/.json/.md in
-work/research_hub_20261016. Four original phase hashes and6 frozen source pins
-verified, no raw input or predictor inference. Actual C all8 spectral contractions
-rejected; configured warm1/1/1 executed0/0/0. Continuation2joint+2B passes only.
-Final230/13530 B genes fail configured1e-6 KKT. R warm2joint+1A, then2outer;
-9703/13538 fail1e-8 KKT,9585 hit64 cap. Final bounds303163/433216, not cumulative
-808843. Native stationarity is not whole-model adequacy. R coverage-weighted
-moment objective divides by ALL952 H supports;944/order are eligible. Draft
-eligible-denominator wording was not the executed criterion. No scientific loss.
+## Actual D406 applied loops/graphs
+Deep pinned AI-Scientist-v2 manager/search/journal/metric, GoT controller/operations,
+LangGraph StateGraph/Pregel/checkpoint and official OpenAI/Anthropic discovery
+practice studied at explicit source depth; hazards and transfer recorded in
+work/research_hub_20261016/d406_discovery_loops_v040.* and engine MD.
+Dependency-free tools/research_hub_20261016/scientific_loop_graph.py implements
+versioned DAG/search/feedback, typed evidence, same-source and information bindings,
+transitive invalidation, durable effect identity/replay and owner epochs.61 pure
+metadata checks PASS. No service/API credential/install/daemon/automation.
 
-## Current constructive operation
-Staged saturated unknown-emission conditional teacher + directional full-ridge
-native complement now has COMPLETE STAGED_FIXED_NATIVE_X, STAGED_LEARNED_NATIVE_X
-and DIRECT_NATIVE_TWO_ROUTES APIs in d405_staged_native_v040.py. Both candidate
-and direct start independent adapters405/406 under the same original14/scalers;
-identical-clone rank collapse is corrected. All native weights/masks/zeros and
-lambda/G retained. Projection is coordinate change; exact generic equivalence
-requires transformed penalty AND coupled coefficient box. These are unselected
-constructed alternatives, not a final mainline or proven useful improvement.
+ACTUAL canonical graph (never bootstrap another):
+coordination/research_hub_20261016/scientific_loop/events.jsonl; state.json is cache.
+Owner V040 epoch1 pending actual single-child transfer; all scientific goals OPEN.
+Root actually reserved, dispatched and finished THREE research actions:
+1 SAME teacher consumer: G138e -> da5ad992; Count2be unchanged. G delegates the
+  authoritative bundle producer/validator, owns detached copy. C/G share one
+  signed teacher, zero refits on consumption; query H-only.24 pure +ONE13 actual
+  ORIGINAL14/constructed fullH/freshprocess unseen-H checks PASS14.750s. This is
+  integration evidence, no actual RNA fit or gain.
+2 Independent exact/actual operator challenge: joint KL/support=.2231435513,
+  contextual composite=.8925742053 (4x in valid product-tree example ONLY).
+  Different trust geometry, not MSE/400% gain/universal rescale. Fair draft retains
+  unrestricted/clean strong generic and separate trust strengths.
+3 Astra current-source finite adequacy derivation: fixed-q linear Count H surrogate
+  convex -> explicit support-function gap; entire EM remains nonconvex. Head error
+  bound scaled in raw-risk units; masks affect conditioning. GNN local stationarity,
+  trust limit and rejected-step stalls distinguished. No actual fit is adequate by
+  derivation. Result d406_countfield_adequacy_v040.md/json; actual finish receipt.
 
-Current whole-operation46 constructed checks PASS81.031s, actual original14,
-new-H fresh-process saved query and expired returned-trial full rollback. Earlier
-fixed25/learned45 stages and failures recover at1103cc4/3f22565. Same seed405 old
-teacher H six-trial stall was repaired by fixed-hidden convex affine head profiling:
-17 independent pure checks, actual FP32 head replay + original teacher objective
-GEM guard now accepts classifier learning. N0 is marginalized without changing
-original complete-row weights. Upstream H GD still0/6 accepted in the fixture;
-full GGN is DERIVED_NOT_IMPLEMENTED. Head/native stationarity remain UNESTABLISHED.
-Actual source/result pins are in d405_staged_native_v040_result.json; no real fit.
+All THREE attempts VERIFIED_SCOPED at their named scopes; all actors COMPLETE_STOP.
+Details/attempt/source transitions in d406_actual_loop_application_v040.md and
+actual_* receipts. Root must extend THIS graph, with actual action before receipt;
+metadata suite or a source-level test never substitutes for scientific benefit.
 
-Independent full197 ORIGINAL14 ->2314 descriptor ridge reference has19 constructed
-checks, exact masked dual/primal solves, all genes/no random projection. Numerical
-certificates10pure+17integrated: A conditional fixed-H quadratic excess bound;
-nonlinear B local only. Neither certificates nor source passage is scientific gain.
-All-panel total-conditioned posterior compression remains OPEN, not stacked;
-prior D403 crossfit/YZ workflow and full source history were explicitly reconciled.
+## Current scientific operation and limits
+Unselected CONSTRUCTION frontier: full-gene conditional native-support count-field
+teacher and native student; source2be7204 authoritative bundle (Git e962ebe).
+Exact H-only tree mixture, fixed mean-one assay scale, unknown allgene Poisson
+emissions, source-consistent GEM, anchored gene-MODE/exposure Gamma prior; full
+symmetric centered class compatibility with matched Potts units/seed/penalty.
+Separate native cN and fixed-H teacher augmented joint-KL constrained student.
+States are statistical regimes, NOT cells/causal communication; aliases persist.
+Frozen original14 full197->2314 explicit variant, not learned tail. Historical
+79 pure+ONE9 adapter at0df; current105 pure bundle scope not fresh whole validation.
+Strong contextual two fullfield attention/typed-tree blocks, own cN, same teacher
+fitting supervision, no teacher query inference; default380570 parameters. Current
+source da5ad992 has actual combined13 adapter scope, not real performance.
 
-NEXT close ONE concrete paired-backward resource seam: share immutable full197
-raw role storage across both simultaneously differentiated routes, prove same
-functions/gradients and phase-only lifetime; then one bounded actual F image-only
-memory probe if needed. Existing single-route probe cannot certify two routes.
-A new three-arm fitting-only driver/card is being PREPARED_DRAFT_NOT_FROZEN; it
-loads no data during preparation and authorizes no automatic run. Only after
-actual memory/full fit adequacy and fair finite opportunity can prospective
-four-F raw-count comparison freeze. V039 grouped protocol remains DRAFT_NOT_FROZEN.
-Sustain substantive gain/observation/control construction; full goals stay active.
-## Evidence, limits and protected state
-ONE historically adaptive HER2ST cohort; F A-D, E-H sealed.13538 is common export,
-not whole genome; export QC may be RNA-dependent. Old128 panel BCD-selected,
-not outer-independent; pretraining overlapUNKNOWN. Six missing F count rows stay
-NaN/false; zeros retained. Original14/panel/recovery pins in V039 checkpoint.
-Old44fit IOFAULT and S0 HELD/NEVER_LAUNCHED stay frozen. Earlier resource timeout,
-pre-fit memory failure and negative outcomes preserved. Source identity via Git,
-not repeated whole-source copies. Latest verified owned-private scientific commit1103cc4; current
-canonical/next-source changes not yet synced. Seven parked dirty source/test files byte-preserved,
-never stage. Raw arrays/.pt/weights/privateC/Omega stay ignored/local.
-LOCAL/serverOFFLINE; no install/large download/newencoder/prefix extraction/realatom
-extraction/delete/Binempty/public release/contact. Routine scoped work continues.
+Fair comparison draft protocols/d406_countfield_fair_comparison_v040.json remains
+NOT_FROZEN_NO_RUN. Exact primary formula now fixed prospectively in
+protocols/d406_countfield_endpoint.json: 1 - mean_patient(R_candidate) /
+mean_patient(R_reference); each R is original observed-entry raw-count MSE.
+It is NOT mean patient-relative gain. Strongest distinct ranking UNKNOWN; credible
+frozen pool/conservative aggregate envelope allowed, no weak handpicked loser.
+
+## Data/resource and retained failures
+NO new real RNA fit or held/query scores in V040. ONE historically adaptive HER2ST
+cohort, F=A1/B1/C1/D1. Current C1/E1/F1/G2/H1 numeric sealed. Full13538 export/QC
+conditional panel NOT wholegenome; old128 BCD panel not outer-independent;
+pretraining overlapUNKNOWN. FullH retained; missingcount rows NaN/false, zeros
+observed. LargestF3 A1/B1/D1=952H/947countrows/13538genes/12820486 entries.
+Oldrun02 terminal509.266s: C warm0/0/0,230/13530 head failures; R9703/13538,
+303163/433216 final bound hits, not cumulative808843. Whole fitting incomplete.
+Old44 IOFAULT and S0HELD/NEVER_LAUNCHED remain frozen; NEVER restart.
+ONE paired image-only run02 PASS52.047s/peakRSS2874814464/GPU357452800, no RNA or
+parameter change; first5GiB startup rejection preserved. This staged-body shape
+probe does NOT admit current CPU64 tree/attention fitting workload.
+Staged learner/profile/callbacks/full2314 ridge are retained alternatives;
+staged3arm5400s driver remains DRAFT/unlaunched, not automatic scientific queue.
+Seven parked src/test files byte-preserved/neverstage. Rawarrays/.pt/weights/
+privateC/Omega ignored/local. Last verified owned-private sync1103cc4 before current
+snapshot; verify live Git/remote rather than inheriting this timestamped fact.
+
+## Exact next work, not a narrowed goal
+After atomic single-child transfer perform DUE full integrated reviews40/30 at
+honest original-source/code/evidence depth. Then extend actual graph for minimal
+current Count/GNN FitControl deadline/memory/progress/accepted-state hooks AND
+convex H/native head diagnostics; meaningful constructed cancellation/rollback
+checks. No broad new framework. Use current adequacy derivation as consumer spec.
+Then root-assess/admit ONE bounded F3 candidate+same-teacher unrestricted generic+
+full2314 ridge FITTING-ONLY qualification, actual CPU64 resource and finite learning
+adequacy. Proposed5400s/thresholds are NOT an already admitted run/card. Required
+clean/anchored/removal/full folds and fair opportunity must follow before REAL
+prospective grouped native comparison. No current held outcome opened.
+Sustain substantive whole-operation innovation/repair, strongest current comparison,
+independent confirmation and manuscript; source/software/handoff is not completion.
+LOCAL/serverOFFLINE; no install/large download/newencoder/prefix/realatom extraction/
+delete/Binempty/public release/contact. User owns final scientific mainline.

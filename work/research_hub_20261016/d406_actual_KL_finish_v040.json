@@ -1,0 +1,67 @@
+{
+  "result": {
+    "status": {
+      "status": "VERIFIED_SCOPED",
+      "attempt_id": "71fa6c23b1a8d473f3c85b349c93aeb36710168d296cb1b4bd21dc5dc78e8c6a",
+      "reason": "Independent enumerated valid product-tree subfamily and actual operators agree: composite trust is 4x joint KL/support here; equal numeric deltas cannot justify equal regularization. NOT MSE gain."
+    },
+    "credit": "SCIENTIFIC_CONSTRUCTION",
+    "goals": {
+      "useful_operation": "ACTIVE_UNPROVEN",
+      "real_gain_ge_20percent": "ACTIVE_UNPROVEN"
+    }
+  },
+  "oracle": {
+    "schema": "d406.kl_separating_counterexample.v040",
+    "evidence_kind": "DERIVATION_ORACLE",
+    "real_data": false,
+    "real_fit": false,
+    "scientific_gain": false,
+    "native_supports": 3,
+    "exact_augmented_joint_KL": 0.669430653942629,
+    "exact_joint_KL_per_support": 0.22314355131420968,
+    "composite_channels": {
+      "native_node": 0.22314355131420976,
+      "conditional_node": 0.22314355131420976,
+      "pair": 0.44628710262841936,
+      "tree": 0.0
+    },
+    "current_composite_KL": 0.8925742052568388,
+    "ratio": 4.000000000000001,
+    "conclusion": "Equal numeric joint/composite deltas are not equivalent; include adequately fitted unconstrained generic and declare each geometry.",
+    "limits": "Constructed independent-node subfamily; not an empirical benefit or a universal constant ratio for arbitrary fields.",
+    "actual_operators": {
+      "joint_per_support": 0.2231435513142098,
+      "composite": 0.8925742052568393,
+      "channels": {
+        "node": 0.22314355131420985,
+        "conditional_node": 0.22314355131420985,
+        "pair": 0.44628710262841964,
+        "tree": 0.0
+      },
+      "source_sha256": {
+        "d405_countfield_whole_v040.py": "2be7204f7244aac02b846fd33662f4064059ff98325f232110bd8d878011240a",
+        "d405_countfield_context_v040.py": "da5ad992a4e52d05e9551739722ee16840c787a0b11f8a977b7943252f143b08"
+      },
+      "pretrained_model_reads": 0,
+      "actual_RNA_reads": 0
+    }
+  },
+  "next": {
+    "revision": 19,
+    "actions": [
+      {
+        "kind": "BROAD_RECONSTRUCTION_OR_PREREQUISITE_REBIND",
+        "unresolved_joints": [],
+        "dispatch_allowed": false,
+        "reason": "no available action changes a remaining load-bearing prerequisite, or scoped engineering is complete while science is unproved; no round quota or automatic fit"
+      }
+    ],
+    "held": [],
+    "goals": {
+      "useful_operation": "ACTIVE_UNPROVEN",
+      "real_gain_ge_20percent": "ACTIVE_UNPROVEN"
+    },
+    "external_dispatch_performed": false
+  }
+}

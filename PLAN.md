@@ -1,6 +1,6 @@
 # VirtualST research plan
 
-Version21.12 / D406 deep discovery loops/graphs applied to whole-count tissue-field innovation. One repository, one active plan and one owner.
+Version21.13 / D406 deep discovery loops/graphs applied to whole-count tissue-field innovation. One repository, one active plan and one owner.
 Sol/high organizes/implements/verifies; Astra/low owns deep scientific innovation.
 Actual routing is knowledge/model_policy.json; requested settings are not hidden-runtime evidence.
 
@@ -12,9 +12,11 @@ Use the actual scientific operation/evidence graph, dynamic unresolved-joint
 routing, counterexample/repair feedback, version invalidation and durable effect
 identity. Loop/framework completion is not scientific completion. Current deep
 sources/contracts: d406_discovery_loops_v040 and d406_requirements_graph_v040.
-Root will run the graph on the actual COUNT->GNN shared-teacher consumer, with
-independent joint/composite KL separation and fair unrestricted generic controls;
-then continue actual adequate fitting and prospective raw-native discrimination.
+Root actually executed THREE graph-admitted actions: shared COUNT->GNN consumer
+repair, independent actual-operator KL separation, and finite fitting adequacy
+derivation. Exact receipts/source bindings are in STATE and the canonical graph.
+Next consume those derivations in fitting hooks/diagnostics and adequate prospective
+raw-native discrimination; no scientific goal is completed by graph execution.
 One PLAN/repo/owner; no install/API credential/service or extra app chat inferred.
 
 A useful H&E-to-native-ST algorithm grounded in molecular/tissue/observation
@@ -170,13 +172,19 @@ seed/norm/penalty; no state/cell/capture identifiability claim. Frozen ORIGINAL1
 full197 ->2314 is an explicit input variant, not trained-tail evidence.79 pure
 checks +ONE9-check actual-original14/constructed fullH seam establish conduct only.
 
-Strong distinct contextual learner uses TWO full-field attention/typed-tree blocks,
-same teacher's node/pair/tree supervision and native-f agreement, own cN, H-only
-query with no teacher inference.17 pure checks, bigger380570 defaultparameters,
-actual original14 adapter UNEXECUTED. Current resolving seam: authoritative shared
-teacher bundle and native consumer in Count, strict same-data/spec/state bindings;
-then contextual reuse +ONE complete actual adapter. Joint and composite marginal
-KL are distinct; unconstrained/clean references must not be weakened by delta.
+Strong contextual source da5ad992 now delegates Count2be authoritative teacher
+bundle;24 pure +ONE13 actual ORIGINAL14/constructed fullH/freshprocess checks
+pass at their exact scope. Source repair, KL counterexample and finite-adequacy
+derivation were actually dispatched/finished in the D406 canonical graph. Joint
+versus composite KL differs4x in one valid subfamily, not universally; retain strong
+unrestricted/clean generic. Count fixed-q H convex gap, raw-risk head error bound
+and local GNN/trust diagnostics are derived, not yet implemented/measured. Exact
+primary aggregation fixed in protocols/d406_countfield_endpoint.json before any
+outcomes:1-mean_patient(R_C)/mean_patient(R_R), NOT mean-relative gains.
+
+Actual V040 compaction root40/one successor app30 makes BOTH integrated reviews
+DUE after atomic transfer and BEFORE new science release. Full prior mandate and
+independent confirmation/manuscript remain active, not narrowed to graph/hooks.
 
 No new real RNA fit or held/query score in V040. Raw image-only paired full952 /
 synthetic13538 resource probe PASS52.047s, peakRSS2874814464/GPU357452800, parameters
@@ -185,8 +193,10 @@ adequacy or gain. Current staged3arm5400s fitting-only driver/publisher is PREPA
 DRAFT, not launched and not the automatic scientific queue. Scope remains LOCAL,
 C1/EH numeric sealed for current work, all old44/S0 terminal/held never restarted.
 
-NEXT complete exact shared-teacher/generic and original fullH seams, reconcile
-finite adequate opportunity/strongest distinct current controls, then ONE
+NEXT due integrated review -> minimal current Count/GNN bounded accepted-state
+hooks + convex H/native head diagnostics -> root-assessed fitting-only qualification
+of candidate+strong unrestricted context+full2314ridge -> adequate opportunity/
+strongest distinct controls -> ONE
 prospectively frozen minimum REAL grouped raw-native contrast for OUR algorithm.
 No quota/check/report triggers scientific maturity. Both original full goals remain
 ACTIVE/UNPROVEN, including >=20% against strongest distinct same-information and

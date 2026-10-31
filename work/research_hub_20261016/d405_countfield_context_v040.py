@@ -12,53 +12,18 @@ from work.research_hub_20261016 import d405_countfield_whole_v040 as C
 from work.research_hub_20261016.d405_native_certificates_v040 import quadratic_box_certificate
 
 
-def fingerprint(x):
-    if isinstance(x,torch.Tensor):
-        x=x.detach().cpu().contiguous();return hashlib.sha256(repr((str(x.dtype),tuple(x.shape))).encode()+x.numpy().tobytes()).hexdigest()
-    if isinstance(x,dict):return {str(k):fingerprint(v) for k,v in x.items()}
-    if isinstance(x,(list,tuple)):return [fingerprint(v) for v in x]
-    return x
-def digest(x):return hashlib.sha256(json.dumps(fingerprint(x),sort_keys=True,allow_nan=False).encode()).hexdigest()
-def producer_sha():return hashlib.sha256(Path(C.__file__).read_bytes()).hexdigest()
-def teacher_relevant_spec(spec):return {k:v for k,v in asdict(spec).items() if not k.startswith('native_') and k!='gene_block'}
-def fitting_identity(fields,panel,spec):
-    if not fields:raise ValueError('fitting fields required')
-    for f in fields:f.validate()
-    if len({f.assay_id for f in fields})!=len(fields):raise ValueError('complete unique assay fields required')
-    if not panel or len(set(panel))!=len(panel) or any(f.y.shape[1]!=len(panel) or f.h.x.shape[1]!=fields[0].h.x.shape[1] for f in fields):raise ValueError('ordered full panel/descriptor dimension')
-    return digest(dict(panel=panel,teacher_spec=teacher_relevant_spec(spec),producer=producer_sha(),fields=[dict(
-        H=f.h.x,positions=f.h.positions,ids=f.h.ids,source=f.source,assay=f.assay_id,mask=f.mask,
-        observed_values=f.y[f.mask]) for f in fields]))
-def _targets(prior=None,post=None):
-    if post is None:
-        mass=prior['alpha'];nodes=[p['nodes'] for p in prior['parts']];pairs=[p['edges'] for p in prior['parts']]
-    else:
-        mass=post['weights'].sum(1);nodes=[];pairs=[]
-        for r,row in enumerate(post['components']):
-            weights=post['weights'][r]/mass[r].clamp_min(1e-300)
-            nodes.append(sum(a*p['nodes'] for a,p in zip(weights,row)))
-            pairs.append(sum(a*p['edges'] for a,p in zip(weights,row)))
-    return C.detached(dict(tree=mass,conditional_nodes=torch.stack(nodes),pairs=pairs,
-        node=sum(a*n for a,n in zip(mass,nodes))))
-
+# Authoritative COUNT owns all teacher/data/spec identities and immutable bundles.
+fingerprint=C.fingerprint
+digest=C.digest
+producer_sha=C.producer_sha
+teacher_relevant_spec=C.teacher_relevant_spec
+fitting_identity=C.fitting_identity
 
 def prepare_teacher_bundle(fields,panel,*,spec=C.CountFieldSpec(states=8)):
-    fields=tuple(fields);spec.validate();identity=fitting_identity(fields,panel,spec)
-    support,entry=C.source_weights(fields);trees=[C.geometry_trees(f.h,spec) for f in fields]
-    prior=C.prepare_gamma_prior(fields,support,spec);prior['panel']=tuple(panel)
-    theta,c=C.initial_parameters(fields,spec,prior,support)
-    theta,c,report=C.fit_teacher(fields,theta,c,spec,trees,support,prior)
-    qY=[_targets(post=C.count_posterior(f,theta,c,spec,t)) for f,t in zip(fields,trees)]
-    p0=[_targets(prior=C.prior_field(f.h,theta,spec,t)) for f,t in zip(fields,trees)]
-    bundle=dict(schema='d405.context.teacher_bundle.v040',fitting_identity=identity,producer_sha=producer_sha(),
-        teacher_spec=asdict(spec),theta=C.detached(theta),cT=c.detach().clone(),qY=qY,pT0=p0,trees=trees,
-        teacher_report=report,teacher_cost_charged=True,prior=C.detached(prior))
-    bundle['bundle_identity']=digest(bundle);return bundle
+    return C.prepare_teacher_bundle(fields,panel,spec=spec)
+
 def validate_bundle(bundle,fields,panel,spec):
-    if (bundle.get('schema')!='d405.context.teacher_bundle.v040' or bundle['producer_sha']!=producer_sha()
-            or bundle['fitting_identity']!=fitting_identity(fields,panel,spec)
-            or bundle['bundle_identity']!=digest({k:v for k,v in bundle.items() if k!='bundle_identity'})):
-        raise ValueError('teacher bundle producer/data/panel/spec/state/targets identity mismatch')
+    return C.validate_teacher_bundle(bundle,fields,panel,spec)
 
 
 @dataclass(frozen=True)
@@ -202,7 +167,7 @@ def fit_core(fields,panel,*,teacher_spec=C.CountFieldSpec(states=8),spec=Context
     prepared=False
     if mode!='clean':
         if bundle is None:bundle=prepare_teacher_bundle(fields,panel,spec=teacher_spec);prepared=True
-        validate_bundle(bundle,fields,panel,teacher_spec)
+        bundle=validate_bundle(bundle,fields,panel,teacher_spec)
     support,weights=C.source_weights(fields);trees=[C.geometry_trees(f.h,teacher_spec) for f in fields]
     with torch.random.fork_rng(devices=[]):
         torch.manual_seed(spec.seed);net=ContextNet(fields[0].h.x.shape[1],teacher_spec.states,len(teacher_spec.metrics),spec)
@@ -257,7 +222,7 @@ def fit_core(fields,panel,*,teacher_spec=C.CountFieldSpec(states=8),spec=Context
         teacher_bundle_identity=bundle['bundle_identity'] if bundle else None,teacher_prepared_here=prepared,teacher_cost_charged=bool(bundle),
         native_active_parameters=sum(p.numel() for name,p in net.named_parameters() if not name.startswith(('conditional.','pair.','tree.')))+c.numel(),
         normalization=dict(source_support_weights=support,source_entry_weights=weights,observed_entries=sum(int(f.mask.sum()) for f in fields),observed_zeros=sum(int((f.y[f.mask]==0).sum()) for f in fields)),
-        candidate_reuse_blocker='Count fit_core currently lacks bundle input; no claim candidate actually consumed this SAME frozen bundle',scientific_status='ACTIVE_UNPROVEN'))
+        candidate_shared_consumer='Count fit_core teacher_bundle interface available; actual shared identity must be proven in executed evidence',teacher_shared_cost=bundle['teacher_work'] if bundle else None,scientific_status='ACTIVE_UNPROVEN'))
 
 
 class ContextNative:

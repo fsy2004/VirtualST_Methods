@@ -1,0 +1,195 @@
+{
+  "node": {
+    "id": "CURRENT_FINITE_FITTING_ADEQUACY",
+    "title": "CURRENT_FINITE_FITTING_ADEQUACY",
+    "semantic": {
+      "estimand": "native_raw_count_MSE",
+      "information": [
+        "H_ONLY_QUERY",
+        "FITTING_COUNTS",
+        "FROZEN_ORIGINAL14_FULL2314"
+      ],
+      "predictive_operation": "native_mean.CURRENT_FINITE_FITTING_ADEQUACY",
+      "learning_operation": "learning.CURRENT_FINITE_FITTING_ADEQUACY",
+      "truth_conditions": [
+        "same_teacher_identity.v040",
+        "raw_count_source_groups.v1"
+      ]
+    },
+    "unresolved_joint": "Current complete bodies have no actual full-panel fitting adequacy or qualified strongest-reference result; define executable sufficient finite opportunity without mistaking tests/iterations for scientific benefit.",
+    "owner": {
+      "id": "/root/learning_operation",
+      "role": "scientific_thinking",
+      "model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": [
+        "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_countfield_adequacy_v040.md",
+        "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_countfield_adequacy_v040.json"
+      ]
+    },
+    "required_inputs": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_whole_v040.py",
+        "sha256": "2be7204f7244aac02b846fd33662f4064059ff98325f232110bd8d878011240a",
+        "bytes": 46873,
+        "scope": "CURRENT_COMPLETE_COUNT_OPERATOR",
+        "artifact_id": "COUNT_CURRENT_SOURCE"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_context_v040.py",
+        "sha256": "da5ad992a4e52d05e9551739722ee16840c787a0b11f8a977b7943252f143b08",
+        "bytes": 19986,
+        "scope": "CURRENT_COMPLETE_CONTEXT_OPERATOR",
+        "artifact_id": "CONTEXT_CURRENT_SOURCE"
+      }
+    ],
+    "source_pins": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols\\d406_countfield_fair_comparison_v040.json",
+        "sha256": "1b7f65521ebe1750747cfbd78340c5b35d38ef041f1054bec6abe392efbe2bb2",
+        "bytes": 4108,
+        "scope": "TRUST_REPAIRED_FAIR_COMPARISON_NOT_FROZEN",
+        "artifact_id": "FAIR_REAL_COMPARISON_DRAFT"
+      }
+    ],
+    "assumptions": [
+      "ONE_ADAPTIVE_HER2ST_COHORT",
+      "PRETRAIN_OVERLAP_UNKNOWN"
+    ],
+    "controls": [
+      "DISTINCT_CONTEXT",
+      "UNCONSTRAINED_GENERIC",
+      "FULL_DESCRIPTOR_NATIVE_REFERENCE"
+    ],
+    "premise": {
+      "id": "CURRENT_FINITE_FITTING_ADEQUACY",
+      "version_sha": "e462d3e419b70b9344fa83918d2ff49404c062f685ea43991302ddafd41d8351"
+    },
+    "output_contract": {
+      "kind": "DERIVATION",
+      "scope": "CURRENT_COUNT_CONTEXT_ADEQUATE_FAIR_FITTING_CONTRACT"
+    },
+    "permitted_information": {
+      "numeric_cases": [],
+      "query_inputs": [
+        "H"
+      ]
+    },
+    "budget": {
+      "seconds": 1800,
+      "bytes": 536870912,
+      "fit_calls": 0
+    },
+    "action": "DERIVE",
+    "route": "OPTIMIZATION_FAILURE",
+    "required": true,
+    "status": "OPEN",
+    "compatibility": {
+      "estimand": "native_raw_count_MSE",
+      "native_units": "raw_count_squared",
+      "panel_sha": "0f2ae3e22978267821df71d63e1c2bd64a9cf397c7beee938bb788aaa0e43df8",
+      "mask_rule": "missing_false_measured_zero_observed_all_H_supports",
+      "query_inputs": [
+        "H"
+      ],
+      "source_weighting": "equal_source_original_observed_entry",
+      "latent_coordinate_ancestry": "cfda06000a3fc559a9a69ec9d76f7110ff20744c036c1bd8f5cf878df4381114"
+    }
+  },
+  "admission": {
+    "kind": "ACTION_ADMITTED",
+    "attempt": {
+      "id": "a2ee47b65f2e5ea96a6f9f9ad350530f01bd9a64261ddbd94b89b7a7557893ba",
+      "admission_event_id": "begin.actual_fitting_adequacy_contract",
+      "node_id": "CURRENT_FINITE_FITTING_ADEQUACY",
+      "node_version": "94514d28ea1a80d2bf9a51bec9483bd1ab2dee152fc8638b17032cc765ba87f1",
+      "semantic_key": "fe79699b9ad33a77adef6d46409ff2a703287cdfde2edb0870ce4f3d281bd2f7",
+      "premise_key": "32c6d51cd0e36183080329a62ceea194f369af885ff703d31e6aead0dcbaf2cf",
+      "job": {
+        "card_sha": "1b7f65521ebe1750747cfbd78340c5b35d38ef041f1054bec6abe392efbe2bb2",
+        "source_sha": "1b7f65521ebe1750747cfbd78340c5b35d38ef041f1054bec6abe392efbe2bb2",
+        "input_sha": "05f2a0bf3f912b51e55c11526324ee19a572b48a692072fa5507e5862c2643d2",
+        "config_sha": "0a83b0ea49f1a6f7fd3c3150dafd4c75b04e582b6ba58ef030ffd815e5ca57a3"
+      },
+      "job_key": "ed23b1fafe1ec9195a9a988940fa61ff06dc5f00788f7ae96f95f7caa732694e",
+      "ordinal": 1,
+      "status": "RESERVED",
+      "real_fit": false,
+      "parent_versions": {
+        "TRUST_GEOMETRY_SEPARATION": "03440e7fafd9015cd69eb7690e982e2140bb371a507ab0e135a979f39b1b4c81"
+      }
+    },
+    "dispatch_allowed": true,
+    "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+  },
+  "ready": {
+    "revision": 21,
+    "actions": [
+      {
+        "kind": "PLANNED_ACTION",
+        "node_id": "CURRENT_FINITE_FITTING_ADEQUACY",
+        "node_version": "94514d28ea1a80d2bf9a51bec9483bd1ab2dee152fc8638b17032cc765ba87f1",
+        "semantic_key": "fe79699b9ad33a77adef6d46409ff2a703287cdfde2edb0870ce4f3d281bd2f7",
+        "unresolved_joint": "Current complete bodies have no actual full-panel fitting adequacy or qualified strongest-reference result; define executable sufficient finite opportunity without mistaking tests/iterations for scientific benefit.",
+        "action": "DERIVE",
+        "route": "OPTIMIZATION_FAILURE",
+        "owner": {
+          "effort": "low",
+          "id": "/root/learning_operation",
+          "model": "gpt-6-astra",
+          "role": "scientific_thinking",
+          "write_scope": [
+            "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_countfield_adequacy_v040.md",
+            "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_countfield_adequacy_v040.json"
+          ]
+        },
+        "budget": {
+          "bytes": 536870912,
+          "fit_calls": 0,
+          "seconds": 1800
+        },
+        "required_inputs": [
+          {
+            "artifact_id": "COUNT_CURRENT_SOURCE",
+            "bytes": 46873,
+            "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_whole_v040.py",
+            "scope": "CURRENT_COMPLETE_COUNT_OPERATOR",
+            "sha256": "2be7204f7244aac02b846fd33662f4064059ff98325f232110bd8d878011240a"
+          },
+          {
+            "artifact_id": "CONTEXT_CURRENT_SOURCE",
+            "bytes": 19986,
+            "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d405_countfield_context_v040.py",
+            "scope": "CURRENT_COMPLETE_CONTEXT_OPERATOR",
+            "sha256": "da5ad992a4e52d05e9551739722ee16840c787a0b11f8a977b7943252f143b08"
+          }
+        ],
+        "output_contract": {
+          "kind": "DERIVATION",
+          "scope": "CURRENT_COUNT_CONTEXT_ADEQUATE_FAIR_FITTING_CONTRACT"
+        },
+        "dispatch_allowed": false,
+        "source_pins": [
+          {
+            "artifact_id": "FAIR_REAL_COMPARISON_DRAFT",
+            "bytes": 4108,
+            "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\protocols\\d406_countfield_fair_comparison_v040.json",
+            "scope": "TRUST_REPAIRED_FAIR_COMPARISON_NOT_FROZEN",
+            "sha256": "1b7f65521ebe1750747cfbd78340c5b35d38ef041f1054bec6abe392efbe2bb2"
+          }
+        ],
+        "admissible_execution_source_sha": [
+          "1b7f65521ebe1750747cfbd78340c5b35d38ef041f1054bec6abe392efbe2bb2",
+          "528825be0602e9b87d72b6f612c56fe1849c69ad4e83c9ad2df2b82b151eb248"
+        ],
+        "instruction": "Root reserves begin, ACTUALLY dispatches using existing tools, then finishes with pinned receipt"
+      }
+    ],
+    "held": [],
+    "goals": {
+      "useful_operation": "ACTIVE_UNPROVEN",
+      "real_gain_ge_20percent": "ACTIVE_UNPROVEN"
+    },
+    "external_dispatch_performed": false
+  }
+}

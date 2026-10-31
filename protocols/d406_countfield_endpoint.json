@@ -1,0 +1,16 @@
+{
+  "schema": "d406.primary_endpoint.exact.v1",
+  "status": "FORMULA_FIXED_BEFORE_OUTCOMES_NOT_A_RUN_CARD",
+  "supersedes_ambiguous_string": "equal_patient_mean_risk_ratio_gain",
+  "estimand": "native_raw_count_MSE",
+  "patient_risk": "R[a,s] = sum_observed_entries (Y[s,i,g]-Yhat[a,s,i,g])^2 / number_observed_entries[s]",
+  "primary_gain": "1 - mean_s R[candidate,s] / mean_s R[reference,s]",
+  "patient_weight": "equal",
+  "alternative_mean_patient_relative_gain": "NOT_PRIMARY",
+  "threshold": 0.2,
+  "strongest_distinct": "prospectively frozen credible distinct pool; conservative min of aggregate reference risks if envelope chosen",
+  "zero_reference_risk": "If mean reference risk is zero, relative gain is undefined; no >=20% success declaration.",
+  "no_post_outcome_changes": true,
+  "scope": "Exact aggregation only; fold/control/search/resource/assay and complete fit admission still required. No real fit or held score opened.",
+  "goal_status": "BOTH_ACTIVE_UNPROVEN"
+}

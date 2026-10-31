@@ -1,0 +1,193 @@
+{
+  "status": "PASS",
+  "before": {
+    "source_hashes": {
+      "d406_count_context_qualification_v041.py": "088352faeaa74df28470b22624e512c82c6fa2a39d8030ee00ff4d7ce313f4bf",
+      "d406_fit_control_v041.py": "5c1939fb6c098be8cb02d2fcc602eb2a85afb44559ddd4d189a2ca296dad99f9",
+      "d405_countfield_whole_v040.py": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
+      "d405_countfield_context_v040.py": "40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4"
+    },
+    "rows": [
+      {
+        "sampler": "runner",
+        "warm_calls": 100,
+        "measured_calls": 10000,
+        "before": {
+          "private_bytes": 14598144,
+          "RSS_bytes": 22233088,
+          "peak_RSS_bytes": 22233088,
+          "OS_peak_commit_bytes": 14598144,
+          "available_bytes": 3936075776
+        },
+        "after": {
+          "private_bytes": 169279488,
+          "RSS_bytes": 174452736,
+          "peak_RSS_bytes": 174452736,
+          "OS_peak_commit_bytes": 169279488,
+          "available_bytes": 3779678208
+        },
+        "pointer_cache_before": 222,
+        "pointer_cache_after": 20224,
+        "pointer_cache_growth": 20002,
+        "private_growth_bytes": 154681344,
+        "seconds": 0.9689999999973224,
+        "torch_in_modules": false,
+        "bounded": false,
+        "Torch_free_supervisor": true
+      },
+      {
+        "sampler": "helper",
+        "warm_calls": 100,
+        "measured_calls": 10000,
+        "before": {
+          "private_bytes": 1451347968,
+          "available_bytes": 3482652672
+        },
+        "after": {
+          "private_bytes": 1605652480,
+          "available_bytes": 3346243584
+        },
+        "pointer_cache_before": 237,
+        "pointer_cache_after": 20239,
+        "pointer_cache_growth": 20002,
+        "private_growth_bytes": 154304512,
+        "seconds": 1.389999999999418,
+        "torch_in_modules": true,
+        "bounded": false
+      }
+    ]
+  },
+  "after": {
+    "source_hashes": {
+      "d406_count_context_qualification_v041.py": "efaca242e11d2ea87a557ced6be903cafafd788d8655a39b93fa65c997c4512a",
+      "d406_fit_control_v041.py": "e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c",
+      "d405_countfield_whole_v040.py": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
+      "d405_countfield_context_v040.py": "40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4"
+    },
+    "rows": [
+      {
+        "sampler": "runner",
+        "warm_calls": 100,
+        "measured_calls": 10000,
+        "before": {
+          "private_bytes": 15331328,
+          "RSS_bytes": 21004288,
+          "peak_RSS_bytes": 22761472,
+          "OS_peak_commit_bytes": 15331328,
+          "available_bytes": 3770658816
+        },
+        "after": {
+          "private_bytes": 15331328,
+          "RSS_bytes": 21004288,
+          "peak_RSS_bytes": 22761472,
+          "OS_peak_commit_bytes": 15331328,
+          "available_bytes": 3782004736
+        },
+        "pointer_cache_before": 22,
+        "pointer_cache_after": 22,
+        "pointer_cache_growth": 0,
+        "private_growth_bytes": 0,
+        "seconds": 0.125,
+        "torch_in_modules": false,
+        "bounded": true,
+        "Torch_free_supervisor": true
+      },
+      {
+        "sampler": "helper",
+        "warm_calls": 100,
+        "measured_calls": 10000,
+        "before": {
+          "private_bytes": 1451491328,
+          "available_bytes": 3349364736
+        },
+        "after": {
+          "private_bytes": 1451491328,
+          "available_bytes": 3349295104
+        },
+        "pointer_cache_before": 37,
+        "pointer_cache_after": 37,
+        "pointer_cache_growth": 0,
+        "private_growth_bytes": 0,
+        "seconds": 0.062000000005355105,
+        "torch_in_modules": true,
+        "bounded": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "actual_positive_Windows_private_available_counters",
+      "status": "PASS"
+    },
+    {
+      "name": "unchanged_public_counter_keys",
+      "status": "PASS"
+    },
+    {
+      "name": "same_native_process_memory_API",
+      "status": "PASS"
+    },
+    {
+      "name": "default_controller_actual_sampler",
+      "status": "PASS"
+    },
+    {
+      "name": "mixed_module_fixed_signatures_no_pointer_growth",
+      "status": "PASS"
+    },
+    {
+      "name": "native_failure_closed_Q_process",
+      "status": "PASS"
+    },
+    {
+      "name": "native_failure_closed_Q_available",
+      "status": "PASS"
+    },
+    {
+      "name": "native_failure_closed_F_default",
+      "status": "PASS"
+    },
+    {
+      "name": "nonfinite_sample_RESOURCE_STOP",
+      "status": "PASS"
+    },
+    {
+      "name": "draft_2GiB_OS_floor_unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "2GiB_reserve_still_stops",
+      "status": "PASS"
+    },
+    {
+      "name": "default_control_accept_clone_and_checkpoint",
+      "status": "PASS"
+    },
+    {
+      "name": "checkpoint_failure_stays_IO_FAILURE",
+      "status": "PASS"
+    },
+    {
+      "name": "IO_failure_sticky",
+      "status": "PASS"
+    }
+  ],
+  "source_unchanged": true,
+  "elapsed_seconds": 8.125,
+  "scope": "WINDOWS_RESOURCE_SAMPLER_ONLY_NO_MODEL_OR_DATA",
+  "actual_fit01": "TERMINAL_PRESERVED_NOT_RESUMED",
+  "actual_teacher": "RETURNED_OPTIMIZATION_INCOMPLETE_NOT_REFIT",
+  "real_data_reads": 0,
+  "original14_reads": 0,
+  "prefix_reads": 0,
+  "fit_calls": 0,
+  "scientific_suite_runs": 0,
+  "goals": "BOTH_ACTIVE_UNPROVEN",
+  "checker_sha256": "b9e29df037f5927c76fe42167eff0c8332296221829111d76fff2dc8bb848cbc",
+  "actual_admission_attempt": "ba033589f31986d644ef55871f8988dc182376c2be068518f950d79c2f2a28b7",
+  "historical_scoped_checks": {
+    "path": "work/research_hub_20261016/d406_current_qualification_v041_result.json",
+    "sha256": "4981fda2cc5cccd2ac96233a483edb227a7d7a0c1f89226dc034b8e355a92edf",
+    "scope": "Preserved old26+13 source-scoped checks; not rerun or rebranded current."
+  }
+}

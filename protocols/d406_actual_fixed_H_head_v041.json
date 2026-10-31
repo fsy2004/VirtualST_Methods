@@ -1,0 +1,53 @@
+{
+  "schema": "d406.actual_fixed_H_head_authority.v1",
+  "owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
+  "epoch": 2,
+  "status": "ROOT_FROZEN",
+  "protocol_id": "D406_ACTUAL_FIXED_H_HEAD_AFTER_SAMPLER_FIX_V041_01",
+  "current_source_hashes": {
+    "d406_count_context_qualification_v041.py": "efaca242e11d2ea87a557ced6be903cafafd788d8655a39b93fa65c997c4512a",
+    "d405_countfield_whole_v040.py": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
+    "d405_countfield_context_v040.py": "40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4",
+    "d406_fit_control_v041.py": "e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c"
+  },
+  "wrapper_sha256": "35d1c12d9fd354a02aa8561783584008114f4e00974819d862b12a3647bd6cd8",
+  "input_producer_source_hashes": {
+    "d406_count_context_qualification_v041.py": "088352faeaa74df28470b22624e512c82c6fa2a39d8030ee00ff4d7ce313f4bf",
+    "d405_countfield_whole_v040.py": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
+    "d405_countfield_context_v040.py": "40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4",
+    "d406_fit_control_v041.py": "5c1939fb6c098be8cb02d2fcc602eb2a85afb44559ddd4d189a2ca296dad99f9"
+  },
+  "producer_directory": "work/research_hub_20261016/current_count_context_v041/fit01",
+  "fitting_artifact": {
+    "file": "fitting.pt",
+    "sha256": "73f1a637103c16e007eb9507fea63e2020ab058a80f800cc991fb28ed9e6b505",
+    "bytes": 133861682
+  },
+  "teacher_artifact": {
+    "file": "teacher.pt",
+    "sha256": "7eca2de56f7afae87d369b290e8caad15701c8d63c396d8cf05c48705a78579a",
+    "bytes": 6374837
+  },
+  "teacher_bundle_identity": "211a01e002e737f9b75c1799297745c9fc62571a0ceda28be7cb5737f35cd62e",
+  "count_spec": {
+    "states": 8,
+    "seed": 405,
+    "native_ridge": 0.01,
+    "native_kl_delta": 0.05,
+    "teacher_steps": 20,
+    "teacher_h_steps": 4,
+    "backtracks": 10,
+    "native_steps": 100,
+    "native_qp_steps": 4096,
+    "gene_block": 64
+  },
+  "output_directory": "work/research_hub_20261016/current_count_context_v041/fixed_head01",
+  "hard_seconds": 120,
+  "private_bytes": 3221225472,
+  "live_available_bytes": 2147483648,
+  "head_fits": 1,
+  "H_updates": 0,
+  "teacher_status": "OPTIMIZATION_INCOMPLETE",
+  "scope": "One actual fullF3 fixedH conditional head solve, originally resource-stopped; tests samplerfix on exact original Data/Theta without claiming wholefit or restarting fit01. No G/ridge/held query score or20percent.",
+  "goals": "BOTH_ACTIVE_UNPROVEN"
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "d406.actual_teacher_finite_adequacy.v1",
+  "artifact": {
+    "file": "teacher.pt",
+    "sha256": "7eca2de56f7afae87d369b290e8caad15701c8d63c396d8cf05c48705a78579a",
+    "bytes": 6374837
+  },
+  "source_hashes": {
+    "d406_count_context_qualification_v041.py": "088352faeaa74df28470b22624e512c82c6fa2a39d8030ee00ff4d7ce313f4bf",
+    "d405_countfield_whole_v040.py": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
+    "d405_countfield_context_v040.py": "40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4",
+    "d406_fit_control_v041.py": "5c1939fb6c098be8cb02d2fcc602eb2a85afb44559ddd4d189a2ca296dad99f9"
+  },
+  "teacher_producer_sha": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
+  "bundle_identity": "211a01e002e737f9b75c1799297745c9fc62571a0ceda28be7cb5737f35cd62e",
+  "fitting_identity": "26fce7710a38e0f1b2405c83b7e2bb44c62eab490af12da5a276f3e2fc4737ac",
+  "status": "OPTIMIZATION_INCOMPLETE",
+  "initial_objective": 7946.89652017669,
+  "final_objective": 6946.244608003105,
+  "diagnostics": {
+    "gap": 55.10127413573315,
+    "parts": {
+      "unary": 55.03006402259754,
+      "edge": 0.07117311897358564,
+      "mix": 3.6994162020297906e-05
+    },
+    "scope": "fixed_q_convex_H_only_NO_global_GEM_certificate",
+    "floating_not_interval": true,
+    "normalized_gap": 55.10127413573315,
+    "fresh_q": true,
+    "emission_surrogate_gain": 0.0,
+    "emission_relative_gain": 0.0,
+    "emission_max_displacement": 1.3118125385958024e-07,
+    "outer_GEM_nonconvex": true,
+    "H_movement_squared": 2.8271707339184813,
+    "supported_stationary_initialization": false
+  },
+  "work": {
+    "teacher_fit_calls": 1,
+    "GEM_events": 20,
+    "emission_proposals": 20,
+    "emission_objective_trials": 21,
+    "H_objective_trials": 136,
+    "accepted_emission_updates": 20,
+    "accepted_H_updates": 80,
+    "original_marginal_objective_evaluations": 178,
+    "final_qY_field_posteriors": 3,
+    "final_H_prior_fields": 3,
+    "producer_anchor_gene_block": 64,
+    "full_report_stored_once": "teacher_report",
+    "interpretation": "actual successful finite teacher work counts; no wall/memory or convergence claim",
+    "diagnostic_fresh_E_field_posteriors": 60,
+    "EM_E_field_posteriors": 60,
+    "final_H_diagnostic_surrogate_evaluations": 20,
+    "control_checks_so_far": 3878,
+    "cooperative_checks": true
+  },
+  "returned_teacher": true,
+  "native_head_completed": false,
+  "scope": "ACTUAL_F3_FITTING_TEACHER_DIAGNOSTICS_NOT_NATIVE_RISK_OR_SCIENTIFIC_GAIN",
+  "held_scores": 0,
+  "goals": "BOTH_ACTIVE_UNPROVEN"
+}

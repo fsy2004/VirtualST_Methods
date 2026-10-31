@@ -11,6 +11,22 @@ import tempfile
 import time
 import torch
 
+if os.name=='nt':
+    import ctypes
+    from ctypes import wintypes
+    class _WinProcessCounters(ctypes.Structure):
+        _fields_=[('cb',wintypes.DWORD),('faults',wintypes.DWORD)]+[(n,ctypes.c_size_t) for n in ('peak_ws','ws','peak_paged','paged','peak_nonpaged','nonpaged','pagefile','peak_pagefile','private')]
+    class _WinMemoryStatus(ctypes.Structure):
+        _fields_=[('length',wintypes.DWORD),('load',wintypes.DWORD)]+[(n,ctypes.c_ulonglong) for n in ('total','available','total_page','available_page','total_virtual','available_virtual','extended')]
+    _WIN_KERNEL32=ctypes.WinDLL('kernel32',use_last_error=True)
+    _WIN_PSAPI=ctypes.WinDLL('psapi',use_last_error=True)
+    _WIN_GET_CURRENT_PROCESS=_WIN_KERNEL32.GetCurrentProcess
+    _WIN_GET_CURRENT_PROCESS.argtypes=[];_WIN_GET_CURRENT_PROCESS.restype=wintypes.HANDLE
+    _WIN_GET_PROCESS_MEMORY_INFO=_WIN_PSAPI.GetProcessMemoryInfo
+    _WIN_GET_PROCESS_MEMORY_INFO.argtypes=[wintypes.HANDLE,ctypes.POINTER(_WinProcessCounters),wintypes.DWORD];_WIN_GET_PROCESS_MEMORY_INFO.restype=wintypes.BOOL
+    _WIN_GLOBAL_MEMORY_STATUS_EX=_WIN_KERNEL32.GlobalMemoryStatusEx
+    _WIN_GLOBAL_MEMORY_STATUS_EX.argtypes=[ctypes.POINTER(_WinMemoryStatus)];_WIN_GLOBAL_MEMORY_STATUS_EX.restype=wintypes.BOOL
+
 
 def snapshot(value):
     if isinstance(value, torch.Tensor): return value.detach().cpu().clone()
@@ -29,22 +45,10 @@ class FitStopped(RuntimeError):
 def process_memory_bytes():
     # No optional dependency, and private commit (not RSS) on Windows.
     if os.name=='nt':
-        import ctypes
-        from ctypes import wintypes
-        class Counters(ctypes.Structure):
-            _fields_=[('cb',wintypes.DWORD),('faults',wintypes.DWORD)]+[(n,ctypes.c_size_t) for n in ('peak_ws','ws','peak_paged','paged','peak_nonpaged','nonpaged','pagefile','peak_pagefile','private')]
-        counters=Counters(); counters.cb=ctypes.sizeof(counters)
-        handle=ctypes.windll.kernel32.GetCurrentProcess
-        handle.restype=wintypes.HANDLE
-        query=ctypes.windll.psapi.GetProcessMemoryInfo
-        query.argtypes=[wintypes.HANDLE,ctypes.POINTER(Counters),wintypes.DWORD];query.restype=wintypes.BOOL
-        if not query(handle(),ctypes.byref(counters),counters.cb): raise OSError('GetProcessMemoryInfo')
-        class Status(ctypes.Structure):
-            _fields_=[('length',wintypes.DWORD),('load',wintypes.DWORD)]+[(n,ctypes.c_ulonglong) for n in ('total','available','total_page','available_page','total_virtual','available_virtual','extended')]
-        status=Status();status.length=ctypes.sizeof(status)
-        status_query=ctypes.windll.kernel32.GlobalMemoryStatusEx
-        status_query.argtypes=[ctypes.POINTER(Status)];status_query.restype=wintypes.BOOL
-        if not status_query(ctypes.byref(status)):raise OSError('GlobalMemoryStatusEx')
+        counters=_WinProcessCounters(); counters.cb=ctypes.sizeof(counters)
+        if not _WIN_GET_PROCESS_MEMORY_INFO(_WIN_GET_CURRENT_PROCESS(),ctypes.byref(counters),counters.cb): raise OSError('GetProcessMemoryInfo')
+        status=_WinMemoryStatus();status.length=ctypes.sizeof(status)
+        if not _WIN_GLOBAL_MEMORY_STATUS_EX(ctypes.byref(status)):raise OSError('GlobalMemoryStatusEx')
         return dict(private_bytes=int(counters.private),available_bytes=int(status.available))
     # Linux resident pages; callers can provide an exact platform sampler.
     resident=int(Path('/proc/self/statm').read_text().split()[1])*os.sysconf('SC_PAGE_SIZE')

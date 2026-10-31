@@ -17,6 +17,26 @@ import sys
 import time
 import uuid
 
+if os.name=='nt':
+    import ctypes
+    from ctypes import wintypes as W
+    class _WinProcessCounters(ctypes.Structure):
+        _fields_=[('cb',W.DWORD),('faults',W.DWORD)]+[(k,ctypes.c_size_t) for k in ('peak_ws','ws','peak_paged','paged','peak_nonpaged','nonpaged','pagefile','peak_pagefile','private')]
+    class _WinMemoryStatus(ctypes.Structure):
+        _fields_=[('length',W.DWORD),('load',W.DWORD)]+[(k,ctypes.c_ulonglong) for k in ('total','available','total_page','available_page','total_virtual','available_virtual','extended')]
+    # Independent DLL wrappers prevent another canonical module's typed pointer
+    # signature from replacing ours on a shared ctypes.windll function object.
+    _WIN_KERNEL32=ctypes.WinDLL('kernel32',use_last_error=True)
+    _WIN_PSAPI=ctypes.WinDLL('psapi',use_last_error=True)
+    _WIN_OPEN_PROCESS=_WIN_KERNEL32.OpenProcess
+    _WIN_OPEN_PROCESS.argtypes=[W.DWORD,W.BOOL,W.DWORD];_WIN_OPEN_PROCESS.restype=W.HANDLE
+    _WIN_CLOSE_HANDLE=_WIN_KERNEL32.CloseHandle
+    _WIN_CLOSE_HANDLE.argtypes=[W.HANDLE];_WIN_CLOSE_HANDLE.restype=W.BOOL
+    _WIN_GET_PROCESS_MEMORY_INFO=_WIN_PSAPI.GetProcessMemoryInfo
+    _WIN_GET_PROCESS_MEMORY_INFO.argtypes=[W.HANDLE,ctypes.POINTER(_WinProcessCounters),W.DWORD];_WIN_GET_PROCESS_MEMORY_INFO.restype=W.BOOL
+    _WIN_GLOBAL_MEMORY_STATUS_EX=_WIN_KERNEL32.GlobalMemoryStatusEx
+    _WIN_GLOBAL_MEMORY_STATUS_EX.argtypes=[ctypes.POINTER(_WinMemoryStatus)];_WIN_GLOBAL_MEMORY_STATUS_EX.restype=W.BOOL
+
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
 if str(ROOT) not in sys.path: sys.path.insert(0, str(ROOT))
@@ -25,7 +45,7 @@ CASES = ('A1', 'B1', 'D1')
 PINNED = {
     'd405_countfield_whole_v040.py': '0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a',
     'd405_countfield_context_v040.py': '40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4',
-    'd406_fit_control_v041.py': '5c1939fb6c098be8cb02d2fcc602eb2a85afb44559ddd4d189a2ca296dad99f9'}
+    'd406_fit_control_v041.py': 'e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c'}
 PHASES = {'bind': 300, 'teacher': 1200, 'count': 900, 'context': 1800, 'ridge': 600}
 GIB = 1024**3
 
@@ -419,13 +439,8 @@ def worker(card, directory, phase, deadline, prepared_directory=None):
 def host_available_bytes():
     """Physical host availability via stdlib OS API; never imports Torch."""
     if os.name=='nt':
-        import ctypes
-        from ctypes import wintypes as W
-        class Status(ctypes.Structure):
-            _fields_=[('length',W.DWORD),('load',W.DWORD)]+[(k,ctypes.c_ulonglong) for k in ('total','available','total_page','available_page','total_virtual','available_virtual','extended')]
-        s=Status();s.length=ctypes.sizeof(s);query=ctypes.windll.kernel32.GlobalMemoryStatusEx
-        query.argtypes=[ctypes.POINTER(Status)];query.restype=W.BOOL
-        if not query(ctypes.byref(s)):raise OSError('GlobalMemoryStatusEx')
+        s=_WinMemoryStatus();s.length=ctypes.sizeof(s)
+        if not _WIN_GLOBAL_MEMORY_STATUS_EX(ctypes.byref(s)):raise OSError('GlobalMemoryStatusEx')
         return int(s.available)
     return next(int(line.split()[1])*1024 for line in Path('/proc/meminfo').read_text(encoding='ascii').splitlines() if line.startswith('MemAvailable:'))
 
@@ -444,20 +459,14 @@ def stage_marker(phase_dir,stage,deadline,extra=None):
 
 def sample_child(pid,detail=False):
     if os.name=='nt':
-        import ctypes
-        from ctypes import wintypes as W
-        class Counters(ctypes.Structure):
-            _fields_=[('cb',W.DWORD),('faults',W.DWORD)]+[(k,ctypes.c_size_t) for k in ('peak_ws','ws','peak_paged','paged','peak_nonpaged','nonpaged','pagefile','peak_pagefile','private')]
-        kernel=ctypes.windll.kernel32; kernel.OpenProcess.argtypes=[W.DWORD,W.BOOL,W.DWORD];kernel.OpenProcess.restype=W.HANDLE
-        handle=kernel.OpenProcess(0x410,False,pid)
+        handle=_WIN_OPEN_PROCESS(0x410,False,pid)
         if not handle: raise OSError('owned child handle unavailable')
         try:
-            c=Counters();c.cb=ctypes.sizeof(c)
-            fn=ctypes.windll.psapi.GetProcessMemoryInfo;fn.argtypes=[W.HANDLE,ctypes.POINTER(Counters),W.DWORD]
-            if not fn(handle,ctypes.byref(c),c.cb): raise OSError('owned child private memory unavailable')
+            c=_WinProcessCounters();c.cb=ctypes.sizeof(c)
+            if not _WIN_GET_PROCESS_MEMORY_INFO(handle,ctypes.byref(c),c.cb): raise OSError('owned child private memory unavailable')
             return dict(private_bytes=int(c.private),RSS_bytes=int(c.ws),peak_RSS_bytes=int(c.peak_ws),OS_peak_commit_bytes=int(c.peak_pagefile)) if detail else int(c.private)
         finally:
-            kernel.CloseHandle.argtypes=[W.HANDLE];kernel.CloseHandle(handle)
+            _WIN_CLOSE_HANDLE(handle)
     rss=int(Path('/proc/%d/statm'%pid).read_text(encoding='ascii').split()[1])*os.sysconf('SC_PAGE_SIZE')
     return dict(private_bytes=rss,RSS_bytes=rss,measurement='Linux_RSS_fallback_not_Windows_private_commit') if detail else rss
 

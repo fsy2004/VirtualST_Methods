@@ -1,30 +1,19 @@
 # VirtualST research plan
 
-LIVE V041: ONE actual full F3 current Count/shared-teacher unrestricted context/
-full2314ridge FITTING-ONLY qualification now RUNNING, exec45901/parent30964,
-frozen current_F3_fit_only_v041 card and output current_count_context_v041/fit01.
-All bound sources/cards frozen; watch SAME job to authoritative terminal, never
-restart. Hprep02 actual22.812s/currentCPU primitives16.218s admit bounded opportunity
-only; both full scientific goals still ACTIVE_UNPROVEN. See STATE exact limits.
+Version21.14 / D406 actual F3 feedback -> same-law finite-learning reconstruction.
+One repo/PLAN/owner V041, requested Sol/high implementation and Astra/low innovation.
 
-V041 progress: due40/30 integrated review completed with explicit fresh/reused
-primary Methods/source/evidence depth; current Count11/context10 constructed
-controls pass at0d02c7b/40eac3b, shared controller5c1939f. Actual graph epoch2/rev31,
-all actors stopped. NEXT root assess current CPU64/F3 resource and finite fitting
-opportunity, then one bounded fitting-only qualification if admitted; no real fit
-or held score yet. Full useful method/20%/confirmation/manuscript goals stay open.
-
-V041 verified FINAL_ACK/final8+7/same graph epoch2 revision24. Root40/app30
-review COMPLETE at work/research_hub_20261016/hub041_integrated_review.json:
-fresh targeted primary Methods/source/assay/evidence, explicit reused depth and
-remaining literature gaps. Next is actual finite-adequacy source consumer; no real
-fit/held score admitted. Probe52.047s passed4GiB, not5GiB, on a different staged body.
-
-Version21.13 / D406 deep discovery loops/graphs applied to whole-count tissue-field innovation. One repository, one active plan and one owner.
-V041 actual ownership starts only after FINAL_ACK + canonical graph epoch2;
-receipt manifests/continuation_20261031_hub_v040.json. Root40/app30 reviews DUE.
-Sol/high organizes/implements/verifies; Astra/low owns deep scientific innovation.
-Actual routing is knowledge/model_policy.json; requested settings are not hidden-runtime evidence.
+CURRENT fit01 is TERMINAL_RESOURCE_STOP (982.312s), neverrestart; teacher20EM/
+80H returned but freshHgap55.101 fails adequacy, Countinitialhead stopped;G/ridge0.
+Sampler growthbug fixed (10000calls0cache/0privategrowth),14contractsPASS; exact
+actualfixedH allgene head now42.062s/PASSconditionalbound only. NEXT code-ready
+weighted outerGEM + monotoneSPG/PQN Hsolver and certificate-based early head exit
+forbothC/G, targeted source validation, then explicit NEW qualified fitting-only
+opportunity with preserved old evidence/all-arm cost. No heldscore/ranking20% yet.
+Broader additive whole alternative remains unselected/unimplemented. Full2goals
+and confirmation/manuscript/repro remainACTIVE_UNPROVEN. See STATE exactsource/data.
+Historical L3 paragraphs below retain provenance; this CURRENT frontier overrides
+their completed/queued status and does not reopen old44/S0.
 
 ## L0 — Two connected outcomes, still UNPROVEN
 D406 latest direct human extends discovery engineering from prompts to actual

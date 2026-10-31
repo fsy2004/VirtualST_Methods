@@ -28,6 +28,12 @@ PRIOR49=dict(status='PASS',count=49,source_sha256='7dd739cc59bfe13237a03b6283002
     checker_sha256='9d68c4875ceb7062c7113ff69a5eacf0019aa414b4ad81e942d2043062144ea2',
     result_sha256='e1925384c10f4b5f40394721b25d30c11d20a5f6c8f1f792212339a5b308c4e7',
     elapsed_seconds=.9125014999954146,meaning='anchored Gamma Potts source scope before full-pair extension')
+PRIOR79=dict(status='PASS',count=79,source_sha256='0dfb6779cf2a4c7196dcb9a687ca9988b5a9d8dcd70323643e52821585978849',
+    checker_sha256='a1e6c296ea64274cfb9cc62db0263a9035d1b8b8dcfa232a3c75de9a64e6d763',
+    result_sha256='9982edaf83bc4bdb0a7ecbb7cb5b3305e5bc95efca957f3b46395df428b1370b',
+    pure_elapsed_seconds=1.851923700000043,adapter_count=9,adapter_elapsed_seconds=3.9392305000001215,
+    local_preserved_commit='f5f2478b247eba24ceeda2a97a17a432ee066675',meaning='complete full-pair79 + ONE actual frozen fullK3 adapter9 before shared-bundle seam')
+NATIVE79_AST='0028cd210f744b832ed0304cae50ecb41743ffecf063f9dcd4ca30c73a7c29e0'
 GAMMA_AST={'prepare_gamma_prior':'b90fee31bc8ef54d9ce25536bc88548245d58ef3dbbd917c654e88de31ea15a6',
     'gamma_penalty':'daad0c6b153bace980365ee40dc10de396368c7e90fa01c1fbe1a295ba1c8572',
     'emission_proposal':'035bcfc27105413dce2cfbc3f6d69063fd89f88dc12fb50588181ec4e531b3a5'}
@@ -264,10 +270,18 @@ def main():
     reject('epsilon_zero_rejected_proper_Gamma_policy',lambda:replace(spec,gamma_epsilon=0.).validate())
     parsed=ast.parse(Path(__file__).with_name('d405_countfield_whole_v040.py').read_text(encoding='utf-8'))
     actual_ast={n.name:hashlib.sha256(ast.dump(n,include_attributes=False).encode()).hexdigest() for n in parsed.body if isinstance(n,(ast.ClassDef,ast.FunctionDef)) and n.name in ADAPTER_AST}
-    ck('adapter_helpers_AST_unchanged_validation_extension_requires_new_test',all(actual_ast[k]==v for k,v in ADAPTER_AST.items() if k!='CountFieldNative') and actual_ast['CountFieldNative']!=ADAPTER_AST['CountFieldNative'])
+    normalized=copy.deepcopy(next(n for n in parsed.body if isinstance(n,ast.FunctionDef) and n.name=='fit_full_countfield'))
+    index=next(i for i,arg in enumerate(normalized.args.kwonlyargs) if arg.arg=='teacher_bundle')
+    normalized.args.kwonlyargs.pop(index);normalized.args.kw_defaults.pop(index)
+    normalized.body=[n for n in normalized.body if not (isinstance(n,ast.If) and 'teacher_bundle' in ast.unparse(n.test))]
+    for node in ast.walk(normalized):
+        if isinstance(node,ast.Call) and isinstance(node.func,ast.Name) and node.func.id=='fit_core':node.keywords=[k for k in node.keywords if k.arg!='teacher_bundle']
+    normalized_hash=hashlib.sha256(ast.dump(normalized,include_attributes=False).encode()).hexdigest()
+    ck('query_adapter_AST_unchanged_except_explicit_bundle_forwarding',actual_ast['CountFieldNative']==NATIVE79_AST and all(actual_ast[k]==ADAPTER_AST[k] for k in ('_adapter_state','_restore_adapter')) and normalized_hash==ADAPTER_AST['fit_full_countfield'])
     gamma_ast={n.name:hashlib.sha256(ast.dump(n,include_attributes=False).encode()).hexdigest() for n in parsed.body if isinstance(n,ast.FunctionDef) and n.name in GAMMA_AST}
     ck('anchored_Gamma_functions_AST_unchanged_by_interaction_extension',gamma_ast==GAMMA_AST)
     witness=full_family_checks(ck,fields,spec)
+    shared_teacher_checks(ck,fields,spec)
     from work.research_hub_20261016.d405_fit_only_qualification_v039 import host_memory
     memory=host_memory()
     ck('bounded_CPU_peak_process_memory_below_075GiB',memory['peak_RSS_bytes']<.75*1024**3)
@@ -276,11 +290,12 @@ def main():
         elapsed_seconds=time.perf_counter()-start,CPU_threads=1,model_reads=False,original14_reads=False,real_arrays=False,real_fits=False,
         process_peak_RSS_bytes=memory['peak_RSS_bytes'],prior_failed_attempts=[dict(stage='independent_weighted_initializer',attempts=2,
             reason='fractional Python source weight times integer mask sum used default FP32; explicit FP64 exposure sums repaired in prior and initializer',
-            observed_max_discrepancy=3.60264948984268e-8)],prior_evidence=[PRIOR31,PRIOR33,PRIOR49],
+            observed_max_discrepancy=3.60264948984268e-8)],prior_evidence=[PRIOR31,PRIOR33,PRIOR49,PRIOR79],
         adapter_interface_AST=actual_ast,actual_current_policy_adapter_reexecuted=False,
-        actual_full197_adapter_tested=False,anchored_Gamma_AST=gamma_ast,invented_fixed_unary_capability=witness,
+        actual_full197_adapter_tested='historical fullK3 adapter9 only; unchanged query/helper AST + bundle-only forwarding attested',
+        adapter_bundle_only_normalized_AST=normalized_hash,anchored_Gamma_AST=gamma_ast,invented_fixed_unary_capability=witness,
         scientific_status='Both full goals ACTIVE_UNPROVEN; no useful increment/novelty claim',
-        unresolved='new fullK3 adapter awaiting ONE authorized check; same-teacher contextual native GNN/control and grouped real benefit unproved',
+        unresolved='GNN owner must delegate authoritative C bundle helpers and consume identical bundle; real grouped benefit unproved',
         hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in paths})
     result['pure_core']=dict(status='PASS',count=len(checks),elapsed_seconds=result['elapsed_seconds'],
         process_peak_RSS_bytes=memory['peak_RSS_bytes'],model_reads=False,original14_reads=False)
@@ -400,8 +415,73 @@ def full_family_checks(ck,fields,base):
         shared_scale_floor=scaled_floor,ideal_gain_fraction=bias/(floor+bias),scientific_result=False)
 
 
+def shared_teacher_checks(ck,fields,base):
+    spec=replace(base,states=3,interaction_family='full_symmetric_centered',teacher_steps=1,teacher_h_steps=1,native_steps=1,native_qp_steps=8,backtracks=2)
+    panel=('gene1','gene2');internal=C.fit_core(fields,panel,spec=spec)
+    bundle=C.prepare_teacher_bundle(fields,panel,spec=spec);before=C.digest(bundle)
+    ck('Count_authoritative_teacher_matches_internal_teacher_exact',C.digest(bundle['theta'])==C.digest(internal['private_teacher_checkpoint']['theta']) and torch.equal(bundle['cT'],internal['private_teacher_checkpoint']['cT']) and bundle['bundle_identity']==internal['teacher_bundle']['bundle_identity'])
+    ck('shared_bundle_full_report_once_and_compatible_marginal_targets',bundle['schema']==C.TEACHER_BUNDLE_SCHEMA and len(bundle['qY'])==len(fields) and len(bundle['full_H_prior'])==len(fields) and all(torch.allclose(v['node'].sum(1),torch.ones(len(f.h.ids),dtype=torch.float64),atol=1e-12,rtol=1e-12) for v,f in zip(bundle['qY'],fields)) and 'events' not in internal['report']['teacher'] and 'events' in bundle['teacher_report'])
+    teacher_function=C.fit_teacher;native_function=C.refit_native
+    def no_teacher(*args,**kwargs):raise AssertionError('external shared teacher was refitted')
+    def no_native(*args,**kwargs):raise AssertionError('invalid bundle/data reached a native update')
+    C.fit_teacher=no_teacher
+    try:
+        external=C.fit_core(fields,panel,spec=spec,teacher_bundle=bundle)
+        second=C.fit_core(fields,panel,spec=spec,teacher_bundle=bundle)
+        ck('external_same_bundle_no_teacher_refit_exact_final_state_twice',C.digest(external['state'])==C.digest(internal['state'])==C.digest(second['state']))
+        ck('teacher_shared_once_plus_full_per_arm_cost_never_free_warm',internal['report']['teacher_work']['actual_teacher_fit_calls_here']==1 and external['report']['teacher_work']['actual_teacher_fit_calls_here']==0 and external['report']['teacher_work']['charged_full_cost_per_arm'] and external['report']['teacher_work']['shared_cost_once']['teacher_fit_calls']==1 and external['report']['teacher_work']['amortized_shared_cost']['numerator']==1)
+        changed=replace(spec,native_steps=2,native_qp_steps=4,native_h_step=.01,native_ridge=.02,native_upper=25.,gene_block=1)
+        modified=C.fit_core(fields,panel,spec=changed,teacher_bundle=bundle)
+        ck('native_only_specs_and_gene_block_override_keep_same_frozen_teacher',C.teacher_relevant_spec(changed)==C.teacher_relevant_spec(spec) and C.digest(modified['private_teacher_checkpoint']['theta'])==C.digest(bundle['theta']) and torch.equal(modified['private_teacher_checkpoint']['cT'],bundle['cT']))
+        ignored=fields[0].y.clone();ignored[~fields[0].mask]=12345.
+        masked_fields=(replace(fields[0],y=ignored),)+tuple(fields[1:])
+        untouched=C.fit_core(masked_fields,panel,spec=spec,teacher_bundle=bundle)
+        ck('only_OBSERVED_values_bound_unobserved_numbers_not_data',C.fitting_identity(masked_fields,panel,spec)==bundle['fitting_identity'] and C.digest(untouched['state'])==C.digest(internal['state']))
+        external['private_teacher_checkpoint']['theta']['unary'][0,0]+=.01
+        external['state']['theta']['unary'][0,0]+=.01
+        ck('consumer_owned_copy_cannot_mutate_caller_bundle',C.digest(bundle)==before)
+        C.refit_native=no_native
+        def rejects(name,changed_bundle=bundle,changed_fields=fields,changed_panel=panel,changed_spec=spec,enabled=True):
+            try:C.fit_core(changed_fields,changed_panel,spec=changed_spec,teacher_enabled=enabled,teacher_bundle=changed_bundle)
+            except ValueError:ck(name,True)
+            else:raise AssertionError(name)
+        bad=copy.deepcopy(bundle);bad['theta']['unary'][0,0]+=.001
+        rejects('bundle_theta_mutation_rejected_before_updates',changed_bundle=bad)
+        bad=copy.deepcopy(bundle);bad['qY'][0]['node'][0,0]+=.001
+        rejects('bundle_count_posterior_target_mutation_rejected_before_updates',changed_bundle=bad)
+        bad=copy.deepcopy(bundle);bad['producer_sha']='0'*64
+        rejects('bundle_wrong_producer_bytes_rejected_before_updates',changed_bundle=bad)
+        bad=copy.deepcopy(bundle);bad['prior']['pooled_mean'][0]+=.01
+        rejects('bundle_Gamma_anchor_mutation_rejected_before_updates',changed_bundle=bad)
+        rejects('bundle_teacher_seed_mismatch_rejected_before_updates',changed_spec=replace(spec,seed=spec.seed+1))
+        rejects('bundle_shared_backtracks_is_teacher_relevant_not_native_override',changed_spec=replace(spec,backtracks=spec.backtracks+1))
+        rejects('bundle_gene_order_mismatch_rejected_before_updates',changed_panel=panel[::-1])
+        mask=fields[0].mask.clone();mask[0,0]=False
+        rejects('bundle_mask_mismatch_rejected_before_updates',changed_fields=(replace(fields[0],mask=mask),)+tuple(fields[1:]))
+        y=fields[0].y.clone();y[0,0]+=1
+        rejects('bundle_observed_count_mismatch_rejected_before_updates',changed_fields=(replace(fields[0],y=y),)+tuple(fields[1:]))
+        h=fields[0].h;pos=h.positions.clone();pos[0,0]+=.1
+        rejects('bundle_H_coordinates_mismatch_rejected_before_updates',changed_fields=(replace(fields[0],h=replace(h,positions=pos)),)+tuple(fields[1:]))
+        x=h.x.clone();x[0,0]+=.1
+        rejects('bundle_H_descriptor_mismatch_rejected_before_updates',changed_fields=(replace(fields[0],h=replace(h,x=x)),)+tuple(fields[1:]))
+        rejects('bundle_H_support_ID_mismatch_rejected_before_updates',changed_fields=(replace(fields[0],h=replace(h,ids=tuple(s+':renamed' for s in h.ids))),)+tuple(fields[1:]))
+        rejects('bundle_patient_source_mismatch_rejected_before_updates',changed_fields=(replace(fields[0],source=fields[0].source+':changed'),)+tuple(fields[1:]))
+        rejects('bundle_complete_assay_ID_mismatch_rejected_before_updates',changed_fields=(replace(fields[0],assay_id=fields[0].assay_id+':changed'),)+tuple(fields[1:]))
+        rejects('clean_native_removal_cannot_inherit_teacher_bundle',enabled=False)
+        rejects('duplicate_assay_units_rejected_before_shared_native_updates',changed_fields=(fields[0],replace(fields[1],assay_id=fields[0].assay_id)))
+    finally:
+        C.fit_teacher=teacher_function;C.refit_native=native_function
+    clean=C.fit_core(fields,panel,spec=spec,teacher_enabled=False)
+    ck('clean_reference_has_no_teacher_bundle_provenance_or_checkpoint',clean['teacher_bundle'] is None and clean['private_teacher_checkpoint'] is None and clean['state']['provenance']['teacher_bundle_identity'] is None and clean['report']['teacher_work']['actual_teacher_fit_calls_here']==0)
+    snapshot=C.validate_teacher_bundle(bundle,fields,panel,spec);snapshot['theta']['unary'][0,0]+=.2
+    ck('validator_returns_own_snapshot_keeps_canonical_signature',C.digest(bundle)==before)
+    buf=io.BytesIO();torch.save(bundle,buf);buf.seek(0);loaded=torch.load(buf,weights_only=True,map_location='cpu')
+    ck('private_shared_teacher_weights_only_roundtrip_validates',C.validate_teacher_bundle(loaded,fields,panel,spec)['bundle_identity']==bundle['bundle_identity'])
+
+
 def adapter_check():
     """ONE separately invoked actual ORIGINAL14/constructed full197 operation."""
+    raise RuntimeError('No further model/ORIGINAL14 authorization in shared-bundle slice; reuse scoped79+9 evidence')
     import gc
     from work.research_hub_20261016 import d405_full_h_v039 as H
     from work.research_hub_20261016 import d405_full_h_fit_v039 as F

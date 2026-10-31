@@ -343,3 +343,28 @@ counts cannot certify innovation. Preserve all failures/dirty source and use the
 same sole repo/current live model policy. LOCAL/serverOFFLINE and existing
 material boundaries persist; no old engineering/44fit/S0 queue is reopened.
 This is direct steering, not an observed compaction or app-chat creation.
+
+## D406 / 2026-10-31 / Deep discovery loops and execution graphs
+
+Direct human: "不止prompt，还可以进行loop 和graph工程来推进，去学习一下loop和graph看看能不能融合进来促进推进创新，并且我之前的要求要完全深度的做到不能只是泛泛的学习".
+
+Extend discovery learning beyond prompts to actual loop and graph engineering.
+Study original control flow, search/feedback, state, routing, evaluator/credit,
+persistence/re-entry and observed failures; then integrate and exercise them on
+the current scientific problem. A source summary, flow diagram or runnable loop
+alone does not discharge any prior requirement. All original scientific outcomes,
+original-Methods/whole-operation construction, fair controls, raw-count grouped
+>=20%, independent evidence and downstream manuscript/reproduction goals persist.
+Current useful algorithm and real >=20% outcomes remain ACTIVE_UNPROVEN.
+
+D406 is current human steering, not a compaction/chat creation. Reuse one PLAN,
+sole Desktop repository and canonical owner; keep model policy/local resources,
+sealed inputs, protected dirty work and all negative results. No dependency install,
+new model API credentials, daemon, server, public release or contact is inferred.
+Current implementation target is a typed scientific operation/evidence graph with
+feedback cycles and version invalidation, not another parallel project manager.
+An actual current-path run must consume/produce versioned scientific artifacts:
+authoritative COUNT teacher -> contextual consumer -> fair information/KL repair
+-> adequate opportunity -> prospective real grouped discrimination. Graph/software
+checks have scoped engineering credit; only qualifying actual evidence can close
+scientific requirements. Root owns integration and scientific claims.

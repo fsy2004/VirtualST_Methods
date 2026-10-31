@@ -12,6 +12,9 @@ qualification; real input/resource/usefulness remain unexecuted.
 fitting native counts. `fit_core(fields,panel,spec=...,teacher_enabled=True)` is
 a complete unknown-emission teacher/native fitting operation. Set
 `teacher_enabled=False` for a separate clean same-capacity native removal.
+Both fit entry points now accept optional `teacher_bundle=...`. The clean route
+rejects any supplied bundle before updates. This is teacher reuse, not trainer
+resume. Query requires no bundle.
 Every explicit assay ID declares a COMPLETE H field/slide. Duplicate assay IDs
 fail closed: fragments of one assay must be joined before inference, so they do
 not silently receive independent scale draws. D is shared within that complete
@@ -78,6 +81,47 @@ count law. No biological capture or cell-state identity is inferred.
 
 ## Teacher and native transactions
 
+COUNT is the authoritative shared-teacher producer and validator:
+`prepare_teacher_bundle(fields,panel,spec=...)`,
+`validate_teacher_bundle(bundle,fields,panel,spec)` (also `validate_bundle`),
+`fitting_identity`, `teacher_relevant_spec`, `teacher_targets`, `producer_sha`,
+`fingerprint` and `digest`. The shared schema is
+`d405.countfield.shared_teacher.v040`. No contextual/GNN import is introduced.
+The GNN owner must delegate its former duplicate helpers to these functions
+before claiming actual same-teacher consumption across arms.
+
+The private bundle signs COUNT source bytes, runtime, ordered panel, descriptors,
+positions/support IDs, complete assay and patient source units, masks and ONLY
+observed values, teacher-relevant spec, thetaT/cT, anchored prior, targets and full
+report/work. Native_* settings and gene_block are excluded from teacher-relevant
+identity: the latter only partitions independent per-gene anchor reductions.
+Shared backtracks remains teacher relevant. The stored `teacher_spec` is this
+normalized teacher-only subset; native cap/ridge/work must still be supplied and
+matched separately by consumer/contrast rules. Full source-byte changes invalidate
+the bundle even if a particular edit seems teacher-irrelevant.
+
+Private qY targets retain tree masses and conditional node/pair marginals of the
+complete count posterior; pT0 and private full H priors come from the same frozen
+thetaT. Zero-posterior-mass tree conditionals use a valid H-prior fallback with
+exactly zero mixture weight, without an arbitrary absolute denominator. This
+does not claim that qY's scale-marginalized joint is one tree Markov distribution.
+The candidate consumes full H-only priors for its original augmented KL.
+
+Internal fitting prepares exactly one bundle. External fitting validates first,
+takes an owned detached copy and starts from that SAME thetaT/cT/trees/anchors,
+without calling fit_teacher. Internal output returns the canonical bundle;
+external output references the caller's canonical artifact by identity rather
+than returning another full report copy. Full teacher report/work is stored once
+in that bundle. Per-arm reports show actual local teacher fit calls, charged full
+teacher-cost equivalent, shared-once work identity and the amortization rule
+`shared cost / number of qualified consumers in the frozen contrast`. That divisor
+is not invented before a contrast is frozen. External reuse is not free warm-up.
+Native state stores bundle/fitting identity strings only; qY/cT/private full priors
+are excluded. Mutation/identity mismatch fails before native or teacher updates;
+validation itself returns an owned snapshot. Content hashes detect accidental
+mutation/provenance mismatch, not malicious self-re-signing: a real study must
+freeze the canonical bundle_identity. No resume/deadline/callback claim is added.
+
 Teacher fields use exactly `a_s=1/(number_sources * source_native_supports)` in
 BOTH emission and H blocks. Missing-count H supports remain in this denominator.
 The default `gamma_policy='anchored_gene_MODE'` computes ONE fixed fitting record
@@ -138,9 +182,9 @@ objects are rejected; no query total or private posterior is required.
 
 ## Verified scope and unresolved joint
 
-The current full-pair revision passes79 pure CPU1-thread properties in1.852s,
-peak440836096 bytes (<0.75GiB). Prior31/33/49 source/check/result identities and
-the historical9PASS adapter metadata remain in `prior_evidence`, without a
+The current shared-bundle revision passes105 pure CPU1-thread properties in2.740s,
+peak442466304 bytes (<0.8GiB). Prior31/33/49/79 source/check/result identities and
+the historical adapter9 metadata remain in `prior_evidence`, without a
 copied version tree. The anchored-Gamma functions' AST identities are unchanged
 from the accepted prior repair. Independent
 enumeration covers n4/K2 and K3/R2/Q3 partitions, node/edge beliefs, full joint
@@ -157,7 +201,7 @@ failures remain recorded; this extension had no failed execution attempt.
 Deliberately invalid inputs fail closed and finite rejected optimization trials
 remain in fitting reports.
 
-The separately authorized ONE current fullK3 actual adapter qualification passes9
+The preserved separately authorized ONE fullK3 actual adapter qualification passed9
 properties in3.939s on CPU1, peak845262848 bytes. The authorized loader read14 original image-only
 members/28359424 file bytes once. Existing full-H fixture roles and ALL counts
 were constructed, with two complete slides,5 supports,3 panel genes,11 observed
@@ -166,10 +210,23 @@ unknown-emission fitting, preserves the original tail and exact saved normalizat
 rejects a wrong training boundary before a second valid fit, and verifies actual
 new-FullH all-node query/ID slicing, frozen query tail and weights-only roundtrip.
 Saved deployment state excludes raw counts, cT and private q/teacher fields.
-The earlier abd567 legacy adapter9 remains scoped prior evidence. Current matrix
-validation/schema required the new explicitly authorized check; no automatic
-rerun occurred. There were no real prefix/RNA reads, real fits or resource/20%
-qualification. Further model tests require a new task authorization.
+The earlier abd567 legacy adapter9 remains scoped prior evidence. The shared
+seam keeps CountFieldNative/query and adapter save/restore ASTs unchanged. The
+full fit adapter differs ONLY by explicit bundle argument, clean-ancestry guard
+and forwarding; removing those yields the exact preserved function AST. No
+model/original14 test was repeated for this seam. Both prior and shared revisions
+have no real prefix/RNA reads, real fits or resource/20% qualification.
+
+New consumer tests prove internal teacher preparation and independent preparation
+plus external candidate use produce exactly equal thetaT/cT/final state. A trap
+forbids any fit_teacher call in repeated external consumers. Mutation, producer,
+teacher spec, gene order, mask, observed data, H/coordinates/IDs/assay/source changes
+reject while native-update code is trapped. Native-only budget/penalty/cap and
+gene-block overrides are allowed; unobserved masked numeric contents do not enter
+identity. Clean routes cannot inherit the bundle. Caller bundle remains unchanged
+after consumer state/checkpoint edits; private bundle weights-only roundtrip
+validates. This closes the COUNT consumer seam, not the still-pending GNN wrapper
+delegation or any real benefit question.
 
 An explicitly INVENTED fixed-unary two-node witness has target states1/2 tied
 under every Potts coefficient while B=.3*(1,1,-2)(1,1,-2)' yields P(1)=.71095.
@@ -215,5 +272,5 @@ does not settle them or the required20% improvement.
 Current source/check identities and separate pure/adapter receipts are recorded
 in the result JSON; earlier31/33/49 identities remain compact prior metadata.
 
-Source SHA256:0dfb6779cf2a4c7196dcb9a687ca9988b5a9d8dcd70323643e52821585978849.
-Checker SHA256:a1e6c296ea64274cfb9cc62db0263a9035d1b8b8dcfa232a3c75de9a64e6d763.
+Source SHA256:2be7204f7244aac02b846fd33662f4064059ff98325f232110bd8d878011240a.
+Checker SHA256:4cf01b93c0f92fb6254c81d6bc71f28934051bd30c29a37f615932b2e84f329e.

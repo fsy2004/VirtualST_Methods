@@ -1,10 +1,21 @@
 # VirtualST research plan
 
-Version21.10 / D405 staged native learning and actual conditional-H repair. One repository, one active plan and one owner.
+Version21.12 / D406 deep discovery loops/graphs applied to whole-count tissue-field innovation. One repository, one active plan and one owner.
 Sol/high organizes/implements/verifies; Astra/low owns deep scientific innovation.
 Actual routing is knowledge/model_policy.json; requested settings are not hidden-runtime evidence.
 
 ## L0 — Two connected outcomes, still UNPROVEN
+D406 latest direct human extends discovery engineering from prompts to actual
+LOOPS and GRAPHS, with deep original implementation study and executed transfer,
+while requiring ALL preceding research obligations fully and deeply fulfilled.
+Use the actual scientific operation/evidence graph, dynamic unresolved-joint
+routing, counterexample/repair feedback, version invalidation and durable effect
+identity. Loop/framework completion is not scientific completion. Current deep
+sources/contracts: d406_discovery_loops_v040 and d406_requirements_graph_v040.
+Root will run the graph on the actual COUNT->GNN shared-teacher consumer, with
+independent joint/composite KL separation and fair unrestricted generic controls;
+then continue actual adequate fitting and prospective raw-native discrimination.
+One PLAN/repo/owner; no install/API credential/service or extra app chat inferred.
 
 A useful H&E-to-native-ST algorithm grounded in molecular/tissue/observation
 formation, and a substantial method/learning improvement with minimally checked
@@ -143,29 +154,46 @@ it is not restarted by this plan. Preserve its full200stepM/A1 checkpoint and
 interrupted nextfit, all source/releases and supervisor evidence. No Htruth read.
 
 ## L3 — Current concrete work and evidence
-CURRENT V040: complete staged unknown-emission teacher/native directional estimator
-and equally initialized native-trained two-route generic now implemented. Shared
-original14/scalers, independent405/406 adapters, full native masks/zeros/lambda/G,
-profiled native refit/acceptance, saved-only newH/freshprocess and deadline rollback
-have46 constructed checks. Same seed405 teacher H stall is preserved at3f22565 and
-repaired by convex fixed-hidden affine profiling (17pure checks + ACTUAL FP32
-replay/original likelihood acceptance). Upstream0/6 still stalls; fullGGN is
-DERIVED_NOT_IMPLEMENTED, head/native stationarity not established. No real gain.
-Full2314 originaltail frozen ridge19 checks supplies a strong simple comparator,
-not a replacement for native-trained fullH. Exact projection equivalence includes
-transformed penalty AND coupled boxes; coordinate changes alone are not innovation.
-All-panel total-conditioned posterior targets remain a separate OPEN alternative,
-with oldD403 crossfit/YZ history reconciled, not a stacked default or new mainline.
-Actual oldrun02 reconstruction d405_fit_adequacy_v040 preserves all optimization
-failures, real input boundaries and denominator semantics. No ranking/20% inference.
-NEXT exact immutable raw-role sharing for two differentiated full197 routes and
-ONE relevant image-only memory admission, then complete equal fitting adequacy/
-finite work BEFORE a prospectively frozen real grouped contrast. Current new
-three-arm driver/card is DRAFT_NOT_FROZEN, no run or automatic nextstage. Existing
-single-route resource evidence does not certify the new two-route operation.
-Both full goals ACTIVE/UNPROVEN; known foundations eligible; mainline user-owned.
-Current construction: d405_learning_operation_v040; current source/check: staged
-native v040 and full descriptor ridge v040. V039 paragraphs below are history.
+CURRENT V040 / D405: scientific construction now prioritizes a COMPLETE all-gene
+conditional native-support count-field operation, not the inherited response/
+calibration interface. Existing staged learners remain checked alternatives and
+comparisons; no final mainline is selected. Source f5f2478 preserves both families.
+
+Current count-field: exact H-only tree mixture with full class-specific symmetric
+centered compatibility matrices, slide/complete-assay count-scale nuisance,
+unknown full-panel Poisson emissions, consistent per-support source-weighted GEM,
+then fixed-teacher augmented H-only KL constrained native student with separate
+raw-count coefficients. A fitted gene-MODE/exposure anchored Gamma prior corrects
+false zero-gene mass under normalized likelihood; same prior/objective/init units,
+FP64 weighted integer-mask sums. Full matrices exactly embed Potts with matched
+seed/norm/penalty; no state/cell/capture identifiability claim. Frozen ORIGINAL14
+full197 ->2314 is an explicit input variant, not trained-tail evidence.79 pure
+checks +ONE9-check actual-original14/constructed fullH seam establish conduct only.
+
+Strong distinct contextual learner uses TWO full-field attention/typed-tree blocks,
+same teacher's node/pair/tree supervision and native-f agreement, own cN, H-only
+query with no teacher inference.17 pure checks, bigger380570 defaultparameters,
+actual original14 adapter UNEXECUTED. Current resolving seam: authoritative shared
+teacher bundle and native consumer in Count, strict same-data/spec/state bindings;
+then contextual reuse +ONE complete actual adapter. Joint and composite marginal
+KL are distinct; unconstrained/clean references must not be weakened by delta.
+
+No new real RNA fit or held/query score in V040. Raw image-only paired full952 /
+synthetic13538 resource probe PASS52.047s, peakRSS2874814464/GPU357452800, parameters
+unchanged; first5GiB startup admission failure preserved. This is not fitting
+adequacy or gain. Current staged3arm5400s fitting-only driver/publisher is PREPARED
+DRAFT, not launched and not the automatic scientific queue. Scope remains LOCAL,
+C1/EH numeric sealed for current work, all old44/S0 terminal/held never restarted.
+
+NEXT complete exact shared-teacher/generic and original fullH seams, reconcile
+finite adequate opportunity/strongest distinct current controls, then ONE
+prospectively frozen minimum REAL grouped raw-native contrast for OUR algorithm.
+No quota/check/report triggers scientific maturity. Both original full goals remain
+ACTIVE/UNPROVEN, including >=20% against strongest distinct same-information and
+fair generic/removal. Known foundations eligible; full scientific construction and
+constructive repair continue. Exact current mechanism/limits: whole_tissue_operation
+and countfield_context_reference v040 records; current implementation countfield_
+whole/context v040. V039 paragraphs below are history, not new release authority.
 CURRENT V039: a complete sourcefree, UNKNOWN-emission H-only native learner now
 uses all-LOW/HIGH Walsh coordinates, all-pair H prior, exact K inference,
 degree-symmetric bounds/penalties, nonredundant pooling and native GN/box-QP.

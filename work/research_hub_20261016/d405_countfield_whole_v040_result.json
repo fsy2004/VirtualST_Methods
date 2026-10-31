@@ -1,7 +1,7 @@
 {
   "schema": "d405.poisson_countfield_constructed.v040",
   "status": "PASS",
-  "count": 79,
+  "count": 105,
   "checks": [
     "quadratic_frontier_Prim_matches_independent_original_tie_oracle",
     "H_only_edge_distance_unit_avoids_pixel_scale_collapse",
@@ -50,7 +50,7 @@
     "same_assay_fragments_not_treated_as_independent_scale_draws",
     "invalid_fixed_scale_mean_gauge_fail_closed",
     "epsilon_zero_rejected_proper_Gamma_policy",
-    "adapter_helpers_AST_unchanged_validation_extension_requires_new_test",
+    "query_adapter_AST_unchanged_except_explicit_bundle_forwarding",
     "anchored_Gamma_functions_AST_unchanged_by_interaction_extension",
     "full_initialization_exact_matched_seed_Potts_embedding_no_residual_draw",
     "matched_Potts_Frobenius_penalty_no_duplicate_norm",
@@ -81,15 +81,41 @@
     "full_matrix_explicit_schema_weights_only_H_query_persistence",
     "invalid_loaded_matrix_not_silently_projected",
     "schema_family_mismatch_rejects_implicit_Potts_conversion",
+    "Count_authoritative_teacher_matches_internal_teacher_exact",
+    "shared_bundle_full_report_once_and_compatible_marginal_targets",
+    "external_same_bundle_no_teacher_refit_exact_final_state_twice",
+    "teacher_shared_once_plus_full_per_arm_cost_never_free_warm",
+    "native_only_specs_and_gene_block_override_keep_same_frozen_teacher",
+    "only_OBSERVED_values_bound_unobserved_numbers_not_data",
+    "consumer_owned_copy_cannot_mutate_caller_bundle",
+    "bundle_theta_mutation_rejected_before_updates",
+    "bundle_count_posterior_target_mutation_rejected_before_updates",
+    "bundle_wrong_producer_bytes_rejected_before_updates",
+    "bundle_Gamma_anchor_mutation_rejected_before_updates",
+    "bundle_teacher_seed_mismatch_rejected_before_updates",
+    "bundle_shared_backtracks_is_teacher_relevant_not_native_override",
+    "bundle_gene_order_mismatch_rejected_before_updates",
+    "bundle_mask_mismatch_rejected_before_updates",
+    "bundle_observed_count_mismatch_rejected_before_updates",
+    "bundle_H_coordinates_mismatch_rejected_before_updates",
+    "bundle_H_descriptor_mismatch_rejected_before_updates",
+    "bundle_H_support_ID_mismatch_rejected_before_updates",
+    "bundle_patient_source_mismatch_rejected_before_updates",
+    "bundle_complete_assay_ID_mismatch_rejected_before_updates",
+    "clean_native_removal_cannot_inherit_teacher_bundle",
+    "duplicate_assay_units_rejected_before_shared_native_updates",
+    "clean_reference_has_no_teacher_bundle_provenance_or_checkpoint",
+    "validator_returns_own_snapshot_keeps_canonical_signature",
+    "private_shared_teacher_weights_only_roundtrip_validates",
     "bounded_CPU_peak_process_memory_below_075GiB"
   ],
-  "elapsed_seconds": 1.851923700000043,
+  "elapsed_seconds": 2.739771799999289,
   "CPU_threads": 1,
-  "model_reads": true,
-  "original14_reads": true,
+  "model_reads": false,
+  "original14_reads": false,
   "real_arrays": false,
   "real_fits": false,
-  "process_peak_RSS_bytes": 440836096,
+  "process_peak_RSS_bytes": 442466304,
   "prior_failed_attempts": [
     {
       "stage": "independent_weighted_initializer",
@@ -131,16 +157,29 @@
       "result_sha256": "e1925384c10f4b5f40394721b25d30c11d20a5f6c8f1f792212339a5b308c4e7",
       "elapsed_seconds": 0.9125014999954146,
       "meaning": "anchored Gamma Potts source scope before full-pair extension"
+    },
+    {
+      "status": "PASS",
+      "count": 79,
+      "source_sha256": "0dfb6779cf2a4c7196dcb9a687ca9988b5a9d8dcd70323643e52821585978849",
+      "checker_sha256": "a1e6c296ea64274cfb9cc62db0263a9035d1b8b8dcfa232a3c75de9a64e6d763",
+      "result_sha256": "9982edaf83bc4bdb0a7ecbb7cb5b3305e5bc95efca957f3b46395df428b1370b",
+      "pure_elapsed_seconds": 1.851923700000043,
+      "adapter_count": 9,
+      "adapter_elapsed_seconds": 3.9392305000001215,
+      "local_preserved_commit": "f5f2478b247eba24ceeda2a97a17a432ee066675",
+      "meaning": "complete full-pair79 + ONE actual frozen fullK3 adapter9 before shared-bundle seam"
     }
   ],
   "adapter_interface_AST": {
     "CountFieldNative": "0028cd210f744b832ed0304cae50ecb41743ffecf063f9dcd4ca30c73a7c29e0",
     "_adapter_state": "eeba6c0eeb9300cc548ad4400a4f42d27a4d9f8e457ad7518554c68e88cf3100",
     "_restore_adapter": "3f8baef31b92adcc9398f46bed3f108c99a3fb91c46d73ce31b1473431559399",
-    "fit_full_countfield": "18c9445437f64e29affe3ae02a4d59a91ddb08bf1339f1823ef72df0c8f07f00"
+    "fit_full_countfield": "ecbbf0a6336b346ad9c817d669d4aa7ea614f83a092878683fadc0f451f9ff93"
   },
-  "actual_current_policy_adapter_reexecuted": true,
-  "actual_full197_adapter_tested": true,
+  "actual_current_policy_adapter_reexecuted": false,
+  "actual_full197_adapter_tested": "historical fullK3 adapter9 only; unchanged query/helper AST + bundle-only forwarding attested",
+  "adapter_bundle_only_normalized_AST": "18c9445437f64e29affe3ae02a4d59a91ddb08bf1339f1823ef72df0c8f07f00",
   "anchored_Gamma_AST": {
     "prepare_gamma_prior": "b90fee31bc8ef54d9ce25536bc88548245d58ef3dbbd917c654e88de31ea15a6",
     "gamma_penalty": "daad0c6b153bace980365ee40dc10de396368c7e90fa01c1fbe1a295ba1c8572",
@@ -157,59 +196,17 @@
     "scientific_result": false
   },
   "scientific_status": "Both full goals ACTIVE_UNPROVEN; no useful increment/novelty claim",
-  "unresolved": "same-teacher contextual native GNN/control, resource admission at real shape and grouped real benefit; all unproved",
+  "unresolved": "GNN owner must delegate authoritative C bundle helpers and consume identical bundle; real grouped benefit unproved",
   "hashes": {
-    "d405_countfield_whole_v040_check.py": "a1e6c296ea64274cfb9cc62db0263a9035d1b8b8dcfa232a3c75de9a64e6d763",
-    "d405_countfield_whole_v040.py": "0dfb6779cf2a4c7196dcb9a687ca9988b5a9d8dcd70323643e52821585978849"
+    "d405_countfield_whole_v040_check.py": "4cf01b93c0f92fb6254c81d6bc71f28934051bd30c29a37f615932b2e84f329e",
+    "d405_countfield_whole_v040.py": "2be7204f7244aac02b846fd33662f4064059ff98325f232110bd8d878011240a"
   },
   "pure_core": {
     "status": "PASS",
-    "count": 79,
-    "elapsed_seconds": 1.851923700000043,
-    "process_peak_RSS_bytes": 440836096,
+    "count": 105,
+    "elapsed_seconds": 2.739771799999289,
+    "process_peak_RSS_bytes": 442466304,
     "model_reads": false,
     "original14_reads": false
-  },
-  "combined_material_scope": {
-    "original14_read": true,
-    "original14_members": 14,
-    "real_prefix_arrays": false,
-    "real_RNA": false,
-    "real_fits": false,
-    "current_fullK3_adapter_valid_fit_calls": 1,
-    "current_fullK3_adapter_qualification_invocations": 1
-  },
-  "adapter": {
-    "status": "PASS",
-    "checks": [
-      "actual_ORIGINAL14_initial_tail_and_full197_fitting_normalization",
-      "complete_unknown_emission_fullK3_whole_adapter_full2314_all_panel_genes",
-      "d_per_COMPLETE_H_slide_patient_weights_separate",
-      "original_tail_and_saved_norm_unchanged_after_fit",
-      "saved_normalization_strict_training_boundary_rejected",
-      "new_actual_full197_H_only_all_nodes_then_ID_slice",
-      "query_tail_frozen_original_and_norm_unchanged",
-      "deployment_excludes_raw_counts_private_teacher_and_q",
-      "weights_only_whole_adapter_roundtrip_newFullH_query"
-    ],
-    "count": 9,
-    "elapsed_seconds": 3.9392305000001215,
-    "process_peak_RSS_bytes": 845262848,
-    "CPU_threads": 1,
-    "original14_receipt": {
-      "authorization_id": "D405_EXISTING_ORIGINAL14_BOUNDED_INTERFACE_READ",
-      "source_identity": "D405_FULL_H_ORIGINAL14_INTERFACE_CONSTRUCTION",
-      "file_bytes_read": 28359424,
-      "file_hash_bytes": 28359424,
-      "raw_parameter_hash_bytes": 28357632,
-      "selected_members": 14,
-      "initial_tail_identity": "49d56553767d448045ff70a678b7e1ef99856da07c1300e22824325a8dd663e0",
-      "status": "SELECTED_ORIGINAL_MATERIAL_VERIFIED_NO_ENCODER_EXECUTION",
-      "scope": "existing original14 only; no model forward or raw tokens/RNA/held arrays"
-    },
-    "real_prefix_arrays": false,
-    "real_RNA": false,
-    "real_fits": false,
-    "variant": "FROZEN ORIGINAL14 full_symmetric_centered K3 by design; no trainable-tail claim"
   }
 }

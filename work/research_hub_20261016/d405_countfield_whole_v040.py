@@ -7,9 +7,14 @@ free. Each undirected tree has its OWN normalizer and mixture identity.
 """
 from dataclasses import dataclass,asdict
 import copy
+import hashlib
+import json
 import math
+from pathlib import Path
 import torch
 from work.research_hub_20261016.d405_native_certificates_v040 import quadratic_box_certificate
+
+TEACHER_BUNDLE_SCHEMA='d405.countfield.shared_teacher.v040'
 
 
 @dataclass(frozen=True)
@@ -422,20 +427,150 @@ def refit_native(fields,theta,spec,trees,weights,warm=None):
         scope='fixed current H-only gamma bounded convex raw-native coefficient solve')
 
 
-def fit_core(fields,panel,*,spec=CountFieldSpec(),teacher_enabled=True):
+def fingerprint(value):
+    """Private tensor-content identity; never logs raw fitting values."""
+    if isinstance(value,torch.Tensor):
+        x=value.detach().cpu().contiguous()
+        return hashlib.sha256(repr((str(x.dtype),tuple(x.shape))).encode()+x.numpy().tobytes()).hexdigest()
+    if isinstance(value,dict):return {str(k):fingerprint(v) for k,v in value.items()}
+    if isinstance(value,(tuple,list)):return [fingerprint(v) for v in value]
+    if isinstance(value,float) and not math.isfinite(value):return {'nonfinite_float':str(value)}
+    return value
+
+
+def digest(value):return hashlib.sha256(json.dumps(fingerprint(value),sort_keys=True,separators=(',',':'),allow_nan=False).encode()).hexdigest()
+
+
+def producer_sha():return hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+
+
+def teacher_relevant_spec(spec):
+    """Native-only budgets/penalties do not define the frozen teacher.
+
+    gene_block only partitions independent pooled-Gamma anchor operations; its
+    per-gene field reduction order is unchanged. Shared backtracks ARE relevant.
+    """
+    spec.validate()
+    return {k:v for k,v in asdict(spec).items() if not k.startswith('native_') and k!='gene_block'}
+
+
+def _validate_fitting_fields(fields,panel,spec):
     spec.validate();fields=tuple(fields)
     if not fields:raise ValueError('fitting fields required')
     for f in fields:f.validate()
     if len({f.assay_id for f in fields})!=len(fields):raise ValueError('one complete field per assay_id; join assay fragments before inference')
     G=fields[0].y.shape[1];D=fields[0].h.x.shape[1]
     if len(panel)!=G or len(set(panel))!=G or any(not isinstance(g,str) or not g for g in panel) or any(f.y.shape[1]!=G or f.h.x.shape[1]!=D for f in fields):raise ValueError('shared complete ordered panel/descriptor schema')
-    support_weights,entry_weights=source_weights(fields);trees=[geometry_trees(f.h,spec) for f in fields]
-    prior=prepare_gamma_prior(fields,support_weights,spec)
-    prior['panel']=tuple(panel)
-    theta,cT=initial_parameters(fields,spec,prior,support_weights)
-    if teacher_enabled:theta,cT,teacher_report=fit_teacher(fields,theta,cT,spec,trees,support_weights,prior)
-    else:teacher_report=dict(status='DIRECT_NATIVE_REMOVAL_NO_TEACHER',events=[])
-    frozen=detached(theta);reference=[detached(prior_field(f.h,frozen,spec,t)) for f,t in zip(fields,trees)]
+    return fields
+
+
+def fitting_identity(fields,panel,spec):
+    fields=_validate_fitting_fields(fields,panel,spec)
+    return digest(dict(panel=tuple(panel),teacher_spec=teacher_relevant_spec(spec),producer=producer_sha(),
+        torch_version=str(torch.__version__),fields=[dict(H=f.h.x,positions=f.h.positions,ids=f.h.ids,
+            patient_source=f.source,assay_id=f.assay_id,mask=f.mask,observed_values=f.y[f.mask]) for f in fields]))
+
+
+def teacher_targets(*,prior=None,post=None):
+    """Shared node/pair/tree marginals; qY is not falsely a single-tree joint."""
+    if (prior is None)==(post is None):raise ValueError('exactly one prior or posterior target')
+    if post is None:
+        mass=prior['alpha'];nodes=[v['nodes'] for v in prior['parts']];pairs=[v['edges'] for v in prior['parts']]
+    else:
+        mass=post['weights'].sum(1);nodes=[];pairs=[]
+        for r,row in enumerate(post['components']):
+            if float(mass[r])>0:
+                weights=post['weights'][r]/mass[r]
+                nodes.append(sum(a*v['nodes'] for a,v in zip(weights,row)))
+                pairs.append(sum(a*v['edges'] for a,v in zip(weights,row)))
+            else:
+                # Conditional targets are unidentified at ZERO joint tree mass.
+                # A valid H-only conditional is chosen, with exactly zero weight.
+                nodes.append(post['prior']['parts'][r]['nodes']);pairs.append(post['prior']['parts'][r]['edges'])
+    return detached(dict(tree=mass,conditional_nodes=torch.stack(nodes),pairs=pairs,node=sum(a*n for a,n in zip(mass,nodes))))
+
+
+def prepare_teacher_bundle(fields,panel,*,spec=CountFieldSpec()):
+    """Authoritative shared teacher; ONE complete fit, immutable content identity.
+
+    Full report and work accounting live once here. Consumers report its charged
+    shared cost plus their own incremental work; an external teacher is not free.
+    This is a private fitting artifact, NOT deployment or trainer-resume state.
+    """
+    fields=_validate_fitting_fields(fields,panel,spec);identity=fitting_identity(fields,panel,spec);source=producer_sha()
+    support,_=source_weights(fields);trees=[geometry_trees(f.h,spec) for f in fields]
+    prior=prepare_gamma_prior(fields,support,spec);prior['panel']=tuple(panel)
+    theta,cT=initial_parameters(fields,spec,prior,support)
+    theta,cT,report=fit_teacher(fields,theta,cT,spec,trees,support,prior)
+    full=[detached(prior_field(f.h,theta,spec,t)) for f,t in zip(fields,trees)]
+    qY=[teacher_targets(post=count_posterior(f,theta,cT,spec,t)) for f,t in zip(fields,trees)]
+    p0=[teacher_targets(prior=p) for p in full]
+    trials=[v for e in report['events'] for v in e['trials']]
+    work=dict(teacher_fit_calls=1,GEM_events=len(report['events']),
+        emission_proposals=len(report['events']),emission_objective_trials=sum(v['block']=='emission' for v in trials),
+        H_objective_trials=sum(v['block']=='H' for v in trials),
+        accepted_emission_updates=sum(v['block']=='emission' and v['accepted'] for v in trials),
+        accepted_H_updates=sum(v['block']=='H' and v['accepted'] for v in trials),
+        original_marginal_objective_evaluations=1+len(trials),
+        final_qY_field_posteriors=len(fields),final_H_prior_fields=len(fields),
+        producer_anchor_gene_block=spec.gene_block,full_report_stored_once='teacher_report',
+        interpretation='actual successful finite teacher work counts; no wall/memory or convergence claim')
+    if producer_sha()!=source or fitting_identity(fields,panel,spec)!=identity:raise ValueError('producer or fitting fields mutated during teacher preparation')
+    bundle=dict(schema=TEACHER_BUNDLE_SCHEMA,fitting_identity=identity,producer_sha=source,
+        torch_version=str(torch.__version__),panel=tuple(panel),teacher_spec=teacher_relevant_spec(spec),
+        theta=detached(theta),cT=cT.detach().clone(),qY=qY,pT0=p0,full_H_prior=full,trees=trees,
+        teacher_report=detached(report),teacher_work=work,teacher_cost_charged=True,prior=detached(prior))
+    bundle['bundle_identity']=digest(bundle)
+    return bundle
+
+
+def validate_teacher_bundle(bundle,fields,panel,spec):
+    """Fail before any native/teacher update; return an OWNED detached snapshot.
+
+    Content hashes detect mutation/provenance mismatch, not malicious re-signing
+    by a caller. Freeze the canonical bundle_identity in a real study contract.
+    """
+    fields=_validate_fitting_fields(fields,panel,spec)
+    keys={'schema','fitting_identity','producer_sha','torch_version','panel','teacher_spec','theta','cT',
+        'qY','pT0','full_H_prior','trees','teacher_report','teacher_work','teacher_cost_charged','prior','bundle_identity'}
+    if not isinstance(bundle,dict) or set(bundle)!=keys or bundle.get('schema')!=TEACHER_BUNDLE_SCHEMA:raise ValueError('shared teacher schema/keys')
+    if bundle['producer_sha']!=producer_sha() or bundle['torch_version']!=str(torch.__version__) or tuple(bundle['panel'])!=tuple(panel) or bundle['teacher_spec']!=teacher_relevant_spec(spec) or bundle['fitting_identity']!=fitting_identity(fields,panel,spec):
+        raise ValueError('shared teacher producer/data/source/panel/H/spec identity mismatch')
+    if bundle['bundle_identity']!=digest({k:v for k,v in bundle.items() if k!='bundle_identity'}):raise ValueError('shared teacher state/targets/report mutation')
+    K=spec.states;D=fields[0].h.x.shape[1];G=len(panel)
+    cT=bundle['cT'];finite64('bundle cT',cT)
+    if cT.shape!=(K,G) or bool((cT<spec.emission_lower).any()|(cT>spec.emission_upper).any()):raise ValueError('bounded shared emission table')
+    theta=bundle['theta']
+    for v in theta.values():finite64('bundle theta',v)
+    edge=(3,) if spec.interaction_family=='potts' else (3,K,K)
+    if set(theta)!= {'unary','edge','mix'} or theta['unary'].shape!=(D+1,K) or theta['edge'].shape!=edge or theta['mix'].shape!=(len(spec.metrics),):raise ValueError('shared theta shape/family')
+    if any(bool((theta[k].abs()>spec.theta_bound).any()) for k in ('unary','mix')) or not torch.allclose(theta['edge'],project_interactions(theta['edge'],spec),atol=1e-11,rtol=0):raise ValueError('shared theta constraints')
+    if any(len(bundle[k])!=len(fields) for k in ('trees','qY','pT0','full_H_prior')) or bundle['teacher_cost_charged'] is not True:raise ValueError('shared field targets/work scope')
+    return detached(bundle)
+
+
+# Compatible delegated wrapper name for contextual consumers, without imports.
+validate_bundle=validate_teacher_bundle
+
+
+def fit_core(fields,panel,*,spec=CountFieldSpec(),teacher_enabled=True,teacher_bundle=None):
+    if not teacher_enabled and teacher_bundle is not None:raise ValueError('clean native removal forbids teacher bundle ancestry')
+    fields=_validate_fitting_fields(fields,panel,spec);G=fields[0].y.shape[1];D=fields[0].h.x.shape[1]
+    support_weights,entry_weights=source_weights(fields);prepared_here=False;owned_bundle=None
+    if teacher_enabled:
+        prepared_here=teacher_bundle is None
+        supplied=prepare_teacher_bundle(fields,panel,spec=spec) if prepared_here else teacher_bundle
+        owned_bundle=validate_teacher_bundle(supplied,fields,panel,spec)
+        theta=detached(owned_bundle['theta']);cT=owned_bundle['cT'].clone();prior=owned_bundle['prior'];trees=owned_bundle['trees']
+        reference=owned_bundle['full_H_prior'];original_report=owned_bundle['teacher_report']
+        teacher_report={k:original_report[k] for k in ('initial','final','weighting','fixed_scale_prior')}
+        teacher_report.update(status='SHARED_TEACHER_FROZEN',full_report_reference='teacher_bundle.teacher_report',bundle_identity=owned_bundle['bundle_identity'])
+    else:
+        trees=[geometry_trees(f.h,spec) for f in fields];prior=prepare_gamma_prior(fields,support_weights,spec);prior['panel']=tuple(panel)
+        theta,cT=initial_parameters(fields,spec,prior,support_weights)
+        teacher_report=dict(status='DIRECT_NATIVE_REMOVAL_NO_TEACHER',events=[])
+        reference=[detached(prior_field(f.h,theta,spec,t)) for f,t in zip(fields,trees)]
+    frozen=detached(theta)
     cN,certificate=refit_native(fields,theta,spec,trees,entry_weights)
     value=float(native_objective(fields,theta,cN,spec,trees,entry_weights));events=[];initial=value
     for outer in range(spec.native_steps):
@@ -463,9 +598,18 @@ def fit_core(fields,panel,*,spec=CountFieldSpec(),teacher_enabled=True):
     schema='d405.poisson_countfield_native_fullpair.v040' if spec.interaction_family=='full_symmetric_centered' else 'd405.poisson_countfield_native_potts.v040'
     state=dict(schema=schema,panel=tuple(panel),theta=detached(theta),cN=cN.detach(),spec=asdict(spec),adapter=None,
         provenance=dict(variant='frozen-original full2314 descriptor linear-unary/'+spec.interaction_family+' tree mixture',teacher_enabled=teacher_enabled,fixed_scale_prior=True,
+            teacher_bundle_identity=owned_bundle['bundle_identity'] if owned_bundle else None,
+            teacher_fitting_identity=owned_bundle['fitting_identity'] if owned_bundle else None,
             edge_distance_unit='H-only median nearest-positive native support distance; no physical capture interpretation',
             scale_unit='ONE shared D per COMPLETE H field/slide; patient source is a separate weighting/grouping unit'))
     report=dict(teacher=teacher_report,native=dict(initial=initial,final=value,events=events,certificate=certificate),
+        teacher_work=dict(bundle_identity=owned_bundle['bundle_identity'] if owned_bundle else None,
+            prepared_here=prepared_here,actual_teacher_fit_calls_here=int(prepared_here),
+            charged_full_cost_per_arm=bool(owned_bundle),shared_cost_once=copy.deepcopy(owned_bundle['teacher_work']) if owned_bundle else None,
+            amortization='deduplicate by bundle_identity across frozen qualified consumers; each arm also reports full teacher cost equivalent, never free warm',
+            amortized_shared_cost=(dict(work_identity=digest(owned_bundle['teacher_work']),numerator=1,
+                denominator='number_of_qualified_consumers_in_frozen_contrast',evaluated=False) if owned_bundle else None),
+            native_head_refits_returned=1+sum(t['coefficient_certificate'] is not None for e in events for t in e['trials']),native_head_refits_committed=1+sum(e['accepted'] for e in events)),
         independent_sources=len(entry_weights),native_nodes=sum(len(f.h.ids) for f in fields),all_genes=G,
         observed_entries=sum(int(f.mask.sum()) for f in fields),observed_zeros=sum(int((f.y[f.mask]==0).sum()) for f in fields),
         unobserved_rows=sum(int((~f.mask.any(1)).sum()) for f in fields),teacher_native_emissions_separate=True,
@@ -480,7 +624,9 @@ def fit_core(fields,panel,*,spec=CountFieldSpec(),teacher_enabled=True):
             teacher_zero_gene_mass_min_state=float(cT[:,prior['zero_gene']].sum(1).min()),teacher_zero_gene_mass_max_state=float(cT[:,prior['zero_gene']].sum(1).max())),
         scientific_status='Both goals ACTIVE_UNPROVEN; same-teacher contextual GNN/reference remains a scientific-freeze dependency')
     return dict(model=CountFieldNative(state),state=state,report=report,
-        private_teacher_checkpoint=dict(theta=frozen,cT=cT.detach(),spec=asdict(spec),fixed_gamma_prior=detached(prior)))
+        teacher_bundle=owned_bundle if prepared_here else None,
+        private_teacher_checkpoint=(dict(theta=frozen,cT=cT.detach(),spec=owned_bundle['teacher_spec'],fixed_gamma_prior=detached(prior),
+            bundle_identity=owned_bundle['bundle_identity']) if owned_bundle else None))
 
 
 class CountFieldNative:
@@ -541,12 +687,13 @@ def _restore_adapter(state):
     return front
 
 
-def fit_full_countfield(fields,contract,original_shared_front,*,spec=CountFieldSpec(),teacher_enabled=True):
+def fit_full_countfield(fields,contract,original_shared_front,*,spec=CountFieldSpec(),teacher_enabled=True,teacher_bundle=None):
     """Complete actual full197 adapter; only explicit invocation consumes H.
 
     FROZEN original tail BY DESIGN; this is not a trained-tail production claim.
     Precomputes full2314 once per fitting field; no original arrays in state.
     """
+    if not teacher_enabled and teacher_bundle is not None:raise ValueError('clean native removal forbids teacher bundle ancestry')
     from dataclasses import replace
     from work.research_hub_20261016.d405_full_descriptor_ridge_v040 import _features,_check_original
     fields=tuple(fields);contract.validate(fields);front=copy.deepcopy(original_shared_front)
@@ -555,6 +702,6 @@ def fit_full_countfield(fields,contract,original_shared_front,*,spec=CountFieldS
     converted=[]
     with torch.no_grad():
         for f in fields:converted.append(CoreCounts(CoreH(f.h.support_ids,f.h.positions,_features(front,f.h,'whole_field_relative_xy')),f.source_id,f.counts,f.observed,assay_id=f.h.field_id))
-    out=fit_core(converted,contract.panel,spec=spec,teacher_enabled=teacher_enabled)
+    out=fit_core(converted,contract.panel,spec=spec,teacher_enabled=teacher_enabled,teacher_bundle=teacher_bundle)
     out['state']['adapter']=_adapter_state(front);out['model']=CountFieldNative(out['state']);out['report']['full197_adapter_executed']=True
     return out

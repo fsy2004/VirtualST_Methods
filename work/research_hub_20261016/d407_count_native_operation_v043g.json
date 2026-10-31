@@ -1,0 +1,55 @@
+{
+  "outer": "same qualified F fullhistory optimizer/card, cold seed405, original rawMSE",
+  "query": "uniform average a_sg*softplus(source-scaled learnedX beta)",
+  "boundaries": "sameHvariant,noRGB,noarrays/fits/source/Git/graph",
+  "consumer": "root implementation+independent source/behavior review then newall3",
+  "sources": [
+    "NelderWedderburn1972 sections1-2eq3-9",
+    "AmosKolter2017 OptNet section3eq4-8"
+  ],
+  "hessian": "X^T diag(w*(a*s*(1-s)+y*r*(r-exp(-softplus(eta)))))X+lambda I",
+  "comparators": [
+    "samecountbank genericERM",
+    "frozencountadapterbank",
+    "priorlinearGbank",
+    "M",
+    "fulltokenF"
+  ],
+  "status": "COMPLETE_MATHEMATICAL_OPERATION_SOURCE_PENDING",
+  "eta": "D beta; a=max(sourceweightedmean,1e-5)/log2;beta0=0",
+  "gradient": "X^T(w*(a*s-y*s/softplus(eta)))+lambda beta",
+  "implicit": "v=A^-1 Q^T e;dQ=e betaT;dX=-(w*u)vT-(w*h*(Xv))betaT",
+  "head_solver": {
+    "initial": "zero",
+    "armijo": 0.0001,
+    "newtonmax": 100,
+    "halvings": 30,
+    "mean_error_bound": 1E-05,
+    "lambda": ".1/G"
+  },
+  "objective": "sum M/N_s*(a*softplus(eta)-y*logsoftplus(eta))+.1/(2G)||beta||²; omitted -ylog(a) constant",
+  "limits": [
+    "working likelihood,notPoissonvarianceassertion",
+    "implicitgradientneedsqualifiedhead",
+    "meanboundnotVJPbound",
+    "no20guarantee",
+    "notfixedforecastconvexmix"
+  ],
+  "fit_calls": 0,
+  "id": "D407_COUNT_NATIVE_OPERATION_V043G",
+  "preexecution_decision": {
+    "native_error_bound": "a*sqrt2*norm(headgradient)/lambda<=1e-5",
+    "G_outcomes_launched": false,
+    "selected": "relative_baseline_link",
+    "controls": "all new count arms use identical relative mean/prior",
+    "losing_regimes": [
+      "absolute additive common effects",
+      "source baseline uncertainty",
+      "tiny source baseline large target expression"
+    ],
+    "head_grid": false,
+    "reason": "same coefficient prior encodes same dimensionless fold-response;doubling eta=log3 regardless baseline",
+    "query_derivative": "a*sigmoid(eta)",
+    "supersedes": "inverse_softplus_offset head"
+  }
+}

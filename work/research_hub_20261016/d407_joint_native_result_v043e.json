@@ -1,0 +1,238 @@
+{
+  "kind": "REAL_DEVELOPMENT",
+  "synthetic": false,
+  "status": "COMPLETE_FINITE_PROCEDURE_REAL_NEGATIVE_NO_20PERCENT",
+  "comparison": {
+    "protocol_sha": "f1be9682225c67efc0a28406f8934ddcc18c23f77d6cbe6806e41ff52b901d6e",
+    "panel_sha": "e3beff483d7bdf84c4f23f1980d4ecbf9c43e6b549716f7e29329ca722499405",
+    "information_sha": "d863af5c3e5eed2927b0f45420dd324307ffedf582cd6debac3fc79ebf15dece",
+    "reference_identity": "ae012f3349a74163f75b63075bb74a958dcdfe77dccbec53625aecc1ff24c592",
+    "candidate_source_sha": "faad94864dc46ec2d3bc66f451a0231c34a645f859aa482f87e06cddbc0099f2",
+    "reference_source_sha": "b0654c363d6a6678d23416bda664f9325a93ae375cc956977580ccde349ec84c",
+    "estimand": "native_raw_count_MSE",
+    "units": "raw_count_squared",
+    "direction": "lower",
+    "aggregation": "equal_independent_group_mean",
+    "group_unit": "patient",
+    "target_transform": "none",
+    "candidate_metric": "native_raw_count_MSE",
+    "reference_metric": "native_raw_count_MSE",
+    "candidate_units": "raw_count_squared",
+    "reference_units": "raw_count_squared",
+    "candidate_by_group": {
+      "A1": 2.7339442492983927,
+      "B1": 1.4402427931139634,
+      "D1": 4.165968822282566
+    },
+    "reference_by_group": {
+      "A1": 1.6716686433008643,
+      "B1": 1.2752311339419071,
+      "D1": 4.225021695977672
+    },
+    "prospective": true,
+    "independent_groups": false,
+    "strongest_distinct_reference": false,
+    "matched_information": true,
+    "adequate_fitting": true,
+    "controls_complete": true,
+    "qualification_scope": "Exacthead residual and preregistered finite100accepted budget/original12direction probe. Does NOT prove nonconvexstationarity/globaloptimum.",
+    "reference_scope": "Strongest aggregate executed G/F, not globalSOTA"
+  },
+  "risks": {
+    "A1": {
+      "C": 2.7339442492983927,
+      "G": 3.331685040122934,
+      "C0": 1.5663936293538507,
+      "F": 1.6716686433008643
+    },
+    "B1": {
+      "C": 1.4402427931139634,
+      "G": 1.0965068112589431,
+      "C0": 1.2728422965109327,
+      "F": 1.2752311339419071
+    },
+    "D1": {
+      "C": 4.165968822282566,
+      "G": 4.169550317839971,
+      "C0": 4.236669649099966,
+      "F": 4.225021695977672
+    }
+  },
+  "patient_mean_risks": {
+    "C": 2.780051954898307,
+    "G": 2.865914056407283,
+    "C0": 2.3586351916549164,
+    "F": 2.3906404910734813
+  },
+  "gain": -0.16289001431995587,
+  "removal_gain": -0.17866975136061924,
+  "gain_vs_same_adaptation_generic": 0.029959761464938284,
+  "wrapper_fits": 12,
+  "fresh_queries": 12,
+  "all_declared_finite_checks_passed": true,
+  "global_seal_before_score": true,
+  "saved_only_fsum": "PASS",
+  "reports": {
+    "A1": {
+      "C": {
+        "accepted_steps": 100,
+        "initial_objective": 3.6079015372587406,
+        "final_objective": 1.7215134912704548,
+        "projected_gradient": 0.10638299724378514,
+        "probe": {
+          "feasible_trials": 12,
+          "completed_trials": 12,
+          "planned_trials": 12,
+          "all_trials_completed": true,
+          "maximum_raw_risk_scaled_decrease": 0.0,
+          "training_update": false
+        },
+        "final_head_residual": 1.5178830414797062e-18,
+        "seconds": 185.35899999999674
+      },
+      "G": {
+        "accepted_steps": 100,
+        "initial_objective": 1.5451318306041153,
+        "final_objective": 0.7106731196020182,
+        "projected_gradient": 0.031824231706144304,
+        "probe": {
+          "feasible_trials": 12,
+          "completed_trials": 12,
+          "planned_trials": 12,
+          "all_trials_completed": true,
+          "maximum_raw_risk_scaled_decrease": 3.8320979563131915e-05,
+          "training_update": false
+        },
+        "final_head_residual": 3.469446951953614e-18,
+        "seconds": 98.61000000000058
+      },
+      "C0": {
+        "accepted_steps": 0,
+        "initial_objective": null,
+        "final_objective": null,
+        "projected_gradient": null,
+        "probe": null,
+        "final_head_residual": 8.673617379884035e-19,
+        "seconds": null
+      },
+      "F": {
+        "accepted_steps": null,
+        "initial_objective": null,
+        "final_objective": null,
+        "projected_gradient": null,
+        "probe": null,
+        "final_head_residual": null,
+        "seconds": null
+      }
+    },
+    "B1": {
+      "C": {
+        "accepted_steps": 100,
+        "initial_objective": 3.920109796212728,
+        "final_objective": 2.370395094946599,
+        "projected_gradient": 0.32461585278165267,
+        "probe": {
+          "feasible_trials": 12,
+          "completed_trials": 12,
+          "planned_trials": 12,
+          "all_trials_completed": true,
+          "maximum_raw_risk_scaled_decrease": 0.0,
+          "training_update": false
+        },
+        "final_head_residual": 1.734723475976807e-18,
+        "seconds": 187.625
+      },
+      "G": {
+        "accepted_steps": 100,
+        "initial_objective": 1.6589063646217277,
+        "final_objective": 0.8214547779556783,
+        "projected_gradient": 0.08963566697802644,
+        "probe": {
+          "feasible_trials": 12,
+          "completed_trials": 12,
+          "planned_trials": 12,
+          "all_trials_completed": true,
+          "maximum_raw_risk_scaled_decrease": 0.0,
+          "training_update": false
+        },
+        "final_head_residual": 4.9873299934333204e-18,
+        "seconds": 102.65600000000268
+      },
+      "C0": {
+        "accepted_steps": 0,
+        "initial_objective": null,
+        "final_objective": null,
+        "projected_gradient": null,
+        "probe": null,
+        "final_head_residual": 1.3010426069826053e-18,
+        "seconds": null
+      },
+      "F": {
+        "accepted_steps": null,
+        "initial_objective": null,
+        "final_objective": null,
+        "projected_gradient": null,
+        "probe": null,
+        "final_head_residual": null,
+        "seconds": null
+      }
+    },
+    "D1": {
+      "C": {
+        "accepted_steps": 100,
+        "initial_objective": 1.0566645694790078,
+        "final_objective": 0.7639924652760361,
+        "projected_gradient": 0.0358274197403106,
+        "probe": {
+          "feasible_trials": 12,
+          "completed_trials": 12,
+          "planned_trials": 12,
+          "all_trials_completed": true,
+          "maximum_raw_risk_scaled_decrease": 0.0,
+          "training_update": false
+        },
+        "final_head_residual": 1.3010426069826053e-18,
+        "seconds": 193.31299999999464
+      },
+      "G": {
+        "accepted_steps": 100,
+        "initial_objective": 0.5689368912504549,
+        "final_objective": 0.3856708051718745,
+        "projected_gradient": 0.015371523761127732,
+        "probe": {
+          "feasible_trials": 12,
+          "completed_trials": 12,
+          "planned_trials": 12,
+          "all_trials_completed": true,
+          "maximum_raw_risk_scaled_decrease": 1.3504266952346633e-05,
+          "training_update": false
+        },
+        "final_head_residual": 1.0842021724855044e-18,
+        "seconds": 100.32799999999406
+      },
+      "C0": {
+        "accepted_steps": 0,
+        "initial_objective": null,
+        "final_objective": null,
+        "projected_gradient": null,
+        "probe": null,
+        "final_head_residual": 4.336808689942018e-19,
+        "seconds": null
+      },
+      "F": {
+        "accepted_steps": null,
+        "initial_objective": null,
+        "final_objective": null,
+        "projected_gradient": null,
+        "probe": null,
+        "final_head_residual": null,
+        "seconds": null
+      }
+    }
+  },
+  "sampled_worker_private_peak_bytes": 79675392,
+  "optimization_limits": "Meaningful finitelearning comparison, no global/localstationarity claim from coarse fixed probe; notable nonzero gradients disclosed. Negative concerns this defined finiteprocedure, not impossibility of jointlearning.",
+  "outcome": "Transferlearning slightly improves ordinaryadaptivegeneric but loses strongestfullH and frozenremoval; no minimumgain.",
+  "full_goals": "BOTH_ACTIVE_UNPROVEN_INCLUDING_CONFIRMATION_MANUSCRIPT_REPRO",
+  "next": "F preservepatient-specific solver/scaler componentlaw, fixpredeclaredpooledfinalrefitmap; exactqualifiedtheta reuse only, newgeneric bankrisk, matched strongcontrols, newadaptiveprospective query test"
+}

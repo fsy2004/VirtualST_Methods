@@ -1,0 +1,23 @@
+{
+  "status": "OPTIMIZATION_INCOMPLETE_NOT_SCORED",
+  "phase": "A1 candidate representation learning",
+  "accepted_steps": 100,
+  "initial_training_objective": 3.6079015372587406,
+  "final_training_objective": 1.9075213506020847,
+  "theta_displacement": 4.50001532952476,
+  "head_residual": 1.734723475976807e-18,
+  "probe": {
+    "feasible_trials": 12,
+    "completed_trials": 12,
+    "planned_trials": 12,
+    "all_trials_completed": true,
+    "maximum_raw_risk_scaled_decrease": 0.0002261589281555903,
+    "training_update": false
+  },
+  "seconds": 200.63999999999942,
+  "query_targets_read": false,
+  "scientific_gain": null,
+  "source_snapshot": "d407_joint_native_v043e_run01.py",
+  "outcome": "Scalar-BB joint native learner did not meet unchanged projected direction adequacy before100accepted cap. Preserveunqualifiedstate; change finiteoptimizer to matched coldL-BFGS, not threshold/data or scientificmodel.",
+  "full_goals": "BOTH_ACTIVE_UNPROVEN"
+}

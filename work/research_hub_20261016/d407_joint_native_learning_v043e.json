@@ -1,0 +1,30 @@
+{
+  "source": "https://arxiv.org/pdf/1805.08136",
+  "D_documentation": "original scattering Methods read and early equations communicated; final D source not reviewed by this owner",
+  "query": "saved theta+final scaler+beta+b, H-only no solver",
+  "representation": "shared token768->8 tanh;role q=q0+U nativeXY;score=q^T v+t^T tokenXY+logweight;attention8+CLS8 perrole=>32",
+  "objective": "0.5*(raw masked R_b(clip0 headfit_a)+R_a(clip0 headfit_b))+.01/2*||theta-theta0||²",
+  "consumer": "root constructive review then implementation; no E numerical release",
+  "status": "OPEN_CONSTRUCTION",
+  "inner": "masked native .5SSE + .1/(2G)||beta||²; lambda=.1/G; support-only fixed baseline;D=[phi/sqrt32,1]",
+  "comparators": [
+    "sameadapter sameadaptation conventional profiled native ERM",
+    "frozenadapter removal",
+    "preserved fulltokenF and ordinaryH"
+  ],
+  "finite": "100 accepted projected steps;12 Armijo halfsteps;seed405;initialstep1",
+  "gradient": "d beta=A^-1(dc-dA beta); no stopgradient",
+  "mechanism": "patient-transfer native-risk differentiation through exact ridge into fulltoken attention/value representation",
+  "open": [
+    "independent challenge",
+    "stationarity/timecard",
+    "adapter autograd resources",
+    "two-patient meta-overfit",
+    "final training-size/scaler shift"
+  ],
+  "fit_calls": 0,
+  "read": "Methods3.1-3.2 eq2-5",
+  "id": "D407_JOINT_NATIVE_LEARNING_V043E",
+  "vjp": "t=A^-1 Q^T e; dQ=e beta^T; dX=W(r-Xbeta)t^T-W(Xt)beta^T; stream feature adjoints",
+  "preprocessing": "support-only perrole token weighted channel moments, sourceequal,scale floor1e-5; same transform CLS;finalbothrefit"
+}

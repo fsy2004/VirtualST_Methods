@@ -1,0 +1,89 @@
+{
+  "kind": "REAL_DEVELOPMENT",
+  "synthetic": false,
+  "status": "ADEQUATE_REAL_NEGATIVE_NO_20PERCENT",
+  "comparison": {
+    "protocol_sha": "59c2d11d038b4b07b2969ead50038adb3b055ea831351968f7035cffedc1f739",
+    "panel_sha": "e3beff483d7bdf84c4f23f1980d4ecbf9c43e6b549716f7e29329ca722499405",
+    "information_sha": "f2ec70e794577a8c2807fdcc7c455563d63cb830f4a340a858f49b1b89f98b11",
+    "reference_identity": "ae012f3349a74163f75b63075bb74a958dcdfe77dccbec53625aecc1ff24c592",
+    "candidate_source_sha": "b0654c363d6a6678d23416bda664f9325a93ae375cc956977580ccde349ec84c",
+    "reference_source_sha": "b0654c363d6a6678d23416bda664f9325a93ae375cc956977580ccde349ec84c",
+    "estimand": "native_raw_count_MSE",
+    "units": "raw_count_squared",
+    "direction": "lower",
+    "aggregation": "equal_independent_group_mean",
+    "group_unit": "patient",
+    "target_transform": "none",
+    "candidate_metric": "native_raw_count_MSE",
+    "reference_metric": "native_raw_count_MSE",
+    "candidate_units": "raw_count_squared",
+    "reference_units": "raw_count_squared",
+    "candidate_by_group": {
+      "A1": 2.3260482633075585,
+      "B1": 1.2889674661447974,
+      "D1": 4.185507962736173
+    },
+    "reference_by_group": {
+      "A1": 1.6716686433008643,
+      "B1": 1.2752311339419071,
+      "D1": 4.225021695977672
+    },
+    "prospective": true,
+    "independent_groups": false,
+    "strongest_distinct_reference": false,
+    "matched_information": true,
+    "adequate_fitting": true,
+    "controls_complete": true,
+    "reference_scope": "Strongest aggregate executed samefullH F/M/G; no globalSOTA or independentconfirmation claim"
+  },
+  "risks": {
+    "A1": {
+      "C": 2.3260482633075585,
+      "F": 1.6716686433008643,
+      "M": 2.1529687738665015,
+      "G": 2.157268900818511,
+      "C0": 2.2738325280068645
+    },
+    "B1": {
+      "C": 1.2889674661447974,
+      "F": 1.2752311339419071,
+      "M": 1.260519731406591,
+      "G": 1.2591332428843391,
+      "C0": 1.2832168771810797
+    },
+    "D1": {
+      "C": 4.185507962736173,
+      "F": 4.225021695977672,
+      "M": 4.1501705415531305,
+      "G": 4.150704886117794,
+      "C0": 4.171685655122154
+    }
+  },
+  "patient_mean_risks": {
+    "C": 2.600174564062843,
+    "F": 2.3906404910734813,
+    "M": 2.5212196822754076,
+    "G": 2.5223690099402147,
+    "C0": 2.576245020103366
+  },
+  "gain": -0.08764767173138344,
+  "removal_gain": -0.009288535745919368,
+  "wrapper_fits": 15,
+  "model_fits_including_inner": 105,
+  "fresh_queries": 15,
+  "all_fitting_qualified": true,
+  "sealed_before_score": true,
+  "independent_saved_only_fsum": "PASS",
+  "source_equivalent_technical_repairs": [
+    "run01 firstcandidatefit90s incomplete no score; raster/cache equivalent repair",
+    "run02 strongflattenedreference90s incomplete no score; blockedGram equivalent repair",
+    "run03 completes under same90/30/1200 caps, same formulas/grid/inputs/thresholds"
+  ],
+  "H_bank": "All108full197 bothroles original14paramsunchanged, samebank reusednoadditionalforward",
+  "sampled_fit_query_private_peak_bytes": 104222720,
+  "outcome": "Secondorder scattering does not improve actual native conditional mean risk versus fulltoken reference or secondorder removal. Do not tune/retry frozenD.",
+  "novelty_scope": "Knownrepresentationtransfer tested as adaptive candidate, no molecular mechanism claim",
+  "full_goals": "BOTH_ACTIVE_UNPROVEN_INCLUDING_CONFIRMATION_MANUSCRIPT_REPRO",
+  "next": "Substantive joint image/tissue/molecular-native learning reconstruction E, not another fixedfeaturehead/kernel/penalty/gate recipe; completeoriginalMethods/finitealgorithm/adaptationmatchedgenericcontrol before any newrealrun"
+}

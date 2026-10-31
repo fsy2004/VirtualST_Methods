@@ -1,0 +1,19 @@
+{
+  "id": "D407_COUNT_NATIVE_CHALLENGE_V043G",
+  "status": "OPEN_CONSTRUCTION",
+  "convexity": "h=s exp(-mu)+y*r*(r-exp(-mu))>=0; A>=lambda I",
+  "stable_repair": "small-mu series for r and r-exp(-mu), stable logsoftplus",
+  "vjp": "-Wu vT-Wh(Xv)betaT plus query e betaT",
+  "certificate_limit": "head residual bounds parameter/prediction error, not implicit gradient automatically",
+  "controls": [
+    "same-count-bank generic cold",
+    "frozen count bank",
+    "best nativeSSE Gbank/M/fullF"
+  ],
+  "arrays_read": false,
+  "fits": false,
+  "full_goals": "BOTH_ACTIVE_UNPROVEN",
+  "pre_first_test_decision": "Choose relative mean mu=(b/log2)*softplus(D beta), one version before scientific outcomes; original inverse-offset law superseded as prior choice not bug",
+  "relative_units": "doubling eta=log3; baseline log derivative1/(2log2); expected curvature b/(4log2²)",
+  "losing_regime": "equal absolute effects, small noisy baseline and unseen emergence, capture-scale shift, high-a numerical amplification"
+}

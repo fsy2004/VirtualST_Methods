@@ -1,0 +1,205 @@
+{
+  "status": "COUNT_NATIVE_CONSTRUCTED_PASS",
+  "scientific_evidence": false,
+  "real_arrays_read": false,
+  "source_sha256": "4fb20e48476b2634db3c51eeddb75610187498bcf580be025350682aaaaa9685",
+  "reference_negative_checks": [
+    "source",
+    "panel",
+    "state_sha",
+    "fold"
+  ],
+  "checks": [
+    "beta0 nativebaseline and common doublingeta=log3 across1e-5..1e4 baselines",
+    "strict registered linearG reference ancestry/no-refit and four negativechecks",
+    "stable scalar tails/convex observed h against Decimal",
+    "independent dense Newton head minimum inclzero gene",
+    "nontrivial native mean error bound conditional on theta",
+    "incomplete head fails before outer/query",
+    "implicit fullchain transfer/generic FD plus tighter-head sensitivity",
+    "G256units/allmasks/zeros",
+    "threecoldmode finitefit/query freshsaved no headsolver",
+    "production196x768 analytic adapterVJP"
+  ],
+  "stable_increment_max_decimal_error": 5.329070518200751e-15,
+  "production_head": {
+    "seconds": 0.12917729999753647,
+    "rows": 36,
+    "genes": 256,
+    "adjoint_normalized_residual": 3.506673386826272e-17,
+    "memory": {
+      "private_bytes": 67100672,
+      "RSS_bytes": 47247360,
+      "peak_RSS_bytes": 52502528,
+      "OS_peak_commit_bytes": 72044544,
+      "available_bytes": 4463951872
+    },
+    "heterogeneous_sparse_integer": true,
+    "all_zero_gene": true,
+    "rare_large_count": 50,
+    "report": {
+      "status": "QUALIFIED",
+      "newton_updates": 3,
+      "maximum_normalized_head_residual": 9.584238939603826e-11,
+      "maximum_native_mean_error_bound": 2.427130776457801e-07,
+      "head_objective": 0.905918536345654,
+      "maximum_gap_bound": 1.1757777414581537e-17,
+      "unavailable_genes": 0,
+      "ledger": [
+        {
+          "iteration": 0,
+          "unqualified_genes": 256,
+          "maximum_normalized_score": 0.002686030993745701,
+          "maximum_native_mean_error_bound": 22.628138706593578
+        },
+        {
+          "iteration": 1,
+          "unqualified_genes": 255,
+          "maximum_normalized_score": 8.888451531985471e-05,
+          "maximum_native_mean_error_bound": 0.7487966989990855
+        },
+        {
+          "iteration": 2,
+          "unqualified_genes": 1,
+          "maximum_normalized_score": 6.184859116479831e-07,
+          "maximum_native_mean_error_bound": 0.005210358714933552
+        },
+        {
+          "iteration": 3,
+          "unqualified_genes": 0,
+          "maximum_normalized_score": 9.584238939603826e-11,
+          "maximum_native_mean_error_bound": 2.427130776457801e-07
+        }
+      ]
+    }
+  },
+  "tail_metrics": [
+    {
+      "eta": -1000.0,
+      "mu": 0.0,
+      "logmu": -998.6916671803498,
+      "u": -3.0,
+      "h": 0.0
+    },
+    {
+      "eta": -100.0,
+      "mu": 1.3764281111277095e-43,
+      "logmu": -98.69166718034982,
+      "u": -3.0,
+      "h": 1.934439507530835e-43
+    },
+    {
+      "eta": -20.0,
+      "mu": 7.62626839516321e-09,
+      "logmu": -18.6916671813804,
+      "u": -2.999999989282001,
+      "h": 1.0717998794621796e-08
+    },
+    {
+      "eta": -10.0,
+      "mu": 0.0001679759271023992,
+      "logmu": -8.691689879885306,
+      "u": -2.999763930567494,
+      "h": 0.00023605923069849438
+    },
+    {
+      "eta": 0.0,
+      "mu": 2.5646445680717975,
+      "logmu": 0.9418198990685145,
+      "u": -0.31404256133344477,
+      "h": 1.4040054550874832
+    },
+    {
+      "eta": 20.0,
+      "mu": 74.00000000762627,
+      "logmu": 4.304065093307228,
+      "u": 3.5499999926983636,
+      "h": 0.007500007284632161
+    },
+    {
+      "eta": 1000.0,
+      "mu": 3700.0,
+      "logmu": 8.216088098632316,
+      "u": 3.697,
+      "h": 3e-06
+    }
+  ],
+  "head": {
+    "status": "QUALIFIED",
+    "newton_updates": 3,
+    "maximum_normalized_head_residual": 2.0482260985831875e-16,
+    "maximum_native_mean_error_bound": 1.002948594582602e-14,
+    "head_objective": 0.4391862251400063,
+    "maximum_gap_bound": 4.195230150917305e-31,
+    "unavailable_genes": 0,
+    "ledger": [
+      {
+        "iteration": 0,
+        "unqualified_genes": 2,
+        "maximum_normalized_score": 0.08172399165298065,
+        "maximum_native_mean_error_bound": 4.001753645690512
+      },
+      {
+        "iteration": 1,
+        "unqualified_genes": 1,
+        "maximum_normalized_score": 0.0006237998108033092,
+        "maximum_native_mean_error_bound": 0.030545414101443354
+      },
+      {
+        "iteration": 2,
+        "unqualified_genes": 1,
+        "maximum_normalized_score": 3.4912012026877744e-08,
+        "maximum_native_mean_error_bound": 1.709525790176617e-06
+      },
+      {
+        "iteration": 3,
+        "unqualified_genes": 0,
+        "maximum_normalized_score": 2.0482260985831875e-16,
+        "maximum_native_mean_error_bound": 1.002948594582602e-14
+      }
+    ]
+  },
+  "native_error_bound": {
+    "actual": 0.013644195297003775,
+    "bound": 0.2005144264581227
+  },
+  "gradients": {
+    "transfer": {
+      "max_directional_error": 9.44335061536794e-12,
+      "tightened_head_gradient_difference": 1.5994809643427033e-11,
+      "head_residual": 2.956097717802534e-11,
+      "adjoint_residual": 5.846146801310617e-16
+    },
+    "generic": {
+      "max_directional_error": 3.263927756541607e-12,
+      "tightened_head_gradient_difference": 7.457631734375525e-12,
+      "head_residual": 2.956097717802534e-11,
+      "adjoint_residual": 7.47048648788633e-17
+    }
+  },
+  "gene256_objective_difference": 2.553290912032935e-11,
+  "modes": {
+    "transfer": {
+      "status": "OPTIMIZATION_INCOMPLETE",
+      "accepted_steps": 3,
+      "head_residual": 6.043238942781484e-13
+    },
+    "generic": {
+      "status": "OPTIMIZATION_INCOMPLETE",
+      "accepted_steps": 3,
+      "head_residual": 7.933296652651738e-13
+    },
+    "frozen": {
+      "status": "QUALIFIED",
+      "accepted_steps": 0,
+      "head_residual": 3.129964748049975e-11
+    }
+  },
+  "production_row": {
+    "forward_vjp_seconds": 0.0032995000074151903,
+    "directional_error": 5.806932712459911e-11
+  },
+  "output": "work/d407_count_native_constructed_v043g/check_8e7f5dfc875c",
+  "seconds": 2.7339999999967404,
+  "returncode": 0
+}

@@ -1,39 +1,14 @@
-CURRENT VERIFIED /2026-11-01: V043 actual01a192cf-2fe8-7b32-b0df-0bfe778c0c84
-sole owner epoch4. V042 and all predecessors permanent ALLSTOP. Actual ACK, final8
-plus7 and journal replay verified in work/research_hub_20261016/hub043_takeover_verified.json.
-PLAN21.20/scientific integration V043 govern current work; historical transfers
-below are provenance. Root42/app32, next45/35; no new compaction/creation event.
+# Current observed V043 compaction / 2026-11-01
 
-# FINAL TRANSFER PREPARED V042 -> V043 / 2026-11-01
-
-Actual successor 01a192cf-2fe8-7b32-b0df-0bfe778c0c84, parent 01a1917d-0459-71d1-9e6c-2128341ea36b.
-Independent39 critical+7 parked pins matched. Root42/app32, prior review40/30
-complete, next45/35. PLAN21.19/full goals ACTIVE_UNPROVEN. Stable20percent not
-established: A1gain21.077percent,D1gain4.136percent,B1optimizationNA,full3primaryNA;
-available2 descriptive13.5529percent. No server/data expansion/frozenfold retry.
-All scientific/source/canonical/Git writers STOP on actual-ID FINAL_ACK dispatch.
-V042 retains graph epoch3 until ONE final graph-only transfer to V043 epoch4;
-then V042 permanent ALLSTOP. V043 stays READONLY until ACK, final pins/parked7
-and same-journal epoch4 verified. No source/fit effect is replayed.
-Receipt manifests/continuation_20261101_hub_v042.json. Historical flags create
-no new event. Exact next substantive method/finite-learning reconstruction in STATE.
-
-FINAL TRANSFER PREPARED /2026-10-31: actual V040 compaction creates exactly ONE
-V041 01a19081-3bfd-7892-8b14-23aafb13e512, sole Desktop/VirtualST_Methods main.
-Parent V040 01a18f5c-38a6-7731-953c-439f1de72f06; all earlier owners ALLSTOP.
-Independent30 critical+7 parked pins matched. Receipt:
-manifests/continuation_20261031_hub_v040.json. Root40/app30; BOTH integrated reviews
-DUE after transfer BEFORE new scientific release; prior35/25complete.
-The new research graph requires atomic two-phase handoff: dispatch actual-ID
-FINAL_ACK with all scientific/canonical/Git writes stopped; successor waits READONLY.
-Parent may perform ONLY one final graph metadata transfer using its existing epoch1
-lease and actual dispatched ACK receipt. On that event child is owner epoch2 and
-parent permanent ALLSTOP. Child verifies ACK, final pins and epoch2 before writing.
-This final graph-only transaction is the explicit narrow exception to step5's
-ordinary stop-on-ACK rule; it prevents competing writers and fabricated ACK flags.
-No source/fit/tool effect is replayed. Both scientific goals and full mandate remain
-ACTIVE_UNPROVEN. Three D406 actual research actions closed, next actual adequacy
-consumer and fair real discrimination remain OPEN; no model job or held score.
+V043 01a192cf-2fe8-7b32-b0df-0bfe778c0c84 sole owner epoch4 pending actual-ID
+FINAL_ACK and one same-journal transfer to one actual successor epoch5; then V043
+permanent ALLSTOP. Prior owners stay ALLSTOP. Root43/app32 before ONE successor33,
+next reviews45/35. All writers/jobs stopped, graphrev305 no RESERVED attempts.
+Five complete minimum comparisons failed20%; G run01 optimization incomplete,
+NO score. Both full goals/confirmation/manuscript/repro ACTIVE_UNPROVEN.
+Read current PLAN21.28/STATE/HANDOFF, which supersede old A1 weak-pool claims.
+Receipt manifests/continuation_20261101_hub_v043.json. Historical flags do not
+create another event. Same sole repo/local limits, parked7 and sealed cases persist.
 
 # Continue after an observed actual compaction
 

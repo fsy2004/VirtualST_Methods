@@ -1,0 +1,25 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "1e54db3acebbead8e31c1a9268e55b9de8868af8bac8779a30ce6883a49f999b",
+    "admission_event_id": "V043f.begin_one_operatorbank_real",
+    "node_id": "D407_PATIENT_OPERATOR_BANK_LOCAL_REAL_V043F",
+    "node_version": "eb0451c94b22e6bf2d1352b5d649f67416a2a30123cf8f70ece7d3a84e9ba85e",
+    "semantic_key": "ae8e63cd0b1bdddd3d800d7daeaf68914d5bc60632ffadafe661c9be289782c2",
+    "premise_key": "d1134a78f736ac8515bb9e2a087a5277dac87b252cc22127d0cc30430e3eb775",
+    "job": {
+      "card_sha": "70d0d0894d8455341d9c9411526d65328568e2787f35b540d60a8b55673b1005",
+      "source_sha": "6b402db3faa7cd364783f19389079eb2da0350bb7dd83b3f2cae126f5eba73c0",
+      "input_sha": "24773c48edb24a7f345582325434937dfd5d6c449f97c05bd26d7a3633839f51",
+      "config_sha": "f577b58ee412ac4af85c66eb5e428c349a9099fb4fabec2cc7cfcc5423e3a65e",
+      "protocol_id": "D407_PATIENT_OPERATOR_BANK_NATIVE_V043F"
+    },
+    "job_key": "f07f549fd701475c92b352d442d8b645c889297285a4c1ce2b1eca6cedd3a7ec",
+    "ordinal": 1,
+    "status": "RESERVED",
+    "real_fit": true,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

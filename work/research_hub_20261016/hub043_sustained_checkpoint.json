@@ -1,22 +1,100 @@
 {
   "owner": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
   "epoch": 4,
-  "plan": "21.23",
-  "full_goals": "BOTH_ACTIVE_UNPROVEN_INCLUDING_CONFIRMATION_MANUSCRIPT_REPRO",
-  "latest_user": "Continue sustained construction through actual minimal real check",
-  "completed_real_results": [
-    "d407_spectral_native_result_v043b.json",
-    "d407_occurrence_native_result_v043c.json"
-  ],
-  "both_outcomes": "ADEQUATE_REAL_NEGATIVE_PRESERVE_NO_RETRY",
-  "active_authors": [
-    "/root/whole_method_v043",
-    "/root/constructive_challenge_v043",
-    "/root/minimum_runner_v043b"
-  ],
-  "active_input_probe": null,
+  "plan": "21.28",
   "numeric_fit_live": false,
-  "exact_next": "V043D original Methods wholeH/scattering complete method and samefullH strongcontrols; Sol isolated source/constructedchecks only; no actual D scientificfit yet. Finalize/pin then new prospective all3 realminimum, preserve all b/c negatives.",
-  "event": "No actual compaction observed in V043; no new chat event",
-  "input_probe_result": "d407_full_h_probe02_v043d/result.json PASS"
+  "completed_real_results": [
+    {
+      "path": "work/research_hub_20261016/d407_spectral_native_result_v043b.json",
+      "status": "ADEQUATE_REAL_NEGATIVE_NO_20PERCENT",
+      "patient_mean_risks": {
+        "C": 2.634189910225365,
+        "J": 2.643160819246095,
+        "R": 2.594184871233035,
+        "K": 2.503712778349969,
+        "C0": 2.645170658261551
+      },
+      "gain": -0.052113458462030415,
+      "source_pin": {
+        "path": "work/research_hub_20261016/d407_spectral_native_result_v043b.json",
+        "bytes": 3867,
+        "sha256": "9ba405694b4579177818cc8757dc50e077d97be971346973b8dcdd5465540a75"
+      }
+    },
+    {
+      "path": "work/research_hub_20261016/d407_occurrence_native_result_v043c.json",
+      "status": "ADEQUATE_REAL_NEGATIVE_NO_20PERCENT",
+      "patient_mean_risks": {
+        "C": 2.50378608308638,
+        "H": 2.4443517254017215,
+        "K": 2.503712778349969
+      },
+      "gain": -0.024314977696137552,
+      "source_pin": {
+        "path": "work/research_hub_20261016/d407_occurrence_native_result_v043c.json",
+        "bytes": 2971,
+        "sha256": "a2332dcb7b8518acd5ba189f50cd0151b67c9d0217c28d491a588c969a551682"
+      }
+    },
+    {
+      "path": "work/research_hub_20261016/d407_whole_histology_result_v043d.json",
+      "status": "ADEQUATE_REAL_NEGATIVE_NO_20PERCENT",
+      "patient_mean_risks": {
+        "C": 2.600174564062843,
+        "F": 2.3906404910734813,
+        "M": 2.5212196822754076,
+        "G": 2.5223690099402147,
+        "C0": 2.576245020103366
+      },
+      "gain": -0.08764767173138344,
+      "source_pin": {
+        "path": "work/research_hub_20261016/d407_whole_histology_result_v043d.json",
+        "bytes": 3766,
+        "sha256": "729b7de03b11ce06a3325bc0b80a56f8bf290246c204e1ed98b06af1822ac0ff"
+      }
+    },
+    {
+      "path": "work/research_hub_20261016/d407_joint_native_result_v043e.json",
+      "status": "COMPLETE_FINITE_PROCEDURE_REAL_NEGATIVE_NO_20PERCENT",
+      "patient_mean_risks": {
+        "C": 2.780051954898307,
+        "G": 2.865914056407283,
+        "C0": 2.3586351916549164,
+        "F": 2.3906404910734813
+      },
+      "gain": -0.16289001431995587,
+      "source_pin": {
+        "path": "work/research_hub_20261016/d407_joint_native_result_v043e.json",
+        "bytes": 8506,
+        "sha256": "35cc14d48e5ec04e6e969710ce98ac7fd2e959fef3c2a9510f12df2690d74f44"
+      }
+    },
+    {
+      "path": "work/research_hub_20261016/d407_patient_operator_result_v043f.json",
+      "status": "COMPLETE_FINITE_PROCEDURE_REAL_NEGATIVE_NO_20PERCENT",
+      "patient_mean_risks": {
+        "C": 2.3188980130343313,
+        "G": 2.2990074956873094,
+        "C0": 2.3754349909337584,
+        "F": 2.3906404910734813,
+        "P": 2.780051954898307,
+        "M": 2.3105075828556743
+      },
+      "gain": -0.008651784469748014,
+      "source_pin": {
+        "path": "work/research_hub_20261016/d407_patient_operator_result_v043f.json",
+        "bytes": 3759,
+        "sha256": "302f97191de41ca5f8f508b021013925c26e7b4d289e5a57c126dd9039cd4c49"
+      }
+    }
+  ],
+  "current_count_terminal": {
+    "path": "work/research_hub_20261016/d407_count_native_terminal_v043g.json",
+    "bytes": 837,
+    "sha256": "8a8844531d86f0c3f66ea04f6b8da0f6eff9ddfa6f2cffd01792d60d7fdaab6b"
+  },
+  "event": "HUB_V043_20261101_OBSERVED_AUTOMATIC_COMPACTION",
+  "exact_next": "STATE.md",
+  "full_goals": "BOTH_ACTIVE_UNPROVEN",
+  "checkpoint": "work/research_hub_20261016/hub043_compaction_checkpoint.json"
 }

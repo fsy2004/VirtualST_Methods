@@ -1,0 +1,62 @@
+{
+  "schema": "d407.whole_histology_interface.v043d",
+  "status": "CONSTRUCTED_SOURCE_ONLY_NOT_REAL_RELEASE",
+  "variant": "ORIGINAL14_FULL197_WEIGHTED_SCATTERING_V043D",
+  "api": {
+    "fit": "fit(fields,config)->(state,report); each field=dict(case,ids,rows,bank,y,mask)",
+    "predict": "predict(state,h,config)->native nonnegative matrix; h=dict(case,ids,rows,bank), NO y/mask",
+    "bank": "bank is absolute path to NEW H-only bank.json; row identity binds ids+case; tokens mmap[n,2,197,768]float32; weights mmap[n,196]float64; positions mmap[n,2]float64; original14 hashes+provider perfileancestry are mandatory producer provenance.",
+    "state": "Numeric arrays mean/scale/nativealpha/baseline/trainrowindices; JSON meta pins H-only bank manifest and source config/panel/training IDs/cases. Model revalidates manifest and all memmapped dependencies on load; optimizer and targets never saved in deployment."
+  },
+  "equations": {
+    "graph": "Aij=sqrt(wi*wj) on undirected verified rowmajor raster4-neighbors; P=I-(D-A)/(2 maxdegree), P=I isolated",
+    "filters": "I-P, P-P^2, P^2-P^4",
+    "candidate": "perrole mean,std,3 weighted mean abs(Psij Z),3 weighted mean abs(Psik abs(Psij Z)) for j<k; roleCLS kept separately; 13824 features at d768",
+    "removal": "exact secondorder removal; 9216 features",
+    "moment": "weighted mean/std perrole+bothCLS;4608features",
+    "flattened": "all local/context197 tokens in fixed order;302592features; single-row normalization/distance streaming",
+    "generic_pair": "finite RN-style sharedpair map: seed405 Rademacher projection32; edgeweighted mean endpoint sum/absolute difference/product; plus same mean/std/CLS. Not learned universal RN or identified cells.",
+    "native": "perpatiententry weights mask/(P*observed_patient); fixed observed weighted native baseline per gene; exact ridge dual against Gaussian H kernel. All measured zeros included; scalar fractions .05,.2,.8 chosen by inner1->1 rawMSE, final fit2; every feature mean/scale and median distance bandwidth learned only in actual training scope."
+  },
+  "resources": "CPU original14 frozen/noautograd one support per providerreadrows; all selected108supports streamed into ~125MiB memmap with no entire raw-bank load. Producer exits before NumPy fits. Compact features cached per fit bank; flattened streams normalized support pairs. Parent handles metadata only until separate score. Q.supervise overall<=1200s, childprivate<=3GiB, OSavailable>=2GiB.",
+  "commands": {
+    "run": "python -B -m work.research_hub_20261016.d407_whole_histology_runner_v043d --mode run --card NEW_CARD.json --sha EXTERNAL_SHA",
+    "score": "same module --mode score --card SAME_CARD.json --sha SAME_SHA",
+    "recheck": "same module --mode recheck --output SAME_OUTPUT --sha CARD_SHA",
+    "constructed": "python -B -m work.research_hub_20261016.d407_whole_histology_check_v043d"
+  },
+  "card_additions": {
+    "status": "ROOT_FROZEN_WHOLE_H_V043D",
+    "root_execution_approved": true,
+    "owner": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
+    "epoch": 4,
+    "variant": "ORIGINAL14_FULL197_WEIGHTED_SCATTERING_V043D",
+    "grid_order_assertion": "ROWMAJOR_14x14_VERIFIED_CACHE_IO",
+    "cases": [
+      "A1",
+      "B1",
+      "D1"
+    ],
+    "seed": 405,
+    "roi": 36,
+    "panel": "exact256ordered",
+    "ids": "dict case:exact36ordered IDs from frozen H-only selected ROI metadata",
+    "hard_seconds": 1200,
+    "producer_seconds": 600,
+    "fit_seconds": 90,
+    "query_seconds": 30,
+    "recovery": "pin existing d405_full_information_recovery_v039.json",
+    "H_audit": "pin existing d405_fitting_payload_v039.json Hmetadata only inproducer",
+    "target_manifest": "work/research_hub_20261016/energy_ownfit_local_qualification_v002/run01/ownfit/image_bank/bank.json",
+    "folds": "percase train other2,packet pinned old trainRNA/noheldtarget packet; array_sha256[case_ids] for shared seal checker. Packet x/raw_x NEVER used as newH features.",
+    "arms": "exact five unique IDs; configs mode scattering/removal/moment/flattened/generic_pair plus seed405. statuses [QUALIFIED], diagnostic_bounds maximum_gap_ratio<=1e-4; candidate scattering, removal removal, other3references. Root sets all roles prospectively.",
+    "source_pins": "all currentnew modules +immutable b runner/Q/helper/engine +producer fullH/original14/cache_io/pretrained_tail complete dependency closure; rawprefix physical provenance verified by provider.",
+    "truth_audit": "same pinned original d405 audit accessible only separate root score after all5all3sealed",
+    "output": "NEW exclusive private work directory"
+  },
+  "score": "Reuse immutable b score/recheck functions directly after NEW fullH card/identity/source validation; raw native counts mask and observed zeros; strongest reference by min MEAN patient risk, never case stitching.",
+  "scope": "Two prior adequate pooled-input negatives remain frozen. New H variant has unknown numerical ranking; construction/software tests do not establish utility, causality, biological identification or novelty. No actual fullH producer/fit release from this interface.",
+  "efficiency_repair": "run01 exact executed model/runner retained once as *_run01.py. Sparse raster slices replace np.add.at with same graph formula; deterministic H-only descriptor cache keyed bankmanifest SHA/absolute path and row/mode shared across process-local nested calls. No fitted scaler, bandwidth, target or selected config cache. Actual same-shape FP64 equivalence checked on invented197x768 data; no parameter/grid/endpoint/cap change.",
+  "precomputed_H_bank": "Optional NEWcard dict(path,sha256,original14_state_sha256), path exactly preserved run01/H_bank/bank.json; full manifest hash, all three member hashes/dtypes/shapes, exact ordered108IDs/cases, role/grid/weights and original14 state validated before reuse. No producer rerun and no original/model data regeneration. New output contains H_bank_reuse.json reference; previous bank immutable. Fits/query still fresh processes; no trainer resume.",
+  "distance_efficiency_repair": "Executed run02 model407a2ff and runner313c43 preserved once as *_run02.py. Gram now blocks feature dimensions<=8192 into N x block float64 (72 x8192 ~4.7MB), accumulates squared norms and BLAS crossproducts, distance=max(0,(normleft+normright-2cross)/D); equalrow diagonal exactlyzero. Flattened blocks are sliced directly from immutable float32 token mmap before float64 conversion. Compact blocks use H-only cache. Same feature normalization/kernelbandwidth/scalar/grid/controls/native metric and 90/30/1200 caps; no mathematical model change."
+}

@@ -1,0 +1,22 @@
+{
+  "status": "OPTIMIZATION_INCOMPLETE_NOT_SCORED",
+  "candidate": "A1C returned100accepted qualified under declaredfinite12directions; gnorm.117 so no stationarity/globalproof",
+  "generic": {
+    "accepted_steps": 100,
+    "training_objective_initial": 1.5451318306041153,
+    "training_objective_final": 0.7218893228061923,
+    "probe": {
+      "feasible_trials": 12,
+      "completed_trials": 12,
+      "planned_trials": 12,
+      "all_trials_completed": true,
+      "maximum_raw_risk_scaled_decrease": 0.00012433346186161557,
+      "training_update": false
+    },
+    "seconds": 97.28100000000268
+  },
+  "query_targets_read": false,
+  "scientific_gain": null,
+  "repair": "Retain ALL positivecurvature pairs from unchangedmax100steps (about10MiB instead arbitrary truncation8), SAMEC/Gcoldseed, unchangedmodel/caps/\u03bb/rho/threshold/data, not a memorysize grid or outcome-based selection",
+  "full_goals": "BOTH_ACTIVE_UNPROVEN"
+}

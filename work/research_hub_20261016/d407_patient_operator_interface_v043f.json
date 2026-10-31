@@ -1,0 +1,87 @@
+{
+  "schema": "d407.patient_operator_interface.v043f",
+  "status": "CONSTRUCTED_SOURCE_ONLY_NOT_REAL_RELEASE",
+  "variant": "PATIENT_OPERATOR_BANK_V043F",
+  "api": {
+    "fit": "fit(fields,config)->state/report; fields two dict(case,ids,rows,bank,y,mask). Same immutable fullH bank and target masks/counts.",
+    "predict": "predict(state,h,config), h=dict(case,ids,rows,bank); NO y/mask. For bank state averages complete source-specific clipped means; pooled comparator delegates exact E.predict.",
+    "state": "theta + stacked2 source means/scales/betas/baselines; JSON sourcecases/IDs/orderedpanel/bankSHA/config/parentpins/equalweights. No rawY, fitting optimizer or pooled head in bank state."
+  },
+  "math": {
+    "source_heads": "Each source s uses own fixed H scaler, native baseline, exact33coefridge W=M/Ns and lambda=.1/G, including penalized residualconstant.",
+    "query": "mean_s max(0,b_s+D_theta(T_s H_query) beta_s); never mean theta/scaler/descriptors, never clip of meanpreclip.",
+    "candidate": "P2 transfer objective exactly frozen E, so reuse only exact registered perouterfold E qualified TERMINAL theta with strict pins. Recompile two sourceheads from trainRNA at fixedtheta; no candidate theta update/warmstart.",
+    "generic": "mean_t rawMSE_t(mean_s clip(sourcehead_s(target_t)))+.01/2||theta-theta0||\u00b2; cold seed405; source-onlyscalers. Both implicit support+queryadjoints, clipping derivative0 atnonpositive, 1/Pensemble factor andtargetriskaverage; rhoonce.",
+    "gradient": "e_st=2 Wout (ensemble-y)*clipprime/Pbranch. v=A_s^-1 Q_stT e; dQ=e betaT; dX=Ws residual vT-Ws(Xv)betaT. Sumsourceadjoints thenstreamadapterVJP; self-map addsboth. P2candidate loss/fullgradient equality tested.",
+    "finite": "Exact frozen E fullhistory100 optimizer core copied into F with new objective closure; no monkeypatch. Same100accepted/solver240TOTAL including30probe/worker300, ball/rho/lambda/12Armijo/descentfallback/12completePGprobe<=1e-4. No stationarity/global optimum claim."
+  },
+  "ancestry": {
+    "parents": "Newcard parents[outercase] schema below; no choices by heldoutcomes.",
+    "schema": {
+      "card": {
+        "path": "PIN_PARENT_E_RUN03_CARD.json",
+        "sha256": "EXTERNAL_PARENTCARD_SHA"
+      },
+      "fit_result": {
+        "path": "PARENT_OUTPUT/OUTER/C_fit/fit_result.json",
+        "sha256": "SHA"
+      },
+      "state_arrays": {
+        "path": "PARENT_OUTPUT/OUTER/C_fit/state_arrays.npz",
+        "sha256": "SHA"
+      },
+      "state_meta": {
+        "path": "PARENT_OUTPUT/OUTER/C_fit/state_meta.json",
+        "sha256": "SHA"
+      },
+      "outer_case": "A1_or_B1_or_D1",
+      "arm_id": "registered_Ecandidate_ID",
+      "source_sha256": "faad94864dc46ec2d3bc66f451a0231c34a645f859aa482f87e06cddbc0099f2"
+    },
+    "checks": "Parentcardstatus/seed/roi/panel/sourcepin, registered arm mode/lbfgs100/config, exactterminalartifactpaths andarrays/metaseals, actualqualifiedreport/all12probe, trainingcases/orderedIDs, originalHmanifestSHA and frozenE source bytes. Pooled P state retained exact parentparams; bankstate extracts onlytheta and recompiles heads."
+  },
+  "card": {
+    "status": "ROOT_FROZEN_PATIENT_OPERATOR_V043F",
+    "root_execution_approved": true,
+    "owner": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
+    "epoch": 4,
+    "variant": "PATIENT_OPERATOR_BANK_V043F",
+    "cases": [
+      "A1",
+      "B1",
+      "D1"
+    ],
+    "roi": 36,
+    "seed": 405,
+    "panel": "exact256ordered",
+    "ids": "samepercase36",
+    "folds": "pinnedoriginaltwo-trainRNApackets; trainother2; queryIDarraySHAforseals",
+    "precomputed_H_bank": "exactrun01bank pinned originalmanifest243f.../49dstate andallmemberhashes, immutableDverifier",
+    "parents": "exactperfoldschema above",
+    "arms": "six unique IDs: C=reuse candidate, G=generic reference, C0=frozen removal, F=flattened reference immutableD KRR, P=pooled reference exactparentE, M=mean reference exactweightednativeconstant. Primary strongest reference min_mean_patient_risk among G/F/P/M; removal C0 reported separately.",
+    "generic_config": {
+      "mode": "generic",
+      "seed": 405,
+      "step_rule": "lbfgs",
+      "lbfgs_memory": 100,
+      "max_steps": 100,
+      "solver_seconds": 240,
+      "probe_reserve_seconds": 30
+    },
+    "source_pins": "NEWFmodel/runner+immutableEfaad+immutableDmodel/runner+b runner/Q/helper+canonicalgraphengine completeclosure",
+    "execution_identity": "same actualV043 certificatepin",
+    "truth_audit": "original d405audit pin, rootseparatescoreonlyafter5all3sealed",
+    "hard_seconds": "<=3600",
+    "fit_seconds": "<=300 samegenericopportunity",
+    "query_seconds": "<=30",
+    "output": "NEWexclusiveprivateworkdirectory"
+  },
+  "commands": {
+    "run": "python -B -m work.research_hub_20261016.d407_patient_operator_runner_v043f --mode run --card NEWCARD.json --sha EXTERNAL_SHA",
+    "score": "same module --mode score --card SAMECARD.json --sha SAME_SHA",
+    "recheck": "same module --mode recheck --output SAMEOUTPUT --sha SAME_SHA",
+    "check": "python -B -m work.research_hub_20261016.d407_patient_operator_check_v043f"
+  },
+  "limits": "NEWadaptive queryoperator after Eheldoutnegativeknown; not new independent confirmation or averaging novelty. Algebra gives ensemble risk<=averagebranchrisk, no dominance over best/pooled/fullF. Component/scaler law retained but1componenttraining->2componentdeployment shift persists. All scientific goals unproven.",
+  "native_mean_control": "mode=mean: mean_g=sum_i M/(P*Np)*y /sum_i M/(P*Np), no per-gene patient renormalization; all observed zeros retained and masked values excluded. Exact unpenalized constant optimum, no theta/head optimizer. Query broadcasts mean using H-only IDs/rowcount and bankmetadata, never reads tokenpayload/RNA/solver. Report true constant gradient residual; unavailable fittinggene retained0, not dropped."
+}

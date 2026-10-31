@@ -1,95 +1,14 @@
-# Verified current authority: V043 / 2026-11-01
+# Current observed V043 compaction / 2026-11-01
 
-V043 01a192cf-2fe8-7b32-b0df-0bfe778c0c84 is sole owner after actual-ID FINAL_ACK and
-independent final8 + parked7 verification and same-journal epoch4/revision224 replay; current graph is authoritative at epoch4.
-V042 01a1917d-0459-71d1-9e6c-2128341ea36b and ALL predecessors are permanent ALLSTOP.
-Sole repo/PLAN21.23/full goals unchanged; historical ownership below is provenance.
-Next D407_POST_CONSISTENCY_SUBSTANTIVE_RECONSTRUCTION: original Methods, whole
-H/tissue/molecular/native operation and finite learning, NEW adaptive version.
-Frozen A1/B1/D1 retained without retry/tuning; full3 primary unavailable; two-case
-13.5529percent descriptive only. Both scientific goals, confirmation/manuscript/repro
-ACTIVE_UNPROVEN. No data/server expansion; OS2GiB/private3GiB; C1/EH sealed.
-Receipt work/research_hub_20261016/hub043_takeover_verified.json. Root42/app32;
-next reviews45/35. No new compaction or app creation event.
-
-Construction intake: d407_scientific_integration_v043.json; ordinary distribution
-regression retained as comparator, not useful-method completion. No numerical job.
-
-# FINAL TRANSFER PREPARED V042 -> V043 / 2026-11-01
-
-Actual successor 01a192cf-2fe8-7b32-b0df-0bfe778c0c84, parent 01a1917d-0459-71d1-9e6c-2128341ea36b.
-Independent39 critical+7 parked pins matched. Root42/app32, prior review40/30
-complete, next45/35. PLAN21.19/full goals ACTIVE_UNPROVEN. Stable20percent not
-established: A1gain21.077percent,D1gain4.136percent,B1optimizationNA,full3primaryNA;
-available2 descriptive13.5529percent. No server/data expansion/frozenfold retry.
-All scientific/source/canonical/Git writers STOP on actual-ID FINAL_ACK dispatch.
-V042 retains graph epoch3 until ONE final graph-only transfer to V043 epoch4;
-then V042 permanent ALLSTOP. V043 stays READONLY until ACK, final pins/parked7
-and same-journal epoch4 verified. No source/fit effect is replayed.
-Receipt manifests/continuation_20261101_hub_v042.json. Historical flags create
-no new event. Exact next substantive method/finite-learning reconstruction in STATE.
-
-# V042 current authority / D407 PLAN21.19
-
-V042 01a1917d-0459-71d1-9e6c-2128341ea36b sole owner, same scientific_loop epoch3/revision223;
-V041 and all predecessors permanent ALLSTOP. Frozen B1/D1 local consistency
-is INCOMPLETE: A1gain21.077percent,D1gain4.136percent,B1optimizationNA;
-two-case descriptive13.5529percent, full3primary unavailable. Full goals unproven.
-NEXT substantive whole-method/finite-learning reconstruction as NEW adaptive
-version; no frozen-fold retry/tuning or server/data expansion. Exact STATE/PLAN.
-D407 minimum LOCAL real increment first remains controlling; C1/EH sealed,
-old44/S0 never restart; parked7 protected. User cannot close apps; do not repeat.
-
-Actual V042 compaction observed: root42/app31 before ONE successor32, next45/35.
-Prepare/verify checkpoint and exactly one V043 under docs/agents/continuation.md.
-V043 READONLY until actual-ID FINAL_ACK plus same-journal owner epoch4; V042 then
-permanent ALLSTOP. Historical ownership paragraphs below are provenance only.
-
-# FINAL TRANSFER PREPARED V041 -> V042
-
-Actual successor 01a1917d-0459-71d1-9e6c-2128341ea36b independently matched32 critical+7 parked pins.
-V041 01a19081-3bfd-7892-8b14-23aafb13e512 stays sole owner epoch2 until actual-ID FINAL_ACK dispatch plus
-ONE final graph-only OWNER_TRANSFER epoch3. V042 remains READONLY until ACK,
-final8+7 pins and exact same journal epoch3 verified. Parent then permanent
-ALLSTOP. No scientific/source/Git/index write after ACK; only the single metadata
-transfer receipt/journal exception. Full goals ACTIVE_UNPROVEN; latest user
-LOW_MEMORY_LOCAL_FIRST. Root41/app31; review40/30 complete, next45/35.
-
-# V041 observed compaction / continuation preparation
-
-Actual V041 automatic compaction observed; all writers/jobs stopped. Root41/app30
-before exactly ONE V042 creation31; next reviews45/35. V041 owns epoch2 until
-actual-ID FINAL_ACK plus ONE final graph metadata transfer epoch3; successor
-read-only until both verified. Sole repo/PLAN21.15/full goals unchanged. Latest
-user: low-memory local first, no server activation yet.
-
-# Current authority — V041 / D406 / PLAN21.13
-
-V041 01a19081-3bfd-7892-8b14-23aafb13e512 takes sole canonical/source/index/Git
-ownership only after actual-ID FINAL_ACK plus same graph owner epoch2 are verified.
-V040 01a18f5c-38a6-7731-953c-439f1de72f06 then permanent ALLSTOP; all earlier
-predecessors stay ALLSTOP. Final transfer metadata defines one exceptional parent
-graph-only transaction after ACK dispatch, with successor still read-only until
-its commit. No competing writer or scientific execution is permitted in between.
-Parent/child independently matched30 critical+7 parked pins; final canonical pins:
-`manifests/continuation_20261031_hub_v040.json`. Actual root40/app30, BOTH broad
-integrated reviews DUE before new science release; prior35/25 complete.
-
-Read STATE/sole PLAN and live graph for exact scientific operation and next work.
-D406 requires deep actual discovery loop/graph transfer PLUS all prior requirements.
-Three actual graph actions complete at scoped evidence only. Both full useful
-H/tissue/molecular/native H-only method and real grouped raw-count>=20% strongest
-DISTINCT same-information/generic/removal goals ACTIVE/UNPROVEN. Continue full
-innovation/repairs, fair real evidence, independent confirmation and manuscript.
-Source/report/graph tests are not scientific completion. Historical ownership
-paragraphs below are provenance and cannot reactivate an old owner.
-FINAL TRANSFER /2026-10-31: V039 01a18e51-a8ab-7540-9878-c93a01ae34b2 becomes sole canonical/source/
-index/Git owner ON actual-ID FINAL_ACK dispatch. V038 01a18d4e-65ba-7f81-b3ad-e31230d300d2 is then permanent
-ALLSTOP. Both independently matched37 critical+7 parked pins. Root38/app28,
-next reviews40/30. Full D405 goals remain ACTIVE/UNPROVEN; PLAN21.5 governs.
-New scientific commit6010e884bfcedc3852183a9c15e186116735a768 is LOCAL;
-two pushes failed network. Prior private remote9023329 was verified before them.
-Receipt: manifests/continuation_20261031_hub_v038.json. No new event is implied.
+V043 01a192cf-2fe8-7b32-b0df-0bfe778c0c84 sole owner epoch4 pending actual-ID
+FINAL_ACK and one same-journal transfer to one actual successor epoch5; then V043
+permanent ALLSTOP. Prior owners stay ALLSTOP. Root43/app32 before ONE successor33,
+next reviews45/35. All writers/jobs stopped, graphrev305 no RESERVED attempts.
+Five complete minimum comparisons failed20%; G run01 optimization incomplete,
+NO score. Both full goals/confirmation/manuscript/repro ACTIVE_UNPROVEN.
+Read current PLAN21.28/STATE/HANDOFF, which supersede old A1 weak-pool claims.
+Receipt manifests/continuation_20261101_hub_v043.json. Historical flags do not
+create another event. Same sole repo/local limits, parked7 and sealed cases persist.
 
 # VirtualST operating rules
 

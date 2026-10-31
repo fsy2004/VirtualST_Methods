@@ -1,29 +1,33 @@
 # VirtualST research plan
 
-# Current V043D / PLAN21.23 / epoch4
+# V043 actual compaction checkpoint / PLAN21.28 / epoch4
 
-Sole owner01a192cf-2fe8-7b32-b0df-0bfe778c0c84; ALL predecessors permanent ALLSTOP.
-Latest actual user: continue sustained construction through a minimum real check.
-TWO new methods reached complete qualified all3 real tests with global seal before
-truth and independent saved-only fsum PASS; neither passed scientific increment:
-V043B scale-specific sharing C2.63418991023 vs K2.50371277835, gain-5.21135percent.
-V043C occurrence-native calibration C2.50378608309 vs H2.44435172540, gain-2.43150percent.
-Both are ADEQUATE_REAL_NEGATIVE, not solver/resource failure. Keep full outcomes,
-code and prospective cards unchanged; no retry/tuning. V042 frozen study unchanged.
-Results work/research_hub_20261016/d407_{spectral,occurrence}_native_result_v043{b,c}.json.
+Latest user: continue sustained construction until a method passes minimum REAL
+increment. No method has yet passed. Both original goals ACTIVE_UNPROVEN: useful
+substantial H/tissue/molecular/native H-only method AND real patient-grouped raw
+count MSE >=20% against strongest distinct matched-information reference and fair
+generic/removal. Independent confirmation, manuscript and reproducibility remain.
 
-NEXT V043D whole-histology/tissue/native operation construction from original
-Methods and actual prior source, independent challenge; no more pooled-head
-variations by default. Existing original197 local/context inputs and ORIGINAL14
-sources exist. Actual repaired ONE-support A1 H-only CPU probe02 PASSED, both197x768 roles,
-ORIGINAL14 unchanged; sampledprivate803430400B, OS2GiB preserved. Probe01 wrapper
-requires_grad guard fault/source retained. NoRNA/fit/benefit/fullminimumadmission.
-D authors own scoped md/json; Sol implementation owns NEW D source/check only.
-Both full scientific goals, independent confirmation/manuscript/repro ACTIVE_UNPROVEN.
-OS2GiB/private3GiB, no server/data acquisition/apps; C1/EH sealed, parked7 protected,
-old44/S0 neverrestart. Root42/app32, next45/35 unchanged; no new compaction event.
+Five completed adaptive all3 (A1/B1/D1), ROI36/hash256/seed405 comparisons:
+B scale-specific sharing C2.634189910225365 vs K2.503712778349969, gain -5.21135%.
+C occurrence-native C2.50378608308638 vs H2.4443517254017215, gain -2.43150%.
+D spatial graph scattering C2.600174564062843 vs F2.3906404910734813, -8.76477%.
+E implicit native-ridge token adaptation C2.780051954898307 vs F2.3906404910734813,
+-16.28900%; frozen C0=2.3586351916549164 is also better.
+F patient-specific operator bank C2.3188980130343313 vs same-bank generic
+G2.2990074956873094, -0.86518%; exact constant M2.3105075828556743 also better.
+All completed their declared finite fitting procedure, all arms/all3 globally
+sealed before score, separate saved-only NumPy/math.fsum PASS. E/F qualification
+is a finite 12-step projected-descent probe, NOT nonconvex stationarity/global
+optimality. Preserve all negatives; never tune/retry the frozen scored versions.
+Canonical results: work/research_hub_20261016/d407_*_result_v043[b-f].json.
 
-### Preserved previous construction checkpoint
+
+Current G run01 is OPTIMIZATION_INCOMPLETE_NO_SCORE. Exact operation, numerical
+repair before any explicit new opportunity, all corrections/limits and transfer
+contract are in STATE.md/HANDOFF_N3.md. Both full goals unchanged.
+
+### Historical scientific/construction checkpoint
 
 ## Current V043 scientific frontier / PLAN21.20
 

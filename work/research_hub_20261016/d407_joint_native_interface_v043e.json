@@ -1,0 +1,52 @@
+{
+  "schema": "d407.joint_native_interface.v043e",
+  "status": "SOURCE_CONSTRUCTION_NO_REAL_RELEASE",
+  "variant": "JOINT_NATIVE_SOLVER_TRANSFER_V043E",
+  "api": {
+    "fit": "fit(fields,config)->(state,report). fields2 dict(case,ids,rows,bank,y,mask); bank absolute immutable H-only manifest; indices bind IDs/cases.",
+    "predict": "predict(state,h,config)->nativecount matrix, h=dict(case,ids,rows,bank), NO y/mask. Saved query uses only theta/finalscalers/beta/baseline and frozen H rows; no solver or target state."
+  },
+  "architecture": "sharedW8x768 orthonormal initializer rowsnorm1,bias8; perrole q0_8+U_8x2 @ nativeXY, attention score q^T tanh(Wz+b)+t^T rasterXY+logimageweight. Exactzero localweights excluded; contextuniform. Perrole attention8+CLS8 yields32. D=[phi/sqrt32,1]. Original14 frozen finaltokens; no backbonegradient.",
+  "scalers": "Roleweighted tokenchannel moments perpatient balanced, scalerfloor1e-5, same transform to CLS. Each directed episode support-only scalers; finalbothpatient scaler/head refit explicit declared training-size shift. Relative nativeXY H-only from each fixedpatientROI, matching original float32roundtrip.",
+  "native": "weightsM/(P*N_patient_observed). Baseline weighted native mean fixed w.r.t theta; missing supportgene baseline0 beta0 retained. Exact33x33pergene SPD lambda=.1/G, regularizes residualconstant too. Clipnativeat0; derivative0 at/nonpositive. Allmeasuredzeros kept; masked unknown values excluded.",
+  "learning": "transfer .5*(R_b(head_a)+R_a(head_b)) plusrho=.01 deviationfromtheta0. generic bothpatients in-sample rawMSE with exact SAMEridge and BOTHsupport/queryimplicitadjoints, not envelope shortcut. Frozenremoval theta=initializer. Fullflattened F preserved unchanged from D.",
+  "vjp": "Qadj=e betaT; supportadj=W(r-Xbeta)tT-W(Xt)betaT,t=A^-1 QT e; sumallgenes then stream supportone row VJP intoW,b,q,U,t. No token graphs and no updates between genechunks/episodes.",
+  "optimizer": "Prospectivelyrootadopted initialstep=G, BB sTs/sTy positivecurvature clipped[1e-6,1e4] otherwise resetG; max100accepted,12halvingArmijo,ballradius2||theta0||+1,Armijo decrease1e-4||projecteddelta||\u00b2/step,rho.01. Candidate/genericsameopportunity. At leastoneacceptedstep unless projectedgradient<=1e-12; reserve min(10s,20percent solverbudget) for no-update finalprobe.",
+  "qualification": "No cap-as-success. Finaltheta evaluated by12feasible projected descent trials fromGhalving with exact fulloriginal objective and refittedepisodeheads. QUALIFIED iff\u22651finitefeasibletrial and maxpossibledecrease/max(1,initialobjective)<=1e-4. Record objective/grad/projectedgrad/accepted/rejected/headnormalizedresidual/thetadisplacement/clipping/steps/time and stop reason. Probe never updates trainedstate. Deadline prevents incomplete probe from qualification.",
+  "persistence": "state npz only theta/scaler/beta/nativebaseline; metadata panel/bankpin/IDs/cases/sourceconfig/lambda/finalrefitscope. Incomplete returnedstate and diagnostics preserved but noqueryafterunqualifiedfit. No optimizer/targets/RNA arrays in saved predictor.",
+  "commands": {
+    "run": "python -B -m work.research_hub_20261016.d407_joint_native_runner_v043e --mode run --card NEWCARD.json --sha EXTERNAL_SHA",
+    "score": "same module --mode score --card SAMECARD.json --sha SAME_SHA",
+    "recheck": "same module --mode recheck --output SAMEOUTPUT --sha SAME_SHA",
+    "check": "python -B -m work.research_hub_20261016.d407_joint_native_check_v043e"
+  },
+  "card": {
+    "status": "ROOT_FROZEN_JOINT_NATIVE_V043E",
+    "root_execution_approved": true,
+    "owner": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
+    "epoch": 4,
+    "variant": "JOINT_NATIVE_SOLVER_TRANSFER_V043E",
+    "cases": [
+      "A1",
+      "B1",
+      "D1"
+    ],
+    "roi": 36,
+    "seed": 405,
+    "panel": "exact256ordered",
+    "ids": "exactcase36each",
+    "folds": "trainother2; pinnedimmutabletwoRNApacket; orderedidsarraySHAforseals",
+    "precomputed_H_bank": "dict(path=exactrun01Hbank,sha256=243f3a...,original14_state_sha256=49d565...); fullDverifier validates everymember/case/ID/shape/state. No new Hforward.",
+    "arms": "4unique IDs/modes: transfercandidate,genericreference,frozenremoval,flattenedreference. Generic/candidate identical budgets/config exceptmode. FullF uses exact immutableDmodule fit/predict; same3fractions and head.",
+    "source_pins": "allnewE modules+immutableDmodel/D runner/b runner/Q/helper/canonicalengine closures",
+    "execution_identity": "actualV043certpin",
+    "truth_audit": "original d405 audit path+hash, accessibleonlyseparaterootscoreafter4armsall3seals",
+    "hard_seconds": "<=3600 rootprospectivetimecard",
+    "fit_seconds": "<=300 rootprospectivetimecard",
+    "query_seconds": "<=30",
+    "output": "NEWexclusiveworkdirectory"
+  },
+  "scope": "Two fitting patients train the adapter; pseudoquery is training RNA, not independent validation. Final bothpatient refit/scaler shift is model definition, no metageneralization guarantee. No biological/causal/cell identification or>=20percent claim. Source checks are not scientific completion.",
+  "optimizer_repair": "Original E run01 exact5739 source preserved once as *_run01.py; new technical opportunity uses step_rule=lbfgs from cold seed405, conventional memory8 two-loop inverse scale G then clip(sy/yy,1e-6,1e4), retain pair only sy>1e-10||s||||y||. Projected proposal requires negative directional gdotdelta else resets projected-gradient stepG. 12half directionalArmijo lossnew<=loss+1e-4gdotdelta; same ball/rho/max100/final12gradientprobe/criterion. No Wolfe/global convergence claim. Both candidate/generic identical schedule. solver_seconds includes configured probe_reserve_seconds; root card must explicitly specify intended budget within300worker. Root preserves solver_seconds=240 TOTAL including probe_reserve_seconds=30, fit childcap300, maxaccepted100; no270s extension and no warmstart.",
+  "curvature_history_repair": "Executed m8 run02 exact142c source retained once as *_run02.py. New prospective cold-start optimizer retains all admissible positive-curvature pairs within existing max_steps100; lbfgs_memory=100 (default max_steps), validated positive integer<=max_steps. Two-loop O(memory*parameters), about10MiB history at6200params; no dense BFGS matrix. SameC/G opportunity, syguard, projected direction/descentcheck, 12directionalArmijo, PGfallback, max100 accepted, solver240total incl30probe, cap300, lambda/rho/threshold/data unchanged. No memory grid, held outcomes, warmstart or estimator change."
+}

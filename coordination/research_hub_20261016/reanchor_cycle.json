@@ -1,6 +1,6 @@
 {
   "schema": "virtualst.reanchor_cycle.v2",
-  "observed_event_count": 42,
+  "observed_event_count": 43,
   "last_completed_project_review_count": 40,
   "next_due_after_this_review": 45,
   "conversation_creation_review": {
@@ -18,17 +18,13 @@
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/reanchor_cycle.json",
   "each_actual_compaction_recovery_retained": true,
   "last_event": {
-    "id": "HUB_V042_20261101_OBSERVED_AUTOMATIC_COMPACTION",
-    "parent_thread_id": "01a1917d-0459-71d1-9e6c-2128341ea36b",
-    "receipt": "manifests/continuation_20261101_hub_v042.json",
-    "observed_basis": "Actual runtime automatic-compaction summary delivered to V042",
+    "id": "HUB_V043_20261101_OBSERVED_AUTOMATIC_COMPACTION",
+    "parent_thread_id": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
+    "receipt": "manifests/continuation_20261101_hub_v043.json",
+    "observed_basis": "Actual runtime automatic-compaction summary delivered in V043 current turn",
     "child_create_calls": 1,
-    "unique_child_thread_id": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
-    "final_ack_dispatched": true,
-    "read_only_ready_verified": true,
-    "final_ack_prepared": true,
-    "owner_epoch_verified": 4,
-    "takeover_receipt": "work/research_hub_20261016/hub043_takeover_verified.json"
+    "unique_child_thread_id": null,
+    "final_ack_dispatched": false
   },
   "previous_manual_review": {
     "decision": "D369",

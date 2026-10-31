@@ -1,0 +1,25 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "e30bce9e0dd3766fcc06bc5e552dcf04d2405f81b39f549edf28a5ba47c872b6",
+    "admission_event_id": "V043e.begin_one_joint_native_real",
+    "node_id": "D407_JOINT_NATIVE_LOCAL_REAL_V043E",
+    "node_version": "f8ba9270c6983724c61760dca8517bbc1b734e565f15a899d06ddb421c8d7e3e",
+    "semantic_key": "89b24225260615ddf7de400c538bbe88222f57524e35894385d9a97cd6fad379",
+    "premise_key": "6af46d2bb347480e0cce300627e7f52fe4220eced335fcd17a3028f38c1ed4b9",
+    "job": {
+      "card_sha": "000d3f18a0d5e0eb38474eb9a5fd1980d8981da75a854c55e79fd21bd680c113",
+      "source_sha": "51e4f503f99f54deefed219c5d92455ef358babd7b5fd3b53057986ebb580ceb",
+      "input_sha": "d863af5c3e5eed2927b0f45420dd324307ffedf582cd6debac3fc79ebf15dece",
+      "config_sha": "e8585907fd1d610e0c47795b078345d9dff36921bf540414a0615d4b35f40df8",
+      "protocol_id": "D407_JOINT_NATIVE_PATIENT_TRANSFER_V043E"
+    },
+    "job_key": "32cd71ec2113cce8aa5340eef669fb7123ab8c4a7bf28211efd1525f293fc3f4",
+    "ordinal": 1,
+    "status": "RESERVED",
+    "real_fit": true,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

@@ -1,0 +1,121 @@
+{
+  "owner": "01a19081-3bfd-7892-8b14-23aafb13e512",
+  "epoch": 2,
+  "node": {
+    "id": "PRICE_CURRENT_STREAMED_H_V041",
+    "semantic": {
+      "estimand": "native_raw_count_MSE",
+      "information": [
+        "SYNTHETIC_SOURCE_CHECK_ONLY"
+      ],
+      "predictive_operation": "UnchangedCurrentCount",
+      "learning_operation": "PriceActualCurrentStreamedPrimitive",
+      "truth_conditions": [
+        "samegradient",
+        "actualhelperselected"
+      ]
+    },
+    "unresolved_joint": "Ensure next actual resourceprice invokes streamedH ratherthan legacyallfieldHgradient.",
+    "owner": {
+      "id": "01a19081-3bfd-7892-8b14-23aafb13e512",
+      "role": "implementation",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "write_scope": [
+        "work/research_hub_20261016/d406_count_context_qualification_v041.py",
+        "protocols/d406_count_context_fit_qualification_v041.json",
+        "work/research_hub_20261016/d406_streamed_price_v041_check.py",
+        "work/research_hub_20261016/d406_streamed_price_v041_result.json"
+      ]
+    },
+    "required_inputs": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_stream_H_gradient_finish_v041.json",
+        "sha256": "9632d3326e70b749f4ba1127e4423e9c41c62f65e95919ad94a50000ba01c414",
+        "bytes": 2157,
+        "scope": "18AFFECTED_CONTRACTS",
+        "artifact_id": "EXACT_STREAMED_HELPER"
+      },
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\coordination\\research_hub_20261016\\d406_actions\\price_streamed_H_v041.json",
+        "sha256": "b25b2dcbc95f1c4866be91dbad77d9fba33d167d11c7fdbec5d3d5b5480f91d9",
+        "bytes": 899,
+        "scope": "ROOT_SOURCE_SCOPE",
+        "artifact_id": "PRICE_ACTION"
+      }
+    ],
+    "source_pins": [
+      {
+        "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d406_count_context_qualification_v041.py",
+        "sha256": "64cb56758c82bc85968851473cb7a804f2947c8486ca342e11736b7136e88ec6",
+        "bytes": 38667,
+        "scope": "BEFORE_CURRENT_PRICE_SELECTOR",
+        "artifact_id": "STREAMED_PRICE_DRIVER"
+      }
+    ],
+    "assumptions": [
+      "NO_REAL_ADMISSION_FROM_SOURCE"
+    ],
+    "controls": [
+      "OLD_FIXED_Q_GRADIENT",
+      "SAME_Q_WEIGHT"
+    ],
+    "premise": {
+      "id": "UserLowMemoryLocalFirst",
+      "version_sha": "e4f1c35a9619c75d24d0250d8b35f0be63e45ee1a3b9cf5858f9afe19a6af9a2"
+    },
+    "output_contract": {
+      "kind": "SOURCE_TEST",
+      "scope": "CURRENT_RESOURCE_H_PRIMITIVE_STREAM_SELECTOR"
+    },
+    "permitted_information": {
+      "numeric_cases": [],
+      "query_inputs": [
+        "H"
+      ]
+    },
+    "budget": {
+      "seconds": 600,
+      "bytes": 3221225472,
+      "fit_calls": 0
+    },
+    "action": "REPAIR_SOURCE",
+    "route": "INTEGRATION",
+    "required": true,
+    "status": "OPEN"
+  },
+  "job": {
+    "card_sha": "b25b2dcbc95f1c4866be91dbad77d9fba33d167d11c7fdbec5d3d5b5480f91d9",
+    "source_sha": "64cb56758c82bc85968851473cb7a804f2947c8486ca342e11736b7136e88ec6",
+    "input_sha": "8c661c3d5a3c17105bd31689d596e56450552eb4038fadfba21a8358ea4cd0ab",
+    "config_sha": "e4f1c35a9619c75d24d0250d8b35f0be63e45ee1a3b9cf5858f9afe19a6af9a2"
+  },
+  "admission": {
+    "kind": "ACTION_ADMITTED",
+    "attempt": {
+      "id": "58d71b2db7699213fe6260cbcb29228632962b7a71579510298b8fb3ca1ac0f5",
+      "admission_event_id": "V041.begin.PriceStreamedH",
+      "node_id": "PRICE_CURRENT_STREAMED_H_V041",
+      "node_version": "8314227e5044b784ced590874e0012f54409ed481a812db97344536c40a2ceca",
+      "semantic_key": "0e88f31a6b6914bf289160ec3dd4fcc4a3fd9dca3e51e07f0862d84e858fc699",
+      "premise_key": "c50c4caf144bf2ef503e66cd64f324ecf1c7da89a5a2bb4861965b5491d4a1a6",
+      "job": {
+        "card_sha": "b25b2dcbc95f1c4866be91dbad77d9fba33d167d11c7fdbec5d3d5b5480f91d9",
+        "source_sha": "64cb56758c82bc85968851473cb7a804f2947c8486ca342e11736b7136e88ec6",
+        "input_sha": "8c661c3d5a3c17105bd31689d596e56450552eb4038fadfba21a8358ea4cd0ab",
+        "config_sha": "e4f1c35a9619c75d24d0250d8b35f0be63e45ee1a3b9cf5858f9afe19a6af9a2"
+      },
+      "job_key": "59ccc5692a2a7ddaf3265a7c448a88be72ba933b3e7f1a6dfcee0f1b1b643d1e",
+      "ordinal": 1,
+      "status": "RESERVED",
+      "real_fit": false,
+      "parent_versions": {}
+    },
+    "dispatch_allowed": true,
+    "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+  },
+  "source_before_ref": {
+    "sha256": "64cb56758c82bc85968851473cb7a804f2947c8486ca342e11736b7136e88ec6",
+    "scope": "GIT6FF2920_CURRENT_DRIVER"
+  }
+}

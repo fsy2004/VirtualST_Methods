@@ -1,11 +1,14 @@
 # VirtualST research plan
 
-Version21.14 / D406 actual feedback and exact finite-learning reconstruction.
+Version21.15 / D406 actual feedback and exact finite-learning reconstruction.
 CURRENT fit02 is TERMINAL_RESOURCE_STOP, no convergence/comparison evidence;
 all sources stopped. Exact fieldwise H gradient now has18 affected checks with
 unchanged full information/objective/gradient and lower toy AD retention.
-Host available RAM is below frozen startup gate; preserve other apps, wait actual
-resource admission and separately freeze any NEW run. No oldjob restart.
+User chooses LOW_MEMORY_LOCAL_FIRST; server only if local remains infeasible.
+Exact streamed resource selector passes4 tiny synthetic contracts. Latest task
+WindowsAPI available683728896bytes, below2GiB OS floor; no actualjob launched.
+Preserve apps; after actual V041 compaction exactly one verified V042 continues
+the same full task with separately frozen NEW cards; oldjobs never resume.
 Full two scientific goals, confirmation/manuscript/repro remain ACTIVE_UNPROVEN.
 See STATE/current source/results; historical L3 below is provenance.
 

@@ -351,11 +351,12 @@ def run_resource_only(prepared_directory, prepared_manifest_sha256, admission, c
     theta,c=priced('current_Count_initial_parameters',lambda:C.initial_parameters(fields,spec,prior,support))
     posts=priced('current_Count_E_fullG_synthetic',lambda:[C.count_posterior(f,theta,c,spec,t) for f,t in zip(fields,trees)])
     q=[C.teacher_targets(post=p) for p in posts]; posts=C.detached(posts)
+    from work.research_hub_20261016 import d406_teacher_H_solver_v041 as current_H_solver
+    stats=current_H_solver.compress_posterior(posts,trees)
     def surrogate_backward():
-        active={k:v.detach().requires_grad_() for k,v in theta.items()}
-        loss=sum(w*C.expected_prior_nll(p,f.h,active,spec,t) for w,p,f,t in zip(support,posts,fields,trees))+C.theta_penalty(active,spec)
-        torch.autograd.grad(loss,tuple(active.values()))
-    priced('current_Count_frozen_q_H_surrogate_backward',surrogate_backward)
+        return current_H_solver.compressed_value_gradient(C,fields,stats,theta,spec,trees,support,
+            budget=current_H_solver.Budget(spec,control))
+    priced('current_Count_streamed_frozen_q_H_value_gradient',surrogate_backward)
     def native_backward():
         active={k:v.detach().requires_grad_() for k,v in theta.items()}
         loss=C.native_objective(fields,active,c,spec,trees,weights,control=control);torch.autograd.grad(loss,tuple(active.values()),allow_unused=True)

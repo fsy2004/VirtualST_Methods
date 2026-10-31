@@ -1,11 +1,12 @@
-# VirtualST current state: V041 / D406 / PLAN21.14
+# VirtualST current state: V041 / D406 / PLAN21.15
 
 V04101a19081-3bfd-7892-8b14-23aafb13e512 owns canonical records/source/indexes/Git.
 All predecessors are permanently stopped. Sole repository Desktop/VirtualST_Methods,
 main; no worktree or copy. Requested Sol/high implementation/verification and
 Astra/low innovation per live model policy; no hidden-runtime attestation.
-Root40/app30 review completed at declared depth; next45/35. Graph revision91
-is not a compaction/chat event. No new compaction or extra chat was inferred.
+Actual automatic compaction observed in V041: root41/app30 before ONE
+successor31. Prior40/30 review complete; next45/35. Graph94 is a separate count.
+All actors stopped; no model/resource job live.
 
 ## Authoritative current status: NO model job running
 
@@ -59,18 +60,20 @@ contextab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69;
 helper e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c;
 head d9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770;
 Hsolver ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d;
-driver64cb56758c82bc85968851473cb7a804f2947c8486ca342e11736b7136e88ec6.
+driverfe97e230f147a8cba44513953f28941360323df01f1cb08e83be7237439a9875.
+Resource closure selects current streamedhelper;4 synthetic contracts PASS0.547s,
+maxgradient4.16e-17. Not actual memory admission. See streamed_price_finish_v041.
 Old26/13/23/22/16 checks retain their version scopes, not relabeled current.
 Only the changed field-gradient seam has18 new exact checks. Old teacher
 initialization remains explicitly unsupported; no forged producer or trainer resume.
 
 ## Resources and exact next action
 
-After fit02 exited, OS available memory was about2.45GiB, later2.67GiB, below
-the previously frozen3.5GiB startup gate. User apps were inspected read-only,
-not stopped or altered. An optional async preference question asks whether the
-user will release at least1.1GiB or keep apps unchanged; silence grants no app
-control or threshold change. No server activation or new installation is allowed.
+Latest user: try low-memory locally first; if insufficient user can open a
+server. Server connection/computation remains unauthorized. Latest task WindowsAPI
+available683728896bytes (~0.637GiB), below2GiB OS reserve; no newjob launched.
+Other apps untouched. Recheck actual API after takeover and separately freeze
+new full-information current-source Hprep/resource/fitting cards if admitted.
 When resources actually meet a justified gate, root must separately freeze a
 NEW current-source/input/resource card and record all-arm opportunity before any
 actual fit. Do not resume fit02 or silently reuse a stale execution-source map.
@@ -119,6 +122,6 @@ EM primary access failed and the weighted identity was explicitly derived.
 LOCAL/server OFFLINE; no install/large download/newencoder/prefix/real-atom
 extraction/delete/Binempty/publication/contact. Seven parked dirty source/test
 bytes preserved and never staged. Private pushes previously failed on GitHub443;
-last verified remote3cfdbf6, local committed through1bbe39f before this narrow
-streaming change, not claimed synced. Short detail paths resolve under
+last verified remote3cfdbf6, local committed through6ff2920 before current
+selector/continuation snapshot, not claimed synced. Short detail paths resolve under
 work/research_hub_20261016/. SAME scientific_loop graph/onePLAN/oneowner.

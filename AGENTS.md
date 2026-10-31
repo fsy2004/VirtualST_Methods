@@ -1,3 +1,11 @@
+# V041 observed compaction / continuation preparation
+
+Actual V041 automatic compaction observed; all writers/jobs stopped. Root41/app30
+before exactly ONE V042 creation31; next reviews45/35. V041 owns epoch2 until
+actual-ID FINAL_ACK plus ONE final graph metadata transfer epoch3; successor
+read-only until both verified. Sole repo/PLAN21.15/full goals unchanged. Latest
+user: low-memory local first, no server activation yet.
+
 # Current authority — V041 / D406 / PLAN21.13
 
 V041 01a19081-3bfd-7892-8b14-23aafb13e512 takes sole canonical/source/index/Git

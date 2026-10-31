@@ -169,8 +169,8 @@
     }
   ],
   "resource_choice": {
-    "authority": "Direct user async reply2026-10-29",
-    "choice": "LOCAL_COMPLETE_COMPUTATION_OPTIMIZATION",
+    "authority": "Direct user async reply2026-10-31",
+    "choice": "LOW_MEMORY_LOCAL_FIRST_SERVER_IF_INSUFFICIENT",
     "server_authorization": false
   },
   "minimum_pilot_status": "NOT_LAUNCHED_HELD_CONSTRUCTION_INCOMPLETE_DIRECT_USER",
@@ -315,7 +315,7 @@
     "status": "THREE_ACTUAL_GRAPH_ACTIONS_COMPLETE_NEXT_ADEQUACY_CONSUMER_OPEN",
     "actual_science_complete": false,
     "loop_software_is_science": false,
-    "no_new_app_or_compaction_event": true,
+    "no_new_app_or_compaction_event": false,
     "canonical_graph": "coordination/research_hub_20261016/scientific_loop",
     "actual_loop_evidence": "work/research_hub_20261016/d406_actual_loop_application_v040.md",
     "adequacy": "work/research_hub_20261016/d406_countfield_adequacy_v040.md",
@@ -325,25 +325,25 @@
   },
   "ownership_barrier": "SATISFIED_FINAL_ACK_FINAL8_PLUS7_GRAPH_OWNER_EPOCH2_REV24",
   "v041_current": {
-    "plan": "21.14",
-    "status": "FIT02_TERMINAL_EXACT_STREAM18_COMPLETE_PENDING_RESOURCES",
+    "plan": "21.15",
+    "status": "EXACT_STREAM18_SELECTOR4_COMPLETE_NO_MODEL_JOB_LOCAL_FIRST",
     "takeover_receipt": "work/research_hub_20261016/hub041_takeover_verified.json",
     "goals": "BOTH_ACTIVE_UNPROVEN",
     "new_real_fits": 0,
     "held_scores": 0,
-    "next": "Currenthost RAM unavailable; preserve apps/OS reserve, independentlyfreeze NEW source/input opportunity onlywhen resourceevidence permits.",
+    "next": "User chooses low-memory local first; actual API683728896bytes <2GiB OSfloor. Recheck after verified transfer; fresh current-source Hprep/resource/newfit only if safely admitted; preserve full panel/precision/controls. Server OFFLINE.",
     "integrated_review": "work/research_hub_20261016/hub041_integrated_review.json",
     "source_frontier": "work/research_hub_20261016/d405_countfield_whole_v040.py",
     "distinct_reference": "work/research_hub_20261016/d405_countfield_context_v040.py",
-    "count_sha": "0d02c7b18083d45db65a950db4bff28d5f8eba25ad0e6e2609c31be3a18d885a",
+    "count_sha": "864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2",
     "control_sha": "e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c",
     "count_control": "work/research_hub_20261016/d406_count_control_finish_v041.json",
     "context_control": "work/research_hub_20261016/d406_context_control_finish_v041.json",
-    "context_sha": "40eac3b8a8c307d6191f2693e915d9bef55db865ea750e91a4a8d0be9c45b1a4",
+    "context_sha": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69",
     "histology_code_followup": "work/research_hub_20261016/hub041_histology_code_followup.md",
     "current_driver": "work/research_hub_20261016/d406_current_driver_finish_v041.json",
     "resource_failure": "work/research_hub_20261016/d406_H_only_prep_terminal_v041.json",
-    "runner_sha": "64cb56758c82bc85968851473cb7a804f2947c8486ca342e11736b7136e88ec6",
+    "runner_sha": "fe97e230f147a8cba44513953f28941360323df01f1cb08e83be7237439a9875",
     "live_handle": null,
     "real_fitting_qualification_started": true,
     "terminal": "work/research_hub_20261016/d406_collective_fit02_terminal_v041.json",
@@ -356,6 +356,14 @@
       "d406_teacher_H_solver_v041.py": "0ea6ff9b2dbc95756e674bf786b548a1c7b6af911dbdf92fd8066837c4622805",
       "d406_adaptive_native_head_v041.py": "d9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770"
     },
-    "H_solver_sha": "ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d"
+    "H_solver_sha": "ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d",
+    "current_source_map": {
+      "d406_count_context_qualification_v041.py": "fe97e230f147a8cba44513953f28941360323df01f1cb08e83be7237439a9875",
+      "d405_countfield_whole_v040.py": "864b25f6933cf6f85a4ba4b6bef2fdfe0f9ecbcd5b98e0e16e461a7eae5728c2",
+      "d405_countfield_context_v040.py": "ab978f5df9cdf265f618c08080b89ea7707d89a8c68fcfbd0dbe06023ac1ed69",
+      "d406_fit_control_v041.py": "e0704a7d3d87deb76e0485e70775afdf08a6c70013a880bd9ec9d73a232c0c6c",
+      "d406_teacher_H_solver_v041.py": "ab290b5d240094f59b8aba2e12985b916cd5303bbba87f8d8d3cf7d1db855c5d",
+      "d406_adaptive_native_head_v041.py": "d9e6bdd9273ec4dfdace7bf94365273a141c37d1e1ef55b4158580ef515a3770"
+    }
   }
 }

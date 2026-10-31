@@ -26,18 +26,40 @@
     "deployed predictions nonnegative finite",
     "strict deployment rejects training-array field",
     "no source/private/RNA argument at H-only query",
-    "native source-entry mask weights exact risk"
+    "native source-entry mask weights exact risk",
+    "STAGED_LEARNED_NATIVE_X actual native route update accepted",
+    "STAGED_LEARNED_NATIVE_X every proposal head refitted and original profiled objective guarded",
+    "STAGED_LEARNED_NATIVE_X final partial native mapping finite",
+    "STAGED_LEARNED_NATIVE_X distinct initial route parameter bytes",
+    "STAGED_LEARNED_NATIVE_X distinct ACTUAL initial H prior functions",
+    "DIRECT_NATIVE_TWO_ROUTES actual native route update accepted",
+    "DIRECT_NATIVE_TWO_ROUTES every proposal head refitted and original profiled objective guarded",
+    "DIRECT_NATIVE_TWO_ROUTES final partial native mapping finite",
+    "DIRECT_NATIVE_TWO_ROUTES distinct initial route parameter bytes",
+    "DIRECT_NATIVE_TWO_ROUTES distinct ACTUAL initial H prior functions",
+    "candidate/direct SAME two clean independent starts",
+    "same-capacity direct trains BOTH routes",
+    "direct native teacher_front actual ORIGINAL14 tail step",
+    "direct native native_front actual ORIGINAL14 tail step",
+    "saved predictor snapshots caller-owned tensors",
+    "profiled two-route weights-only FRESH PROCESS unseen H equality",
+    "expired returned profile proposal never committed",
+    "deadline rollback preserves initial head objective",
+    "deadline rollback preserves teacher_front original tail",
+    "deadline rollback preserves native_front original tail"
   ],
   "source_pins": {
-    "d405_staged_native_v040.py": "c88f56ed2334612e0f7a6b63aa2fc2e8e1307693fbd7c2a5d136448eecfb917c",
-    "d405_staged_native_v040_check.py": "58acb3090e987dac2d702cdb031cd16155304e7bdecf00bb7c16dee0f13bd440",
+    "d405_staged_native_v040.py": "7f317725d156905f7f4123fa649a4257a8782ed1ff8c619ab324ee9950194707",
+    "d405_staged_native_v040_check.py": "d962ba8d3d38d3a6b217bdaeb0052563883a642d88e63effc3dcca0e0b3fd1aa",
     "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
     "d405_full_h_fit_v039.py": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
     "d405_full_h_original14_v039.py": "6162697b30425ddad6a76dfb1095b6a7f7534cba915cde1bb0fdfc95e712cd63",
-    "d405_native_certificates_v040.py": "a5bf44d4492332030662c0493dd8115e1918a86cea9b7bde9659fd70a54e3f13"
+    "d405_native_certificates_v040.py": "a5bf44d4492332030662c0493dd8115e1918a86cea9b7bde9659fd70a54e3f13",
+    "d405_fit_only_qualification_v039.py": "fadd068482aa0ede3de12ec912fef4955e0852be0e9381a7c79355052fa4e41b"
   },
   "scope": "CPU bounded constructed full197 roles/counts plus verified ORIGINAL14; no real prefix/count/held data or real fitting/card release",
   "scientific_goals": "BOTH ACTIVE_UNPROVEN",
+  "prior_complete_source_commit": "1103cc4",
   "original14": {
     "selected_members": 14,
     "initial_tail_identity": "49d56553767d448045ff70a678b7e1ef99856da07c1300e22824325a8dd663e0"
@@ -82,6 +104,13 @@
         "bound_hits": 0,
         "denominator": 1913746
       }
+    },
+    "frontend_work": {
+      "raw_batches": 24,
+      "tail_role_rows": 80,
+      "current_front_forwards": 16,
+      "functional_tail_state_copy_bytes": 0,
+      "tail_input_transfer_bytes": 0
     },
     "certificate_scope": "local raw frontend projected mapping only, emissions held fixed; finite EM budget not joint convergence",
     "ridge_recipe": "lambdaH*(mean squared delta-to-originaltail + mean squared projection/context parameters)"
@@ -142,6 +171,51 @@
     "effective_residual_penalty": 0.0033333333333333335,
     "native_penalty_normalization": "per_output",
     "intercept": "unpenalized but bounded by coefficient_bound, not unconstrained ordinary ridge when box active",
+    "frontend_work": {
+      "teacher": {
+        "raw_batches": 3,
+        "tail_role_rows": 10,
+        "current_front_forwards": 2,
+        "functional_tail_state_copy_bytes": 0,
+        "tail_input_transfer_bytes": 0
+      },
+      "native": {
+        "raw_batches": 3,
+        "tail_role_rows": 10,
+        "current_front_forwards": 2,
+        "functional_tail_state_copy_bytes": 0,
+        "tail_input_transfer_bytes": 0
+      }
+    },
+    "feature_geometry": {
+      "teacher_centered": {
+        "rows": 5,
+        "columns": 1,
+        "numerical_rank": 1,
+        "largest_singular": 0.00390360063457571,
+        "smallest_singular": 0.00390360063457571,
+        "absolute_rank_tolerance": 1e-10,
+        "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+      },
+      "native_centered": {
+        "rows": 5,
+        "columns": 1,
+        "numerical_rank": 1,
+        "largest_singular": 0.0755263629602694,
+        "smallest_singular": 0.0755263629602694,
+        "absolute_rank_tolerance": 1e-10,
+        "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+      },
+      "joint_centered": {
+        "rows": 5,
+        "columns": 2,
+        "numerical_rank": 2,
+        "largest_singular": 0.0755659261203107,
+        "smallest_singular": 0.0030430920952807224,
+        "absolute_rank_tolerance": 1e-10,
+        "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+      }
+    },
     "fitting_scope": "STAGED_FIXED_NATIVE_X; clean native route frozen; teacher stage separate; clean frozen removal is not strongest native-trained two-route generic",
     "parameter_dimensions": {
       "teacher_K": 2,
@@ -206,6 +280,51 @@
     "effective_residual_penalty": 0.0033333333333333335,
     "native_penalty_normalization": "per_output",
     "intercept": "unpenalized but bounded by coefficient_bound, not unconstrained ordinary ridge when box active",
+    "frontend_work": {
+      "teacher": {
+        "raw_batches": 3,
+        "tail_role_rows": 10,
+        "current_front_forwards": 2,
+        "functional_tail_state_copy_bytes": 0,
+        "tail_input_transfer_bytes": 0
+      },
+      "native": {
+        "raw_batches": 3,
+        "tail_role_rows": 10,
+        "current_front_forwards": 2,
+        "functional_tail_state_copy_bytes": 0,
+        "tail_input_transfer_bytes": 0
+      }
+    },
+    "feature_geometry": {
+      "teacher_centered": {
+        "rows": 5,
+        "columns": 1,
+        "numerical_rank": 1,
+        "largest_singular": 0.0755263629602694,
+        "smallest_singular": 0.0755263629602694,
+        "absolute_rank_tolerance": 1e-10,
+        "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+      },
+      "native_centered": {
+        "rows": 5,
+        "columns": 1,
+        "numerical_rank": 1,
+        "largest_singular": 0.0755263629602694,
+        "smallest_singular": 0.0755263629602694,
+        "absolute_rank_tolerance": 1e-10,
+        "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+      },
+      "joint_centered": {
+        "rows": 5,
+        "columns": 2,
+        "numerical_rank": 1,
+        "largest_singular": 0.10681040681512596,
+        "smallest_singular": 6.9723874352031e-18,
+        "absolute_rank_tolerance": 1e-10,
+        "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+      }
+    },
     "fitting_scope": "STAGED_FIXED_NATIVE_X; clean native route frozen; teacher stage separate; clean frozen removal is not strongest native-trained two-route generic",
     "parameter_dimensions": {
       "teacher_K": 2,
@@ -215,8 +334,1020 @@
       "two_fullfronts": true
     }
   },
-  "saved_bytes": 128869690,
-  "elapsed_seconds": 14.014999999999418,
+  "saved_bytes": 128870138,
+  "STAGED_LEARNED_NATIVE_X": {
+    "profile": {
+      "status": "FINITE_PROFILE_BUDGET_EXHAUSTED",
+      "events": [
+        {
+          "outer": 0,
+          "before": 8.305415550159614,
+          "after": 8.279708822128452,
+          "accepted": true,
+          "gradient_norm": 3412.126323521931,
+          "gradient_factor": 0.0029307238513016694,
+          "trials": [
+            {
+              "step": 0.001,
+              "objective": 8.366422032957361,
+              "gain": -0.06100648279774745,
+              "conditional_gap_uncertainty": 1.3749278152407555e-06,
+              "accepted": false
+            },
+            {
+              "step": 0.0005,
+              "objective": 8.327906561229529,
+              "gain": -0.022491011069915245,
+              "conditional_gap_uncertainty": 1.375414016986237e-06,
+              "accepted": false
+            },
+            {
+              "step": 0.00025,
+              "objective": 8.279708822128452,
+              "gain": 0.02570672803116203,
+              "conditional_gap_uncertainty": 1.3759719355164533e-06,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "refits": [
+        {
+          "objective": 8.305415550159614,
+          "guarded_conditional_gap": 6.88586668795266e-07,
+          "failing_native_genes": 0,
+          "max_native_KKT": 6.29127841154605e-16,
+          "frontend_work": {
+            "teacher": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            },
+            "native": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            }
+          }
+        },
+        {
+          "objective": 8.366422032957361,
+          "guarded_conditional_gap": 6.863411464454896e-07,
+          "failing_native_genes": 0,
+          "max_native_KKT": 0.0,
+          "frontend_work": {
+            "teacher": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            },
+            "native": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            }
+          }
+        },
+        {
+          "objective": 8.327906561229529,
+          "guarded_conditional_gap": 6.868273481909709e-07,
+          "failing_native_genes": 0,
+          "max_native_KKT": 6.291277957688345e-16,
+          "frontend_work": {
+            "teacher": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            },
+            "native": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            }
+          }
+        },
+        {
+          "objective": 8.279708822128452,
+          "guarded_conditional_gap": 6.873852667211872e-07,
+          "failing_native_genes": 0,
+          "max_native_KKT": 6.291278033305676e-16,
+          "frontend_work": {
+            "teacher": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            },
+            "native": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            }
+          }
+        }
+      ],
+      "route_initialization": {
+        "teacher_seed": 405,
+        "native_seed": 406,
+        "teacher_initial_front_signature": "ee145ec8cf87cb1fce716389ad5c1db26c8661426e656f2e344bc2b5c3dcdf69",
+        "native_initial_front_signature": "e77eb03cd3c1ada2cac7b90fb4943ec36b5dbeb786d376f29faf3fbe8f34ebc8",
+        "original_tail_identity": "49d56553767d448045ff70a678b7e1ef99856da07c1300e22824325a8dd663e0",
+        "policy": "same original14 tail/scalers; independent projection/context seeds; SAME clean pair before conditional/native learning",
+        "original_normalization_work": {
+          "raw_batches": 3,
+          "tail_role_rows": 10,
+          "current_front_forwards": 0,
+          "functional_tail_state_copy_bytes": 0,
+          "tail_input_transfer_bytes": 0
+        },
+        "actual_initial_max_probability_difference": 0.11774993861369332,
+        "initial_feature_geometry": {
+          "teacher_centered": {
+            "rows": 5,
+            "columns": 1,
+            "numerical_rank": 1,
+            "largest_singular": 0.03895280710619706,
+            "smallest_singular": 0.03895280710619706,
+            "absolute_rank_tolerance": 1e-10,
+            "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+          },
+          "native_centered": {
+            "rows": 5,
+            "columns": 1,
+            "numerical_rank": 1,
+            "largest_singular": 0.03358617287010711,
+            "smallest_singular": 0.03358617287010711,
+            "absolute_rank_tolerance": 1e-10,
+            "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+          },
+          "joint_centered": {
+            "rows": 5,
+            "columns": 2,
+            "numerical_rank": 2,
+            "largest_singular": 0.03900202190078367,
+            "smallest_singular": 0.033529009486772884,
+            "absolute_rank_tolerance": 1e-10,
+            "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+          }
+        },
+        "initialization_frontend_work": {
+          "teacher": {
+            "raw_batches": 3,
+            "tail_role_rows": 10,
+            "current_front_forwards": 2,
+            "functional_tail_state_copy_bytes": 0,
+            "tail_input_transfer_bytes": 0
+          },
+          "native": {
+            "raw_batches": 3,
+            "tail_role_rows": 10,
+            "current_front_forwards": 2,
+            "functional_tail_state_copy_bytes": 0,
+            "tail_input_transfer_bytes": 0
+          }
+        }
+      },
+      "final_partial_gradient_norm": 432.66642236725374,
+      "final_projected_mapping_max": 36.63280487060547,
+      "mapping_step": 0.001,
+      "partial_gradient_semantics": "fixed candidate coefficient box; differentiate full-H features, global means and projection solve; detached head approximate envelope only",
+      "final_certificate": {
+        "objective": 8.279708822128452,
+        "guarded_conditional_gap": 6.873852667211872e-07,
+        "failing_native_genes": 0,
+        "max_native_KKT": 6.291278033305676e-16,
+        "frontend_work": {
+          "teacher": {
+            "raw_batches": 3,
+            "tail_role_rows": 10,
+            "current_front_forwards": 2,
+            "functional_tail_state_copy_bytes": 0,
+            "tail_input_transfer_bytes": 0
+          },
+          "native": {
+            "raw_batches": 3,
+            "tail_role_rows": 10,
+            "current_front_forwards": 2,
+            "functional_tail_state_copy_bytes": 0,
+            "tail_input_transfer_bytes": 0
+          }
+        }
+      },
+      "outer_frontend_work": {
+        "teacher": {
+          "raw_batches": 6,
+          "tail_role_rows": 20,
+          "current_front_forwards": 4,
+          "functional_tail_state_copy_bytes": 0,
+          "tail_input_transfer_bytes": 0
+        },
+        "native": {
+          "raw_batches": 6,
+          "tail_role_rows": 20,
+          "current_front_forwards": 4,
+          "functional_tail_state_copy_bytes": 0,
+          "tail_input_transfer_bytes": 0
+        }
+      },
+      "head_refit_attempts": 4,
+      "head_refit_returned": 4,
+      "head_refit_committed": 2,
+      "gradient_attempts": 2,
+      "gradient_returned": 2,
+      "process_memory": {
+        "start": {
+          "total_bytes": 16858472448,
+          "free_bytes": 4328431616,
+          "RSS_bytes": 1837895680,
+          "peak_RSS_bytes": 1839751168
+        },
+        "end": {
+          "total_bytes": 16858472448,
+          "free_bytes": 3665113088,
+          "RSS_bytes": 2507579392,
+          "peak_RSS_bytes": 2741460992
+        },
+        "scope": "OS process peak includes prior activity in this process; not isolated model allocation"
+      },
+      "full_parameter_count": 18006308,
+      "trainable_native_parameter_count": 9003154
+    },
+    "native": {
+      "blocks": [
+        {
+          "begin": 0,
+          "stop": 2,
+          "initial": 4.571139716188,
+          "final": 4.546440839315075,
+          "direct_solves": 2,
+          "max_iterations": 0,
+          "max_projected_KKT": 6.291278033305676e-16,
+          "failing_genes": 0,
+          "bound_hits": 0,
+          "bound_denominator": 6,
+          "certificate": {
+            "outputs": 2,
+            "numerator_sum": 4.449609807942815e-07,
+            "reference_energy_sum": 23.5084098250938,
+            "normalized_sum": 1.8927736248638678e-08,
+            "maximum_output_normalized": 2.1538254516988153e-08,
+            "zero_reference_outputs": 0.0,
+            "observed_entries_sum": 9.0,
+            "observed_outputs": 2.0
+          }
+        },
+        {
+          "begin": 2,
+          "stop": 3,
+          "initial": 3.7343720665044824,
+          "final": 3.7332679828133664,
+          "direct_solves": 1,
+          "max_iterations": 0,
+          "max_projected_KKT": 0.0,
+          "failing_genes": 0,
+          "bound_hits": 0,
+          "bound_denominator": 3,
+          "certificate": {
+            "outputs": 1,
+            "numerator_sum": 2.424242859269058e-07,
+            "reference_energy_sum": 14.566824844046334,
+            "normalized_sum": 1.6642218776042194e-08,
+            "maximum_output_normalized": 1.6642218776042194e-08,
+            "zero_reference_outputs": 0.0,
+            "observed_entries_sum": 5.0,
+            "observed_outputs": 1.0
+          }
+        }
+      ],
+      "native_preclip_risk": 6.694595310217815,
+      "native_deployed_risk": 6.694595310217815,
+      "penalty": 1.5851135119106377,
+      "objective": 8.279708822128452,
+      "effective_teacher_penalty": 0.0003333333333333333,
+      "effective_residual_penalty": 0.0033333333333333335,
+      "native_penalty_normalization": "per_output",
+      "intercept": "unpenalized but bounded by coefficient_bound, not unconstrained ordinary ridge when box active",
+      "frontend_work": {
+        "teacher": {
+          "raw_batches": 3,
+          "tail_role_rows": 10,
+          "current_front_forwards": 2,
+          "functional_tail_state_copy_bytes": 0,
+          "tail_input_transfer_bytes": 0
+        },
+        "native": {
+          "raw_batches": 3,
+          "tail_role_rows": 10,
+          "current_front_forwards": 2,
+          "functional_tail_state_copy_bytes": 0,
+          "tail_input_transfer_bytes": 0
+        }
+      },
+      "feature_geometry": {
+        "teacher_centered": {
+          "rows": 5,
+          "columns": 1,
+          "numerical_rank": 1,
+          "largest_singular": 0.03895280710619706,
+          "smallest_singular": 0.03895280710619706,
+          "absolute_rank_tolerance": 1e-10,
+          "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+        },
+        "native_centered": {
+          "rows": 5,
+          "columns": 1,
+          "numerical_rank": 1,
+          "largest_singular": 0.019357604299564533,
+          "smallest_singular": 0.019357604299564533,
+          "absolute_rank_tolerance": 1e-10,
+          "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+        },
+        "joint_centered": {
+          "rows": 5,
+          "columns": 2,
+          "numerical_rank": 2,
+          "largest_singular": 0.039337772764507374,
+          "smallest_singular": 0.018562803118039494,
+          "absolute_rank_tolerance": 1e-10,
+          "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+        }
+      },
+      "fitting_scope": "STAGED_LEARNED_NATIVE_X",
+      "parameter_dimensions": {
+        "teacher_K": 2,
+        "native_X": 1,
+        "fullridge_coefficients": 9,
+        "projection": 1,
+        "two_fullfronts": true
+      }
+    },
+    "teacher": {
+      "initial": 5.939005060315083,
+      "final": 3.9245625631698147,
+      "events": [
+        {
+          "iteration": 0,
+          "before": 5.939005060315083,
+          "after": 3.9245625631698147,
+          "accepted": true,
+          "h_steps": [
+            {
+              "accepted": false,
+              "before": 0.6471286645405265,
+              "after": 0.6471286645405265,
+              "gradient_norm": 700.5711052452855,
+              "trials": [
+                {
+                  "step": 0.1,
+                  "objective": 0.6959320619395948
+                },
+                {
+                  "step": 0.05,
+                  "objective": 0.6850812621296135
+                },
+                {
+                  "step": 0.025,
+                  "objective": 0.7024065893455065
+                },
+                {
+                  "step": 0.0125,
+                  "objective": 0.6959079835965518
+                },
+                {
+                  "step": 0.00625,
+                  "objective": 0.7003791917421036
+                },
+                {
+                  "step": 0.003125,
+                  "objective": 0.6962482450947034
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "initialization": "fixed pooled molecule composition + nonsymmetric count-independent logit perturbation; one start, no spectral/panel retries",
+      "objective": "source-equal complete-A allocation NLL, multinomial constant omitted, -eta sum log pi + declared frontend ridge",
+      "spectral_recovery_claim": false,
+      "tail_trainable": true,
+      "final_front_projected_mapping_max": 1.000000238418579,
+      "mapping_step": 0.1,
+      "final_front_bound_occupancy": {
+        "tail": {
+          "bound_hits": 0,
+          "denominator": 7089408
+        },
+        "projection_context": {
+          "bound_hits": 0,
+          "denominator": 1913746
+        }
+      },
+      "frontend_work": {
+        "raw_batches": 39,
+        "tail_role_rows": 130,
+        "current_front_forwards": 26,
+        "functional_tail_state_copy_bytes": 0,
+        "tail_input_transfer_bytes": 0
+      },
+      "certificate_scope": "local raw frontend projected mapping only, emissions held fixed; finite EM budget not joint convergence",
+      "ridge_recipe": "lambdaH*(mean squared delta-to-originaltail + mean squared projection/context parameters)"
+    }
+  },
+  "DIRECT_NATIVE_TWO_ROUTES": {
+    "profile": {
+      "status": "FINITE_PROFILE_BUDGET_EXHAUSTED",
+      "events": [
+        {
+          "outer": 0,
+          "before": 8.305415550159614,
+          "after": 7.711522628329442,
+          "accepted": true,
+          "gradient_norm": 66404.25813882575,
+          "gradient_factor": 0.00015059275233666262,
+          "trials": [
+            {
+              "step": 0.001,
+              "objective": 10.88362812596805,
+              "gain": -2.578212575808436,
+              "conditional_gap_uncertainty": 1.3734211108732242e-06,
+              "accepted": false
+            },
+            {
+              "step": 0.0005,
+              "objective": 10.408789233004606,
+              "gain": -2.1033736828449925,
+              "conditional_gap_uncertainty": 1.37606325570639e-06,
+              "accepted": false
+            },
+            {
+              "step": 0.00025,
+              "objective": 9.937685220203429,
+              "gain": -1.632269670043815,
+              "conditional_gap_uncertainty": 1.3760391496404396e-06,
+              "accepted": false
+            },
+            {
+              "step": 0.000125,
+              "objective": 7.711522628329442,
+              "gain": 0.5938929218301716,
+              "conditional_gap_uncertainty": 1.3752029958124676e-06,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "refits": [
+        {
+          "objective": 8.305415550159614,
+          "guarded_conditional_gap": 6.88586668795266e-07,
+          "failing_native_genes": 0,
+          "max_native_KKT": 6.29127841154605e-16,
+          "frontend_work": {
+            "teacher": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            },
+            "native": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            }
+          }
+        },
+        {
+          "objective": 10.88362812596805,
+          "guarded_conditional_gap": 6.848344420779583e-07,
+          "failing_native_genes": 0,
+          "max_native_KKT": 5.181163106154982e-16,
+          "frontend_work": {
+            "teacher": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            },
+            "native": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            }
+          }
+        },
+        {
+          "objective": 10.408789233004606,
+          "guarded_conditional_gap": 6.874765869111239e-07,
+          "failing_native_genes": 0,
+          "max_native_KKT": 5.182205850668091e-16,
+          "frontend_work": {
+            "teacher": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            },
+            "native": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            }
+          }
+        },
+        {
+          "objective": 9.937685220203429,
+          "guarded_conditional_gap": 6.874524808451735e-07,
+          "failing_native_genes": 0,
+          "max_native_KKT": 6.291279174879983e-16,
+          "frontend_work": {
+            "teacher": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            },
+            "native": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            }
+          }
+        },
+        {
+          "objective": 7.711522628329442,
+          "guarded_conditional_gap": 6.866163270172015e-07,
+          "failing_native_genes": 0,
+          "max_native_KKT": 6.291265714203621e-16,
+          "frontend_work": {
+            "teacher": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            },
+            "native": {
+              "raw_batches": 3,
+              "tail_role_rows": 10,
+              "current_front_forwards": 2,
+              "functional_tail_state_copy_bytes": 0,
+              "tail_input_transfer_bytes": 0
+            }
+          }
+        }
+      ],
+      "route_initialization": {
+        "teacher_seed": 405,
+        "native_seed": 406,
+        "teacher_initial_front_signature": "ee145ec8cf87cb1fce716389ad5c1db26c8661426e656f2e344bc2b5c3dcdf69",
+        "native_initial_front_signature": "e77eb03cd3c1ada2cac7b90fb4943ec36b5dbeb786d376f29faf3fbe8f34ebc8",
+        "original_tail_identity": "49d56553767d448045ff70a678b7e1ef99856da07c1300e22824325a8dd663e0",
+        "policy": "same original14 tail/scalers; independent projection/context seeds; SAME clean pair before conditional/native learning",
+        "original_normalization_work": {
+          "raw_batches": 3,
+          "tail_role_rows": 10,
+          "current_front_forwards": 0,
+          "functional_tail_state_copy_bytes": 0,
+          "tail_input_transfer_bytes": 0
+        },
+        "actual_initial_max_probability_difference": 0.11774993861369332,
+        "initial_feature_geometry": {
+          "teacher_centered": {
+            "rows": 5,
+            "columns": 1,
+            "numerical_rank": 1,
+            "largest_singular": 0.03895280710619706,
+            "smallest_singular": 0.03895280710619706,
+            "absolute_rank_tolerance": 1e-10,
+            "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+          },
+          "native_centered": {
+            "rows": 5,
+            "columns": 1,
+            "numerical_rank": 1,
+            "largest_singular": 0.03358617287010711,
+            "smallest_singular": 0.03358617287010711,
+            "absolute_rank_tolerance": 1e-10,
+            "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+          },
+          "joint_centered": {
+            "rows": 5,
+            "columns": 2,
+            "numerical_rank": 2,
+            "largest_singular": 0.03900202190078367,
+            "smallest_singular": 0.033529009486772884,
+            "absolute_rank_tolerance": 1e-10,
+            "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+          }
+        },
+        "initialization_frontend_work": {
+          "teacher": {
+            "raw_batches": 3,
+            "tail_role_rows": 10,
+            "current_front_forwards": 2,
+            "functional_tail_state_copy_bytes": 0,
+            "tail_input_transfer_bytes": 0
+          },
+          "native": {
+            "raw_batches": 3,
+            "tail_role_rows": 10,
+            "current_front_forwards": 2,
+            "functional_tail_state_copy_bytes": 0,
+            "tail_input_transfer_bytes": 0
+          }
+        }
+      },
+      "final_partial_gradient_norm": 15781.598459917237,
+      "final_projected_mapping_max": 100.0321044921875,
+      "mapping_step": 0.001,
+      "partial_gradient_semantics": "fixed candidate coefficient box; differentiate full-H features, global means and projection solve; detached head approximate envelope only",
+      "final_certificate": {
+        "objective": 7.711522628329442,
+        "guarded_conditional_gap": 6.866163270172015e-07,
+        "failing_native_genes": 0,
+        "max_native_KKT": 6.291265714203621e-16,
+        "frontend_work": {
+          "teacher": {
+            "raw_batches": 3,
+            "tail_role_rows": 10,
+            "current_front_forwards": 2,
+            "functional_tail_state_copy_bytes": 0,
+            "tail_input_transfer_bytes": 0
+          },
+          "native": {
+            "raw_batches": 3,
+            "tail_role_rows": 10,
+            "current_front_forwards": 2,
+            "functional_tail_state_copy_bytes": 0,
+            "tail_input_transfer_bytes": 0
+          }
+        }
+      },
+      "outer_frontend_work": {
+        "teacher": {
+          "raw_batches": 6,
+          "tail_role_rows": 20,
+          "current_front_forwards": 4,
+          "functional_tail_state_copy_bytes": 0,
+          "tail_input_transfer_bytes": 0
+        },
+        "native": {
+          "raw_batches": 6,
+          "tail_role_rows": 20,
+          "current_front_forwards": 4,
+          "functional_tail_state_copy_bytes": 0,
+          "tail_input_transfer_bytes": 0
+        }
+      },
+      "head_refit_attempts": 5,
+      "head_refit_returned": 5,
+      "head_refit_committed": 2,
+      "gradient_attempts": 2,
+      "gradient_returned": 2,
+      "process_memory": {
+        "start": {
+          "total_bytes": 16858472448,
+          "free_bytes": 3665113088,
+          "RSS_bytes": 2507579392,
+          "peak_RSS_bytes": 2741460992
+        },
+        "end": {
+          "total_bytes": 16858472448,
+          "free_bytes": 3366191104,
+          "RSS_bytes": 2816618496,
+          "peak_RSS_bytes": 2970132480
+        },
+        "scope": "OS process peak includes prior activity in this process; not isolated model allocation"
+      },
+      "full_parameter_count": 18006308,
+      "trainable_native_parameter_count": 18006308
+    },
+    "native": {
+      "blocks": [
+        {
+          "begin": 0,
+          "stop": 2,
+          "initial": 4.816479652149226,
+          "final": 4.684841222922733,
+          "direct_solves": 2,
+          "max_iterations": 0,
+          "max_projected_KKT": 6.291265714203621e-16,
+          "failing_genes": 0,
+          "bound_hits": 0,
+          "bound_denominator": 6,
+          "certificate": {
+            "outputs": 2,
+            "numerator_sum": 4.444559346858437e-07,
+            "reference_energy_sum": 23.508218681482155,
+            "normalized_sum": 1.8906406338475555e-08,
+            "maximum_output_normalized": 2.1515045888573066e-08,
+            "zero_reference_outputs": 0.0,
+            "observed_entries_sum": 9.0,
+            "observed_outputs": 2.0
+          }
+        },
+        {
+          "begin": 2,
+          "stop": 3,
+          "initial": 3.3546129243959157,
+          "final": 3.026681405406702,
+          "direct_solves": 1,
+          "max_iterations": 0,
+          "max_projected_KKT": 0.0,
+          "failing_genes": 0,
+          "bound_hits": 0,
+          "bound_denominator": 3,
+          "certificate": {
+            "outputs": 1,
+            "numerator_sum": 2.4216039233135774e-07,
+            "reference_energy_sum": 14.566771804010505,
+            "normalized_sum": 1.6624163238740818e-08,
+            "maximum_output_normalized": 1.6624163238740818e-08,
+            "zero_reference_outputs": 0.0,
+            "observed_entries_sum": 5.0,
+            "observed_outputs": 1.0
+          }
+        }
+      ],
+      "native_preclip_risk": 5.073419547429201,
+      "native_deployed_risk": 5.073419547429201,
+      "penalty": 2.638103080900241,
+      "objective": 7.711522628329442,
+      "effective_teacher_penalty": 0.0003333333333333333,
+      "effective_residual_penalty": 0.0033333333333333335,
+      "native_penalty_normalization": "per_output",
+      "intercept": "unpenalized but bounded by coefficient_bound, not unconstrained ordinary ridge when box active",
+      "frontend_work": {
+        "teacher": {
+          "raw_batches": 3,
+          "tail_role_rows": 10,
+          "current_front_forwards": 2,
+          "functional_tail_state_copy_bytes": 0,
+          "tail_input_transfer_bytes": 0
+        },
+        "native": {
+          "raw_batches": 3,
+          "tail_role_rows": 10,
+          "current_front_forwards": 2,
+          "functional_tail_state_copy_bytes": 0,
+          "tail_input_transfer_bytes": 0
+        }
+      },
+      "feature_geometry": {
+        "teacher_centered": {
+          "rows": 5,
+          "columns": 1,
+          "numerical_rank": 1,
+          "largest_singular": 0.02336766609049031,
+          "smallest_singular": 0.02336766609049031,
+          "absolute_rank_tolerance": 1e-10,
+          "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+        },
+        "native_centered": {
+          "rows": 5,
+          "columns": 1,
+          "numerical_rank": 1,
+          "largest_singular": 0.04250634024208651,
+          "smallest_singular": 0.04250634024208651,
+          "absolute_rank_tolerance": 1e-10,
+          "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+        },
+        "joint_centered": {
+          "rows": 5,
+          "columns": 2,
+          "numerical_rank": 2,
+          "largest_singular": 0.045368097469520426,
+          "smallest_singular": 0.017163114848091132,
+          "absolute_rank_tolerance": 1e-10,
+          "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+        }
+      },
+      "fitting_scope": "DIRECT_NATIVE_TWO_ROUTES",
+      "parameter_dimensions": {
+        "teacher_K": 2,
+        "native_X": 1,
+        "fullridge_coefficients": 9,
+        "projection": 1,
+        "two_fullfronts": true
+      }
+    },
+    "teacher": {
+      "conditional_fitting": "EXCLUDED_CLEAN_NATIVE_TWO_ROUTES"
+    }
+  },
+  "deadline_rollback_profile": {
+    "status": "BUDGET_STOPPED_LAST_ACCEPTED_STATE_RETAINED",
+    "events": [
+      {
+        "outer": 0,
+        "accepted": false,
+        "before": 8.305415550159614,
+        "after": 8.305415550159614,
+        "reason": "constructed deadline after returned trial refit",
+        "trials": [],
+        "interrupted_work_unmeasured": false
+      }
+    ],
+    "refits": [
+      {
+        "objective": 8.305415550159614,
+        "guarded_conditional_gap": 6.88586668795266e-07,
+        "failing_native_genes": 0,
+        "max_native_KKT": 6.29127841154605e-16,
+        "frontend_work": {
+          "teacher": {
+            "raw_batches": 3,
+            "tail_role_rows": 10,
+            "current_front_forwards": 2,
+            "functional_tail_state_copy_bytes": 0,
+            "tail_input_transfer_bytes": 0
+          },
+          "native": {
+            "raw_batches": 3,
+            "tail_role_rows": 10,
+            "current_front_forwards": 2,
+            "functional_tail_state_copy_bytes": 0,
+            "tail_input_transfer_bytes": 0
+          }
+        }
+      },
+      {
+        "objective": 10.88362812596805,
+        "guarded_conditional_gap": 6.848344420779583e-07,
+        "failing_native_genes": 0,
+        "max_native_KKT": 5.181163106154982e-16,
+        "frontend_work": {
+          "teacher": {
+            "raw_batches": 3,
+            "tail_role_rows": 10,
+            "current_front_forwards": 2,
+            "functional_tail_state_copy_bytes": 0,
+            "tail_input_transfer_bytes": 0
+          },
+          "native": {
+            "raw_batches": 3,
+            "tail_role_rows": 10,
+            "current_front_forwards": 2,
+            "functional_tail_state_copy_bytes": 0,
+            "tail_input_transfer_bytes": 0
+          }
+        }
+      }
+    ],
+    "route_initialization": {
+      "teacher_seed": 405,
+      "native_seed": 406,
+      "teacher_initial_front_signature": "ee145ec8cf87cb1fce716389ad5c1db26c8661426e656f2e344bc2b5c3dcdf69",
+      "native_initial_front_signature": "e77eb03cd3c1ada2cac7b90fb4943ec36b5dbeb786d376f29faf3fbe8f34ebc8",
+      "original_tail_identity": "49d56553767d448045ff70a678b7e1ef99856da07c1300e22824325a8dd663e0",
+      "policy": "same original14 tail/scalers; independent projection/context seeds; SAME clean pair before conditional/native learning",
+      "original_normalization_work": {
+        "raw_batches": 3,
+        "tail_role_rows": 10,
+        "current_front_forwards": 0,
+        "functional_tail_state_copy_bytes": 0,
+        "tail_input_transfer_bytes": 0
+      },
+      "actual_initial_max_probability_difference": 0.11774993861369332,
+      "initial_feature_geometry": {
+        "teacher_centered": {
+          "rows": 5,
+          "columns": 1,
+          "numerical_rank": 1,
+          "largest_singular": 0.03895280710619706,
+          "smallest_singular": 0.03895280710619706,
+          "absolute_rank_tolerance": 1e-10,
+          "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+        },
+        "native_centered": {
+          "rows": 5,
+          "columns": 1,
+          "numerical_rank": 1,
+          "largest_singular": 0.03358617287010711,
+          "smallest_singular": 0.03358617287010711,
+          "absolute_rank_tolerance": 1e-10,
+          "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+        },
+        "joint_centered": {
+          "rows": 5,
+          "columns": 2,
+          "numerical_rank": 2,
+          "largest_singular": 0.03900202190078367,
+          "smallest_singular": 0.033529009486772884,
+          "absolute_rank_tolerance": 1e-10,
+          "recipe": "singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights"
+        }
+      },
+      "initialization_frontend_work": {
+        "teacher": {
+          "raw_batches": 3,
+          "tail_role_rows": 10,
+          "current_front_forwards": 2,
+          "functional_tail_state_copy_bytes": 0,
+          "tail_input_transfer_bytes": 0
+        },
+        "native": {
+          "raw_batches": 3,
+          "tail_role_rows": 10,
+          "current_front_forwards": 2,
+          "functional_tail_state_copy_bytes": 0,
+          "tail_input_transfer_bytes": 0
+        }
+      }
+    },
+    "final_partial_gradient_norm": null,
+    "final_projected_mapping_max": null,
+    "mapping_step": 0.001,
+    "partial_gradient_semantics": "fixed candidate coefficient box; differentiate full-H features, global means and projection solve; detached head approximate envelope only",
+    "final_certificate": {
+      "objective": 8.305415550159614,
+      "guarded_conditional_gap": 6.88586668795266e-07,
+      "failing_native_genes": 0,
+      "max_native_KKT": 6.29127841154605e-16,
+      "frontend_work": {
+        "teacher": {
+          "raw_batches": 3,
+          "tail_role_rows": 10,
+          "current_front_forwards": 2,
+          "functional_tail_state_copy_bytes": 0,
+          "tail_input_transfer_bytes": 0
+        },
+        "native": {
+          "raw_batches": 3,
+          "tail_role_rows": 10,
+          "current_front_forwards": 2,
+          "functional_tail_state_copy_bytes": 0,
+          "tail_input_transfer_bytes": 0
+        }
+      }
+    },
+    "outer_frontend_work": {
+      "teacher": {
+        "raw_batches": 3,
+        "tail_role_rows": 10,
+        "current_front_forwards": 2,
+        "functional_tail_state_copy_bytes": 0,
+        "tail_input_transfer_bytes": 0
+      },
+      "native": {
+        "raw_batches": 3,
+        "tail_role_rows": 10,
+        "current_front_forwards": 2,
+        "functional_tail_state_copy_bytes": 0,
+        "tail_input_transfer_bytes": 0
+      }
+    },
+    "head_refit_attempts": 2,
+    "head_refit_returned": 2,
+    "head_refit_committed": 1,
+    "gradient_attempts": 1,
+    "gradient_returned": 1,
+    "process_memory": {
+      "start": {
+        "total_bytes": 16858472448,
+        "free_bytes": 3450544128,
+        "RSS_bytes": 2695909376,
+        "peak_RSS_bytes": 3164815360
+      },
+      "end": {
+        "total_bytes": 16858472448,
+        "free_bytes": 2644357120,
+        "RSS_bytes": 3551596544,
+        "peak_RSS_bytes": 3551596544
+      },
+      "scope": "OS process peak includes prior activity in this process; not isolated model allocation"
+    },
+    "full_parameter_count": 18006308,
+    "trainable_native_parameter_count": 18006308
+  },
+  "elapsed_seconds": 57.75,
   "source_bytes_unchanged": true,
   "prior_attempts": [
     {
@@ -226,7 +1357,7 @@
         "d405_staged_native_v040_check.py": "6242c94e5b392ce35f69b9d221c3ab02ec245396cd0cca439cbc24c88bdd14a4"
       },
       "error": "AttributeError(\"'Sequential' object has no attribute 'bias'\")",
-      "checks": []
+      "check_count": 0
     },
     {
       "status": "PASS_CONSTRUCTED_COMPLETE_OPERATION_ONLY",
@@ -234,30 +1365,7 @@
         "d405_staged_native_v040.py": "6c6dacaa313ce917669e233c8f61d22952c2aa4fcb7e086fe8225e46c323e5e8",
         "d405_staged_native_v040_check.py": "ba2afbd2d7a76cb37e8e0523d022f63490f9889b5eb77767bd13e7db66f995cd"
       },
-      "checks": [
-        "teacher conditional objective nonincreasing",
-        "accepted full197 H teacher update",
-        "tail_trainable True ORIGINAL14 actual accepted nonzero tail delta",
-        "unknown emissions positive simplex",
-        "shared original front remains unmodified",
-        "all native output genes solved through blocks",
-        "native bounded quadratic actual monotonic acceptance",
-        "native final conditional solver certificate",
-        "nonnegative deployment cannot raise constructed raw-count risk",
-        "no training targets/private emissions in prediction state",
-        "global approximate residual orthogonality eps A",
-        "projection equals unprojected generic with transformed coefficients",
-        "projection equals unprojected generic with transformed coefficients",
-        "directional penalty equals exact transformed generic penalty",
-        "clean removal has identical parameter dimensions",
-        "clean removal teacher front retains initial tail",
-        "weights-only saved reload unseen full197 H prediction exact",
-        "query full-domain identity slicing after complete context",
-        "deployed predictions nonnegative finite",
-        "strict deployment rejects training-array field",
-        "no source/private/RNA argument at H-only query",
-        "native source-entry mask weights exact risk"
-      ]
+      "check_count": 22
     },
     {
       "status": "PASS_CONSTRUCTED_COMPLETE_OPERATION_ONLY",
@@ -265,30 +1373,7 @@
         "d405_staged_native_v040.py": "495d3ba7d577a1585979c3e2aa74b2fba7f718f0508ed4afd22ece51409c4de8",
         "d405_staged_native_v040_check.py": "ba2afbd2d7a76cb37e8e0523d022f63490f9889b5eb77767bd13e7db66f995cd"
       },
-      "checks": [
-        "teacher conditional objective nonincreasing",
-        "accepted full197 H teacher update",
-        "tail_trainable True ORIGINAL14 actual accepted nonzero tail delta",
-        "unknown emissions positive simplex",
-        "shared original front remains unmodified",
-        "all native output genes solved through blocks",
-        "native bounded quadratic actual monotonic acceptance",
-        "native final conditional solver certificate",
-        "nonnegative deployment cannot raise constructed raw-count risk",
-        "no training targets/private emissions in prediction state",
-        "global approximate residual orthogonality eps A",
-        "projection equals unprojected generic with transformed coefficients",
-        "projection equals unprojected generic with transformed coefficients",
-        "directional penalty equals exact transformed generic penalty",
-        "clean removal has identical parameter dimensions",
-        "clean removal teacher front retains initial tail",
-        "weights-only saved reload unseen full197 H prediction exact",
-        "query full-domain identity slicing after complete context",
-        "deployed predictions nonnegative finite",
-        "strict deployment rejects training-array field",
-        "no source/private/RNA argument at H-only query",
-        "native source-entry mask weights exact risk"
-      ]
+      "check_count": 22
     },
     {
       "status": "PASS_CONSTRUCTED_COMPLETE_OPERATION_ONLY",
@@ -296,32 +1381,59 @@
         "d405_staged_native_v040.py": "8918e838a7245f1016c9ef924d762cbb7fe1d47d6cc0c62f09d50a80040496a9",
         "d405_staged_native_v040_check.py": "a2478b62464b0ae54f6820192b355a6273a2968c5201dac5c9aa5d9b6d51a7cf"
       },
-      "checks": [
-        "teacher conditional objective nonincreasing",
-        "accepted full197 H teacher update",
-        "tail_trainable True ORIGINAL14 actual accepted nonzero tail delta",
-        "unknown emissions positive simplex",
-        "shared original front remains unmodified",
-        "all native output genes solved through blocks",
-        "native bounded quadratic actual monotonic acceptance",
-        "native final conditional solver certificate",
-        "nonnegative deployment cannot raise constructed raw-count risk",
-        "no training targets/private emissions in prediction state",
-        "global approximate residual orthogonality eps A",
-        "projection equals unprojected generic with transformed coefficients",
-        "projection equals unprojected generic with transformed coefficients",
-        "directional penalty equals exact transformed generic penalty",
-        "implemented generic penalty matrix equals complete native penalty",
-        "per-output penalties preserve full-panel scale",
-        "clean removal has identical parameter dimensions",
-        "clean removal teacher front retains initial tail",
-        "weights-only saved reload unseen full197 H prediction exact",
-        "query full-domain identity slicing after complete context",
-        "deployed predictions nonnegative finite",
-        "strict deployment rejects training-array field",
-        "no source/private/RNA argument at H-only query",
-        "native source-entry mask weights exact risk"
-      ]
+      "check_count": 24
+    },
+    {
+      "status": "PASS_CONSTRUCTED_COMPLETE_OPERATION_ONLY",
+      "source_pins": {
+        "d405_staged_native_v040.py": "c88f56ed2334612e0f7a6b63aa2fc2e8e1307693fbd7c2a5d136448eecfb917c",
+        "d405_staged_native_v040_check.py": "58acb3090e987dac2d702cdb031cd16155304e7bdecf00bb7c16dee0f13bd440",
+        "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+        "d405_full_h_fit_v039.py": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
+        "d405_full_h_original14_v039.py": "6162697b30425ddad6a76dfb1095b6a7f7534cba915cde1bb0fdfc95e712cd63",
+        "d405_native_certificates_v040.py": "a5bf44d4492332030662c0493dd8115e1918a86cea9b7bde9659fd70a54e3f13"
+      },
+      "check_count": 25
+    },
+    {
+      "status": "FAILED_CONSTRUCTED_SEAM",
+      "source_pins": {
+        "d405_staged_native_v040.py": "57483598923e127959fa18277c9cb78c07035746e6ea8235f382c1b7e1350dee",
+        "d405_staged_native_v040_check.py": "d1356e085897643e8eb41b989cb61189a2cd232243ea89c146c68d05df35bffd",
+        "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+        "d405_full_h_fit_v039.py": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
+        "d405_full_h_original14_v039.py": "6162697b30425ddad6a76dfb1095b6a7f7534cba915cde1bb0fdfc95e712cd63",
+        "d405_native_certificates_v040.py": "a5bf44d4492332030662c0493dd8115e1918a86cea9b7bde9659fd70a54e3f13",
+        "d405_fit_only_qualification_v039.py": "fadd068482aa0ede3de12ec912fef4955e0852be0e9381a7c79355052fa4e41b"
+      },
+      "error": "RuntimeError('Error(s) in loading state_dict for OriginalKaikoTail:\\n\\tMissing key(s) in state_dict: \"_qualified_original\". ')",
+      "check_count": 25
+    },
+    {
+      "status": "PASS_CONSTRUCTED_COMPLETE_OPERATION_ONLY",
+      "source_pins": {
+        "d405_staged_native_v040.py": "bcbcf1d86c9fc3fdf717c91dcca9e91c516ff04a3fca66e59cf525def0ee02f4",
+        "d405_staged_native_v040_check.py": "d1356e085897643e8eb41b989cb61189a2cd232243ea89c146c68d05df35bffd",
+        "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+        "d405_full_h_fit_v039.py": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
+        "d405_full_h_original14_v039.py": "6162697b30425ddad6a76dfb1095b6a7f7534cba915cde1bb0fdfc95e712cd63",
+        "d405_native_certificates_v040.py": "a5bf44d4492332030662c0493dd8115e1918a86cea9b7bde9659fd70a54e3f13",
+        "d405_fit_only_qualification_v039.py": "fadd068482aa0ede3de12ec912fef4955e0852be0e9381a7c79355052fa4e41b"
+      },
+      "check_count": 43
+    },
+    {
+      "status": "PASS_CONSTRUCTED_COMPLETE_OPERATION_ONLY",
+      "source_pins": {
+        "d405_staged_native_v040.py": "cc44c98781368b5edb9733998ede9cc1c805dad0a03052c0332c9a1c1efb3152",
+        "d405_staged_native_v040_check.py": "16b2025a51db60b319ad8ddc32d8f2e0e749adc0a62b3d1faf03bdfea25310e3",
+        "d405_full_h_v039.py": "499e5f5b3036996aa306dd4b7d87b34634a25fcf52438a74edda55d7fe933bcb",
+        "d405_full_h_fit_v039.py": "0a173fbccd5ade1e4d244bd16b39779106175c4a94d8b9d5185047b606671590",
+        "d405_full_h_original14_v039.py": "6162697b30425ddad6a76dfb1095b6a7f7534cba915cde1bb0fdfc95e712cd63",
+        "d405_native_certificates_v040.py": "a5bf44d4492332030662c0493dd8115e1918a86cea9b7bde9659fd70a54e3f13",
+        "d405_fit_only_qualification_v039.py": "fadd068482aa0ede3de12ec912fef4955e0852be0e9381a7c79355052fa4e41b"
+      },
+      "check_count": 43
     }
   ]
 }

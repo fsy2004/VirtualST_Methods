@@ -1,73 +1,93 @@
-# D405 staged directional native learner V040
+# D405 V040 finite two-route profiled native learning
 
-Status: complete **STAGED_FIXED_NATIVE_X** operation, constructed-interface scope
-only; both full scientific goals ACTIVE_UNPROVEN. No real fitting/card release.
+Status: COMPLETE FINITE CONSTRUCTED OPERATION; both scientific goals ACTIVE_UNPROVEN.
+No real prefix/count/held data, scientific fit, card release or mainline selection.
+The prior complete frozen-native version is recoverable at Git1103cc4; the result
+JSON retains compact failed/intermediate source identities and check counts.
 
-Implemented `fit_teacher_conditional`, `fit_native_complement`, `fit_staged`,
-`SavedNative.predict`, weights-only save/load and exact generic parameter mapping
-in the adjacent Python module. The check uses actual `FullTrainingField`,
-`FullHEncoder`, verified ORIGINAL14, shared-front initialization and existing strict
-full197 persistence. Five constructed H nodes, two unequal source sizes, three raw
-native count genes and one missing auxiliary entry are the entire numeric fixture.
+## Actual changed learning operation
 
-Teacher: one frozen nonsymmetric perturbation pattern around the source-weighted
-pooled composition, exact E responsibilities, exact symmetric pseudocount emission
-M update, finite weighted soft-label full197 H line search and original allocation
-objective acceptance/rollback. No spectral/panel retry. The saturated unknown-
-emission law is a declared alternative after spectral rejection, not Walsh recovery.
-The objective is source-equal complete-A row NLL with multinomial count constant
-omitted, `-eta sum log pi`, plus optional H ridge. H ridge explicitly averages
-tail displacement from ORIGINAL14 and projection/context parameter squares.
-Fitting emissions/traces stay outside deployment. Each teacher binds partition,
-raw/count signatures and the identical initial front before native fitting.
+`initialize_route_pair` resets two complete full197 adapters with fixed seeds405
+and406, preserving the same verified ORIGINAL14 tail and fitting-only scalers.
+Candidate and direct control receive the SAME clean pair before their different
+learning operations. This replaces the old clean-clone rank-collapse ablation.
 
-Native: a separate unchanged clean original-front clone supplies X=clean H
-probabilities with its redundant simplex coordinate removed. The trained teacher
-supplies T=[1,p1..pK-1]. Save global source-equal ALL-H means, center nonconstant T
-and X, solve A=(Tc'WH Tc+epsilon I)^-1Tc'WH Xc, then use
-Z=[1,Tc,Xc-Tc A]. The residual is approximately orthogonal globally:
-Tc'WH R=epsilon A. Arbitrary gene masks do not preserve per-gene orthogonality.
-Every native gene uses its original source-entry mask weights, raw counts and a
-gene-blocked bounded ridge solve with exact quadratic monotonic acceptance. The
-default penalties are lambdaT/G and lambdaR/G, intercept unpenalized but boxed;
-explicit raw-unit normalization is an alternative named setting. An unsupported
-gene raises a named error before solving. Feasible direct solutions are used;
-otherwise finite projected iterations retain the monotone incumbent and report
-remaining KKT failures. The existing quadratic certificate covers every block.
-Deployment applies max(0,f), which cannot increase squared error to nonnegative Y.
+`fit_profiled_native` supports:
 
-This version uses a **full ridge C**, not low-rank UV. Storage of the native
-coefficients is G*(K+D), plus (K-1)*D projection and two full frontend states.
-Clean removal uses the identical dimensions, two original-front clones and native
-solver; it excludes conditional fitting and its initialization ancestry. The native
-feature route is frozen in both cases. This clean frozen removal is not a strongest
-native-trained generic reference. `STAGED_LEARNED_NATIVE_X` and
-`DIRECT_NATIVE_TWO_ROUTES` remain the next constructive fitting seam; no comparison
-against that missing stronger reference is claimed here.
+- STAGED_LEARNED_NATIVE_X: fit the saturated unknown-emission allocation teacher
+  with exact E/pseudocount M and finite H soft-label updates, freeze its T route,
+  then learn native X and refit every native gene head.
+- DIRECT_NATIVE_TWO_ROUTES: exclude conditional fitting and native-train BOTH
+  clean independent full197 routes with the same full parameter capacity.
 
-Projection itself is only coordinates. `equivalent_generic_parameters` implements
-D=B-A C, predictor b+Tc D+Xc C, and the exact transformed penalty matrix. The
-generic box must constrain the mapped original coordinates [b,D+A C,C]; independent
-generic coefficient boxes would change the estimator. These predictions and
-penalties agree under the constructed masks and on full H queries. No claimed
-benefit is attributed to rotation or extra expressivity from projection.
+The fixed-native `fit_native_complement`/`fit_staged` operations remain callable
+and explicitly labeled ablations. Native complement C is full ridge, not low rank.
+Every native gene uses raw count SSE with original source-entry masks/weights;
+penalties default to lambdaT/G and lambdaR/G. The intercept is unpenalized but
+bounded. Missing support for an entire gene raises a named error. Feasible direct
+ridge solutions or finite monotone projected iterations retain exact quadratic
+acceptance and the existing all-output conditional gap certificate.
 
-Persistence stores two strict full197 frontend carriers, scalers/recipe/original14
-ancestry, saved means/A, native coefficients, penalties and route semantics. The
-only query arguments are `FullHField` and optional target IDs; all-domain context
-is evaluated before slicing. No query counts, total, private source state or
-training emission arrays are required. Serialized fixture size is128,869,690 bytes;
-the check saves/loads in memory without writing a new tensor artifact. A path save
-is exclusive and atomically published; existing outputs are never overwritten.
+T=[1,p1..pK-1], X=second-route probabilities with one simplex coordinate removed.
+Source-equal ALL-H means center Tc/Xc; A=(Tc'WH Tc+epsilon I)^-1Tc'WH Xc and
+Z=[1,Tc,Xc-Tc A]. Every feature update differentiates both means and the solve for
+A, in ORIGINAL candidate coefficient coordinates with a fixed box. Detached fitted
+heads give an approximate envelope direction when inner residuals remain; no exact
+envelope claim is made. Every trial warm-refits the entire native head, saves new
+means/A/coefficients together, and accepts only actual profiled decrease exceeding
+both conditional gap budgets. Rejected or expired trials restore all parameters
+and retain the last accepted head/projection/means. A deadline after a RETURNED
+trial is explicitly checked before commit; no post-budget final-gradient work runs.
 
-Final check: **25 assertions PASS**, 14.015 seconds on CPU, six source hashes
-unchanged across execution. The actual teacher seam sets `tail_trainable=True`,
-accepts a full197 H gradient and changes ORIGINAL14 tail parameters (L2 delta
-73.5921, per-coordinate box0.1). This aggressive finite fixture step is not
-convergence: final raw H projected mapping13.8226, tail occupancy241,442/7,089,408.
-All three fixed-feature native genes have final projected KKT0 in the fixture;
-guarded normalized quadratic excess diagnostics remain about2e-8 due conservative
-floating guards. Save/reload produces exact new-H predictions and exact full-domain
-ID slicing. Prior accessor failure and successful intermediate source revisions
-remain in the JSON attempt history. Neither these finite checks nor the fixture's
-training losses establish utility, recoverable biological states or real20% gain.
+Projection is only coordinates: generic D=B-A C has the exact transformed penalty
+lambdaT/G*||D+A C||^2+lambdaR/G*||C||^2 and COUPLED original box on [b,D+A C,C].
+Independent generic boxes would define a different estimator. The saved query
+snapshots caller arrays, validates both complete full197 states, uses saved means/A
+on full-domain H before ID slicing, applies max(0,f), and rejects nonfinite output.
+Training counts, source-private targets and fitting emission arrays are excluded.
+
+## Final constructed evidence and honest failure
+
+45 assertions PASS in57.750 seconds on CPU, seven relevant source hashes unchanged.
+All inputs are five constructed full197 H nodes, two unequal source sizes, three
+native genes and one missing auxiliary entry, plus verified ORIGINAL14 only.
+Actual initial prior-function maximum difference is0.11774994, beyond different
+parameter bytes. Source-equal centered T and X each have numerical rank1 and their
+joint design rank2 (threshold1e-10*max(1,largest singular value)); final saved
+centered designs also have rank2. These are fixture geometry diagnostics, not a
+promise of full rank on other data.
+
+Both native learning modes accepted a full197 feature update. DIRECT changed
+ORIGINAL14 tail parameters on BOTH routes. A distinct weights-only fresh process
+reloaded the saved learned state and exactly reproduced unseen-H predictions.
+The forced deadline after a returned native trial retained both initial fronts
+and the old accepted native head/objective; returned/committed counts are2/1 and
+interrupted work is correctly marked measured, not fabricated as lost work.
+
+| Constructed mode | Head refits attempted/returned/committed | Gradient returned | Full-H forwards | Tail-role rows | Final native H mapping |
+|---|---:|---:|---:|---:|---:|
+| Staged learned X | 4/4/2 | 2 | 54 | 270 | 36.6328 |
+| Direct two routes | 5/5/2 | 2 | 32 | 160 | 100.0321 |
+
+Forward/row totals include initialization diagnostics, conditional teacher work,
+all returned refits and outer/final native gradients; original shared normalization
+is recorded separately. OS process peaks after these modes were2,741,460,992 and
+2,970,132,480 bytes and INCLUDE earlier activity in the same process. These are
+constructed CPU work observations, not full-panel feasibility or fair scientific
+budget admission. Native mappings are NONCONVERGED finite-budget diagnostics.
+
+Crucial retained teacher failure: on the fixed seed405 pair, allocation objective
+5.939005 ->3.924563 improves through emission M, while the H gradient norm700.571
+fails all six declared steps0.1 through0.003125. Thus conditional H updates are
+**0 accepted**, the T function remains its clean initial function, and staged/direct
+initial native objective8.30541555 is exactly equal. The new profile checks prove
+learned-native/refit/persistence/rollback seams; they do NOT establish conditional
+H learning or useful teacher contribution for this seed. No fixture or step grid
+was changed to manufacture a teacher win. The earlier frozen-version accepted
+conditional tail update remains historical evidence of that different start only.
+
+Resolving frontier for root: independently reconstruct conditional H update scales
+or trust-region curvature against actual allocation likelihood, preserving this
+failure. Scientific comparison still needs adequate finite fitting/selection and
+matched grouped real evidence. No training arithmetic above establishes useful
+H-only prediction, molecular recovery, an independent cohort result or real20% gain.

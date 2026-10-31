@@ -3,10 +3,13 @@ import copy
 import hashlib
 import io
 import json
+import math
 from pathlib import Path
 import sys
 import time
 import traceback
+import subprocess
+from dataclasses import replace
 ROOT=Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:sys.path.insert(0,str(ROOT))
 import torch
@@ -97,6 +100,54 @@ def main(result):
     else:raise AssertionError('strict prediction schema')
     ck('no source/private/RNA argument at H-only query',list(__import__('inspect').signature(reloaded.predict).parameters)==['field','target_ids'])
     ck('native source-entry mask weights exact risk',abs(sum(float(((direct.predict(t.h)[t.observed]-t.counts[t.observed])**2).sum())/(2*sum(int(u.observed.sum()) for u in fields if u.source_id==t.source_id)) for t in fields)-fit['report']['native_deployed_risk'])<1e-10)
+    # New learned-route seam; the frozen version is preserved in Git1103cc4.
+    profiled_spec=replace(spec,backtracks=6,profile_steps=1,profile_initial_step=.001)
+    profiled={}
+    for mode in ('STAGED_LEARNED_NATIVE_X','DIRECT_NATIVE_TWO_ROUTES'):
+        guard();item=S.fit_profiled_native(fields,contract,shared,aux,mode=mode,spec=profiled_spec,guard=guard)
+        profiled[mode]=item
+        result[mode]=dict(profile=item['profile_report'],native=item['report'],teacher=item['teacher_report'])
+        ck(mode+' actual native route update accepted',any(e['accepted'] for e in item['profile_report']['events']))
+        ck(mode+' every proposal head refitted and original profiled objective guarded',
+            item['profile_report']['head_refit_returned']>=2 and all(e['after']<=e['before'] for e in item['profile_report']['events']))
+        ck(mode+' final partial native mapping finite',math.isfinite(item['profile_report']['final_projected_mapping_max']))
+        ck(mode+' distinct initial route parameter bytes',item['state']['route_initialization']['teacher_initial_front_signature']!=item['state']['route_initialization']['native_initial_front_signature'])
+        ck(mode+' distinct ACTUAL initial H prior functions',item['state']['route_initialization']['actual_initial_max_probability_difference']>0)
+    staged,direct_profiled=(profiled[k] for k in ('STAGED_LEARNED_NATIVE_X','DIRECT_NATIVE_TWO_ROUTES'))
+    ck('candidate/direct SAME two clean independent starts',staged['state']['route_initialization']==direct_profiled['state']['route_initialization'])
+    ck('same-capacity direct trains BOTH routes',direct_profiled['profile_report']['trainable_native_parameter_count']==direct_profiled['profile_report']['full_parameter_count'] and staged['profile_report']['trainable_native_parameter_count']*2==direct_profiled['profile_report']['full_parameter_count'])
+    for role in ('teacher_front','native_front'):
+        tensors=direct_profiled['state'][role]['predictor_tensors']
+        dd=sum(float((tensors['encoder.tail.'+k].double()-v.double()).square().sum()) for k,v in original.items())**.5
+        ck('direct native '+role+' actual ORIGINAL14 tail step',dd>0)
+    # Snapshot ownership: mutation of the caller's state must not alter a predictor.
+    owner_state=copy.deepcopy(direct_profiled['state']);snapshot=S.SavedNative(owner_state)
+    old_coeff=snapshot.state['coefficients'].clone();owner_state['coefficients'].zero_()
+    ck('saved predictor snapshots caller-owned tensors',torch.equal(snapshot.state['coefficients'],old_coeff))
+    serialized=io.BytesIO();S.save_prediction(serialized,direct_profiled['state'])
+    code="""import io,sys,json,torch
+torch.set_num_threads(2)
+from work.research_hub_20261016 import d405_staged_native_v040 as S
+from work.research_hub_20261016.d405_full_h_v039_check import raw_field
+m=S.load_prediction(io.BytesIO(sys.stdin.buffer.read()))
+print(json.dumps(m.predict(raw_field('unseen_constructed_H_no_RNA',2,shift=5.)).tolist()))
+"""
+    guard();child=subprocess.run([sys.executable,'-c',code],input=serialized.getvalue(),stdout=subprocess.PIPE,stderr=subprocess.PIPE,cwd=ROOT,timeout=max(1.,180-(time.monotonic()-started)))
+    if child.returncode:raise RuntimeError('fresh process: '+child.stderr.decode(errors='replace')[-2000:])
+    child_prediction=torch.tensor(json.loads(child.stdout),dtype=torch.float64)
+    ck('profiled two-route weights-only FRESH PROCESS unseen H equality',torch.equal(snapshot.predict(query),child_prediction))
+    # Force deadline AFTER a returned trial refit, before commit. Old head and
+    # both original starts must be retained atomically, not trial frontend only.
+    def deadline_on_returned_trial():
+        guard();frame=__import__('inspect').currentframe().f_back
+        if frame.f_code.co_name=='refit' and frame.f_locals.get('warm') is not None and 'result' in frame.f_locals:
+            raise TimeoutError('constructed deadline after returned trial refit')
+    stopped=S.fit_profiled_native(fields,contract,shared,aux,mode='DIRECT_NATIVE_TWO_ROUTES',spec=profiled_spec,guard=deadline_on_returned_trial)
+    result['deadline_rollback_profile']=stopped['profile_report']
+    ck('expired returned profile proposal never committed',stopped['profile_report']['status'].startswith('BUDGET_STOPPED') and stopped['profile_report']['head_refit_returned']==2 and stopped['profile_report']['head_refit_committed']==1)
+    ck('deadline rollback preserves initial head objective',stopped['report']['objective']==stopped['profile_report']['events'][0]['before'])
+    for role in ('teacher_front','native_front'):
+        ck('deadline rollback preserves '+role+' original tail',all(torch.equal(stopped['state'][role]['predictor_tensors']['encoder.tail.'+k],v) for k,v in original.items()))
     result['elapsed_seconds']=time.monotonic()-started
     guard()
 
@@ -105,10 +156,10 @@ if __name__=='__main__':
     pins={n:hashlib.sha256((BASE/n).read_bytes()).hexdigest() for n in (
         'd405_staged_native_v040.py','d405_staged_native_v040_check.py',
         'd405_full_h_v039.py','d405_full_h_fit_v039.py','d405_full_h_original14_v039.py',
-        'd405_native_certificates_v040.py')}
+        'd405_native_certificates_v040.py','d405_fit_only_qualification_v039.py')}
     result=dict(schema='d405.staged_native_constructed_check.v040',status='RUNNING',checks=[],source_pins=pins,
         scope='CPU bounded constructed full197 roles/counts plus verified ORIGINAL14; no real prefix/count/held data or real fitting/card release',
-        scientific_goals='BOTH ACTIVE_UNPROVEN')
+        scientific_goals='BOTH ACTIVE_UNPROVEN',prior_complete_source_commit='1103cc4')
     try:
         main(result);result['status']='PASS_CONSTRUCTED_COMPLETE_OPERATION_ONLY'
     except BaseException as exc:
@@ -117,7 +168,8 @@ if __name__=='__main__':
     previous=BASE/'d405_staged_native_v040_result.json'
     if previous.exists():
         old=json.loads(previous.read_text())
-        result['prior_attempts']=old.get('prior_attempts',[])+[{k:old[k] for k in ('status','source_pins','error','checks') if k in old}]
+        history=old.get('prior_attempts',[])+[{k:old[k] for k in ('status','source_pins','error','checks') if k in old}]
+        result['prior_attempts']=[dict({k:v for k,v in a.items() if k!='checks'},check_count=len(a['checks'])) if 'checks'in a else a for a in history]
     (BASE/'d405_staged_native_v040_result.json').write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
     print(json.dumps(result,indent=2))
     if not result['status'].startswith('PASS'):raise SystemExit(1)

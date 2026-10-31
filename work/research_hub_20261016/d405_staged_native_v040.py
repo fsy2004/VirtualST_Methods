@@ -1,7 +1,8 @@
-"""Finite staged conditional teacher + full-ridge native complement.
+"""Finite conditional teacher/full-ridge native learning on TWO full197 routes.
 
-No import-time I/O. Native route is frozen clean full197 H, not learned reduced
-rank; projection is coordinates, with an explicit directional ridge penalty.
+No import-time I/O. Supports frozen native ablation, staged learned native X and
+two-route direct native profile learning. Projection is coordinates with explicit
+directional ridge; no learned reduced-rank or exact-envelope claim.
 """
 from dataclasses import dataclass, asdict
 import copy
@@ -30,19 +31,27 @@ class StagedSpec:
     native_steps: int = 128
     native_gene_block: int = 64
     native_tolerance: float = 1e-8
+    profile_steps: int = 1
+    profile_initial_step: float = .001
+    profile_gradient_cap: float = 10.
+    teacher_route_seed: int = 405
+    native_route_seed: int = 406
 
     def validate(self):
         if self.native_penalty_normalization not in ('per_output','raw'):
             raise ValueError('explicit native penalty normalization')
-        for name in ('teacher_steps','h_steps','backtracks','native_steps','native_gene_block'):
+        for name in ('teacher_steps','h_steps','backtracks','native_steps','native_gene_block','profile_steps'):
             if type(getattr(self,name)) is not int or not 1 <= getattr(self,name) <= 10000:
                 raise ValueError('finite positive work budget '+name)
         for name in ('h_step','emission_eta','start_perturbation','projection_ridge',
-                     'lambda_teacher','lambda_residual','coefficient_bound','native_tolerance'):
+                     'lambda_teacher','lambda_residual','coefficient_bound','native_tolerance',
+                     'profile_initial_step','profile_gradient_cap'):
             if not math.isfinite(getattr(self,name)) or getattr(self,name) <= 0:
                 raise ValueError('positive finite '+name)
         if not math.isfinite(self.teacher_front_ridge) or self.teacher_front_ridge < 0:
             raise ValueError('nonnegative teacher front ridge')
+        if any(type(s)is not int or not 0<=s<2**63 for s in (self.teacher_route_seed,self.native_route_seed)) or self.teacher_route_seed==self.native_route_seed:
+            raise ValueError('distinct declared H-only route seeds')
 
 
 def _front_state(front, ancestry):
@@ -87,7 +96,7 @@ def _front_penalty(front,spec):
     return spec.teacher_front_ridge*(tail/max(nt,1)+adapter/max(na,1))
 
 
-def fit_teacher_conditional(fields,contract,shared,auxiliary,*,spec=StagedSpec(),guard=lambda:None):
+def fit_teacher_conditional(fields,contract,shared,auxiliary,*,spec=StagedSpec(),guard=lambda:None,prior_start_prepared=False):
     """One fixed nonsymmetric start; exact E and pseudocount emission M.
 
     Allocation NLL omits parameter-independent multinomial coefficient. Complete
@@ -98,6 +107,7 @@ def fit_teacher_conditional(fields,contract,shared,auxiliary,*,spec=StagedSpec()
     if len(auxiliary)<2 or len(set(auxiliary))!=len(auxiliary) or not set(auxiliary)<=set(contract.panel):
         raise ValueError('ordered unique full-A block inside panel')
     front=copy.deepcopy(shared['front']);K=front.full_config.representation
+    front.work={k:0 for k in front.work}
     if K<2:raise ValueError('staged teacher requires at least two states')
     rows=_teacher_rows(fields,auxiliary)
     with torch.no_grad():
@@ -106,7 +116,7 @@ def fit_teacher_conditional(fields,contract,shared,auxiliary,*,spec=StagedSpec()
         k=torch.arange(K,dtype=torch.float64)[None,:]+1
         logits=pooled.log()[:,None]+spec.start_perturbation*torch.sin(a*k)
         pi=logits.softmax(0)
-        front.context.gate[-1].bias.add_(torch.linspace(-.02,.02,K))
+        if not prior_start_prepared:front.context.gate[-1].bias.add_(torch.linspace(-.02,.02,K))
         front.project_()
     def objective():
         value=-spec.emission_eta*pi.log().sum()+_front_penalty(front,spec)
@@ -178,6 +188,7 @@ def fit_teacher_conditional(fields,contract,shared,auxiliary,*,spec=StagedSpec()
         spectral_recovery_claim=False,tail_trainable=front.full_config.tail_trainable,
         final_front_projected_mapping_max=final_mapping,mapping_step=spec.h_step,
         final_front_bound_occupancy=occupancy,
+        frontend_work=copy.deepcopy(front.work),
         certificate_scope='local raw frontend projected mapping only, emissions held fixed; finite EM budget not joint convergence',
         ridge_recipe='lambdaH*(mean squared delta-to-originaltail + mean squared projection/context parameters)'),ancestry=ancestry)
 
@@ -199,7 +210,22 @@ def _projection(ts,xs,weights,epsilon):
     return torch.linalg.solve(gram+epsilon*torch.eye(K,dtype=torch.float64),rhs)
 
 
-def fit_native_complement(fields,contract,shared,*,teacher=None,spec=StagedSpec(),guard=lambda:None):
+def _feature_geometry(tcs,xcs,weights):
+    """Numerical rank on the actual source-equal centered fitting H design."""
+    def describe(pieces):
+        matrix=torch.cat([w.sqrt()[:,None]*x for w,x in zip(weights,pieces)])
+        singular=torch.linalg.svdvals(matrix)
+        largest=float(singular.max()) if singular.numel() else 0.
+        tolerance=1e-10*max(1.,largest)
+        return dict(rows=matrix.shape[0],columns=matrix.shape[1],numerical_rank=int((singular>tolerance).sum()),
+            largest_singular=largest,smallest_singular=float(singular.min()) if singular.numel() else 0.,
+            absolute_rank_tolerance=tolerance,recipe='singular > 1e-10*max(1,largest); source-equal ALL-H sqrt weights')
+    return dict(teacher_centered=describe(tcs),native_centered=describe(xcs),
+                joint_centered=describe([torch.cat((t,x),1) for t,x in zip(tcs,xcs)]))
+
+
+def fit_native_complement(fields,contract,shared,*,teacher=None,spec=StagedSpec(),guard=lambda:None,
+                          native_front_override=None,initial_coefficients=None):
     """All genes, frozen two full197 feature routes, full-rank ridge C.
 
     Removal has the identical dimensions/solver/masks and TWO clean clones. It
@@ -215,8 +241,9 @@ def fit_native_complement(fields,contract,shared,*,teacher=None,spec=StagedSpec(
                 or a.get('initial_full_front_signature')!=shared['initial_front_signature']
                 or teacher['front'].full_config.representation!=shared['front'].full_config.representation):
             raise ValueError('teacher fitting/source/input/shared-initial-front binding differs')
-    native_front=copy.deepcopy(shared['front'])
+    native_front=copy.deepcopy(shared['front'] if native_front_override is None else native_front_override)
     teacher_front=copy.deepcopy(shared['front']) if teacher is None else copy.deepcopy(teacher['front'])
+    native_front.work={k:0 for k in native_front.work};teacher_front.work={k:0 for k in teacher_front.work}
     ts,xs=_features(teacher_front,native_front,fields)
     hweights=_h_weights(fields)
     mean_t=sum((w[:,None]*t[:,1:]).sum(0) for t,w in zip(ts,hweights))
@@ -245,7 +272,14 @@ def fit_native_complement(fields,contract,shared,*,teacher=None,spec=StagedSpec(
             missing=[contract.panel[start+j] for j in range(n) if observed[j]==0]
             raise ValueError('unsupported native genes have no observed fitting counts: '+repr(missing))
         def quad(c):return torch.einsum('gi,gij,gj->g',c,gram,c)-2*(rhs*c).sum(1)+constant
-        c=torch.zeros((n,L),dtype=torch.float64);loss=quad(c);initial=loss.clone()
+        if initial_coefficients is not None:
+            if (initial_coefficients.shape!=(G,L) or initial_coefficients.dtype!=torch.float64
+                    or not bool(torch.isfinite(initial_coefficients).all())
+                    or bool((initial_coefficients.abs()>spec.coefficient_bound).any())):
+                raise ValueError('feasible warm native coefficients')
+            c=initial_coefficients[start:stop].detach().clone()
+        else:c=torch.zeros((n,L),dtype=torch.float64)
+        loss=quad(c);initial=loss.clone()
         proposal=torch.linalg.solve(gram,rhs[:,:,None]).squeeze(-1)
         feasible=torch.isfinite(proposal).all(1)&(proposal.abs()<=spec.coefficient_bound).all(1)
         candidate=quad(torch.where(feasible[:,None],proposal,c))
@@ -295,6 +329,8 @@ def fit_native_complement(fields,contract,shared,*,teacher=None,spec=StagedSpec(
         effective_teacher_penalty=spec.lambda_teacher/divisor,effective_residual_penalty=spec.lambda_residual/divisor,
         native_penalty_normalization=spec.native_penalty_normalization,
         intercept='unpenalized but bounded by coefficient_bound, not unconstrained ordinary ridge when box active',
+        frontend_work=dict(teacher=copy.deepcopy(teacher_front.work),native=copy.deepcopy(native_front.work)),
+        feature_geometry=_feature_geometry(tcs,xcs,hweights),
         fitting_scope='STAGED_FIXED_NATIVE_X; clean native route frozen; teacher stage separate; clean frozen removal is not strongest native-trained two-route generic',
         parameter_dimensions=dict(teacher_K=K,native_X=D,fullridge_coefficients=G*L,projection=(K-1)*D,two_fullfronts=True)))
 
@@ -327,14 +363,211 @@ def equivalent_generic_parameters(state):
                 constraint='abs(transform @ [b,D,C]) <= coefficient_bound; gene-wise column coordinates')
 
 
+def initialize_route_pair(fields,contract,shared,*,spec=StagedSpec()):
+    """Same original tail/scalers, distinct frozen-seed projection/context starts.
+
+    Both candidates and direct controls call this same constructor. Native slopes
+    are fitted only after these H-only starts; no identical-route rank collapse.
+    """
+    spec.validate();fields=tuple(fields)
+    routes=[]
+    for seed in (spec.teacher_route_seed,spec.native_route_seed):
+        front=F._clone_front(shared,fields,contract)
+        front.tail.initialize_original(front.original_state,front.origin)
+        with torch.random.fork_rng(devices=[]):
+            torch.manual_seed(seed)
+            front.projection=torch.nn.Linear(2312,768,dtype=torch.float32)
+            front.context=H.FullWholeContext(ModelConfig(K=front.full_config.representation,
+                parameter_bound=front.full_config.parameter_bound)).float()
+        front.project_();front.work={k:0 for k in front.work}
+        item=dict(shared,front=front,seed=seed,initial_front_signature=F.front_signature(front),
+                  initial_work=copy.deepcopy(front.work))
+        routes.append(item)
+    return tuple(routes)
+
+
+def _profile_partial(front_t,front_x,fields,coefficient,spec,*,train_teacher):
+    """Differentiate means AND projection solve in fixed candidate coordinates.
+
+    The head is detached. This is an approximate variable-projection direction
+    when the inner solve has nonzero residual; it is not an exact envelope claim.
+    """
+    ts=[];xs=[]
+    for field in fields:
+        with torch.set_grad_enabled(train_teacher):p=front_t(field.h).exp()
+        t=p[:,:-1];x=front_x(field.h).exp()[:,:-1]
+        ts.append(t);xs.append(x)
+    wh=_h_weights(fields)
+    mt=sum((w[:,None]*t).sum(0) for t,w in zip(ts,wh))
+    mx=sum((w[:,None]*x).sum(0) for x,w in zip(xs,wh))
+    tc=[t-mt for t in ts];xc=[x-mx for x in xs]
+    A=_projection(tc,xc,wh,spec.projection_ridge)
+    sources=sorted({t.source_id for t in fields})
+    entries={s:sum(int(t.observed.sum()) for t in fields if t.source_id==s) for s in sources}
+    value=A.new_zeros(())
+    for field,t,x in zip(fields,tc,xc):
+        z=torch.cat((torch.ones((len(t),1),dtype=torch.float64),t,x-t@A),1)
+        for begin in range(0,len(field.panel),spec.native_gene_block):
+            stop=min(len(field.panel),begin+spec.native_gene_block);mask=field.observed[:,begin:stop]
+            prediction=z@coefficient[begin:stop].T
+            value=value+(prediction[mask]-field.counts[:,begin:stop][mask]).square().sum()/(len(sources)*entries[field.source_id])
+    K=front_t.full_config.representation;divisor=len(fields[0].panel) if spec.native_penalty_normalization=='per_output' else 1
+    return value+(spec.lambda_teacher*coefficient[:,1:K].square().sum()+spec.lambda_residual*coefficient[:,K:].square().sum())/divisor
+
+
+def fit_profiled_native(fields,contract,shared,auxiliary,*,mode='STAGED_LEARNED_NATIVE_X',
+                        spec=StagedSpec(),guard=lambda:None):
+    """Complete finite profiled native learning with atomic refit transactions.
+
+    STAGED fixes the conditionally fitted route T and native-trains route X.
+    DIRECT starts the SAME clean seeded pair and native-trains BOTH routes. Every
+    trial refits the bounded native head; actual profiled loss and conditional
+    gap budgets govern acceptance. Rejected/expired proposals restore all route
+    parameters and retain the last accepted saved head/means/projection together.
+    """
+    if mode not in ('STAGED_LEARNED_NATIVE_X','DIRECT_NATIVE_TWO_ROUTES'):
+        raise ValueError('explicit learned-native learning mode')
+    from work.research_hub_20261016.d405_fit_only_qualification_v039 import host_memory
+    fields=tuple(fields);contract.validate(fields);spec.validate();guard();memory_start=host_memory()
+    shared_t,shared_x=initialize_route_pair(fields,contract,shared,spec=spec)
+    with torch.no_grad():
+        ts,xs=_features(shared_t['front'],shared_x['front'],fields)
+        initial_function_difference=max(float((t[:,1:]-x).abs().max()) for t,x in zip(ts,xs))
+        wh=_h_weights(fields)
+        tm=sum((w[:,None]*t[:,1:]).sum(0) for t,w in zip(ts,wh))
+        xm=sum((w[:,None]*x).sum(0) for x,w in zip(xs,wh))
+        initial_geometry=_feature_geometry([t[:,1:]-tm for t in ts],[x-xm for x in xs],wh)
+    initialization=dict(teacher_seed=spec.teacher_route_seed,native_seed=spec.native_route_seed,
+        teacher_initial_front_signature=shared_t['initial_front_signature'],
+        native_initial_front_signature=shared_x['initial_front_signature'],
+        original_tail_identity=shared_t['front'].origin.initial_tail_identity,
+        policy='same original14 tail/scalers; independent projection/context seeds; SAME clean pair before conditional/native learning',
+        original_normalization_work=shared['initial_work'],
+        actual_initial_max_probability_difference=initial_function_difference,initial_feature_geometry=initial_geometry,
+        initialization_frontend_work=dict(teacher=copy.deepcopy(shared_t['front'].work),native=copy.deepcopy(shared_x['front'].work)))
+    teacher=(fit_teacher_conditional(fields,contract,shared_t,auxiliary,spec=spec,guard=guard,prior_start_prepared=True)
+             if mode=='STAGED_LEARNED_NATIVE_X' else None)
+    ft=teacher['front'] if teacher else copy.deepcopy(shared_t['front'])
+    fx=copy.deepcopy(shared_x['front']);ft.work={k:0 for k in ft.work};fx.work={k:0 for k in fx.work}
+    train_t=mode=='DIRECT_NATIVE_TWO_ROUTES'
+    parameters=tuple(p for f in ((ft,fx) if train_t else (fx,)) for p in f.parameters() if p.requires_grad)
+    ancestry=F._ancestry(shared_t,fields,contract,spec,'profiled_native_current_route_T')
+    refits=[];refit_attempts=0;gradient_attempts=0;gradient_returns=0
+    def refit(warm=None):
+        nonlocal refit_attempts
+        guard()
+        refit_attempts+=1
+        wrapper=dict(front=ft,ancestry=ancestry)
+        result=fit_native_complement(fields,contract,shared_t,teacher=wrapper,spec=spec,guard=guard,
+            native_front_override=fx,initial_coefficients=warm)
+        blocks=result['report']['blocks']
+        summary=dict(objective=result['report']['objective'],
+            guarded_conditional_gap=sum(b['certificate']['numerator_sum'] for b in blocks),
+            failing_native_genes=sum(b['failing_genes'] for b in blocks),
+            max_native_KKT=max(b['max_projected_KKT'] for b in blocks),
+            frontend_work=result['report']['frontend_work'])
+        refits.append(summary)
+        guard()  # counted returned work, but no commit of expired proposal
+        return result,summary
+    incumbent,certificate=refit();events=[];status='FINITE_PROFILE_BUDGET_EXHAUSTED'
+    for outer in range(spec.profile_steps):
+        old=[p.detach().clone() for p in parameters];before=incumbent['report']['objective'];trials=[]
+        committed=False
+        try:
+            guard();coefficient=incumbent['state']['coefficients'].detach();gradient_attempts+=1
+            value=_profile_partial(ft,fx,fields,coefficient,spec,train_teacher=train_t)
+            gradients=torch.autograd.grad(value,parameters,allow_unused=True)
+            gradient_returns+=1
+            if any(g is not None and not bool(torch.isfinite(g).all()) for g in gradients):
+                raise FloatingPointError('nonfinite profiled native partial gradient')
+            norm=math.sqrt(sum(float(g.double().square().sum()) for g in gradients if g is not None))
+            factor=min(1.,spec.profile_gradient_cap/max(norm,1e-300))
+            for backtrack in range(spec.backtracks):
+                guard();step=spec.profile_initial_step*2**(-backtrack)
+                with torch.no_grad():
+                    for p,x,g in zip(parameters,old,gradients):p.copy_(x if g is None else x-step*factor*g)
+                    if train_t:ft.project_()
+                    fx.project_()
+                proposed,proposed_certificate=refit(coefficient)
+                after=proposed['report']['objective'];gain=before-after
+                uncertainty=certificate['guarded_conditional_gap']+proposed_certificate['guarded_conditional_gap']
+                changed=any(not torch.equal(p,x) for p,x in zip(parameters,old))
+                acceptable=math.isfinite(after) and changed and gain>=uncertainty
+                trials.append(dict(step=step,objective=after,gain=gain,
+                    conditional_gap_uncertainty=uncertainty,accepted=acceptable))
+                guard()  # atomic decision AFTER actual head refit and all work
+                if acceptable:
+                    incumbent,certificate=proposed,proposed_certificate;committed=True;break
+            events.append(dict(outer=outer,before=before,after=incumbent['report']['objective'],
+                accepted=committed,gradient_norm=norm,gradient_factor=factor,trials=trials))
+        except TimeoutError as exc:
+            status='BUDGET_STOPPED_LAST_ACCEPTED_STATE_RETAINED'
+            events.append(dict(outer=outer,accepted=False,before=before,after=before,reason=str(exc),
+                trials=trials,interrupted_work_unmeasured=(refit_attempts>len(refits) or gradient_attempts>gradient_returns)));break
+        finally:
+            if not committed:
+                with torch.no_grad():
+                    for p,x in zip(parameters,old):p.copy_(x)
+        if not committed:
+            status='PROFILE_LINE_SEARCH_STALLED_LAST_ACCEPTED_STATE_RETAINED';break
+    final_mapping=None;final_norm=None
+    try:
+        if status.startswith('BUDGET_STOPPED'):raise TimeoutError('no post-budget gradient work')
+        guard();gradient_attempts+=1;value=_profile_partial(ft,fx,fields,incumbent['state']['coefficients'].detach(),spec,train_teacher=train_t)
+        gradients=torch.autograd.grad(value,parameters,allow_unused=True)
+        gradient_returns+=1
+        final_norm=math.sqrt(sum(float(g.double().square().sum()) for g in gradients if g is not None))
+        terminal=[p.detach().clone() for p in parameters]
+        try:
+            with torch.no_grad():
+                for p,x,g in zip(parameters,terminal,gradients):p.copy_(x if g is None else x-spec.profile_initial_step*g)
+                if train_t:ft.project_()
+                fx.project_()
+                final_mapping=max(float(((x-p)/spec.profile_initial_step).abs().max()) for p,x in zip(parameters,terminal))
+        finally:
+            with torch.no_grad():
+                for p,x in zip(parameters,terminal):p.copy_(x)
+        guard()
+    except TimeoutError:
+        status='BUDGET_STOPPED_LAST_ACCEPTED_STATE_RETAINED'
+    incumbent['state'].update(learning_mode=mode,route_initialization=initialization,
+        teacher_enabled=not train_t,route='two distinct initialized full197 routes; conditional T fixed + learned native X' if not train_t else 'two clean distinct full197 routes BOTH native-trained')
+    if train_t:incumbent['state']['ancestry']['teacher_fitting_ancestry']='EXCLUDED_DIRECT_NATIVE_TWO_ROUTES'
+    incumbent['report']['fitting_scope']=mode
+    incumbent['profile_report']=dict(status=status,events=events,refits=refits,
+        route_initialization=initialization,final_partial_gradient_norm=final_norm,
+        final_projected_mapping_max=final_mapping,mapping_step=spec.profile_initial_step,
+        partial_gradient_semantics='fixed candidate coefficient box; differentiate full-H features, global means and projection solve; detached head approximate envelope only',
+        final_certificate=certificate,outer_frontend_work=dict(teacher=copy.deepcopy(ft.work),native=copy.deepcopy(fx.work)),
+        head_refit_attempts=refit_attempts,head_refit_returned=len(refits),
+        head_refit_committed=1+sum(e['accepted'] for e in events),gradient_attempts=gradient_attempts,gradient_returned=gradient_returns,
+        process_memory=dict(start=memory_start,end=host_memory(),scope='OS process peak includes prior activity in this process; not isolated model allocation'),
+        full_parameter_count=sum(p.numel() for f in (ft,fx) for p in f.parameters()),
+        trainable_native_parameter_count=sum(p.numel() for p in parameters))
+    incumbent['teacher_report']=teacher['report'] if teacher else {'conditional_fitting':'EXCLUDED_CLEAN_NATIVE_TWO_ROUTES'}
+    return incumbent
+
+
 class SavedNative:
     def __init__(self,state):
         keys={'schema','panel','K','D','teacher_front','native_front','projection','teacher_mean','native_mean','coefficients','spec',
               'teacher_enabled','ancestry','route','projection_weighting','target_weighting','query'}
-        if not isinstance(state,dict) or set(state)!=keys or state['schema']!='d405.staged_native.v040':
+        optional={'route_initialization','learning_mode'}
+        if not isinstance(state,dict) or set(state)-optional!=keys or state['schema']!='d405.staged_native.v040':
             raise ValueError('strict saved native schema excludes training/private arrays')
+        state=copy.deepcopy(state)  # own immutable snapshot, never alias caller arrays
         self.spec=StagedSpec(**state['spec']);self.spec.validate();self.state=state
         self.teacher=_restore_front(state['teacher_front']);self.native=_restore_front(state['native_front'])
+        if set(state)&optional:
+            if not optional<=set(state) or state['learning_mode'] not in ('STAGED_LEARNED_NATIVE_X','DIRECT_NATIVE_TWO_ROUTES'):
+                raise ValueError('complete profiled route identity required')
+            initialization=state['route_initialization']
+            if (initialization['teacher_seed']!=self.spec.teacher_route_seed
+                    or initialization['native_seed']!=self.spec.native_route_seed
+                    or initialization['teacher_initial_front_signature']==initialization['native_initial_front_signature']
+                    or initialization['original_tail_identity']!=self.teacher.origin.initial_tail_identity
+                    or initialization['original_tail_identity']!=self.native.origin.initial_tail_identity):
+                raise ValueError('profiled original-tail/independent-route identity')
         K,D=state['K'],state['D'];G=len(state['panel'])
         if (K!=self.teacher.full_config.representation or D!=self.native.full_config.representation-1
                 or len(set(state['panel']))!=G or G<1 or type(state['teacher_enabled']) is not bool):
@@ -354,6 +587,7 @@ class SavedNative:
         tc=p[:,:-1]-self.state['teacher_mean']
         z=torch.cat((torch.ones((len(p),1),dtype=torch.float64),tc,x-tc@self.state['projection']),1)
         prediction=(z@self.state['coefficients'].T).clamp_min(0)
+        if not bool(torch.isfinite(prediction).all()):raise FloatingPointError('nonfinite saved native prediction')
         if target_ids is None:return prediction
         ids=tuple(target_ids);lookup={s:i for i,s in enumerate(field.support_ids)}
         if not ids or len(set(ids))!=len(ids) or not set(ids)<=set(lookup):raise ValueError('full-domain query subset')

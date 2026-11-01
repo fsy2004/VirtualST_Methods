@@ -7,12 +7,13 @@ against strongest distinct same-information plus fair generic/removal controls.
 Start with [STATE](STATE.md), [sole PLAN](PLAN.md), [HANDOFF](HANDOFF_N3.md),
 [PROJECT_MAP](PROJECT_MAP.md), [live model policy](knowledge/model_policy.json).
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; LOCAL/serverOFFLINE.
-Nine complete adaptive candidates failed20%. Exact R5localG remains strongest
-prior reference meanrisk2.1421836851276583. Completed programme all3/all8 candidate
-meanrisk5.959147595361158, gain-178.18%; independent saved-only fsum PASS.
-Original publication IO failure preserved; its completed A1/C reused once without
-optimizer and absent trace remains explicit. Current PLAN21.35 sustains whole-method
-construction after this scientific negative. No new real card released.
+Ten complete adaptive candidates failed20%. Exact R5localG remains strongest
+reference meanrisk2.1421836851276583. Latest full distribution response all3/all8
+C2.596214142460294,gain-21.1947%;independent saved-only fsumPASS. Previous complete
+programme C5.959147595361158 also negative. Both sources/cards/results frozen.
+Current full-kernel multigene response V2.3 has complete math and independent
+constructive repair; implementation and invented checker source authoring only.
+See PLAN21.39/STATE; no new numerical or real opportunity released.
 
 Actual compaction root44/app33 before one successor34; prior integrated review40/30,
 next45/35. Follow [continuation](docs/agents/continuation.md), one writer/graph.

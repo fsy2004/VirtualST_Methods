@@ -1,14 +1,14 @@
 # Active ownership and scientific frontier
 
-V045 actual01a19538-993b-7fd1-9b08-16114103927c owns epoch6 of the SAME scientific_loop.
-Actual FINAL_ACK/unique transfer358/165critical+7parked verified; V044/predecessors
-permanentALLSTOP. Current PLAN21.35/STATE govern. Nine complete adaptive candidates
-failed20%; programme C5.959147595361158 vs strongest S2.1421836851276583.
-All3/all8 sealed first and independent saved-only fsum PASS. Preserve original
-programme IO failure and missing old A1/C trace separately; exact model reused once.
-Current work: sustained independent whole scientific construction and original
-Methods learning, constructive repairs and integration; no new real card released.
-Root44/app34, next integrated45/35; historical flags create no new event.
+V045 actual01a19538-993b-7fd1-9b08-16114103927c owns SAME scientific_loop epoch6.
+Unique transfer358/actualACK verified;V044/predecessors permanentALLSTOP.
+PLAN21.39/STATE authoritative: TEN complete adaptive scientific negatives;
+latestRFF distribution C2.596214142460294 vsstrongS2.1421836851276583(-21.1947%).
+All3/all8 qualified/sealedfirst/independentfsumPASS. Freeze this version, no rescue.
+Current full-kernel multigene response V2.3 complete math/independentchallenge,
+separate Sol/high implementation+inventedchecker authoring; no numericrelease.
+All original goals/confirmation/manuscript/repro ACTIVE_UNPROVEN.
+Root44/app34,next45/35,prior40/30;historicalflags create no new event.
 
 # VirtualST operating rules
 

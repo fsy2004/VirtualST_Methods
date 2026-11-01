@@ -1,0 +1,255 @@
+{
+  "kind": "REAL_DEVELOPMENT",
+  "synthetic": false,
+  "status": "COMPLETE_FINITE_PROCEDURE_REAL_NEGATIVE_NO_20PERCENT",
+  "comparison": {
+    "protocol_sha": "b130643e5cc73ee9b16b5e99ce2a0d57e8def97ea7fee714016101c9fd87a3af",
+    "panel_sha": "e3beff483d7bdf84c4f23f1980d4ecbf9c43e6b549716f7e29329ca722499405",
+    "information_sha": "e425a4fe02c974581c9198ed6cb71c9937ff1f6fab755a63ee9f7c8c2f220192",
+    "reference_identity": "eab2c8862aaf4208e496bdff057a76580ba2ef4511b2eeeafc5e80a047dcb954",
+    "candidate_source_sha": "da7265dfca15bcc1047d7b900f96d7a34342dd64288473f7a6c0bee0f8ecd24b",
+    "reference_source_sha": "49b0619bd97a3773eacdef6b042d82b2ccc2df0f3988e30284e20e0174e192e3",
+    "estimand": "native_raw_count_MSE",
+    "units": "raw_count_squared",
+    "direction": "lower",
+    "aggregation": "equal_independent_group_mean",
+    "group_unit": "patient",
+    "target_transform": "none",
+    "candidate_metric": "native_raw_count_MSE",
+    "reference_metric": "native_raw_count_MSE",
+    "candidate_units": "raw_count_squared",
+    "reference_units": "raw_count_squared",
+    "candidate_by_group": {
+      "A1": 2.223261886265369,
+      "B1": 1.4811789294467124,
+      "D1": 4.0842016116688
+    },
+    "reference_by_group": {
+      "A1": 1.3839494474712108,
+      "B1": 0.9431343981048678,
+      "D1": 4.099467209806897
+    },
+    "prospective": true,
+    "independent_groups": false,
+    "strongest_distinct_reference": false,
+    "matched_information": true,
+    "adequate_fitting": true,
+    "controls_complete": true,
+    "qualification_scope": "Native centered ridge exactdual residual<=1e-10,oneaccepted<=100MAX,all12unboundedpanelgJ<=1e-4; original references independently qualified; raw scientific risk separate.",
+    "reference_scope": "Strongest aggregate pooled/supersetGpoly/strongestS/countR/F/M,additiveFEremoval; repeated adaptive cohort limits"
+  },
+  "risks": {
+    "A1": {
+      "C": 2.223261886265369,
+      "G": 2.9347794889891414,
+      "P": 2.3992924441096624,
+      "C0": 2.159870042962935,
+      "S": 1.3839494474712108,
+      "R": 1.8849208635636667,
+      "F": 1.9383294611173136,
+      "M": 1.391210903053353
+    },
+    "B1": {
+      "C": 1.4811789294467124,
+      "G": 1.505634472608428,
+      "P": 1.0209829412848146,
+      "C0": 1.4924762198298458,
+      "S": 0.9431343981048678,
+      "R": 0.8063448201230236,
+      "F": 0.9055576695553893,
+      "M": 1.2772051539076315
+    },
+    "D1": {
+      "C": 4.0842016116688,
+      "G": 4.131750971911538,
+      "P": 4.305886482327608,
+      "C0": 3.9517478636211543,
+      "S": 4.099467209806897,
+      "R": 4.178302256600405,
+      "F": 4.053135356389225,
+      "M": 4.263106691606039
+    }
+  },
+  "patient_mean_risks": {
+    "C": 2.596214142460294,
+    "G": 2.8573883111697023,
+    "P": 2.575387289240695,
+    "C0": 2.5346980421379786,
+    "S": 2.1421836851276583,
+    "R": 2.2898559800956986,
+    "F": 2.2990074956873094,
+    "M": 2.3105075828556743
+  },
+  "strongest_reference": "S",
+  "gain": -0.21194749100405863,
+  "removal_gain": -0.024269597127406728,
+  "fitting": {
+    "A1": {
+      "C": {
+        "accepted_steps": 1,
+        "numerical_trials": 1,
+        "completed_gene_solves": 256,
+        "seconds": 43.014999999984866,
+        "J": 0.39833577093502065,
+        "R": 0.7488297970987337,
+        "maximum_relative_normal_residual": 2.6291902682773483e-18,
+        "maximum_positive_relative_J_drop": 0.0,
+        "peak_private_bytes": 127942656,
+        "minimum_OS_available_bytes": 3866611712
+      },
+      "G": {
+        "accepted_steps": 1,
+        "numerical_trials": 1,
+        "completed_gene_solves": 256,
+        "seconds": 42.937999999994645,
+        "J": 0.4142646959721909,
+        "R": 0.19640650054858672,
+        "maximum_relative_normal_residual": 2.7647155398380363e-18,
+        "maximum_positive_relative_J_drop": 5.551115123125783e-17,
+        "peak_private_bytes": 128442368,
+        "minimum_OS_available_bytes": 3714666496
+      },
+      "P": {
+        "accepted_steps": 1,
+        "numerical_trials": 1,
+        "completed_gene_solves": 256,
+        "seconds": 45.73399999999674,
+        "J": 0.24766805670461794,
+        "R": 0.7267053820149656,
+        "maximum_relative_normal_residual": 2.5758271926003273e-18,
+        "maximum_positive_relative_J_drop": 0.0,
+        "peak_private_bytes": 141291520,
+        "minimum_OS_available_bytes": 3593641984
+      },
+      "C0": {
+        "accepted_steps": 1,
+        "numerical_trials": 1,
+        "completed_gene_solves": 256,
+        "seconds": 35.030999999988126,
+        "J": 0.6204963156815327,
+        "R": 0.8903280100596132,
+        "maximum_relative_normal_residual": 2.087089182034596e-18,
+        "maximum_positive_relative_J_drop": 0.0,
+        "peak_private_bytes": 113487872,
+        "minimum_OS_available_bytes": 3661152256
+      }
+    },
+    "B1": {
+      "C": {
+        "accepted_steps": 1,
+        "numerical_trials": 1,
+        "completed_gene_solves": 256,
+        "seconds": 43.562000000005355,
+        "J": 0.39985922730417583,
+        "R": 1.2226435098900226,
+        "maximum_relative_normal_residual": 1.81603863891322e-18,
+        "maximum_positive_relative_J_drop": 0.0,
+        "peak_private_bytes": 128217088,
+        "minimum_OS_available_bytes": 3428388864
+      },
+      "G": {
+        "accepted_steps": 1,
+        "numerical_trials": 1,
+        "completed_gene_solves": 256,
+        "seconds": 44.828000000008615,
+        "J": 0.44888826439574026,
+        "R": 0.1908085866873472,
+        "maximum_relative_normal_residual": 1.6534083130403943e-18,
+        "maximum_positive_relative_J_drop": 0.0,
+        "peak_private_bytes": 128729088,
+        "minimum_OS_available_bytes": 3430166528
+      },
+      "P": {
+        "accepted_steps": 1,
+        "numerical_trials": 1,
+        "completed_gene_solves": 256,
+        "seconds": 45.453000000008615,
+        "J": 0.24199025353883208,
+        "R": 1.156004768057802,
+        "maximum_relative_normal_residual": 1.4230153513872246e-18,
+        "maximum_positive_relative_J_drop": 5.551115123125783e-17,
+        "peak_private_bytes": 141180928,
+        "minimum_OS_available_bytes": 3425542144
+      },
+      "C0": {
+        "accepted_steps": 1,
+        "numerical_trials": 1,
+        "completed_gene_solves": 256,
+        "seconds": 38.53200000000652,
+        "J": 0.6608190084879404,
+        "R": 1.5059403455076283,
+        "maximum_relative_normal_residual": 1.6805133673525319e-18,
+        "maximum_positive_relative_J_drop": 1.1102230246251565e-16,
+        "peak_private_bytes": 113471488,
+        "minimum_OS_available_bytes": 3517747200
+      }
+    },
+    "D1": {
+      "C": {
+        "accepted_steps": 1,
+        "numerical_trials": 1,
+        "completed_gene_solves": 256,
+        "seconds": 43.296999999991385,
+        "J": 0.17693998182046555,
+        "R": 0.1811571123049684,
+        "maximum_relative_normal_residual": 8.724439356719293e-19,
+        "maximum_positive_relative_J_drop": 0.0,
+        "peak_private_bytes": 127913984,
+        "minimum_OS_available_bytes": 3593588736
+      },
+      "G": {
+        "accepted_steps": 1,
+        "numerical_trials": 1,
+        "completed_gene_solves": 256,
+        "seconds": 42.796999999991385,
+        "J": 0.1795008766139821,
+        "R": 0.08360293798400117,
+        "maximum_relative_normal_residual": 1.6898307297723292e-18,
+        "maximum_positive_relative_J_drop": 2.7755575615628914e-17,
+        "peak_private_bytes": 128827392,
+        "minimum_OS_available_bytes": 3553427456
+      },
+      "P": {
+        "accepted_steps": 1,
+        "numerical_trials": 1,
+        "completed_gene_solves": 256,
+        "seconds": 45.437000000005355,
+        "J": 0.11150098554554448,
+        "R": 0.1287082799777804,
+        "maximum_relative_normal_residual": 8.131516293641283e-19,
+        "maximum_positive_relative_J_drop": 0.0,
+        "peak_private_bytes": 140435456,
+        "minimum_OS_available_bytes": 3846471680
+      },
+      "C0": {
+        "accepted_steps": 1,
+        "numerical_trials": 1,
+        "completed_gene_solves": 256,
+        "seconds": 37.921999999991385,
+        "J": 0.2782050943305529,
+        "R": 0.317541690706755,
+        "maximum_relative_normal_residual": 9.75781955236954e-19,
+        "maximum_positive_relative_J_drop": 0.0,
+        "peak_private_bytes": 113836032,
+        "minimum_OS_available_bytes": 3867602944
+      }
+    }
+  },
+  "global_seal_before_score": true,
+  "independent_saved_fsum": "PASS",
+  "wrapper_fits": 24,
+  "new_cold_response_learners": 12,
+  "fresh_queries": 24,
+  "registered_reference_loads": 9,
+  "constant_fits": 3,
+  "limitations": [
+    "NINEpriorcompleteadaptivecandidates failed20;thisisadaptive development,not independent confirmation",
+    "OneHER2ST3patients/ROI36/hash256/QCconditionalpanel/pretrainingoverlapunknown",
+    "32RFF finite nullspace/featureapproximation;full768inputdoesnotpreserveallinformation",
+    "Onlyspotlevel role cooccurrence;not registeredtoken/cellcoupling orbiologicalidentifiability",
+    "FElearns onlywithinpatientvariation;sourcecapture/biologyoffsetnotidentified;newpatientinvisibleoffsetmeanassumption explicit",
+    "Fixedridge/probe qualification numericalonly;response extrapolation canharm;Gpoly containsC;strongS maywin",
+    "No scientificgain/publication/SOTA/NatureMethodsgrade until actual evidence"
+  ],
+  "full_goals": "BOTH_ACTIVE_UNPROVEN_CONFIRMATION_MANUSCRIPT_REPRO"
+}

@@ -1,6 +1,6 @@
 {
   "id": "d407_whole_learning_v045",
-  "status": "DEFINITIVE_V1_READY_FOR_IMPLEMENTATION_REVIEW_NOT_EXECUTION",
+  "status": "V2_3_FROZEN_IMPLEMENTATION_HANDOFF_WRITER_PAUSED",
   "executed": false,
   "operation": "full768 joint local-distribution/context kernel with within-donor response and composition-adjusted absolute intercept",
   "representation": "deterministic source-only kernel-distance Nystrom up to32 landmarks; full768 patch distances",
@@ -14,8 +14,33 @@
     "strongest prior generic"
   ],
   "equivalence": "same paired features and same fixed-effects ridge is identical candidate, cannot claim to beat it as distinct generic",
-  "unresolved": "independent implementation and resource prerequisites; real utility",
+  "unresolved": "independent active-factor numerical seam review and admitted runtime prerequisite; scientific utility unknown",
   "data_opened": false,
   "numeric_jobs": false,
-  "future_alternative": "V2 full joint kernel masked fixed-effects nuclear-norm response operator; mathematical only, RFF sole implementation frontier"
+  "future_alternative": "full exact source joint kernel masked FE RKHS trace-norm operator; minnorm subgradient and12 unnormalized probes; RFF frozen tenth loss",
+  "definitive_contract": "Final V2.3 section overrides historical alternatives",
+  "arms": [
+    "C",
+    "G",
+    "P",
+    "C0",
+    "S",
+    "R",
+    "F",
+    "M"
+  ],
+  "common_tau": "0.01 spectral norm of FE smooth gradient at zero; identical C/P",
+  "reference_arms": [
+    "G",
+    "P",
+    "C0",
+    "S",
+    "R",
+    "F",
+    "M"
+  ],
+  "removal_arms": [
+    "G",
+    "P"
+  ]
 }

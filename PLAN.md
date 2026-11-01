@@ -1,4 +1,4 @@
-# VirtualST sole research plan / 21.38
+# VirtualST sole research plan / 21.39
 
 ## L0: full outcomes
 Construct a useful substantial H/tissue/molecular/native H-only expression method
@@ -17,39 +17,26 @@ Preserve all failures; numerical/IO incomplete and scientific loss are separate.
 No mode/parameter/seed rescue of frozen scientific losers.
 
 ## L2: actual evidence and new construction
-NINE complete adaptive real candidates failed20%; first eight in
-work/research_hub_20261016/hub044_compaction_checkpoint.json. Ninth shared native
-programme: work/research_hub_20261016/d407_program_remaining_result_v045.json.
-All3/all8 qualified and globally sealed before once-only raw scoring; independent
-saved-only NumPy/math.fsum PASS. Mean risks C5.959147595361158, G5.798964139263755,
-P6.727699335517602, C04.959888239552199, strongest S2.1421836851276583.
-Gain -178.180981245%; removal also fails. This complete version is FROZEN_NEGATIVE.
-Original programme first run01 remains FAILED_EXECUTION_NO_SCORE; its completed
-A1/C counted once and reused without optimizer. Original iterative/FG trajectory
-MISSING_NOT_RECONSTRUCTED; original final worker success never established.
-Remaining23 wrappers/11cold learners+12reference/mean, all24queries completed.
-Independent synthetic report-IO check and actual report persistence passed;
-full diagnostic gzip/weights stay private, original2MiB metadata guard unchanged.
+TEN complete adaptive real candidates failed20%. First8 hub044 checkpoint; ninth
+programme d407_program_remaining_result_v045.json; tenth distribution response
+work/research_hub_20261016/d407_distribution_result_v045.json. Tenth all3/all8
+qualified,48phases/all24sealed first,once-only raw score,independent saved fsumPASS.
+MeanC2.596214142460294 vsstrongS2.1421836851276583,gain-21.1947491004%;additiveC0
+2.5346980421379786 better;G2.8573883/P2.5753873. Strong exactS/R/F/M unchanged.
+Both whole operations frozen scientific negatives; no mode/parameter/featurewidth/
+seed rescue. Original programme publication IO failure and missingA1/C oldtrace
+separate; savedqualifiedmodel reused once withoutoptimizer.
 
-New complete mathematical operation is specified in frozen final contract
-work/research_hub_20261016/d407_whole_alternative_v045.md (T10_FINAL), integration
-record d407_distribution_integration_v045.json. Each196patch local/context measure
-uses32RFF over768channels and same-spot role products, with masked within-donor
-native response, exact dualSPD, entry weights1/(P*Np), lambda/G and equal-supported-
-donor composition-adjusted absolute intercept. No guessed token alignment or query
-marginal/RNA calibration. Finite-rank and unseen-offset limitations remain explicit.
-Pooled samepaired ridge, additiveFE removal, supersetGpolyFE and strongestS/prior
-references retained; identicalsameFE is not a distinct control. Full-kernel Nystrom
-alternative remains complete unselected, not empirically rejected.
-Current equivalent NumPy-only source Mda726/helper0f103/runner9dd has actual
-independent CPU04 exactoldtoy comparison PASS32 and all4same-worker retainedH/
-inventedcounts fit-save-query PASS. No model/formula/seed/threshold change from
-initial243f; unusedTorch imports removed. Old resource failures/bytes retained.
-FIRST real all3/all8 card b130643e now RUNNING, attempt24b12666..., output STATE.
-Freeze all source/math/arms/thresholds throughout; all24seals before once-only
-score and independent saved-fsum. No current utility result. Complete negative
-returns to substantive whole construction, no mode/parameter rescue. Fullkernel
-and response-guided mathematical alternatives remain unselected and untested.
+Sustain full-kernel multigene response construction V2 d407_whole_learning_v045.md,
+already developed before tenth outcomes. Independent whole challenger new
+d407_kernel_response_challenge_v045.md/json. Main load-bearing joints: response-
+weighted representation vs unsupervised kernel residual, gene-mask-specific FE
+not one commonSVD, full RKHS/output-sharing/nativecounts units, hidden donoroffset,
+and complete finite composite solver/qualification/savedquery. Original Methods
+learning and constructive repair before source/test/card. Known foundations remain
+eligible useful improvements; no novelty veto or fixed draft/review quota.
+No new numeric operation or implementation released. Preserve RFF complete source/
+card/predictions/negative. Existing exact S remains strongest reference anchor.
 
 ## L3: next operations
 1. Read exact strong R5LOCALG/ancestors, programme failure and relevant original

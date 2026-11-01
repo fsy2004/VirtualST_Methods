@@ -1,10 +1,6 @@
 # Current continuation
 
-V045 actual observed compaction; checkpoint hub045_compaction_checkpoint.json.
-One V046 only, readonly READY then actualFINAL_ACK and samejournal epoch6->7.
-Current PLAN21.42/STATE/HANDOFF govern. TEN scientific negatives, rankmethod scoped
-invented PASS, runner deadline/rollback repair pending; no live jobs or reservedrun.
-Due integrated45/35 after atomictransfer, before new scientific release.
+V046 sole owner epoch7, actualFINAL_ACK and unique originaljournal390 verified; takeover work/research_hub_20261016/hub046_takeover_verified.json. V045 and predecessors permanentALLSTOP. Original receipts/checkpoint remain immutable. Integrated45/35 review COMPLETE; see work/research_hub_20261016/hub046_integrated_review.json. Current PLAN21.42/STATE/HANDOFF govern; no new compaction event observed in V046.
 
 # Continue after an observed actual compaction
 

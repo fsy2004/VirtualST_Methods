@@ -1,0 +1,634 @@
+{
+  "schema": "virtualst.hub046.evidence_review.v1",
+  "created_utc": "2026-11-01T13:02:44.356016+00:00",
+  "owner": "cadence_evidence",
+  "root_thread": "01a1972a-722c-7810-9c05-1981db8e0797",
+  "review": "DUE_INTEGRATED_ROOT45_APP35_PRIOR40_30",
+  "status": "COMPLETE_BOUNDED_METADATA_REVIEW_NO_NUMERICAL_RELEASE",
+  "sole_repository": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods",
+  "branch": "main",
+  "full_goals": "BOTH_ACTIVE_UNPROVEN_CONFIRMATION_MANUSCRIPT_REPRO_OPEN",
+  "scope": {
+    "new_model_imports": 0,
+    "new_numeric_runs": 0,
+    "raw_array_reads": 0,
+    "raw_array_hashes": 0,
+    "network_calls": 0,
+    "installs": 0,
+    "writes": [
+      "work/research_hub_20261016/hub046_evidence_review.json"
+    ],
+    "limits": "Local source and small metadata only. Reading recorded scalar outcomes is not rerunning analysis. No whole registry, primary-paper, source algorithm correctness or physical array integrity claim."
+  },
+  "coverage": {
+    "fresh_metadata_read_paths": [
+      "AGENTS.md",
+      "PLAN.md",
+      "STATE.md",
+      "PROJECT_MAP.md",
+      "knowledge/project_components.json",
+      "knowledge/project.json",
+      "knowledge/model_policy.json",
+      "docs/agents/continuation.md",
+      "work/research_hub_20261016/hub044_compaction_checkpoint.json",
+      "work/research_hub_20261016/hub045_compaction_checkpoint.json",
+      "protocols/d407_distribution_minimum_v045.json",
+      "work/research_hub_20261016/d407_whole_histology_local_v043d/run01/H_bank/bank.json",
+      "manifests/native_response_optimized_local_20261020_inputs_v001.json",
+      "work/research_hub_20261016/d405_fitting_payload_v039.json",
+      "knowledge/methods/molecular_grounded_virtualst/h_image_intake.json",
+      "work/research_hub_20261016/energy_ownfit_local_qualification_v002/run01/ownfit/deployment/forward/metadata.json",
+      "work/research_hub_20261016/d407_rank_minimum_runner_implementation_v045.json",
+      "work/d407_rank_response_constructed_v045/check_43f733351052/receipt.json"
+    ],
+    "fresh_metadata_depth": "Full JSON parsed locally; selected manifest identity, provenance, mapping and status fields inspected. H provider member metadata read without member payloads; h_image_intake first120 lines inspected only. Authority/navigation read before root corrections; current hashes below may reflect concurrent root updates and are timestamped snapshots, not proof that corrected contents were reread. Rank implementation manifest read, model/kernel/checker source bytes rehashed without import or full algorithm review.",
+    "fresh_result_index_depth": "All eight hub044 result JSON identities rehashed against exact checkpoint; ninth/tenth outcome fields and existing independent_fsum metadata freshly read; tenth global24seal index and all24 small seal metadata hashes checked. No prediction hash recomputation.",
+    "reused_prior_review": [
+      "work/research_hub_20261016/hub041_evidence_review.json",
+      "work/research_hub_20261016/hub041_integrated_review.json"
+    ],
+    "reused_depth": "hub041 evidence review fields selectively read; integrated review existence located only, conclusions not freshly verified. Original data semantics and cached input ancestry reused through named source audit, not primary papers reread. Original executed check is existing evidence, never rerun.",
+    "pin_checks": [
+      {
+        "path": "work/research_hub_20261016/d407_spectral_native_result_v043b.json",
+        "bytes": 3867,
+        "sha256": "9ba405694b4579177818cc8757dc50e077d97be971346973b8dcdd5465540a75",
+        "comparison": "hub044 immutable completed_results pin",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_occurrence_native_result_v043c.json",
+        "bytes": 2971,
+        "sha256": "a2332dcb7b8518acd5ba189f50cd0151b67c9d0217c28d491a588c969a551682",
+        "comparison": "hub044 immutable completed_results pin",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_whole_histology_result_v043d.json",
+        "bytes": 3766,
+        "sha256": "729b7de03b11ce06a3325bc0b80a56f8bf290246c204e1ed98b06af1822ac0ff",
+        "comparison": "hub044 immutable completed_results pin",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_joint_native_result_v043e.json",
+        "bytes": 8506,
+        "sha256": "35cc14d48e5ec04e6e969710ce98ac7fd2e959fef3c2a9510f12df2690d74f44",
+        "comparison": "hub044 immutable completed_results pin",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_patient_operator_result_v043f.json",
+        "bytes": 3759,
+        "sha256": "302f97191de41ca5f8f508b021013925c26e7b4d289e5a57c126dd9039cd4c49",
+        "comparison": "hub044 immutable completed_results pin",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_count_native_result_v044a.json",
+        "bytes": 3348,
+        "sha256": "6ee5626901aaa98a9cd1a47668841d4a852be3dd6e761500fa09160f2ba673cd",
+        "comparison": "hub044 immutable completed_results pin",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_motif_interface_result_v044b.json",
+        "bytes": 3618,
+        "sha256": "01a7d1b0657f02dad3835f86e6f9aaba254c4e9c3621262ecdec3c49ed499553",
+        "comparison": "hub044 immutable completed_results pin",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_scene_transfer_result_v044c_r5.json",
+        "bytes": 6381,
+        "sha256": "1f33eda0b833e6118884f11366c9833f6ab63c77c4471b10f1ccc91b2784570a",
+        "comparison": "hub044 immutable completed_results pin",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_program_remaining_result_v045.json",
+        "bytes": 7701,
+        "sha256": "993c02435c1bee3cf2c79978039df8ccc52192534760da14b967309e4a68baab",
+        "comparison": "hub045 immutable critical pin",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_distribution_result_v045.json",
+        "bytes": 9658,
+        "sha256": "6f9081912681d10341521770a562466e5572d88ee12923af705285a2ffa5ec9d",
+        "comparison": "hub045 immutable critical pin",
+        "match": true
+      },
+      {
+        "path": "work/d407_rank_response_constructed_v045/check_43f733351052/receipt.json",
+        "bytes": 3703,
+        "sha256": "adafe61949287810d8f69c72336ec253771aef06dd1070662924ef43389d6401",
+        "comparison": "hub045 immutable critical pin",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_rank_response_v045.py",
+        "bytes": 38303,
+        "sha256": "4898cddc5e9bcdafc8f3370f25f042dabca536fc2d6a14d7e1f7ceff677baa63",
+        "comparison": "hub045 immutable critical pin",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_rank_kernel_v045.py",
+        "bytes": 4313,
+        "sha256": "8a9d5271851339b2073b52abf75b2f1936c09e1da8df4a69fa621e81f531a028",
+        "comparison": "hub045 immutable critical pin",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_rank_response_check_v045.py",
+        "bytes": 32282,
+        "sha256": "f04ef36ab7b9f4b8970b1115a6c20fc9d41ff3d57ec258df8fea70f664d8632d",
+        "comparison": "hub045 immutable critical pin",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_kernel_sharing_calibration_v045.md",
+        "bytes": 27774,
+        "sha256": "bd943b4673f88e93ce0e6d3b610e580d2f10a4c8b540381c0bd4fd14d5fee700",
+        "comparison": "hub045 immutable critical pin",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/d407_rank_minimum_runner_v045.py",
+        "bytes": 29255,
+        "sha256": "26c6cc56ed812d53953e9cdc7754e2afa500ef1c77dc724260583bddb2078cfc",
+        "comparison": "hub045 immutable critical pin",
+        "match": true
+      }
+    ]
+  },
+  "areas": {
+    "data": {
+      "status": "METADATA_IDENTITY_CONSISTENT_RAW_INTEGRITY_REUSED",
+      "mapping": [
+        {
+          "case": "A1",
+          "patient": "HER2ST_2021_A",
+          "source": "HER2ST_AUTHOR_RETAINED_CATALOGUE_2021",
+          "card_patient_match": true,
+          "ROI_supports": 36,
+          "ordered_card_bank_ids_equal": true,
+          "unique_within_source": true,
+          "assay_source_namespace": "retained-author gene symbols, including locus/alias-style labels; not Ensembl IDs",
+          "raw_files_stat_only": [
+            {
+              "role": "image",
+              "path": "work/research_20260929/her2st_cohort_inputs/A1/9769_C1_HE_small.jpg",
+              "present": true,
+              "bytes_match_recorded": true
+            },
+            {
+              "role": "counts",
+              "path": "work/research_20260929/her2st_cohort_inputs/A1/A1.tsv.gz",
+              "present": true,
+              "bytes_match_recorded": true
+            },
+            {
+              "role": "selection",
+              "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/A1_selection.tsv",
+              "present": true,
+              "bytes_match_recorded": true
+            }
+          ]
+        },
+        {
+          "case": "B1",
+          "patient": "HER2ST_2021_B",
+          "source": "HER2ST_AUTHOR_RETAINED_CATALOGUE_2021",
+          "card_patient_match": true,
+          "ROI_supports": 36,
+          "ordered_card_bank_ids_equal": true,
+          "unique_within_source": true,
+          "assay_source_namespace": "retained-author gene symbols, including locus/alias-style labels; not Ensembl IDs",
+          "raw_files_stat_only": [
+            {
+              "role": "image",
+              "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/BT10737_C1_HE.jpg",
+              "present": true,
+              "bytes_match_recorded": true
+            },
+            {
+              "role": "counts",
+              "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1.tsv.gz",
+              "present": true,
+              "bytes_match_recorded": true
+            },
+            {
+              "role": "selection",
+              "path": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1/B1_selection.tsv",
+              "present": true,
+              "bytes_match_recorded": true
+            }
+          ]
+        },
+        {
+          "case": "D1",
+          "patient": "HER2ST_2021_D",
+          "source": "HER2ST_AUTHOR_RETAINED_CATALOGUE_2021",
+          "card_patient_match": true,
+          "ROI_supports": 36,
+          "ordered_card_bank_ids_equal": true,
+          "unique_within_source": true,
+          "assay_source_namespace": "retained-author gene symbols, including locus/alias-style labels; not Ensembl IDs",
+          "raw_files_stat_only": [
+            {
+              "role": "image",
+              "path": "work/research_20260929/her2st_cohort_inputs/D1/10426_HE_BT_C1.jpg",
+              "present": true,
+              "bytes_match_recorded": true
+            },
+            {
+              "role": "counts",
+              "path": "work/research_20260929/her2st_cohort_inputs/D1/D1.tsv.gz",
+              "present": true,
+              "bytes_match_recorded": true
+            },
+            {
+              "role": "selection",
+              "path": "work/research_20260930/her2st_metadata/data/ST-spotfiles/D1_selection.tsv",
+              "present": true,
+              "bytes_match_recorded": true
+            }
+          ]
+        }
+      ],
+      "panel": {
+        "length": 256,
+        "unique": 256,
+        "ordered_panel_sha256_json_compact": "e3beff483d7bdf84c4f23f1980d4ecbf9c43e6b549716f7e29329ca722499405",
+        "result_declared_panel_sha256": "e3beff483d7bdf84c4f23f1980d4ecbf9c43e6b549716f7e29329ca722499405",
+        "same_ordered_panel_identity": true,
+        "scope": "Conditional QC/hash256 panel; historical15IFN and panel128 are separate prior scopes"
+      },
+      "assay_semantics_reused": {
+        "original_assay": "printed oligo(dT) 1k ST array, captured mixed support; not Visium or individual cells",
+        "original_methods_cache": "work/research_20260929/endpoint/HER2ST_original_PMC8516894.xml .//sec[@id=Sec29]/p[1]",
+        "primary_processing": "original Methods describes barcode demultiplexing and UMI duplicate-filtered counts; GRCh38/Ensembl86/STAR/HTSeq/TagGD pipeline1.6.0",
+        "local_export": "author retained symbol-catalogue ST-cnts gzip; current bytes match retained SHA, A/C/D Git blobs match pinned author objects",
+        "exact_retained_export_QC_stage": "UNKNOWN",
+        "missing_row_cause": "UNKNOWN",
+        "UMI_identity_from_integerity": false,
+        "STNet_count_numeric_equivalence": "NOT_CHECKED; different retained namespaces/catalogues; E-H aliases metadata do not create independent cohorts",
+        "physical_mpp_capture_registration": "UNKNOWN"
+      },
+      "next": "Keep same A1/B1/D1 ROI36/hash256 seed405 and fold-only fitting; freeze future card before any actual score.",
+      "dependency": "Existing retained counts/masks, source mapping, lawful original14 H bank and exact controls; new real release requires root review/runner repair/resource qualification.",
+      "stop": "C1/E1/F1/G2/H1 numerical sealed; old44/S0 never restart. No new patient, panel, seed or acquisition."
+    },
+    "resources": {
+      "status": "ACTUAL_FULL_H_RANK_COST_UNKNOWN",
+      "H_bank": {
+        "path": "work/research_hub_20261016/d407_whole_histology_local_v043d/run01/H_bank/bank.json",
+        "bytes": 268279,
+        "sha256": "243f3a73822a1844493324069d7bcfde213f14d59d40ab8453ec995626628a22",
+        "matches_distribution_card_pin": true,
+        "status": "H_ONLY_BANK_SEALED",
+        "counts_read_recorded": false,
+        "cases_supports": {
+          "A1": 36,
+          "B1": 36,
+          "D1": 36
+        },
+        "variant": "ORIGINAL14_FULL197_WEIGHTED_SCATTERING_V043D",
+        "original14_identity": "49d56553767d448045ff70a678b7e1ef99856da07c1300e22824325a8dd663e0",
+        "array_members_stat_only": [
+          {
+            "role": "tokens",
+            "file": "tokens.npy",
+            "sha256": "e497a71329b3b1b41f8c90e93c6997106f537da71e0cac5cd1e39bc52d147ea4",
+            "present": true,
+            "bytes": 130719872
+          },
+          {
+            "role": "weights",
+            "file": "weights.npy",
+            "sha256": "ba09b824cf23d3e9b755edf7aff23b633247cf91913484d0117fb98e6a0fa32e",
+            "present": true,
+            "bytes": 169472
+          },
+          {
+            "role": "positions",
+            "file": "positions.npy",
+            "sha256": "cb758eb8a52b675f946bfea4e01409b810679792a4ce7792b85da978892e3c78",
+            "present": true,
+            "bytes": 1856
+          }
+        ]
+      },
+      "rank_check": {
+        "path": "work/d407_rank_response_constructed_v045/check_43f733351052/receipt.json",
+        "status": "PASS",
+        "seconds_recorded": 28.70299999997951,
+        "scope": "INVENTED_ONLY; disclosed mock nested geometry; real_data_reads=0; exact tiny Gaussian separate; not actual full-H feasibility or benefit"
+      },
+      "next": "After integrated review and static runner correction, source-only author bounded fullH+independently invented-count resource driver through exact public worker. Execute only after new contract/admission.",
+      "dependency": "Absolute query clock, parent-owned rollback and2MiB pregate corrected/reviewed; fresh epoch7 identity/card/graph admission. C/G/P/C0 plus derivedG0 full fits/save/query, all3 fold/final kernels and18 validation losses.",
+      "stop": "No numerical operation authorized by this report. Local private<=3GiB, OSavailable>=2GiB, internal240s incl30 reserve, worker300s, jointC/G0query30s,100MAX accepted,12newtrials per commit; serverOFFLINE/no installs/no encoder or extraction."
+    },
+    "outputs_claims_failures": {
+      "status": "TEN_FROZEN_REAL_NEGATIVES_SCOPED_CHECK_ONLY",
+      "first_eight": "Exact index hub044_compaction_checkpoint completed_results; all8 metadata identities freshly matched",
+      "latest_two": [
+        {
+          "path": "work/research_hub_20261016/d407_program_remaining_result_v045.json",
+          "status": "COMPLETE_FINITE_PROCEDURE_REAL_NEGATIVE_NO_20PERCENT",
+          "patient_mean_risks": {
+            "C": 5.959147595361158,
+            "G": 5.798964139263755,
+            "P": 6.727699335517602,
+            "C0": 4.959888239552199,
+            "S": 2.1421836851276583,
+            "R": 2.2898559800956986,
+            "F": 2.2990074956873094,
+            "M": 2.3105075828556743
+          },
+          "gain_fraction": -1.7818098124512778,
+          "strongest_reference": "S",
+          "global_seal_before_score": true,
+          "saved_fsum_status": "SAVED_ONLY_FSUM_PASS",
+          "saved_fsum_evidence": "Read existing metadata only; did not recompute risk or read arrays",
+          "original_A1_C_trace": "MISSING_NOT_RECONSTRUCTED",
+          "original_A1_C_worker_success": false,
+          "completed_model_reuse": 1
+        },
+        {
+          "path": "work/research_hub_20261016/d407_distribution_result_v045.json",
+          "status": "COMPLETE_FINITE_PROCEDURE_REAL_NEGATIVE_NO_20PERCENT",
+          "patient_mean_risks": {
+            "C": 2.596214142460294,
+            "G": 2.8573883111697023,
+            "P": 2.575387289240695,
+            "C0": 2.5346980421379786,
+            "S": 2.1421836851276583,
+            "R": 2.2898559800956986,
+            "F": 2.2990074956873094,
+            "M": 2.3105075828556743
+          },
+          "gain_fraction": -0.21194749100405863,
+          "strongest_reference": "S",
+          "global_seal_before_score": true,
+          "saved_fsum_status": "SAVED_ONLY_FSUM_PASS",
+          "saved_fsum_evidence": "Read existing metadata only; did not recompute risk or read arrays",
+          "original_A1_C_trace": null,
+          "original_A1_C_worker_success": null,
+          "completed_model_reuse": 0
+        }
+      ],
+      "distribution24seal_metadata": {
+        "global_status": "ALL_ARMS_ALL3_SEALED",
+        "card_pin_matches": true,
+        "all24_small_seal_pins_match": true,
+        "count": 24,
+        "checks": [
+          {
+            "case": "A1",
+            "arm": "C",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "A1",
+            "arm": "G",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "A1",
+            "arm": "P",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "A1",
+            "arm": "C0",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "A1",
+            "arm": "S",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "A1",
+            "arm": "R",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "A1",
+            "arm": "F",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "A1",
+            "arm": "M",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "B1",
+            "arm": "C",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "B1",
+            "arm": "G",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "B1",
+            "arm": "P",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "B1",
+            "arm": "C0",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "B1",
+            "arm": "S",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "B1",
+            "arm": "R",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "B1",
+            "arm": "F",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "B1",
+            "arm": "M",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "D1",
+            "arm": "C",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "D1",
+            "arm": "G",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "D1",
+            "arm": "P",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "D1",
+            "arm": "C0",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "D1",
+            "arm": "S",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "D1",
+            "arm": "R",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "D1",
+            "arm": "F",
+            "seal_file_pin_matches_global": true
+          },
+          {
+            "case": "D1",
+            "arm": "M",
+            "seal_file_pin_matches_global": true
+          }
+        ],
+        "limit": "Sealing temporal order reused from prior execution and receipt; no new array integrity or raw risk computation"
+      },
+      "known_limits": [
+        "One repeatedly adaptive HER2ST cohort and only3 reported source patients; source groups are not independent confirmation",
+        "256genes and108 ROI supports are not256donors/108patients",
+        "Encoder pretraining/global donor aliases and retained-export QC stage unknown",
+        "Original programme publication IO failure/missingA1C trace remains computational evidence gap; once reused saved completed model is separately recorded",
+        "Nuclearprototype e61/250 unexecuted; rank mockPASS does not repair actualH resource unknown",
+        "OldA1 21.077% weakpool and targetvisible scalar/oracle diagnostics do not establish present strong-control benefit or H-only deployability"
+      ],
+      "next": "Preserve complete failures, continue root-approved resource prerequisite; any future real27output/9arm prospective card must include ALL8 aggregate reference minimum and separate C<G/P/G0.",
+      "dependency": "Exact strongest R5LOCALG reference S=2.1421836851276583 plus R/F/M ancestry and generic/removal fairness",
+      "stop": "No negative rescue through modes/width/parameters/seeds. No gain, independent confirmation, SOTA, manuscript or Nature Methods grade claimed."
+    },
+    "navigation": {
+      "status": "STALE_LIVE_FIELDS_REPORTED_TO_ROOT_ROOT_OWNS_CORRECTION",
+      "observed_before_root_correction": [
+        {
+          "path": "PROJECT_MAP.md",
+          "fields": [
+            "hub041 row current",
+            "countfield v040 current",
+            "graph V041 epoch2/five scoped actions"
+          ],
+          "next": "Replace live frontier with hub046 review/closedRRR and actual epoch7; keep old constructions historical."
+        },
+        {
+          "path": "knowledge/project_components.json",
+          "fields": [
+            "active countfield/context entries",
+            "graph epoch2 status"
+          ],
+          "next": "Retain stable IDs with explicit frozen historical status; add/select rank successor and latest10negative index."
+        },
+        {
+          "path": "knowledge/project.json",
+          "fields": [
+            "phase",
+            "current_recommendation",
+            "last_real_result",
+            "continuation",
+            "active_frontier",
+            "last_private_sync"
+          ],
+          "next": "Make latest result/frontier/owner transfer and last actually verified remote explicit; preserve old receipts as historical."
+        },
+        {
+          "path": "PLAN.md;STATE.md;HANDOFF_N3.md",
+          "fields": [
+            "sole repo literal .../main",
+            "old epoch6 current wording",
+            "old HEAD2749 current wording"
+          ],
+          "next": "Use actual root and branch main separately; label historical snapshots and current epoch7/actualHEAD."
+        }
+      ],
+      "next": "Root corrects canonical navigation in its own scope; do not treat stale fields as instructions to execute old queues.",
+      "dependency": "Current PLAN21.42/STATE and immutable checkpoints remain scientific authorities.",
+      "stop": "No child edits to canonical navigation; no second tracker or historical rewrite."
+    },
+    "git": {
+      "status": "LOCAL_READ_ONLY_NOT_SYNCED",
+      "HEAD": "bd69c8153da39137d892e3dfd3e83f49866d7381",
+      "staged_paths": [],
+      "remote": "No network query/fetch/push. Last remote ad1823e is parent/checkpoint recorded; not independently reverified this turn.",
+      "parked7": [
+        {
+          "path": "src/virtualst/native_image_learning/amplitude_calibration.py",
+          "bytes": 13390,
+          "sha256": "2704f68ed1b1b814a624158e15f63dab17f10fbb4b1643cf8f3eea98444a1225",
+          "match": true,
+          "preserved": "read-only; never staged or edited"
+        },
+        {
+          "path": "src/virtualst/native_image_learning/crossfit_teacher.py",
+          "bytes": 23672,
+          "sha256": "faad20afae58fb4ca6cc65a3bd835ffd4f525aa6920cca144fd3224dd0ad3498",
+          "match": true,
+          "preserved": "read-only; never staged or edited"
+        },
+        {
+          "path": "src/virtualst/native_image_learning/native_amplitude_operation.py",
+          "bytes": 28191,
+          "sha256": "bec3b94c09332508c66072a65419c4e7a2982658387f64abb51046f4850657eb",
+          "match": true,
+          "preserved": "read-only; never staged or edited"
+        },
+        {
+          "path": "src/virtualst/native_image_learning/native_graph_operation.py",
+          "bytes": 13311,
+          "sha256": "64461cdbc773ec93cfc82970d6278f8b17517ebc6e568df3435d44763280f859",
+          "match": true,
+          "preserved": "read-only; never staged or edited"
+        },
+        {
+          "path": "src/virtualst/native_image_learning/encoder_replay_cache.py",
+          "bytes": 10090,
+          "sha256": "d095c3f7f85dd136e6dc1dc8b870af796fb39686f9afd1bac0849705ba2c9bae",
+          "match": true,
+          "preserved": "read-only; never staged or edited"
+        },
+        {
+          "path": "src/virtualst/native_image_learning/fitting_application.py",
+          "bytes": 9726,
+          "sha256": "45d9d0980f1c257339577bf34bab38de47ffd2b881dacf00ca8685bca24ad0c9",
+          "match": true,
+          "preserved": "read-only; never staged or edited"
+        },
+        {
+          "path": "tests/native_image_learning/test_teacher_targets.py",
+          "bytes": 15721,
+          "sha256": "95e92e27f2a16716558a8e3eded8824a8c04c528481463b20bd63a0977672571",
+          "match": true,
+          "preserved": "read-only; never staged or edited"
+        }
+      ],
+      "all_parked7_pins_match": true,
+      "next": "Root handles any explicitly authorized sync after final diff and scope checks.",
+      "dependency": "Preserve unrelated dirty source; verify destination/actual remote result if sync later attempted.",
+      "stop": "No add/commit/push/PR/merge/branch operations by this reviewer."
+    }
+  },
+  "memory": "MEMORY.md lines14-25 used only for historical routing; live D396 model policy supersedes old preferences; no memory write",
+  "stop_receipt": "Reviewer complete; no numerical/model/data job launched. Sole owned new file only; no other writers altered."
+}

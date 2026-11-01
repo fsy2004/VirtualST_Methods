@@ -11,12 +11,13 @@ Ten complete adaptive candidates failed20%. Exact R5localG remains strongest
 reference meanrisk2.1421836851276583. Latest full distribution response all3/all8
 C2.596214142460294,gain-21.1947%;independent saved-only fsumPASS. Previous complete
 programme C5.959147595361158 also negative. Both sources/cards/results frozen.
-Current full-kernel multigene response V2.3 has complete math and independent
-constructive repair; implementation and invented checker source authoring only.
-See PLAN21.39/STATE; no new numerical or real opportunity released.
+Current full-kernel mask-group closed RRR model4898/kernel8a9 has independent
+invented check PASS28.703s with disclosed mock nested geometry. ActualH cost and
+scientific gain remain unknown. PLAN21.42/STATE govern runner clock/rollback repair
+and source-only retainedH+inventedcounts resource before any new realcard.
 
-Actual compaction root44/app33 before one successor34; prior integrated review40/30,
-next45/35. Follow [continuation](docs/agents/continuation.md), one writer/graph.
+V046 sole owner epoch7 after actualACK/originaljournal390; V045 permanentALLSTOP.
+Root45/app35 integrated review COMPLETE, prior40/30 preserved.
 Current evidence/checkpoints live under work/research_hub_20261016; raw data/model
 weights/optimizer archives stay outside Git. One repeatedly adaptive HER2ST cohort,
 small ROI/hash panel/pretraining unknown; independent confirmation remains open.

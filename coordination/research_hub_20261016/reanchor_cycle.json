@@ -1,12 +1,12 @@
 {
   "schema": "virtualst.reanchor_cycle.v2",
   "observed_event_count": 45,
-  "last_completed_project_review_count": 40,
-  "next_due_after_this_review": 45,
+  "last_completed_project_review_count": 45,
+  "next_due_after_this_review": 50,
   "conversation_creation_review": {
     "confirmed_creation_count": 35,
-    "last_completed_review_creation_count": 30,
-    "next_due_creation_count": 35
+    "last_completed_review_creation_count": 35,
+    "next_due_creation_count": 40
   },
   "manual_review": {
     "decision": "D389",
@@ -36,8 +36,14 @@
   "due_review": {
     "root_count": 45,
     "app_count_after_one_successor": 35,
-    "status": "DUE_AFTER_ATOMIC_TRANSFER_BEFORE_NEW_SCIENTIFIC_RELEASE",
+    "status": "COMPLETE_BOUNDED_INTEGRATED45_35",
     "prior_complete": "40/30",
-    "scope": "integrated code/math/literature/data/resources/evidence/ownership/Git/navigation with honest reused/fresh coverage"
+    "scope": "integrated code/math/literature/data/resources/evidence/ownership/Git/navigation with honest reused/fresh coverage",
+    "record": "work/research_hub_20261016/hub046_integrated_review.json"
+  },
+  "latest_completed_review": {
+    "root": 45,
+    "app": 35,
+    "record": "work/research_hub_20261016/hub046_integrated_review.json"
   }
 }

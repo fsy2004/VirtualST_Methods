@@ -1,4 +1,4 @@
-# V045 observed compaction / PLAN21.42 / epoch6
+# V046 sole active owner / PLAN21.42 / epoch7
 
 Both full scientific goals remain ACTIVE_UNPROVEN: a useful substantial H/tissue/
 molecular H-only method AND patient-grouped native-count MSE >=20% versus the
@@ -41,10 +41,10 @@ Graph attempt8f042b10ad75f5e12ab3b9264be8688a5bd1478bf5ea790105a18ce390abe852 fi
 Preserve earlier unexecuted nuclear prototype e61eb576/250e68e (Git5245801);
 root analytic weakfixedtau issue motivated this complete estimator replacement.
 
-EXACT NEXT after atomic transfer/fresh epoch7 identity and due45/35 integrated review:
+EXACT NEXT (epoch7 identity and due45/35 integrated review now complete):
 1. Finish ONLY new runner d407_rank_minimum_runner_v045.py (current26c6cc56ed812d53953e9cdc7754e2afa500ef1c77dc724260583bddb2078cfc), manifest same stem.
-   Current source AST-only, UNEXECUTED, not in Git. Agent inventory now rootonly;
-   earlier runner author/reviewer no longer live. Static review found blocker:
+   Original runner26c6cc AST-only, UNEXECUTED, committed at0906f02. Active scoped runner repair;
+   prior authors stopped; current runner_repair scope is wrapper+manifest. Known blocker:
    final worker deadline check OUTSIDE query rollback; hardkill needs parent-owned
    rollback. Approved exact wrapper repair: bind only M.Budget to local subclass
    clamping deadline=min(public30,spec absolutedeadline), including reload+output;
@@ -70,8 +70,9 @@ EXACT NEXT after atomic transfer/fresh epoch7 identity and due45/35 integrated r
    exact current worker/epoch7 identity. All27 seal before once-only native risk.
    >=20% against minimum aggregate ALL8 controls plus C<G/P/G0. Never tune failures.
 
-No live scientific process/RESERVED attempt. All source writers absent/stopped.
-Sole repo C:/Users/fsy/Desktop/VirtualST_Methods/main; no worktree/clone/copy.
+No live scientific process/numerical RESERVED attempt. Active source-only writers:
+runner_repair (runner+manifest), cadence_evidence (newresource+manifest); root integrates.
+Sole repo C:/Users/fsy/Desktop/VirtualST_Methods, branch main; no worktree/clone/copy.
 LOCAL/serverOFFLINE; no installs/download/newimages/encoder/extraction/patient/
 panel/seed expansion. User cannot close apps; do not ask or close any. Native
 observed zeros/masks; allpreprocess foldonly; same original14 local/context197x768,
@@ -87,9 +88,10 @@ Requested routing live knowledge/model_policy.json: Sol/high routine/implementat
 verification; Astra/low deepinnovation; forknone/no fallback/runtimeattestation.
 Research English/conversation Chinese. Internal coordination/privateGit sync authorized.
 
-Current localHEAD2749ffa61a450e992bd7afe139545353c205b5f7 includes frozen rankmethod,
-math/checker/scopedPASS; remote last actuallyverified ad1823e29dfce57eaca2b4b270878fa5ea2201fe.
-Later push failed connection; do not claim sync. RawH/arrays/weights/fullarchives
-privateignored. Preserve seven parkedfiles. Actual V045 compaction requires exactly
-one V046; current owner epoch6 until actual READY/FINAL_ACK/unique samejournal epoch7
-transfer. Parent then permanentALLSTOP. Root45/app35 reviews become due; prior40/30.
+At transfer localHEADbd69c8153da39137d892e3dfd3e83f49866d7381; scientific model
+committed2749ffa and checkpoint0906f02. Parent actualghAPI remote ad1823e29dfce57eaca2b4b270878fa5ea2201fe; bounded laterpush failed, no sync claim.
+RawH/arrays/weights/fullarchives privateignored; seven parkedfiles protected.
+V046 takeover verified originaljournal390/actualACK/final9+29critical+7parked;
+V045 and all predecessors permanentALLSTOP. Fresh v046 identity/certificate passes
+samejournal replay and actualACK matching. Integrated45/35 review COMPLETE at hub046_integrated_review.json; runner repair
+and fullH/inventedcounts resource-driver SOURCE AUTHORING in progress; no numerical release. No new V046 compaction event observed.

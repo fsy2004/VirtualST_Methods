@@ -1,11 +1,7 @@
 # Active ownership and scientific frontier
 
-V045 01a19538-993b-7fd1-9b08-16114103927c owns SAME scientific_loop epoch6 pending one V046 transfer.
-PLAN21.42/STATE/HANDOFF current: TEN frozen scientific negatives; closedRRR4898
-independent invented check PASS (mockgeometry nestedfits), actualH runtime unknown.
-Runner26c6cc AST-only blocked on absoluteclock/ownedrollback/2MiB patch.
-No source/numerical work before atomic continuation; due integrated45/35 review.
-All fullgoals ACTIVE_UNPROVEN; predecessor permanentALLSTOP after transfer.
+V046 01a1972a-722c-7810-9c05-1981db8e0797 solely owns SAME scientific_loop epoch7 after verified actualACK/originaljournal390. V045 and predecessors permanentALLSTOP.
+PLAN21.42/STATE/HANDOFF: TEN frozen scientific negatives; closedRRR4898/kernel8a9 scoped invented/mockgeometry PASS; actualH cost unknown. Integrated45/35 review COMPLETE (hub046_integrated_review.json); scoped coverage only. Runner26c6cc repair follows review. All fullgoals ACTIVE_UNPROVEN.
 
 # VirtualST operating rules
 
@@ -53,7 +49,7 @@ Read current thread registry before dispatch; independent scopes only. Root inte
 
 Authorized owned-private sync checks actual diff/staging/branch, sensitive patterns, bytes and relevant validation; verify account/private destination/remote result. No force/public/PR/contact/automation beyond scope. Raw data/weights/restricted papers/credentials remain outside Git.
 
-At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. Current counters and review cadence are in coordination/research_hub_20261016/reanchor_cycle.json. The current transfer receipt is manifests/continuation_20261101_hub_v044.json. Historical flags create no new event.
+At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. Current counters and review cadence are in coordination/research_hub_20261016/reanchor_cycle.json. The current transfer receipt is manifests/continuation_20261101_hub_v045.json. Historical flags create no new event.
 
 D403 latest human correction: sustain broad-direction and small whole-mechanism construction, independent counterexample/repair and actual integration. The prepared S0 real pilot is HELD and NEVER launched. Production/code checks do not establish scientific maturity; current action is scientific construction, with original two goals unchanged.
 

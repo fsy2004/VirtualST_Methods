@@ -71,11 +71,11 @@ panel/seed expansion. User cannot close apps; do not ask again or close apps.
 C1/E1/F1/G2/H1 numerical SEALED; old44/S0 NEVER_RESTART; parked7 untouched/unstaged.
 
 ## Continuity and subsequent evidence
-V045 actual01a19538-993b-7fd1-9b08-16114103927c sole owner epoch6; unique original
-journal transfer358/actualACK/165critical+7parked verified. V044 and predecessors
-permanentALLSTOP. Fresh V045 execution certificate required. Root44/app34, next
-integrated45/35, prior40/30 complete; historical flags create no new event.
-Sole repo C:/Users/fsy/Desktop/VirtualST_Methods/main, no worktree/clone/copy.
+V046 actual01a1972a-722c-7810-9c05-1981db8e0797 sole owner epoch7; unique original
+journal390/actualACK/final9+critical29+parked7 verified. V045 and predecessors
+permanentALLSTOP. Fresh V046 execution certificate authored. Root45/app35 review
+complete (hub046_integrated_review.json), prior40/30 complete; historical flags create no new event.
+Sole repo C:/Users/fsy/Desktop/VirtualST_Methods, branch main, no worktree/clone/copy.
 Live knowledge/model_policy.json: Sol/high organization/implementation/verification,
 Astra/low deep innovation, forknone; no fallback/hidden-runtime assertion.
 Research English/conversation Chinese. Owned-private sync authorized; verify

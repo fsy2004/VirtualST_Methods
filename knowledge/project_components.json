@@ -1,13 +1,13 @@
 {
   "schema": "virtualst.project_components.v1",
-  "date": "2026-10-29",
+  "date": "2026-11-01",
   "authority": "D396 two-outcome work breakdown; preserved D389/D391 evidence and unexecuted D392/D395 source",
   "active": [
     {
       "id": "method:conditional_native_countfield",
       "path": "work/research_hub_20261016/d405_countfield_whole_v040.md",
       "source": "work/research_hub_20261016/d405_countfield_whole_v040.py",
-      "status": "CURRENT_UNSELECTED_CONSTRUCTION_NO_REAL_GAIN",
+      "status": "HISTORICAL_RETAINED_V040_CONSTRUCTION_CURRENT_SUCCESSOR_IN_PLAN21_42",
       "purpose": "Exact complete-field count teacher then distinct H-only native MSE learner",
       "inputs": [
         "Fitting H/counts/masks/source-assay IDs",
@@ -29,7 +29,7 @@
       "id": "reference:contextual_native_countfield",
       "path": "work/research_hub_20261016/d405_countfield_context_v040.md",
       "source": "work/research_hub_20261016/d405_countfield_context_v040.py",
-      "status": "STRONG_DISTINCT_CONSTRUCTED_RANK_UNKNOWN",
+      "status": "HISTORICAL_RETAINED_V040_CONSTRUCTION_CURRENT_SUCCESSOR_IN_PLAN21_42",
       "purpose": "Same-teacher fullfield contextual native mean and clean/unrestricted controls",
       "inputs": [
         "same signed teacher fitting only",
@@ -48,7 +48,7 @@
       "id": "coordination:scientific_discovery_graph",
       "path": "tools/research_hub_20261016/scientific_loop_graph.md",
       "source": "tools/research_hub_20261016/scientific_loop_graph.py",
-      "status": "FIVE_SCOPED_ACTUAL_ACTIONS_EPOCH2_REV31_NO_SCIENTIFIC_GAIN",
+      "status": "SOLE_V046_EPOCH7_JOURNAL390_93FINISHED_NO_LIVE_NUMERICS",
       "purpose": "Versioned actual research actions and typed evidence, one PLAN and writer",
       "inputs": [
         "source/config/input pins",
@@ -314,6 +314,42 @@
         "coordination:two_outcome_work_packages"
       ],
       "status": "COMPLETE_FROZEN_RESEARCH_INPUTS_NO_EFFICACY"
+    },
+    {
+      "id": "method:mask_group_closed_rank_response",
+      "path": "work/research_hub_20261016/d407_kernel_sharing_calibration_v045.md",
+      "source": "work/research_hub_20261016/d407_rank_response_v045.py",
+      "status": "CURRENT_SCOPED_INVENTED_MOCK_GEOMETRY_PASS_ACTUAL_H_COST_UNKNOWN",
+      "purpose": "Full tissue distribution kernel and source-only mask-group multigene rank response",
+      "inputs": [
+        "B1/D1 fitting H/nativecounts/masks; held independent H-only"
+      ],
+      "outputs": [
+        "Native expected captured counts; qualified shared C/G0 predictor"
+      ],
+      "dependencies": [
+        "coordination:scientific_discovery_graph"
+      ],
+      "evidence_dependencies": [
+        "reference:strong_R5LOCALG"
+      ],
+      "current_evidence": "work/d407_rank_response_constructed_v045/check_43f733351052/receipt.json",
+      "tested_source_sha": "4898cddc5e9bcdafc8f3370f25f042dabca536fc2d6a14d7e1f7ceff677baa63"
+    },
+    {
+      "id": "reference:strong_R5LOCALG",
+      "path": "work/research_hub_20261016/d407_scene_transfer_v044c_r5.py",
+      "source": "work/research_hub_20261016/d407_scene_transfer_v044c_r5.py",
+      "status": "FROZEN_STRONGEST_MATCHED_REFERENCE_MSE2_1421836851276583",
+      "purpose": "Exact current S anchor, retain all8 controls",
+      "inputs": [
+        "Same patient-grouped H/source native counts"
+      ],
+      "outputs": [
+        "H-only native counts"
+      ],
+      "dependencies": [],
+      "current_evidence": "work/research_hub_20261016/d407_distribution_result_v045.json"
     }
   ],
   "resources": [
@@ -2751,7 +2787,12 @@
     "index_rows_rewritten": false,
     "version_retrieval": "Existing row source pins/date plus Git history of the same path; path presence alone does not assert historical bytes."
   },
-  "latest_cadence_review": {"record": "work/research_hub_20261016/hub041_integrated_review.json", "root_count": 40, "app_count": 30, "status": "COMPLETE_BOUNDED_NEW_AND_REUSED_COVERAGE"},
+  "latest_cadence_review": {
+    "record": "work/research_hub_20261016/hub046_integrated_review.json",
+    "root_count": 45,
+    "app_count": 35,
+    "status": "COMPLETE_BOUNDED_FRESH_AND_REUSED_COVERAGE"
+  },
   "organization_review": {
     "decision": "D369",
     "date": "2026-10-24",
@@ -2819,5 +2860,9 @@
       "original_bytes_preserved": true
     }
   },
-  "current_frontier_ids": ["method:conditional_native_countfield", "reference:contextual_native_countfield", "coordination:scientific_discovery_graph"]
+  "current_frontier_ids": [
+    "method:mask_group_closed_rank_response",
+    "reference:strong_R5LOCALG",
+    "coordination:scientific_discovery_graph"
+  ]
 }

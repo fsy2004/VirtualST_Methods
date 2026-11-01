@@ -1,17 +1,19 @@
 {
   "schema": "virtualst.thread_registry.v2",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "ALL_WRITERS_STOPPED_NO_JOBS",
+  "coordination_status": "READY_VERIFIED_PARENT_STOP_ON_ACK_ONE_GRAPH_TRANSFER_ONLY",
   "central_hub": {
     "thread_id": "01a1942c-6b0d-7571-a01d-3fa877ee1380",
     "host": "local",
     "title": "VirtualST central hub V044 count-native minimum",
     "canonical_ownership": "OWNER_EPOCH5_PENDING_ONE_TRANSFER",
     "latest_decision": "D407",
-    "status": "STOPPED_FOR_ACTUAL_COMPACTION",
+    "status": "FINAL_TRANSFER_PREPARED_READONLY_CHILD_READY",
     "continuation_receipt": "manifests/continuation_20261101_hub_v044.json",
     "predecessor_thread_id": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
-    "predecessor_canonical_writes": "PERMANENT_ALLSTOP"
+    "predecessor_canonical_writes": "PERMANENT_ALLSTOP",
+    "successor_thread_id": "01a19538-993b-7fd1-9b08-16114103927c",
+    "successor_state": "READONLY_READY165_PLUS7_AWAITING_ACTUAL_ACK_EPOCH6"
   },
   "method_worker": {
     "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",

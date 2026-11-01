@@ -1,3 +1,10 @@
+FINAL TRANSFER PREPARED V044 -> V045: actual successor 01a19538-993b-7fd1-9b08-16114103927c
+READONLY pending independent READY, actual-ID FINAL_ACK and same-journal epoch6.
+V044 still owns epoch5; after transfer permanentALLSTOP. Actual root44/app34,
+next integrated reviews45/35. Eight real negatives; programme NO score, exact saved
+A1/C recovery PASS; no refit. STATE/PLAN21.34 exact remaining-only continuation.
+Receipt manifests/continuation_20261101_hub_v044.json. No new scientific jobs.
+
 # Observed V044 compaction / pending one V045 successor
 
 V044 owns epoch5/rev357 until verified actual child READY, final ACK and ONE

@@ -2,8 +2,8 @@
   "schema": "virtualst.continuation_receipt.v3",
   "event": "HUB_V044_20261101_OBSERVED_AUTOMATIC_COMPACTION",
   "parent_thread_id": "01a1942c-6b0d-7571-a01d-3fa877ee1380",
-  "child_create_calls": 0,
-  "child_thread_id": null,
+  "child_create_calls": 1,
+  "child_thread_id": "01a19538-993b-7fd1-9b08-16114103927c",
   "checkpoint": {
     "path": "work/research_hub_20261016/hub044_compaction_checkpoint.json",
     "bytes": 40508,
@@ -19,5 +19,83 @@
     "root": 45,
     "app": 35
   },
-  "final_ack_dispatched": false
+  "final_ack_dispatched": false,
+  "creation_status": "ACTUAL_ONE_CHILD_CREATED_READONLY_RECOVERY",
+  "scientific_checkpoint_commit": "a435c61bffbaa10160da08035346797611196089",
+  "private_sync": "a435c61bffbaa10160da08035346797611196089 verified git ls-remote main/private fsy2004",
+  "child_host": "local",
+  "confirmed_app_creation_count": 34,
+  "actual_creation_receipt": "manifests/d406_v044_v045_actual_creation.json",
+  "parent_shared_writes": "STOP_ON_ACK_EXCEPT_ONE_GRAPH_TRANSFER_THEN_PERMANENT_ALLSTOP",
+  "final_canonical_pins": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 8253,
+      "sha256": "06622387d2e01b43eced72a0bb2a9c80dc734145b5ae0538709126bc6245b3cf"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 8008,
+      "sha256": "5965369f4dd9f8dc44b0c79539b822ffd2adb1b2628b8887f2984cc506b5da0d"
+    },
+    {
+      "path": "HANDOFF_N3.md",
+      "bytes": 8008,
+      "sha256": "5965369f4dd9f8dc44b0c79539b822ffd2adb1b2628b8887f2984cc506b5da0d"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 10827,
+      "sha256": "bbf8856bc354762f9da1d92c5e496f73682ad6860258888c53c1e3ca7be2e516"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1661,
+      "sha256": "721373a181cf80edfdfeef48c80ac230f49100ebfbc2b835fb2345ffaae97861"
+    },
+    {
+      "path": "docs/agents/continuation.md",
+      "bytes": 3479,
+      "sha256": "23ab7ecd263509d4b3dd6fa7ee68724b0d6341100d0da1bfb778ecc78d3101ec"
+    },
+    {
+      "path": "knowledge/project.json",
+      "bytes": 33242,
+      "sha256": "1498c5bda191e17bb85d731efbd84ad935723b4cce2e56d9e75a04c0391f7d0d"
+    },
+    {
+      "path": "coordination/research_hub_20261016/thread_registry.json",
+      "bytes": 38985,
+      "sha256": "7bfdde02fbd5b9ef4e8e9bd47b18a81d9004d1d377c448296719471bed652892"
+    },
+    {
+      "path": "coordination/research_hub_20261016/reanchor_cycle.json",
+      "bytes": 2148,
+      "sha256": "62f4eda65f86d9040a02b867d44d5b73e7216446d3dc8d0abd84daee49e77907"
+    }
+  ],
+  "validation": "165 scientific/current critical pins +7parked checked before creation; canonical metadata overrides after actual registration only; no live numerical jobs",
+  "child_ready": {
+    "path": "work/research_hub_20261016/hub044_child_readonly_READY.json",
+    "bytes": 73795,
+    "sha256": "222fbfaad7a81ad649d769859ca6f0fd403d9f8c69415464bd9d585e37376240"
+  },
+  "ready_verified": {
+    "parent_critical_matches": 165,
+    "child_critical_matches": 165,
+    "parent_parked_matches": 7,
+    "child_parked_matches": 7,
+    "mismatches": []
+  },
+  "final_ack_prepared": true,
+  "graph_transfer": {
+    "directory": "coordination/research_hub_20261016/scientific_loop",
+    "old_owner": "01a1942c-6b0d-7571-a01d-3fa877ee1380",
+    "old_epoch": 5,
+    "new_owner": "01a19538-993b-7fd1-9b08-16114103927c",
+    "new_epoch": 6,
+    "receipt_path": "manifests/d406_graph_owner_transfer_v044_v045.json",
+    "status": "PREPARED_NOT_DISPATCHED"
+  },
+  "final_metadata_sync": "Actual final commit/push/lsremote outcome will be supplied by actual FINAL_ACK and immutable transfer receipt"
 }

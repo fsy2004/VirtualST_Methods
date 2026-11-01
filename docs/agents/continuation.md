@@ -1,6 +1,6 @@
 # Current continuation
 
-V046 sole owner epoch7, actualFINAL_ACK and unique originaljournal390 verified; takeover work/research_hub_20261016/hub046_takeover_verified.json. V045 and predecessors permanentALLSTOP. Original receipts/checkpoint remain immutable. Integrated45/35 review COMPLETE; see work/research_hub_20261016/hub046_integrated_review.json. Current PLAN21.42/STATE/HANDOFF govern; no new compaction event observed in V046.
+V046 sole owner epoch7, actualFINAL_ACK and unique originaljournal390 verified; takeover work/research_hub_20261016/hub046_takeover_verified.json. V045 and predecessors permanentALLSTOP. Original receipts/checkpoint remain immutable. Integrated45/35 review COMPLETE; see work/research_hub_20261016/hub046_integrated_review.json. Current PLAN21.44/STATE/HANDOFF and direct-user failure-diagnosis priority govern; no new compaction event observed in V046.
 
 # Continue after an observed actual compaction
 

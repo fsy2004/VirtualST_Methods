@@ -1,7 +1,7 @@
-# Active ownership and scientific frontier
+# Active ownership and task priority
 
-V046 01a1972a-722c-7810-9c05-1981db8e0797 solely owns SAME scientific_loop epoch7; actualACK/originaljournal390 verified. V045 and predecessors permanentALLSTOP.
-PLAN21.43/STATE/HANDOFF: TEN frozen scientific negatives. Rank4898/kernel8a9 preserved; mockgeometry invented PASS only. Reviewed runnerc4fd9b/resource636b21 actual fullH invented run01 hit OS2GiB floor before any accepted publication; computational incomplete, NOT scientific negative; no replay or realcard. Whole-method v046 internal construction and independent challenge integrated (d407_whole_integration_v046.json); no implementation/utility claim. All writers stopped/no reservations/numerical job. Due45/35 integrated review COMPLETE. Both fullgoals ACTIVE_UNPROVEN.
+V046 01a1972a-722c-7810-9c05-1981db8e0797 solely owns SAME scientific_loop epoch7; actualACK/originaljournal390 verified. Predecessors permanentALLSTOP.
+Latest direct user priority is diagnose why repeated versions lack reliable improvement/useful new method. PLAN21.44 and diagnosis_integrated_v046.md/json govern; no new model, adjacency implementation, card, fit/tuning or resource retry. Saved-only actual error audit/source diagnosis complete, graph408 all attempts finished/writers stopped. Both scientific goals ACTIVE_UNPROVEN. Ten real negatives and rank resource interruption remain separate and frozen; parked7 protected.
 
 # VirtualST operating rules
 

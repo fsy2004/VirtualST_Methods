@@ -1,4 +1,4 @@
-# VirtualST sole research plan / 21.43
+# VirtualST sole research plan / 21.44
 
 ## L0: full outcomes
 Construct a useful substantial H/tissue/molecular/native H-only expression method
@@ -127,3 +127,20 @@ no reservations or numeric jobs. Resource run01 remains frozen; currentOS read
 requires changed environment and NEW card/admission/output; no replay or realcard.
 Internal adjacency prototype is a separate future construction with its own
 contract/removal identity, not a silent replacement of unassessed frozen RRR.
+
+## User-steered failure diagnosis / 21.44 precedence
+Latest direct user: many versions have not produced reliable improvement or a
+substantive new method; current objective is locate the causes. Diagnose before
+any new candidate, implementation or real run. Preserve long-term scientific
+goals and every frozen failure. Scientific/engineering/model/paradigm failure
+must remain distinct. No resumed resource attempt or adjacency implementation.
+Reconstruct actual operation changes versus versions; compare ten complete
+outcomes against their exact own controls, including simple removals; analyze
+already-saved scored residuals only for the fixed A1/B1/D1 ROI36/hash256 panel.
+No new fitting, tuning, thresholds, target-label access, cohorts or causal claims.
+Separate established evidence, supported inference and unresolved hypotheses;
+identify the smallest discriminating diagnostic for each unresolved cause.
+Deliver one integrated evidence-based diagnosis plus existing source/number
+records in work/research_hub_20261016. Use Astra/low method/failure reasoning and
+Sol/high independent saved-error verification, explicitly scoped. Do not replace
+diagnosis with a new method proposal, literature inventory or engineering queue.

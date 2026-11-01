@@ -1,5 +1,10 @@
 # VirtualST Methods
 
+Current user priority: diagnose repeated lack of reliable benefit before another
+model. [Current diagnosis](work/research_hub_20261016/diagnosis_integrated_v046.md)
+combines actual saved-error decomposition and independent operative-source review;
+PLAN21.44/STATE supersede old construction/resource next queues.
+
 Both full goals remain ACTIVE_UNPROVEN: useful substantial H/tissue/molecular/native
 H-only spatial expression method and real patient-grouped raw-count MSE >=20%
 against strongest distinct same-information plus fair generic/removal controls.
@@ -15,8 +20,8 @@ Current full-kernel mask-group closed RRR model4898/kernel8a9 has independent
 invented check PASS28.703s with disclosed mock nested geometry. ActualH cost and
 scientific gain remain unknown. Reviewed runner/resource source committed73785cb.
 Actual fullH/inventedcounts run01 stopped at OS2GiB floor before any accepted model;
-computational incomplete, no realcard/replay. PLAN21.43/STATE govern source/theory
-whole-operation construction while preserving frozen RRR and its unassessed utility.
+computational incomplete, no realcard/replay. Frozen RRR remains unassessed;
+latest user diagnosis priority supersedes source/theory construction as next work.
 
 V046 sole owner epoch7 after actualACK/originaljournal390; V045 permanentALLSTOP.
 Root45/app35 integrated review COMPLETE, prior40/30 preserved.

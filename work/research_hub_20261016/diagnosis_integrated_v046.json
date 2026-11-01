@@ -1,0 +1,200 @@
+{
+  "schema": "virtualst.repeated_failure_diagnosis.v046",
+  "status": "DIAGNOSIS_EVIDENCE_LOCATED_CAUSAL_BOUNDARIES_RETAINED",
+  "user_priority": "Locate causes before new method or implementation",
+  "plan": "21.44",
+  "evidence": [
+    {
+      "path": "work/research_hub_20261016/diagnosis_methods_v046.md",
+      "bytes": 13519,
+      "sha256": "8eacdc814c8a38dd41ce55f62ee9c0ae4ac26caf7c798063a8cc3087c1295fcc"
+    },
+    {
+      "path": "work/research_hub_20261016/diagnosis_methods_v046.json",
+      "bytes": 7083,
+      "sha256": "be0478c63f7b2dde26eca709103cb61529af904094910703eef4363adcf331c6"
+    },
+    {
+      "path": "work/research_hub_20261016/diagnosis_saved_errors_v046.py",
+      "bytes": 15592,
+      "sha256": "225dccb13f91c06ff2873a1428351fe59ff343ecd1b6fa147c8ef912750e6dc1"
+    },
+    {
+      "path": "work/research_hub_20261016/diagnosis_saved_errors_v046.json",
+      "bytes": 1816583,
+      "sha256": "e3acd20605aacd4b4e9741d002b7449b3978d4495f7819cacfb25d7132640a9f"
+    },
+    {
+      "path": "knowledge/research_hub_20261016/project_reset_20261024/failure_reassessment_v001.md",
+      "bytes": 12716,
+      "sha256": "36da890a106d00dd05bf3ae94b4b3cbe2b3dadb6ad342f8543da17924b6bebd0"
+    },
+    {
+      "path": "work/research_hub_20261016/d396_project_reorganization/failure_plan_audit.md",
+      "bytes": 18145,
+      "sha256": "7f3668e73ac9c88fe6e5d603c893837e2467368c102d4a85476968fe67b8329b"
+    }
+  ],
+  "facts": {
+    "completed_candidates": 10,
+    "negative_vs_own_prospective_reference": 9,
+    "positive_below20_count": 1,
+    "worse_than_recorded_removal": 5,
+    "positive_count_gain": 0.003980637561546985,
+    "distribution": {
+      "C": {
+        "risk": 2.5962141424602936,
+        "bias2": 1.212409025215222,
+        "centered_residual_variance": 1.3838051172450718,
+        "truth_within_gene_variance": 1.0863340268592003,
+        "prediction_within_gene_variance": 0.25474805164028513
+      },
+      "C0": {
+        "risk": 2.5346980421379786,
+        "bias2": 1.1280792080348054,
+        "centered_residual_variance": 1.406618834103173,
+        "truth_within_gene_variance": 1.0863340268592003,
+        "prediction_within_gene_variance": 0.2865511020266034
+      },
+      "S": {
+        "risk": 2.1421836851276588,
+        "bias2": 1.0418880029509834,
+        "centered_residual_variance": 1.1002956821766754,
+        "truth_within_gene_variance": 1.0863340268592003,
+        "prediction_within_gene_variance": 0.027202192599278724
+      },
+      "M": {
+        "risk": 2.3105075828556743,
+        "bias2": 1.2241735559964741,
+        "centered_residual_variance": 1.0863340268592006,
+        "truth_within_gene_variance": 1.0863340268592003,
+        "prediction_within_gene_variance": 4.970473517736835e-31
+      }
+    },
+    "distribution_excess_vs_S": {
+      "risk": 0.4540304573326348,
+      "bias2": 0.1705210222642386,
+      "centered_residual_variance": 0.28350943506839643,
+      "centered_fraction": 0.6244282305067694,
+      "bias_fraction": 0.37557176949323107
+    },
+    "distribution_C_vs_M": {
+      "risk": 0.2857065596046193,
+      "bias2": -0.01176453078125217,
+      "centered_residual_variance": 0.2974710903858713
+    },
+    "distribution_C_vs_C0": {
+      "risk": 0.061516100322315026,
+      "bias2": 0.08432981718041654,
+      "centered_residual_variance": -0.022813716858101074
+    },
+    "strongS_vs_M": {
+      "risk": -0.16832389772801548,
+      "bias2": -0.18228555304549077,
+      "centered_residual_variance": 0.013961655317474841,
+      "relative_reduction": 0.07285148033142375
+    },
+    "programme_excess_vs_S": {
+      "risk": 3.8169639102334996,
+      "bias2": 3.220913927740521,
+      "centered_residual_variance": 0.5960499824929775,
+      "bias_fraction": 0.8438418605701421,
+      "B1_fraction": 0.7450261326363213
+    },
+    "patient_current_excess": {
+      "A1": {
+        "risk": 0.27977081293138606,
+        "bias2": 0.20212583337191634,
+        "centered_residual_variance": 0.07764497955946963
+      },
+      "B1": {
+        "risk": 0.17934817711394813,
+        "bias2": 0.07731637990976786,
+        "centered_residual_variance": 0.10203179720418026
+      },
+      "D1": {
+        "risk": -0.005088532712699194,
+        "bias2": -0.10892119101744546,
+        "centered_residual_variance": 0.10383265830474657
+      }
+    },
+    "goal_budget": {
+      "reference": "S",
+      "reference_patient_mean": 2.1421836851276588,
+      "required_reduction": 0.42843673702553176,
+      "target_risk": 1.713746948102127,
+      "reference_patient_risk_mass_share": {
+        "A1": 0.21534870501215328,
+        "B1": 0.14675591775076371,
+        "D1": 0.637895377237083
+      },
+      "reference_bias_risk": 1.0418880029509834,
+      "reference_centered_risk": 1.1002956821766754,
+      "interpretation": "Target-visible error allocation only; removable/learnable fraction unknown"
+    },
+    "observed_ROI_mean_native_count": {
+      "A1": 0.4084201388888889,
+      "B1": 0.2404513888888889,
+      "D1": 0.7770089285714284
+    },
+    "ROI_mean_range_ratio": 3.231459515214027
+  },
+  "ranked_diagnosis": [
+    {
+      "finding": "Current learned spatial deviations fail to transfer on this scored cohort",
+      "evidence_level": "OBSERVED_ERROR_LOCATION",
+      "evidence": "Distribution within residual exceeds M by .297471 while mean bias is slightly smaller; C-S excess62.44%centered. S gain vsM is mean-bias reduction, centered component worsens.",
+      "causal_limit": "Cannot separate image-count registration, representation, sampling noise, few-source generalization or structural inductive bias"
+    },
+    {
+      "finding": "Different method families fail in different deployed components",
+      "evidence_level": "OBSERVED",
+      "evidence": "Programme excess84.38%gene-mean bias, B1accounts74.50%; distribution excess62.44%centered; D1absolute burden not current regression driver",
+      "causal_limit": "No common nuisance/offset-only remedy identified"
+    },
+    {
+      "finding": "Mechanism generation outran diagnosis-to-intervention feedback",
+      "evidence_level": "DOCUMENTED_PROCESS_PLUS_SUPPORTED_INFERENCE",
+      "evidence": "Old20261024 diagnosis already highlighted mean residual; later source anchors/FE/nuisance/adapter changes lacked comparable current error decomposition. Root responded latest resource stop with adjacency construction before explaining tencompleted losses.",
+      "causal_limit": "Documented process weakness, not proof why a particular estimator had high error"
+    },
+    {
+      "finding": "Optimization is a mixed issue, not a universal explanation",
+      "evidence_level": "OBSERVED_AND_SOURCE_SUPPORTED",
+      "evidence": "Exact RFF convex solves residual~1e-18 still lose; nonconvex programme/joint finite100updates and12probes do not establish stationarity",
+      "causal_limit": "Cannot claim all models adequately converged or all failed because optimizer"
+    },
+    {
+      "finding": "Many versions share the same underlying H representation and limited source-domain supervision",
+      "evidence_level": "OBSERVED_CONSTRAINT_HYPOTHESIS_FOR_CAUSE",
+      "evidence": "Same fixed late local/context encoder; transformed/pooled/RFF/projected representations differ but sources only2 atfit. Some namedvR3R4R5 revisions preserve S predict semantics.",
+      "causal_limit": "No H-information ceiling, encoder defect or complete absence of mathematical newoperations proved"
+    }
+  ],
+  "actions_now": [
+    "No new adjacency implementation, candidate card, fit, seed/panel expansion or resource retry",
+    "Track separate deployment mean and within-pattern failure for each frozen operation; preserve strongest and removal comparisons",
+    "Require observed current failure->operative deployment change->same residual component and total improvement before promoting a new mechanism",
+    "Further root-cause discrimination should audit existing registration/provenance, source-to-query transport and finite optimization traces, not infer biology from residual decomposition"
+  ],
+  "unknowns": [
+    "Noise/learnable error fraction",
+    "Actual physical crop-count registration and capture kernel",
+    "Whether representation or domain shift primarily causes failed local covariance",
+    "New rank method efficacy; latest resource interrupted before qualification",
+    "External generalization and substantive method novelty"
+  ],
+  "science_goals": "BOTH_ACTIVE_UNPROVEN",
+  "new_method_proposed": false,
+  "execution": {
+    "original_data_reads": 0,
+    "model_imports": 0,
+    "fits": 0,
+    "new_predictions": 0,
+    "diagnostic_scope": "Already scored saved copies, fixed full panel/patients only; no retuning or new endpoint",
+    "audit_command": "python -B work/research_hub_20261016/diagnosis_saved_errors_v046.py",
+    "seconds": 2.0790000000001783,
+    "source_sha256": "225dccb13f91c06ff2873a1428351fe59ff343ecd1b6fa147c8ef912750e6dc1"
+  },
+  "interpretation_extra": "ROI average count levels differ3.23fold across the same fixed256panel; biology/capture/count-depth/ROIselection contributions unknown. This is observed heterogeneity, not proof of independent hidden scale."
+}

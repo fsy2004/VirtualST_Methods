@@ -48,7 +48,7 @@
       "id": "coordination:scientific_discovery_graph",
       "path": "tools/research_hub_20261016/scientific_loop_graph.md",
       "source": "tools/research_hub_20261016/scientific_loop_graph.py",
-      "status": "SOLE_V046_EPOCH7_JOURNAL402_ALL_ATTEMPTS_FINISHED_NO_LIVE_NUMERICS",
+      "status": "SOLE_V046_EPOCH7_JOURNAL408_ALL_ATTEMPTS_FINISHED_NO_LIVE_NUMERICS",
       "purpose": "Versioned actual research actions and typed evidence, one PLAN and writer",
       "inputs": [
         "source/config/input pins",
@@ -369,7 +369,30 @@
         "method:mask_group_closed_rank_response"
       ],
       "evidence_dependencies": [],
-      "current_evidence": "work/research_hub_20261016/d407_whole_integration_v046.json"
+      "current_evidence": "work/research_hub_20261016/d407_whole_integration_v046.json",
+      "current_priority": "DEFERRED_BY_DIRECT_USER_DIAGNOSIS_NOT_NEW_METHOD_QUEUE"
+    },
+    {
+      "id": "diagnosis:repeated_failures",
+      "path": "work/research_hub_20261016/diagnosis_integrated_v046.md",
+      "source": "work/research_hub_20261016/diagnosis_saved_errors_v046.py",
+      "status": "CURRENT_USER_PRIORITY_EVIDENCE_COMPLETE_CAUSAL_BRANCHES_OPEN_NO_NEW_MODEL",
+      "purpose": "Locate repeated failure causes using exact existing controls and saved weighted residual partitions",
+      "inputs": [
+        "Ten frozen result receipts",
+        "Already fully scored A1/B1/D1 prediction/truth copies",
+        "Operative sources and historical diagnoses"
+      ],
+      "outputs": [
+        "Mean vs within-gene error location",
+        "Method/process cause evidence and uncertainty",
+        "Next discriminating diagnostics without fitting"
+      ],
+      "dependencies": [
+        "reference:strong_R5LOCALG"
+      ],
+      "evidence_dependencies": [],
+      "current_evidence": "work/research_hub_20261016/diagnosis_saved_errors_receipt_v046.json"
     }
   ],
   "resources": [
@@ -2881,9 +2904,8 @@
     }
   },
   "current_frontier_ids": [
-    "method:mask_group_closed_rank_response",
+    "diagnosis:repeated_failures",
     "reference:strong_R5LOCALG",
-    "construction:adjacent_patch_native_response",
     "coordination:scientific_discovery_graph"
   ]
 }

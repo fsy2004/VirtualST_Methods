@@ -1,0 +1,24 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "7c1cd0848f75b862c3f6c88f0bf0b08ccdca1c17a8bde8b0ce57b843c7c7ba26",
+    "admission_event_id": "V046.DIAG_ERROR_BEGIN",
+    "node_id": "REPEATED_FAILURE_DIAGNOSIS_ERROR_V046",
+    "node_version": "41010127971a92033511ea0abc2ae8fe743639bbbfec8901d6ec96b28d84456d",
+    "semantic_key": "60ae6ab02b67a269b0101e27d2cc886fc7931139625f0216d711e9c596bce2c2",
+    "premise_key": "476904e121c19b536ab7e3eeab255b9ab0369df1eadfc6d2ecdd29b2be642f5d",
+    "job": {
+      "card_sha": "0ca1dab91bf55e10c188eca1c027c5c9acb930711d700df9a85bb8ad6d421728",
+      "source_sha": "6f9081912681d10341521770a562466e5572d88ee12923af705285a2ffa5ec9d",
+      "input_sha": "3d2d47af4f1f6c24bced394f3e6be543f40b600f03e8e417107d92020bd4a0c8",
+      "config_sha": "9c93d959d415455acb2e637d7ee217ba48fdafd317a3fa9afc366dccd541c57b"
+    },
+    "job_key": "d3ebacd32bd002f24e5fe50f5a389d797e9d4eb0117af88e3a23e1a4cc89183f",
+    "ordinal": 1,
+    "status": "RESERVED",
+    "real_fit": false,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

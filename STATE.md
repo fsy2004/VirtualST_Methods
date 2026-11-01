@@ -1,78 +1,70 @@
-# V046 active / PLAN21.43 / epoch7
+# V046 / PLAN21.44 / user priority: diagnose repeated failure
 
-Both full goals ACTIVE_UNPROVEN: useful substantial H/tissue/molecular H-only
-method AND >=20% patient-grouped native-count MSE versus strongest distinct
-same-information reference with fair generic/removal controls. Confirmation,
-manuscript/reproduction remain open. Same sole repository
-C:/Users/fsy/Desktop/VirtualST_Methods, branch main; no clone/worktree/copy.
+Latest user asks why many versions lack reliable improvement or a useful new
+method. The active task is failure diagnosis; no new adjacency implementation,
+model card, fitting, tuning or resource retry. Both long-term goals remain
+ACTIVE_UNPROVEN, with independent confirmation/manuscript/reproduction open.
 
-Current frozen estimator: exact full768 local-patch distribution x context kernel,
-mask-group closedRRR and source2LODO selection. Model4898cddc/kernel8a9d5271,
-contractbd943b46. Native all-observed-entry patient weights; lambda/256;
-M=L^-1 Xc'DYc, B=L^-T M_r. Rank labels0,1,2,4,8,12,16,24,FULL lambda.01;
-ridge nine labels.0001,.0003,.001,.003,.01,.03,.1,.3,1. Unsupported innergene
-invalidates whole panel. Source1 FE==pooled; CV does not identify FE superiority.
-Joint all-group canonical-factor12probes/global certificate; FULL/G0 SPD<=1e-10.
-C/G0 share archive/decode/crosskernel within ONE30s, own qualification/pointers.
-Preserve unexecuted nuclearprototypee61/250 and all frozen scientific failures.
+Current evidence-based diagnosis:
+- Ten completed adaptive comparisons:9 lose own declared primary reference;
+  count only+.398%;5 have negative recorded removal gain. Different reference/
+  information histories prevent treating all10 as identical independent trials.
+- Saved-only audit of9 fully scored NPZ (distribution/scene/programme, A1/B1/D1)
+  verifies hashes/IDs/panel/masks/allarm fsums and commontruth/S/M array identity.
+  Runtime2.079s,private799162368B,OSmin2636943360B; originaldata/modelimports/fits/
+  newpredictions/targetreopens0. No original input or learner was executed.
+- StrongS MSE2.142184 vsM2.310508: bias component1.041888 vs1.224174;
+  centered residual1.100296 vs1.086334. Its7.285%benefit is mainly mean correction;
+  positional residual has no aggregate netbenefit in these saved predictions.
+- LatestdistributionC2.596214 minusS=.454030;62.44%excess centered residual,
+  37.56%gene-mean bias. Extra error A1+.279771/B1+.179348/D1-.005089 (macro shares).
+  C generates more within-gene variation with weak/negative observed alignment.
+- ProgrammeC5.959148 minusS=3.816964;84.38%excess gene-mean bias, B174.50%excess.
+  Its mechanism failure differs from latestdistribution. D1absoluteerror burden
+  is not the cause of latestregression. No patient/gene/count filtering follows.
+- Exact ridge loss rejects a universal unfinished-optimization explanation;
+  nonlinear100updates/12probes do not establish stationarity/globaloptimality.
+- Documented process defect: mechanism construction outran current error
+  localization. OldD353 meanerror diagnosis was not a substitute for current
+  version diagnostics; the root's post-resource adjacency proposal did not
+  explain ten completed losses. Analytic capability alone is not observed need.
 
-TEN complete adaptive scientific negatives remain frozen; indexes hub044 checkpoint
-(first8), d407_program_remaining_result_v045.json (ninth) and
- d407_distribution_result_v045.json (tenth). Tenth C2.596214142460294 versus
-strong S/R5LOCALG2.1421836851276583 (-21.1947491004%); C02.5346980421379786
-also better. All24sealed before once-only score and independent savedfsumPASS.
-No rescue. Original programme IO/missingA1C trace remain separate. OldA1 weakpool
-21.077% is not current strongest-control success. Keep all8 exact references.
+Authoritative diagnosis: work/research_hub_20261016/diagnosis_integrated_v046.md
+and .json. Independent methods diagnosis samefolder/diagnosis_methods_v046.md/json;
+actual reproducible savedonly script diagnosis_saved_errors_v046.py, compact
+execution receipt diagnosis_saved_errors_receipt_v046.json. Full1.8MiB derived
+output diagnosis_saved_errors_v046.json remains local ignored, pinned by hash.
+These are descriptive current error locations, not capture/biology causality,
+physical encoder collision, H information/noise ceiling or impossible20% claim.
+Original assay/crop physical registration/capturekernel and relative roles of
+representation, few-source transfer and measurement variation remain unresolved.
 
-Actual prerequisites:
-- Model4898/kernel8a9 independent invented checkf04 PASS28.703s; disclosed nested
-  mockgeometry/tiny exactkernel only, NOT actualH cost or scientific efficacy.
-- Runnerc4fd9b repaired caller absoluteclock (only wrapper M.Budget binding), all
-  query terminal checks inside rollback, parent-owned exact receipt/seal rollback
-  for hardkill/badstatus/late,2MiB metadata and explicit V046 identity.
-- Exact AST-extracted helper faultcheck PASS (injected supervisor/clock, not actual
-  OS kill). Independent final Sol/high runner+resource static review PASS.
-- Source-only retainedH/invented-count run01 attempted publicworker; C_fit memory
-  floor failure at model18.031s, total26.266s; OSmin2146455552<2GiB, modelprivate
- 125513728B/externalpeak168955904B. Acceptedpub0/folds0, no query/actualRNA/score.
-  Graph07f1e7 FINISHED RESOURCE_NOT_ADMITTED at396; run01/card/partial output frozen.
-  Actual fullH cost stillUNKNOWN; no realcard authorized by incomplete resource.
-  Evidence: d407_rank_resource_result_v046.json and original work/d407_rank_resource_v046/run01/receipt.json.
+Next work is to discriminate these causal branches with existing provenance,
+source-to-query/anchor/centered-path and optimization traces; no new model until
+observed error -> responsible operation -> discriminating effect is explicit.
+Future decisions retain native counts/masks/observedzero, exact strongest and
+removal controls, source groups and adaptive history. Current source labels
+A1/B1/D1 give2sourcepatients per outerfold and only1repeated HER2ST cohort.
 
-Source/theory whole operation integrated: d407_whole_integration_v046.json,
-proposal d407_whole_learning_v046.md/json and independent challenge same stem.
-Exact adjacency kernel KE=<Ai P,P Aj>_F reuses196x196 Gaussian P; fixed sparse
-computation/PSD/14x14 separation and collision witnesses verified. All3provider
-metadata confirms14x14 rowmajor and separateCLS; lateViT position/global feature
-information means abstract encoded-space collision is not observed tissue failure.
-Native-count estimator/query complete in theory; no implementation/utility claim.
-Offsetxcomposition selector counterexample retained; no identified2donor correction.
-Derivation actions finished at journal402; all writers stopped/no reservations or
-live numerical jobs. NEXT current rank resource prerequisite remains externally
-unresolved; unchanged host state has not supplied a material new launch premise.
-Future resource work needs materially changed resource premise and NEW prospective
-card/graph/output. Never replay/resume run01. Only COMPLETE resource qualification
-permits new9arm27output card C/G/P/C0/G0/S/R/F/M. All27globally seal before once-only
-native score and savedfsum; >=20% vs min aggregateALL8 plus C<G/P/G0. Scientific
-negative freezes candidate and returns whole construction; execution incomplete
-is retained separately. No tuning/seed/mode rescue.
+Preserved prior frontier: RRR model4898/kernel8a9/contractbd943 scientifically
+unassessed. Invented checkf04/mockgeometry28.703sPASS is scoped computational
+only. Reviewed runnerc4fd9b and resource636b21; fullH+invented run01 hit OS2GiB
+floor,0accepted/folds/query/score,26.266s; frozen computational incomplete, not
+11thscientificnegative. No replay. Internal adjacency theory and independent
+challenge preserved as unimplemented/unselected, not current automaticnext.
+All10negative sources/cards/results, nuclearprototypee61/250, old44/S0 freezes
+and C1/E1/F1/G2/H1 numerical seals remain intact.
 
-LOCAL/serverOFFLINE; no installs/download/newimages/encoder/extraction/patient/
-panel/seed expansion or appclosure/request. Existing A1/B1/D1 ROI36/hash256/seed405,
-native counts/masks/observedzeros; allpreprocessfoldonly; original14 local/context
-197x768 and196patchmeasures/weights/XY. RGBunused; pretraining/QC/physical scale
-unknown. One repeatedly adaptive HER2ST cohort, not independent confirmation.
-240TOTALfit incl30reserve/300worker/30completejointquery; OSavailable>=2GiB,
-private<=3GiB;100MAXaccepted,12newtrials PER COMMIT,all12panel-scaled Jprobes<=1e-4.
-C1/E1/F1/G2/H1 SEALED;old44/S0NEVERRESTART;parked7 exact untouched/unstaged.
+Sole repo C:/Users/fsy/Desktop/VirtualST_Methods, branch main. V046 actual
+01a1972a-722c-7810-9c05-1981db8e0797 owner epoch7; originaljournal390 actualACK
+verified, predecessors permanentALLSTOP. Graph408 all attempts finished; source
+writers stopped/no live numerical or reserved jobs. Integrated45/35review done;
+next50/40. No new actualcompaction event. Sol/high routine/verification, Astra/low
+scientificfailure reasoning, no fallback/runtimeidentity assertion.
 
-Ownership: V046 actual01a1972a-722c-7810-9c05-1981db8e0797 epoch7, actualFINAL_ACK
-and unique originaljournal390 verified final9+29critical+7parked; V045 and all
-predecessors permanentALLSTOP. Fresh v046 certificate/identity verified. Due45/35
-integrated review COMPLETE hub046_integrated_review.json (prior40/30 retained;
-next50/40). No new actualV046compaction observed. Sol/high implementation/checks,
-Astra/low deepinnovation; livepolicy/forknone/no fallback/runtimeidentity assertion.
-Research English/conversationChinese. Local73785cb pushed ownedprivate; actual
-GitHubAPI verified73785cb27d79cfa20e07756816bc1cb9dc269946. Later resource result
-and source-only construction updates are pending final sync verification. RawH/arrays/
-weights/fullarchives stay outsideGit. Ordinary authorized progress continuous.
+LOCAL/serverOFFLINE; no installs/downloads/newimages/encoder/extraction/patient/
+panel/seed expansion/appclosure. Parked7 exact unchanged/unstaged. Original model
+caps240TOTALfit incl30reserve/300worker/30jointquery,OS>=2GiB/private<=3GiB,
+100MAXaccepted/12newtrialsPERCOMMIT/all12panel-scaledJprobes<=1e-4 retained.
+Research English/conversationChinese. Prior actualprivate sync2acafee verified;
+this diagnosis pending final sync. RawH/counts/predictions/weights outsideGit.

@@ -1,4 +1,4 @@
-# VirtualST sole research plan / 21.40
+# VirtualST sole research plan / 21.41
 
 ## L0: full outcomes
 Construct a useful substantial H/tissue/molecular/native H-only expression method
@@ -88,3 +88,6 @@ Actual invented sourcecheck01: HARD_RESOURCE_STOP at OSavailable2GiB floor; priv
 
 ## Current constructive joint before any V2.3 numeric release
 CompleteV2.3 math/sourcee61/checker250 exist AST-only. No numerical admission occurred (RAM preflight). Root analytic isotropic witness: fixed tau1%initial gradient spectrum may retain all noise directions and provide weak shared-response denoising. Sustain source-only calibration/whole-estimator repair in d407_kernel_sharing_calibration_v045.md/json; source2donor only/nativeunits/strongtau0controls/exactfinitework/preproc boundaries. PreserveV2.3 unexecuted, no alternative constant or target tuning; no source/test/real release until this load-bearing joint closes.
+
+## Complete calibration successor / current source frontier
+Final d407_kernel_sharing_calibration_v045.md/json contract (md bd943b...) closes Choleskyorientation, observed-entry units, joint-group factorqualification, exactglobal rank certificate, source2LODO and strongestG0 fairness. Newd407_rank_response_v045.py/rankkernel and independent d407_rank_response_check_v045.py source-only authoring; no import/model/data/numerical/real operation released. Preserve unexecuted V2.3 and all10 scientific negatives. Runtime of full exact source kernels/innervalidation/finalquery remains unknown;240/30/300 caps binding.

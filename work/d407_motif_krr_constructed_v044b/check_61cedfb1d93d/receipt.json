@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "model_sha256": "2799eb92e75e926b090ae7ee02447a4be6b3e20ef4970d7f0b376baf5e3a72ce",
+  "motif_model_sha256": "a005565707208b15cc2d15ee8a3ab7ad8d9954695f3df4bf674226d1cffd1f18",
+  "checker_sha256": "16242d70a1cc4c1bc97b4689dcb978382af1fed4fb77cda530156f15d441571a",
+  "scientific_evidence": false,
+  "real_arrays_read": false,
+  "seconds": 0.5469999999913853,
+  "memory_before": {
+    "private_bytes": 20557824,
+    "RSS_bytes": 30130176,
+    "peak_RSS_bytes": 31809536,
+    "OS_peak_commit_bytes": 22532096,
+    "available_bytes": 3781181440
+  },
+  "memory_after": {
+    "private_bytes": 61759488,
+    "RSS_bytes": 42164224,
+    "peak_RSS_bytes": 43233280,
+    "OS_peak_commit_bytes": 62873600,
+    "available_bytes": 3772186624
+  },
+  "independent_reference": {
+    "source_LOO_risks": [
+      {
+        "lambda_value": 0.0001,
+        "native_patient_mean_risk": 0.770875997562774
+      },
+      {
+        "lambda_value": 0.001,
+        "native_patient_mean_risk": 0.7708748518945642
+      },
+      {
+        "lambda_value": 0.01,
+        "native_patient_mean_risk": 0.7708655524286521
+      }
+    ],
+    "selected_lambda": 0.01,
+    "query_prediction_error": 0.0,
+    "sigma": 9.974856560637205,
+    "normal_residual": 1.3519451414432823e-15,
+    "objective": 0.3493515140174057,
+    "source_LOO_prediction_max_error": 2.220446049250313e-16,
+    "observed_only_unscaled_coefficient_max_error": 5.329070518200751e-15
+  },
+  "pipeline": {
+    "source_fits": 7,
+    "all_H_transforms_train_only_trapped": true,
+    "preprocess_RNA_trapped": true,
+    "held_RNA_fit_trapped": true,
+    "query_RNA_trapped": true,
+    "all_source_LOO_risks_and_preprocessing_independently_recomputed": true,
+    "full_motif_kernel_dimension": 34,
+    "unit_amplitude": true,
+    "patient_entry_mask_weights": true,
+    "constant_zero_and_unavailable_retained": true,
+    "singular_Gram_and_bandwidth_fallback_pass": true,
+    "fresh_saved_no_fit_no_RNA_exact": true,
+    "query_subset_equal": true
+  },
+  "limitations": [
+    "Finite invented numerical construction only; no scientific benefit or real release",
+    "Frozen motif candidate a005 and its earlier checks reused unchanged; no full rerun"
+  ],
+  "limits": {
+    "OS_available_min_bytes": 2147483648,
+    "private_max_bytes": 3221225472,
+    "BLAS_threads": 1,
+    "worker_timeout_seconds": 180
+  },
+  "returncode": 0,
+  "output": "work/d407_motif_krr_constructed_v044b/check_61cedfb1d93d"
+}

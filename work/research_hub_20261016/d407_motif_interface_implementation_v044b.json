@@ -1,0 +1,128 @@
+{
+  "schema": "d407.motif_interface.implementation.v044b",
+  "status": "INITIAL_COMPLETE_OPERATION_INVENTED_CHECKS_ONLY",
+  "source": {
+    "path": "work/research_hub_20261016/d407_motif_interface_v044b.py",
+    "sha256": "a005565707208b15cc2d15ee8a3ab7ad8d9954695f3df4bf674226d1cffd1f18"
+  },
+  "specification": "d407_whole_next_v044.md: V044B implementation freeze; controlling d407_whole_next_challenge_v044.md revision5-6",
+  "operation": "Patient/site/role-weighted projected32 motif scaler; positive-mass deterministic streamed farthest4/20hardLloyd, dynamicK; fixed positive-distance median h; local/context abundance, symmetric interfaces and abundance outer-product; fitting-only xnorm and smooth source logmeanexp supports; deployed residual expanded-design native masked MSE SPD with b0 prior; saved H-only query.",
+  "interfaces": {
+    "fit": "fit(fields,config)->state,report; config mode and ordered panel, seed405 fixed",
+    "predict": "predict(state,h,config); no y/mask; independent case; immutable bank and saved-array identity",
+    "schema": "d407.motif_interface.v044b",
+    "modes": [
+      "full_routed",
+      "abundance_context_routed",
+      "full_pooled",
+      "abundance_context_pooled"
+    ],
+    "selection": "Global [1e-4,1e-3,1e-2] source-LOO clipped patient-entry MSE, exact tie larger; ALL transforms rebuilt per candidate/fold; P1 lambda1e-3 fallback"
+  },
+  "dimensions": "d=1+2K+K(K+1)/2+K^2, K<=4; d35/full routed P2 head70; abundance/context d9/head18; pooled full35/removal9. Duplicates reduce actual K/d, no padding.",
+  "removals": "abundance_context_routed removes interface+interaction from response and support; full_pooled removes support routing; abundance_context_pooled isolates full interface component without routing.",
+  "mathematical_control": "Exactly identical expanded-feature ridge must tie; not a distinct scientific reference. Strong full-token F/newG and exact M remain future outer references, not implemented here.",
+  "invented_checks": {
+    "status": "PASS",
+    "shape": "10 sites, 2 source patients plus query, 4 patch tokens per role, 8 input channels, 3 genes including unsupported gene; no actual H/count loads",
+    "modes": {
+      "full_routed": {
+        "effective_motifs": 4,
+        "raw_basis_dimension": 35,
+        "basis_dimension": 35,
+        "head_dimension": 70,
+        "lambda_value": 0.01,
+        "maximum_spd_residual": 3.961440634995207e-16
+      },
+      "abundance_context_routed": {
+        "effective_motifs": 4,
+        "raw_basis_dimension": 35,
+        "basis_dimension": 9,
+        "head_dimension": 18,
+        "lambda_value": 0.01,
+        "maximum_spd_residual": 3.5482473280977463e-16
+      },
+      "full_pooled": {
+        "effective_motifs": 4,
+        "raw_basis_dimension": 35,
+        "basis_dimension": 35,
+        "head_dimension": 35,
+        "lambda_value": 0.01,
+        "maximum_spd_residual": 4.446117789774303e-16
+      },
+      "abundance_context_pooled": {
+        "effective_motifs": 4,
+        "raw_basis_dimension": 35,
+        "basis_dimension": 9,
+        "head_dimension": 9,
+        "lambda_value": 0.01,
+        "maximum_spd_residual": 4.690328485548847e-16
+      }
+    },
+    "unsupported_zero": true,
+    "single_source_fallback": true,
+    "duplicate_K1_dimension5": true,
+    "equal_abundance_interface_separation": true,
+    "duplicate_neighbor_radius2": true,
+    "npz_memory_roundtrip_exact": true,
+    "query_subset_max_abs_difference": 8.881784197001252e-16,
+    "seconds": 0.46799999999348074,
+    "os_available_bytes": 3852603392,
+    "private_bytes": 57159680,
+    "peak_pagefile_bytes": 57159680,
+    "blas_threads": 1,
+    "corrected_check": "Initial bitwise query subset assertion was overstrict: batching produces <=few e-15 BLAS rounding; replaced with absolute tolerance1e-12."
+  },
+  "limitations": [
+    "Construction/API checks are not real-data gain or scientific success; no study runner/card/release.",
+    "No prototype or projection uncertainty guarantee, capture correction, cell identification or biological interpretation.",
+    "Joint motif mapping breaks one specific D stored-token collision; F/G nonlinear joint mapping can also distinguish it.",
+    "K4 and fixed32 projection are information/capacity restrictions; finite h may mix motifs; original768-channel strong controls remain necessary.",
+    "Extra interface dimensions can increase variance; raw feature bounds require dividing standardized coefficients by saved scales; gate bounds include b0.",
+    "One-source inner folds do not validate two-source routing; supported flags never remove held-out genes.",
+    "Prototype tests use generalized small square-grid/channel API; actual original197x768 bank path and future resource envelope remain independently unverified."
+  ],
+  "boundaries": "Only new source and this note owned; all G_run02 imports/frozen sources/canonical records/Git/parked7 untouched; no real arrays or jobs launched.",
+  "scientific_evidence": false,
+  "independent_motif_receipt": "work/d407_motif_interface_constructed_v044b/check_dd66de2508fd/receipt.json",
+  "prospective_scientific_selection": {
+    "candidate": "full_pooled",
+    "removal": "abundance_context_pooled",
+    "routed_modes": "unselected constructions; cannot rescue result after outcomes",
+    "strong_references": "New frozen G_C, frozen F_G, exact M, and mandatory same-motif Gaussian KRR; exact expanded ridge remains a numerical unit control."
+  },
+  "krr_reference": {
+    "status": "IMPLEMENTED_DEVELOPER_CHECKS_ONLY_PENDING_INDEPENDENT_CHECK",
+    "path": "work/research_hub_20261016/d407_motif_krr_reference_v044b.py",
+    "sha256": "2799eb92e75e926b090ae7ee02447a4be6b3e20ef4970d7f0b376baf5e3a72ce",
+    "schema": "d407.motif_krr_reference.v044b",
+    "mode": "motif_krr",
+    "interfaces": "fit(fields,config)->state,report; predict(state,h,config); _fit_fixed(bank,fields,lambda); solve_head(K,y,w,lambda)",
+    "pre_outcome_specification": "Author confirmed prospective scientific attribution section: full frozen motif normalized nonintercept features; Gaussian amplitude1; sigma strictly positive unordered fitting-pair Euclidean distance median, fallback1, floor1e-3; no bandwidth search or support gating.",
+    "objective": "sum_ig w_ig*(y_ig-b0_g-f_g(x_i))^2 + lambda*sum_g ||f_g||_RKHS^2; w=M/(P*N_p), N_p whole-panel observed-entry count; fixed weighted b0; no extra /P penalty.",
+    "solver": "Only observed I_g: (sqrtW K_II sqrtW + lambda I)u=sqrtW(y-b0), c_I=sqrtW*u, c_missing=0. SPD residual <=1e-10; missing targets never treated as observed zeros; unsupported genes saved flag false with b0/c0.",
+    "selection": "Same3global lambda [1e-4,1e-3,1e-2], source-LOO whole H motif/scalers/kernel bandwidth/b0/head refit per lambda/fold, clipped mean patient-entry MSE, exact tie larger; P1 lambda1e-3 fallback.",
+    "saved_query": "Frozen motif transforms + normalized fitting kernel anchors + sigma + coefficients/b0/support flags; query uses immutable H only, no source RNA/fitting/support gate.",
+    "penalty_units": "Kernel RKHS norm differs from finite-feature Euclidean norm; same numeric lambda grid gives equal finite selection opportunity, not identical effective shrinkage.",
+    "developer_checks": {
+      "status": "PASS",
+      "input": "Only invented10sites/4patchtokens/8channels/3genes, two source patients and new query",
+      "source_fits": 7,
+      "selected_lambda": 0.01,
+      "kernel_bandwidth": 7.632374621710346,
+      "maximum_spd_residual": 1.1047071397611072e-15,
+      "independent_observed_asymmetric_dual_error": 1.7763568394002505e-15,
+      "missing_nan_targets_ignored_only_when_unobserved": true,
+      "unsupported_zero": true,
+      "bandwidth_fallback_and_floor": true,
+      "in_memory_npz_reload_exact": true,
+      "new_query_subset_within_1e-12": true,
+      "seconds": 0.125,
+      "os_available_bytes": 3781029888,
+      "private_bytes": 57245696,
+      "blas_threads": 1,
+      "scientific_evidence": false
+    },
+    "limitations": "Independent KRR checks pending; no real data fit, runtime envelope claim, card or experiment release. Same-motif KRR is a distinct nonlinear reference; it does not establish comparative benefit."
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "kind": "REAL_DEVELOPMENT",
+  "synthetic": false,
+  "status": "COMPLETE_FINITE_PROCEDURE_REAL_NEGATIVE_NO_20PERCENT",
+  "comparison": {
+    "protocol_sha": "b63d307888818826d3240a5c136a826f7038246b5c86a44708105aa8a5c0084c",
+    "panel_sha": "e3beff483d7bdf84c4f23f1980d4ecbf9c43e6b549716f7e29329ca722499405",
+    "information_sha": "e425a4fe02c974581c9198ed6cb71c9937ff1f6fab755a63ee9f7c8c2f220192",
+    "reference_identity": "417720fb6460c2490a57bd052464b8bd1d7b104371acccfb7dc7ae83faa4a6f9",
+    "candidate_source_sha": "a005565707208b15cc2d15ee8a3ab7ad8d9954695f3df4bf674226d1cffd1f18",
+    "reference_source_sha": "83a1a90414ed12d9f344760d03e26fa81103e30cf28a56e1ded0848a1ba9d0d9",
+    "estimand": "native_raw_count_MSE",
+    "units": "raw_count_squared",
+    "direction": "lower",
+    "aggregation": "equal_independent_group_mean",
+    "group_unit": "patient",
+    "target_transform": "none",
+    "candidate_metric": "native_raw_count_MSE",
+    "reference_metric": "native_raw_count_MSE",
+    "candidate_units": "raw_count_squared",
+    "reference_units": "raw_count_squared",
+    "candidate_by_group": {
+      "A1": 3.254488826380573,
+      "B1": 1.5804551031887115,
+      "D1": 4.107621255434278
+    },
+    "reference_by_group": {
+      "A1": 1.8849208635636667,
+      "B1": 0.8063448201230236,
+      "D1": 4.178302256600405
+    },
+    "prospective": true,
+    "independent_groups": false,
+    "strongest_distinct_reference": false,
+    "matched_information": true,
+    "adequate_fitting": true,
+    "controls_complete": true,
+    "qualification_scope": "Exact residual-qualified masked quadratic heads; three-lambda source-LOO with all training-only transforms rebuilt; finite20Lloyd motif procedure, no globalKmeans claim",
+    "reference_scope": "Aggregate strongest K/P/R/M, full structural-term C0 removal"
+  },
+  "risks": {
+    "A1": {
+      "C": 3.254488826380573,
+      "C0": 3.3378779177806543,
+      "K": 3.069270553507312,
+      "P": 1.8849208635636667,
+      "R": 1.9383294611173136,
+      "M": 1.391210903053353
+    },
+    "B1": {
+      "C": 1.5804551031887115,
+      "C0": 1.4963240794761379,
+      "K": 1.2717917501493607,
+      "P": 0.8063448201230236,
+      "R": 0.9055576695553893,
+      "M": 1.2772051539076315
+    },
+    "D1": {
+      "C": 4.107621255434278,
+      "C0": 4.192366456431205,
+      "K": 4.156315970280536,
+      "P": 4.178302256600405,
+      "R": 4.053135356389225,
+      "M": 4.263106691606039
+    }
+  },
+  "patient_mean_risks": {
+    "C": 2.9808550616678544,
+    "C0": 3.0088561512293324,
+    "K": 2.832459424645736,
+    "P": 2.2898559800956986,
+    "R": 2.2990074956873094,
+    "M": 2.3105075828556743
+  },
+  "strongest_reference": "P",
+  "gain": -0.30176530208824626,
+  "removal_gain": 0.009306224077890057,
+  "global_seal_before_score": true,
+  "saved_only_fsum": "PASS",
+  "wrapper_fits": 18,
+  "fresh_queries": 18,
+  "new_model_head_fits_including_nested": 63,
+  "constant_fits": 3,
+  "exact_registered_reference_loads": 6,
+  "full_goals": "BOTH_ACTIVE_UNPROVEN_CONFIRMATION_MANUSCRIPT_REPRO",
+  "limitations": [
+    "Six prior complete adaptive comparisons failed20%; one adaptive HER2ST cohort3patients/ROI36/hash256/conditional exportedQC panel",
+    "Motif joint capability is not exclusive: F/G jointtanh can distinguish analytic collision",
+    "No molecular/cell/capture identification; H-only motif measurement and finite variance assumptions unproven",
+    "Same late local/context197 bank subset, not full5-role H; no independent confirmation or SOTA claim"
+  ]
+}

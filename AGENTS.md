@@ -10,8 +10,13 @@ No source/model/scoring job; no replay. manifests/continuation_20261101_hub_v043
 V044 01a1942c-6b0d-7571-a01d-3fa877ee1380 owns the same journal epoch5 after
 independently verified actual ACK/final pins/transfer revision306. V043 and all
 predecessors are permanent ALLSTOP. Root43/app33; next reviews45/35. Current
-STATE/PLAN21.29 govern count-head equivalent acceleration, independent checks
-and a fresh cold-theta G opportunity; old G run01 remains frozen/no score.
+STATE/PLAN21.31 govern whole-method construction. G run02 completed all3/all5,
+saved-only fsum PASS, gain0.398percent: scientific negative against20percent.
+G run01 stays frozen/no score; no G retuning/replay. Motif full-pooled completed
+all3/all6 with gain-30.1765percent; no routed/parameter fallback. Seven complete
+adaptive negatives retained. New scene R2 implementation/checks are unproven, with
+no real scene card. Future strong controls include
+frozen new G_C. Source checks/analytic examples are not real minimum passage.
 Takeover evidence: work/research_hub_20261016/hub044_takeover.json.
 
 ## Historical V043 transfer checkpoint

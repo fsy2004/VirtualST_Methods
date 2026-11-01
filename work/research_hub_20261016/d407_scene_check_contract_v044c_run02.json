@@ -1,0 +1,49 @@
+{
+  "scope": "INVENTED_ONLY_SCENE_R2_OPERATOR_GRADIENT_NATIVE_FIELD_SAVED_QUERY",
+  "real_arrays_read": false,
+  "real_fit_authorized": false,
+  "model": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_scene_transfer_v044c.py",
+    "sha256": "3fae828aecf11ab1198eb69a1c07407b3f77e9bedabdd98c41612f2336215fb4",
+    "bytes": 24708,
+    "scope": "FROZEN_SCENE_R2_IMPLEMENTATION",
+    "artifact_id": "work/research_hub_20261016/d407_scene_transfer_v044c.py"
+  },
+  "checker": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_scene_transfer_check_v044c.py",
+    "sha256": "07fc9a97f1afe9068ada39f767904e2c1a843ee8349fdc7dd84587ae48b310f5",
+    "bytes": 25940,
+    "scope": "FROZEN_INDEPENDENT_CHECKER",
+    "artifact_id": "work/research_hub_20261016/d407_scene_transfer_check_v044c.py"
+  },
+  "resource": {
+    "seconds": 180,
+    "private_bytes": 3221225472,
+    "OS_reserve_bytes": 2147483648,
+    "device": "CPU",
+    "dtype": "float64",
+    "threads": 1
+  },
+  "required_checks": [
+    "full anchor-contrast covariance and masks",
+    "D4 grouped-cache/direct equality and explicit relation diagonal",
+    "finite40 gauge null-map and16parameter warm-envelope gradients",
+    "qualified gamma root and limited gamma0 reachability",
+    "complete60step/61incumbent fit/save/freshH-only query"
+  ],
+  "prior_failure": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\d407_scene_transfer_constructed_v044c\\check_9dd1131bbcd8\\receipt.json",
+    "sha256": "e413f793ad2d4493113d93bfa2c2a87538ccb31d2d77e5070c052da10a3a6833",
+    "bytes": 1137,
+    "scope": "ACTUAL_NUMPY_SCALAR_CHECKER_FAILURE",
+    "artifact_id": "work/d407_scene_transfer_constructed_v044c/check_9dd1131bbcd8/receipt.json"
+  },
+  "old_checker_recovery": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_scene_transfer_check_v044c_failed_numpy_scalar.py",
+    "sha256": "2e4c51b1ab0132dd51d7f5269e531473f3a5e85365071ab1ff4c317809f01378",
+    "bytes": 25938,
+    "scope": "EXACT_OLD_CHECKER_BYTES_RECOVERED_AND_HASH_VERIFIED",
+    "artifact_id": "work/research_hub_20261016/d407_scene_transfer_check_v044c_failed_numpy_scalar.py"
+  },
+  "repair": "Only float(1x1array) -> .item(); model/thresholds unchanged"
+}

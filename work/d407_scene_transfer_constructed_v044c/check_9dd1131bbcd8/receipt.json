@@ -1,0 +1,8 @@
+{
+  "status": "FAIL",
+  "error": "TypeError('only 0-dimensional arrays can be converted to Python scalars')",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_scene_transfer_check_v044c.py\", line 375, in main\n    try:r=perform(p)\n          ^^^^^^^^^^\n  File \"C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_scene_transfer_check_v044c.py\", line 348, in perform\n    result=dict(field=field_circuit(S),cache=cache_circuit(S),transport=transport_circuit(S),gamma=gamma_circuit(S))\n                      ^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_scene_transfer_check_v044c.py\", line 69, in field_circuit\n    mu=np.array([3.,9.]);variance=float(full@np.diag(mu)@full.T)\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: only 0-dimensional arrays can be converted to Python scalars\n",
+  "scientific_evidence": false,
+  "returncode": 2,
+  "output": "work/d407_scene_transfer_constructed_v044c/check_9dd1131bbcd8"
+}

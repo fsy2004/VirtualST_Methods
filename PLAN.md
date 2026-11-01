@@ -1,18 +1,30 @@
-# V044 active continuation / epoch5 / PLAN21.29
+# V044 active frontier / PLAN21.31 / epoch5
 
-Actual ACK, final69 critical (8 canonical overrides) and parked7 pins, same-journal
-OWNER_TRANSFER revision306 independently verified. Sole owner V044
-01a1942c-6b0d-7571-a01d-3fa877ee1380; V043 and predecessors permanent ALLSTOP.
-Root43/app33; next reviews45/35. No new compaction or app creation inferred.
-Current action: source-equivalent strict-convex beta warm cache, independent
-cold/warm full-gradient and prediction checks, then explicit new G run02 with cold
-theta seed405, unchanged100accepted/240total/300worker/12probe1e-4, strong controls.
-Independent cold/warm/full-gradient/transaction/saved-query checks and fresh epoch5
-caller identity PASS. New run02 ACTIVE: controller32488, exec71783, card4e55e6e5.
-Observe the original job; score only after all5/all3 prediction seals. Frozen G run01
-is optimization incomplete/no score. Both scientific goals and confirmation,
-manuscript/repro remain ACTIVE_UNPROVEN. Local/sealed/parked limits unchanged.
-Takeover record: work/research_hub_20261016/hub044_takeover.json.
+Two new COMPLETE real comparisons retain original3patients/ROI36/hash256/seed405.
+Count G run02: meanC2.2898559800956986 vs strongestR2.2990074956873094,
+gain0.3980637561546985percent; removalC0 2.4782455341088676. No20percent.
+Motif B run01: meanC2.9808550616678544 vs strongestP2.2898559800956986,
+gain-30.176530208824626percent; C0 3.0088561512293324, K2.832459424645736.
+Both allarms/all3 qualified+globallysealed BEFORE score, independent saved-only
+math.fsum PASS. G and motif immutable; no G retune or routed/parameter fallback.
+Together with B-F history, SEVEN complete adaptive candidates failed20percent.
+Canonical records: d407_count_native_result_v044a.json and
+ d407_motif_interface_result_v044b.json in work/research_hub_20261016/.
+All controllers/children terminal, no real fitting job or RESERVED attempt.
+
+NEXT WHOLE scene reconstruction: graph-denoised centered native molecular fields,
+full197-token D4 softregistration, null rowFGW finite40 map, entropy-interior
+learning/harddeployed incumbent. R2 and implementation seams independently
+challenged/repaired; new d407_scene_transfer_v044c.py under Sol/high implementation,
+independent math/autograd/persistence checks pending; NO actual scene run/card.
+Do not replace this operation by another head/covariance/field reweighting of old
+predictions. Do not turn analytic checks into scientific success. Future strong
+pool retains frozen G_C (best2.28985598), F_G/M and close matched local controls.
+Both full goals/independent confirmation/manuscript/repro ACTIVE_UNPROVEN.
+Sole owner01a1942c-6b0d-7571-a01d-3fa877ee1380 epoch5; predecessors ALLSTOP.
+Root43/app33, next reviews45/35. LOCAL2GiB OSreserve/3GiBprivate, seals/parked7 same.
+Private remote38cd61e28cfabf2e94d5551ae18f836104c417b3 actually verified;
+new motif sources/results not yet synced. No raw arrays/weights in Git.
 
 # VirtualST research plan
 

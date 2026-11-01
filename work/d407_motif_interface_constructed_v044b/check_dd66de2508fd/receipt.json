@@ -1,0 +1,150 @@
+{
+  "status": "PASS",
+  "model_sha256": "a005565707208b15cc2d15ee8a3ab7ad8d9954695f3df4bf674226d1cffd1f18",
+  "checker_sha256": "e2c31206537c80cd1d120f3507fb1b09836036a948bc550d2ab3c8802b0f3126",
+  "scientific_evidence": false,
+  "real_arrays_read": false,
+  "seconds": 2.2810000000172295,
+  "memory_before": {
+    "private_bytes": 20811776,
+    "RSS_bytes": 30056448,
+    "peak_RSS_bytes": 30535680,
+    "OS_peak_commit_bytes": 21880832,
+    "available_bytes": 3900989440
+  },
+  "memory_after": {
+    "private_bytes": 62509056,
+    "RSS_bytes": 42889216,
+    "peak_RSS_bytes": 62251008,
+    "OS_peak_commit_bytes": 85811200,
+    "available_bytes": 3871506432
+  },
+  "checks": {
+    "collision": {
+      "actual_D_scattering_max": 0.0,
+      "motif_raw_separation": 0.5000000000000006,
+      "actual_FG_adapter_separation": 0.6448638570902827,
+      "K": 4,
+      "basis_dimension": 35,
+      "scope": "Stored token API only; uniform weights, no upstream PCA; not encoder/image reachability",
+      "F_and_G_can_represent_both_native_means": true,
+      "exclusive_capability_claim": false
+    },
+    "clustering": {
+      "independent_dense_equal_patient_site_role_mass": true,
+      "twenty_weighted_Lloyd_updates": true,
+      "center_max_error": 2.220446049250313e-16,
+      "bandwidth_error": 0.0
+    },
+    "head": {
+      "patient_entry_weights_exact": true,
+      "b0_native_weighted_mean_exact": true,
+      "independent_normal_equation_max": 6.838973831690964e-14,
+      "residual": 2.1356173949145564e-16,
+      "constant5_and_zero_delta_exact": true,
+      "unavailable_gene_retained": true,
+      "head_dimension": 70
+    },
+    "controls": {
+      "full_routed": {
+        "K": 4,
+        "basis_dimension": 35,
+        "head_dimension": 70,
+        "source_fits": 7,
+        "lambda_value": 0.01,
+        "maximum_spd_residual": 2.756116135140338e-16,
+        "train_only_H_trapped": true,
+        "inner_RNA_risk_independently_recomputed": true,
+        "H_transform_RNA_trapped": true,
+        "inner_fit_held_RNA_trapped": true,
+        "query_RNA_trapped": true,
+        "all_fitted_transform_hashes_reproduced": true,
+        "train_and_query_support_formula_equal": true,
+        "normalized_local_mass_scaling_invariant": true,
+        "query_subset_equal": true,
+        "fresh_saved_query_exact": true
+      },
+      "abundance_context_routed": {
+        "K": 4,
+        "basis_dimension": 9,
+        "head_dimension": 18,
+        "source_fits": 7,
+        "lambda_value": 0.01,
+        "maximum_spd_residual": 1.0654083540939724e-16,
+        "train_only_H_trapped": true,
+        "inner_RNA_risk_independently_recomputed": true,
+        "H_transform_RNA_trapped": true,
+        "inner_fit_held_RNA_trapped": true,
+        "query_RNA_trapped": true,
+        "all_fitted_transform_hashes_reproduced": true,
+        "train_and_query_support_formula_equal": true,
+        "normalized_local_mass_scaling_invariant": true,
+        "query_subset_equal": true,
+        "fresh_saved_query_exact": true
+      },
+      "full_pooled": {
+        "K": 4,
+        "basis_dimension": 35,
+        "head_dimension": 35,
+        "source_fits": 7,
+        "lambda_value": 0.0001,
+        "maximum_spd_residual": 2.6811580984835285e-16,
+        "train_only_H_trapped": true,
+        "inner_RNA_risk_independently_recomputed": true,
+        "H_transform_RNA_trapped": true,
+        "inner_fit_held_RNA_trapped": true,
+        "query_RNA_trapped": true,
+        "all_fitted_transform_hashes_reproduced": true,
+        "train_and_query_support_formula_equal": true,
+        "normalized_local_mass_scaling_invariant": true,
+        "query_subset_equal": true,
+        "fresh_saved_query_exact": true
+      },
+      "abundance_context_pooled": {
+        "K": 4,
+        "basis_dimension": 9,
+        "head_dimension": 9,
+        "source_fits": 7,
+        "lambda_value": 0.01,
+        "maximum_spd_residual": 2.1955884506638328e-16,
+        "train_only_H_trapped": true,
+        "inner_RNA_risk_independently_recomputed": true,
+        "H_transform_RNA_trapped": true,
+        "inner_fit_held_RNA_trapped": true,
+        "query_RNA_trapped": true,
+        "all_fitted_transform_hashes_reproduced": true,
+        "train_and_query_support_formula_equal": true,
+        "normalized_local_mass_scaling_invariant": true,
+        "query_subset_equal": true,
+        "fresh_saved_query_exact": true
+      }
+    },
+    "variable_K": {
+      "K": 1,
+      "basis_dimension": 5,
+      "head_dimension": 10,
+      "constant_channel_zero": true,
+      "degenerate_radii_and_bandwidth_fallback1": true
+    },
+    "interface_joint": {
+      "abundance_context_equal": true,
+      "local_context_product_equal": true,
+      "interface_separation": 0.25,
+      "convention": "symmetric upper triangle without doubling; each undirected grid edge once"
+    }
+  },
+  "limits": {
+    "OS_available_min_bytes": 2147483648,
+    "private_max_bytes": 3221225472,
+    "BLAS_threads": 1,
+    "worker_timeout_seconds": 180
+  },
+  "limitations": [
+    "Invented finite interface checks only; no real benefit or release",
+    "Collision applies to uniform-weight stored tokens; existing F/G can resolve it",
+    "Nested source-LOO with one source cannot validate two-source gating interactions",
+    "Joint-token nonlinear compact generic is not implemented; four modes are finite removals"
+  ],
+  "returncode": 0,
+  "output": "work/d407_motif_interface_constructed_v044b/check_dd66de2508fd"
+}

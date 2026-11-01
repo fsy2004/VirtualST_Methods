@@ -1,0 +1,48 @@
+{
+  "id": "D407_DISTRIBUTION_RESPONSE_IMPLEMENTATION_V045",
+  "status": "SOURCE_ONLY_UNEXECUTED",
+  "source": "work/research_hub_20261016/d407_distribution_response_v045.py",
+  "source_sha256": "243f1d46c53d9eb627ac83e5105c354d089c933ae2a5e5d890b95c853c3d57e5",
+  "contract": "work/research_hub_20261016/d407_whole_alternative_v045.md",
+  "contract_sha256": "efc3a95a8649f0dbd1e089af4f05a00e551adb38999bbb015aa48f317e7cbac1",
+  "owned_new_files": [
+    "work/research_hub_20261016/d407_distribution_response_v045.py",
+    "work/research_hub_20261016/d407_distribution_response_implementation_v045.json"
+  ],
+  "public_api": [
+    "fit(fields,config) -> (state,report)",
+    "predict(state,h,config)",
+    "predict_Hfield(state,HField,requested_ids=None)",
+    "save_state(state,path,budget=None)",
+    "load_state(path)"
+  ],
+  "modes": {
+    "paired_fe": 1088,
+    "paired_pooled": 1088,
+    "additive_fe": 64,
+    "gpoly_fe": 2144
+  },
+  "input": "Full197x768 local/context input;196 patch measure; CLS excluded; normalizedlocal196/contextuniform196",
+  "source_boundary": "Exactly2 source patients, completeROI36 each; strict bank ID ancestry; sourceonly patient-equal scalers; gene256 native counts/masks/zeros",
+  "objective": "Endpoint entryweights1/(P*Np); masked gene/patient FE; .01/256 coefficient penalty; equal-supportedpatient deployment intercept",
+  "solver": "Sequential <=72x72 Cholesky SPD gene solves; zero initialized; ONE proposed full-state transaction; stationaryzero0accepted; changed+strictdescent1accepted; no jitter/alternate solver/fallback",
+  "qualification": "Full unbounded B gradient; infinity relative normal residual<=1e-10; all12 B-256*2^-k*gJ without normalization or clipping; relativeJdecrease<=1e-4; all12J/nativeclippedR stored; probes neveradopted",
+  "budget": "240secondsTOTAL includingload/features/solves/qualification and optional config.state_path publication;30probe reserve;100MAXaccepted;12numericaltrialMAX;300worker external;private3GiB/OSavailable2GiB;BLASthreads1",
+  "state": "ActualOmega/phases,token/embedding scalers,B,alpha,panel,support,provenance,fullgradient,residuals,probe/trace receipt; no sourceH/RNA payload",
+  "controls": "SamepairedFE identicalequivalence only; pairedpooled/additiveFE/GpolyFE distinct; strongestR5/count/F/M external runner",
+  "verification": {
+    "source_read": "manual static inspection only",
+    "imports_executed": false,
+    "fits_executed": false,
+    "numeric_checks_executed": false,
+    "real_data_read": false,
+    "scientific_evidence": false
+  },
+  "remaining": [
+    "Independent source review and separately admitted targeted invented fit/save/reload/new-H check",
+    "External worker300s supervision and allarm frozen opportunity remain unexecuted",
+    "No real run admission or scientific gain claim"
+  ],
+  "publication_repair": "Exclusive os.link nooverwrite; retain own partial hardlink/archive on failure; INCOMPLETE receipt through exclusivelyowned descriptor; reload requires matching QUALIFIED publicationreceipt; postpublication budgetcheck; no failedbytes deletion",
+  "saved_state_validation": "Exact12arrays inventory/shapes/dtypes and finite; contract/mode/lambda/gene/encoding identity; compressed32MiB/expanded32MiB/member10MiB/header16KiB/metadata2MiB caps; ZIP inventory and primitive NPY headers inspected before allocations; qualified immutablearchive hash receipt mandatory"
+}

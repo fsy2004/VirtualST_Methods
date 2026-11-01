@@ -1,0 +1,20 @@
+{
+  "id": "d407_whole_learning_v045",
+  "status": "DEFINITIVE_V1_READY_FOR_IMPLEMENTATION_REVIEW_NOT_EXECUTION",
+  "executed": false,
+  "operation": "full768 joint local-distribution/context kernel with within-donor response and composition-adjusted absolute intercept",
+  "representation": "deterministic source-only kernel-distance Nystrom up to32 landmarks; full768 patch distances",
+  "learning": "entry weight1/(P*Np), masked within-donor centering, lambda0.01/G, <=32 SPD exact solve, donor-equal anchor",
+  "query": "saved landmark feature map plus clipped absolute response; population invariant",
+  "identification_assumption": "shared within-donor response and zero conditional donor offset mean",
+  "controls": [
+    "joint kernel pooled ridge",
+    "additive kernel fixed-effects ridge",
+    "immutable R5LOCALG",
+    "strongest prior generic"
+  ],
+  "equivalence": "same paired features and same fixed-effects ridge is identical candidate, cannot claim to beat it as distinct generic",
+  "unresolved": "independent implementation and resource prerequisites; real utility",
+  "data_opened": false,
+  "numeric_jobs": false
+}

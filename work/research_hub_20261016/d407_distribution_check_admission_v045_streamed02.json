@@ -1,0 +1,25 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "2aa1b2f1665addbddc48b093059ae53765c8385ee8552dc1611e06466c8f1c0d",
+    "admission_event_id": "V045.DISTRIBUTION_STREAMED_CHECK02_BEGIN",
+    "node_id": "D407_DISTRIBUTION_RESPONSE_STREAMED_CHECK02_V045",
+    "node_version": "ea92b4a64bccedf7d169657ccbdea4e8df33394784d69ae817e79116fa21ffe1",
+    "semantic_key": "601e73ae869837f3a945edb6ffeb102ea19e9083fa5074388a78c2847a2123b1",
+    "premise_key": "310cf6ed1ef110e1de0b401e3db13777e02bc00bfbb74d7564900be7a683007a",
+    "job": {
+      "card_sha": "71cfaf1618dc4e3cc7a996cbb4337c5b1e7ba8b337281ae28c521ab9338f31b5",
+      "source_sha": "243f1d46c53d9eb627ac83e5105c354d089c933ae2a5e5d890b95c853c3d57e5",
+      "input_sha": "1b75aa4f6c1d478d2090b6c646794608d82633c3e1d344c23d8b6549d383fdef",
+      "config_sha": "b06f361cdb630773b0792026989ea9f06c723a3f14c707efd056d7441ff6ce60",
+      "protocol_id": "D407_INVENTED_DISTRIBUTION_SOURCECHECK_V045_STREAMED02"
+    },
+    "job_key": "b32491380385fdd44d67e6865e35d6f09d4b07cfabab00cd582d5ee8b1175710",
+    "ordinal": 1,
+    "status": "RESERVED",
+    "real_fit": true,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

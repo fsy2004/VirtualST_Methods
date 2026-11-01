@@ -1,4 +1,4 @@
-# VirtualST sole research plan / 21.35
+# VirtualST sole research plan / 21.37
 
 ## L0: full outcomes
 Construct a useful substantial H/tissue/molecular/native H-only expression method
@@ -31,17 +31,20 @@ Remaining23 wrappers/11cold learners+12reference/mean, all24queries completed.
 Independent synthetic report-IO check and actual report persistence passed;
 full diagnostic gzip/weights stay private, original2MiB metadata guard unchanged.
 
-New scientific construction remains OPEN_CONSTRUCTION, not a released card:
-- Whole-learning owner: patient-internal molecular contrast and absolute-level
-  decomposition with explicit lawful cross-patient prediction. Must differ
-  concretely from existing R5 metric/row-barycenter and old Count/F operators.
-- Independent whole alternative: paired local/context tissue-distribution response
-  with patient marginal conditioning; must repair capture/morphology confounding
-  and specify full original-unit prediction and matched-information generic.
-Owners may replace these initial objects. Complete objective, initializer, finite
-learning, saved state, whole-H query and counterexamples/repairs before any test.
-Records: d407_whole_learning_v045.md/json and d407_whole_alternative_v045.md/json
-under work/research_hub_20261016. No new real opportunity released.
+New complete mathematical operation is specified in frozen final contract
+work/research_hub_20261016/d407_whole_alternative_v045.md (T10_FINAL), integration
+record d407_distribution_integration_v045.json. Each196patch local/context measure
+uses32RFF over768channels and same-spot role products, with masked within-donor
+native response, exact dualSPD, entry weights1/(P*Np), lambda/G and equal-supported-
+donor composition-adjusted absolute intercept. No guessed token alignment or query
+marginal/RNA calibration. Finite-rank and unseen-offset limitations remain explicit.
+Pooled samepaired ridge, additiveFE removal, supersetGpolyFE and strongestS/prior
+references retained; identicalsameFE is not a distinct control. Full-kernel Nystrom
+alternative remains complete unselected, not empirically rejected.
+New implementation d407_distribution_response_v045.py SHA243f1d46c53d9eb627ac83e5105c354d089c933ae2a5e5d890b95c853c3d57e5 now has actual independent invented streamedcheck02 PASS29 assertions/publicC256/newH,97.984s/private943796224B. Oldcheck01resourcefailure retained and only fixture memory changed. Exact receipt STATE. Controls algebra/features checked; fullpublicothermode fits still unexecuted. No scientific gain inferred.
+Next complete allarm controller (Sol/high sourceonly) and retainedH+inventedcounts
+fourmode fullfit/save/query resource closure, then freeze smallest real comparative
+card only after actual production seams pass. No real admission currently.
 
 ## L3: next operations
 1. Read exact strong R5LOCALG/ancestors, programme failure and relevant original
@@ -88,3 +91,5 @@ actual remote result, keep rawarrays/weights/fulloptimizer archives outside Git.
 After a useful minimum: fair broader grouped development with independent sources,
 user-selected final mainline, frozen confirmation, evidence-backed manuscript and
 reproduction. All underlying USER_RESEARCH_PROMPT stages0–8 remain retained.
+
+Actual invented sourcecheck01: HARD_RESOURCE_STOP at OSavailable2GiB floor; private peak1,079,197,696B. No complete PASS/utility. Graph attempt finished RESOURCE_NOT_ADMITTED, exact executed checker snapshot and partial output retained. Independent checker owner streams identical invented72spot/256gene fixture and moments to reduce temporaries; model243f1d46 unchanged. New check requires fresh contract/admission; original consumed check never replayed. No server eligibility inferred from synthetic checker.

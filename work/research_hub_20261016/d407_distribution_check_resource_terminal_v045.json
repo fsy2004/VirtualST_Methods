@@ -1,0 +1,25 @@
+{
+  "status": "RESOURCE_NOT_ADMITTED_NO_COMPLETE_CHECK",
+  "supervision": {
+    "output": "work/d407_distribution_constructed_v045/check_7a83af0de251",
+    "supervision": {
+      "status": "HARD_RESOURCE_STOP",
+      "returncode": 1,
+      "owned_pid": 29760,
+      "sampled_private_peak_bytes": 1079197696,
+      "sampled_budget_peak_bytes": 1079197696,
+      "budget_basis": "WINDOWS_PRIVATE_COMMIT",
+      "error": null,
+      "restart": false,
+      "terminal": true
+    }
+  },
+  "independent_numeric_status": "INCOMPLETE_NO_PASS",
+  "scientific_gain_claimed": false,
+  "model_source_unchanged_sha256": "243f1d46c53d9eb627ac83e5105c354d089c933ae2a5e5d890b95c853c3d57e5",
+  "failed_checker_snapshot": {
+    "path": "work/research_hub_20261016/d407_distribution_response_check_v045_failed_memory01.py",
+    "sha256": "f268e564ae0ca8ad2e5ffa7df2dadc5a628f59cb46417759fad54259ce77e5c6"
+  },
+  "reason": "Actual Q HARD_RESOURCE_STOP below OSavailable2GiB while privatepeak1079197696<3GiB. Preserve partial artifacts; no restart of consumed check/card. Repair same invented fixture generator/transform oracle memory only, then new check contract/admission."
+}

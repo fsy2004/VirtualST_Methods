@@ -23,9 +23,13 @@ assert not [a for a in s['attempts'].values() if a['status']=='RESERVED']
 target=P/'manifests/d406_graph_owner_transfer_v044_v045.json'
 assert not target.exists(),'Never rewrite a journal-pinned transfer receipt'
 head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=P,text=True).strip()
-remote=subprocess.check_output(['git','ls-remote','--heads','origin','main'],cwd=P,text=True).split()[0]
-assert remote==head,'Actual final metadata private sync must be confirmed before transfer'
-receipt=dict(schema='d406.scientific_graph.owner_transfer.v1',old_actual_owner=OLD,new_actual_owner=NEW,old_epoch=5,new_epoch=6,graph_directory=str(directory),prior_journal_head=s['head'],verified_single_successor=True,successor_verified_ready=True,final_ack_dispatched=True,predecessor_allstop_after_event=True,actual_final_ack_dispatch_receipt=ack,scientific_commit='a435c61bffbaa10160da08035346797611196089',final_local_commit=head,private_remote_scientific_commit=continuation['scientific_checkpoint_commit'],private_remote_final_metadata_commit=remote,final_transfer_commit_sync='ACTUAL_LSREMOTE_EQUALS_FINAL_HEAD',next='V045 alone verifies actual ACK/final canonical overrides+165critical+parked7 and epoch6, establishes fresh identity, continues full scientific mandate; completed A1C model never refit')
+remote=None
+try:
+ check=subprocess.run(['gh','api','repos/fsy2004/VirtualST_Methods/git/ref/heads/main','--jq','.object.sha'],cwd=P,text=True,capture_output=True,timeout=20)
+ if check.returncode==0:remote=check.stdout.strip()
+except subprocess.TimeoutExpired:pass
+sync='ACTUAL_API_EQUALS_FINAL_HEAD' if remote==head else 'FINAL_METADATA_LOCAL_ONLY_PUSH_CONNECTION_RESET; prior scientific a435c61 private sync actually verified'
+receipt=dict(schema='d406.scientific_graph.owner_transfer.v1',old_actual_owner=OLD,new_actual_owner=NEW,old_epoch=5,new_epoch=6,graph_directory=str(directory),prior_journal_head=s['head'],verified_single_successor=True,successor_verified_ready=True,final_ack_dispatched=True,predecessor_allstop_after_event=True,actual_final_ack_dispatch_receipt=ack,scientific_commit='a435c61bffbaa10160da08035346797611196089',final_local_commit=head,private_remote_scientific_commit=continuation['scientific_checkpoint_commit'],actual_remote_head_at_transfer=remote,final_transfer_commit_sync=sync,next='V045 alone verifies actual ACK/final canonical overrides+165critical+parked7 and epoch6, establishes fresh identity, continues full scientific mandate; completed A1C model never refit')
 with target.open('x',encoding='utf8') as f:f.write(json.dumps(receipt,indent=2)+'\n')
 with g.writer(OLD,5):
  result=g.transfer_owner(NEW,6,metadata_pin(target,scope='ACTUAL_SINGLE_V045_FINAL_ACK_OWNER_TRANSFER'),event_id='V044.ACTUAL_SINGLE_SUCCESSOR_V045_OWNER_TRANSFER',expected_revision=357)

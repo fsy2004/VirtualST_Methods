@@ -7,6 +7,8 @@ import argparse
 import json
 import math
 import os
+import re
+import uuid
 from pathlib import Path
 import sys
 import time
@@ -18,7 +20,7 @@ ROOT=Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:
     sys.path.insert(0,str(ROOT))
 from work.research_hub_20261016 import d407_program_minimum_runner_v044d as OLD
-from work.research_hub_20261016.d407_execution_identity_v045 import identity
+from work.research_hub_20261016.d407_execution_identity_v046 import identity
 R,Q,D,CASES=OLD.R,OLD.Q,OLD.D,OLD.CASES
 R.identity=identity
 MODULE='work.research_hub_20261016.d407_rank_minimum_runner_v045'
@@ -31,7 +33,7 @@ ROLES={a:('candidate' if a == 'C' else 'reference') for a in MODES}
 NEW_IDS=('C','G','P','C0');REMOVALS=('G','P','G0')
 REQUIRED_SOURCES={
     'd407_rank_minimum_runner_v045.py','d407_rank_response_v045.py','d407_rank_kernel_v045.py','d407_kernel_response_v045.py',
-    'd407_encoded_Hfield_v045.py','d407_execution_identity_v045.py','d407_program_minimum_runner_v044d.py',
+    'd407_encoded_Hfield_v045.py','d407_execution_identity_v046.py','d407_program_minimum_runner_v044d.py',
     'd407_scene_minimum_runner_v044c.py','d407_scene_transfer_v044c_r5.py','d407_scene_transfer_v044c_r4.py',
     'd407_scene_transfer_v044c_r3.py','d407_scene_transfer_v044c.py','d407_motif_minimum_runner_v044b.py',
     'd407_execution_identity_v044a.py','d407_count_native_v044a.py','d407_count_native_v043g.py',
@@ -41,7 +43,7 @@ REQUIRED_SOURCES={
 
 def small_json(path,value):
     R.finite_json(value)
-    R.require(len(json.dumps(value,allow_nan=False).encode()) <= 8*1024**2,'bounded grouped certificate metadata8MiB')
+    R.require(len(json.dumps(value,allow_nan=False).encode()) <= 2*1024**2,'bounded certificate metadata2MiB')
     Q.atomic_json(path,value)
 
 
@@ -49,7 +51,138 @@ def _pin(path):
     return dict(path=path.relative_to(ROOT).as_posix(),sha256=Q.sha(path))
 
 
+def _query_path(path):
+    """Canonical private path; never follow an unknown symlink."""
+    path=Path(path)
+    return R.path(path.relative_to(ROOT).as_posix())
+
+
+def _query_models(spec):
+    aid=spec['arm']['id']
+    return ('C','G0') if aid == 'C' else (aid,)
+
+
+def _read_ownership(ticket_path,spec):
+    ticket_path=_query_path(ticket_path);fold=ticket_path.parent.parent
+    R.require(spec['arm']['id'] in MODES and ticket_path.name == 'worker_spec.json'
+        and ticket_path.parent.name == spec['arm']['id']+'_query','exact owned query ticket path')
+    origin=fold/('C_query' if spec['arm']['id'] == 'G0' else ticket_path.parent.name)
+    marker=_query_path(origin/'query_ownership.json');owner=R.read_json(marker)
+    source_ticket=_query_path(origin/'worker_spec.json');original=R.read_json(source_ticket)
+    models=_query_models(original)
+    expected=dict(schema='d407.query_ownership.v046',transaction=original['query_transaction'],
+        card_sha256=original['card_sha256'],case=original['case'],joint_worker_arm=original['arm']['id'],
+        ticket=_pin(source_ticket),directories={m:(fold/(m+'_query')).relative_to(ROOT).as_posix() for m in models})
+    R.require(owner == expected and re.fullmatch('[0-9a-f]{32}',owner['transaction']) is not None,'exact query ownership/ticket')
+    R.require(original['phase'] == spec['phase'] == 'query' and owner['case'] == spec['case']
+        and owner['card_sha256'] == spec['card_sha256'],'query ownership case/card/phase')
+    if spec['arm']['id'] == 'G0':
+        R.require(owner['joint_worker_arm'] == 'C' and set(models) == {'C','G0'},'G0 retains joint C ownership')
+    else:
+        R.require(source_ticket == ticket_path and original == spec,'own query ticket only')
+    for directory in owner['directories'].values():
+        R.require(R.path(directory).is_dir(),'owned query directory present')
+    return owner
+
+
+def ownership_prepare(ticket_path,spec):
+    """Parent-only preparation, AFTER ticket write, BEFORE a supervised child.
+
+    Controller must create query directories exclusively. C owns C/G0 together;
+    G0 readchecks retain C's original ownership. No fitting/model/data operations.
+    """
+    if spec['phase'] != 'query':
+        return None
+    ticket_path=_query_path(ticket_path)
+    R.require(R.read_json(ticket_path) == spec,'written exact parent ticket')
+    if spec['arm']['id'] == 'G0':
+        return _read_ownership(ticket_path,spec)
+    R.require(re.fullmatch('[0-9a-f]{32}',spec['query_transaction']) is not None,'fresh query transaction UUID')
+    directories={m:(ticket_path.parent.parent/(m+'_query')).relative_to(ROOT).as_posix() for m in _query_models(spec)}
+    for relative in directories.values():
+        directory=R.path(relative)
+        R.require(directory.is_dir(),'controller created exclusive query directory')
+        R.require(all(p == ticket_path for p in directory.iterdir()),'unclaimed query directory must be empty except own ticket')
+    owner=dict(schema='d407.query_ownership.v046',transaction=spec['query_transaction'],card_sha256=spec['card_sha256'],
+        case=spec['case'],joint_worker_arm=spec['arm']['id'],ticket=_pin(ticket_path),directories=directories)
+    marker=_query_path(ticket_path.parent/'query_ownership.json')
+    with marker.open('x',encoding='utf-8') as stream:
+        json.dump(owner,stream,sort_keys=True,allow_nan=False);stream.flush();os.fsync(stream.fileno())
+    return _read_ownership(ticket_path,spec)
+
+
+def rollback_query(owner,error,models=None):
+    """Revoke exact owned UUID receipts/seals only; retain arrays and unknowns.
+
+    Builtin UUID is assigned inside the frozen kernel. Ownership comes from the
+    parent's exclusive directory lease and exact filename/record path tuple,
+    even when the child dies before returning M.predict's publication mapping.
+    """
+    if owner is None:
+        return []
+    revoked=[]
+    for model,relative in owner['directories'].items():
+        if models is not None and model not in models:
+            continue
+        try:
+            directory=R.path(relative)
+            if not directory.is_dir():
+                continue
+        except (ValueError,OSError):
+            continue
+        archive=directory/'model_prediction.npy'
+        for marker in directory.iterdir():
+            match=re.fullmatch(r'model_prediction\.npy\.([0-9a-f]{32})\.publication\.json',marker.name)
+            if match is None or marker.is_symlink() or not marker.is_file():
+                continue
+            try:
+                _query_path(marker)
+                if marker.stat().st_size > 2*1024**2:
+                    continue
+                record=R.read_json(marker);tx=match.group(1)
+                if not isinstance(record,dict):
+                    continue
+                if any(record.get(k) != v for k,v in dict(transaction=tx,archive=str(archive),
+                    partial=str(directory/('model_prediction.npy.'+tx+'.partial')),receipt=str(marker)).items()):
+                    continue
+                record.update(status='INCOMPLETE',reason=repr(error),controller_query_ownership=owner)
+                small_json(marker,record);revoked.append(marker.relative_to(ROOT).as_posix())
+            except (ValueError,KeyError,TypeError,OSError):
+                continue  # Malformed/unknown markers are preserved, never claimed.
+        seal=directory/'prediction_seal.json'
+        if seal.is_symlink() or not seal.is_file() or seal.stat().st_size > 2*1024**2:
+            continue
+        try:
+            _query_path(seal)
+            record=R.read_json(seal)
+            if not isinstance(record,dict):
+                continue
+            if record.get('query_ownership') != owner or record.get('case') != owner['case'] or record.get('arm') != model:
+                continue
+            record.update(status='INCOMPLETE',reason=repr(error));small_json(seal,record)
+            revoked.append(seal.relative_to(ROOT).as_posix())
+        except (ValueError,KeyError,TypeError,OSError):
+            continue
+    return revoked
+
+
+def supervise_phase(ticket_path,spec,deadline):
+    """Parent authority shared by full runner and source-only resource driver."""
+    R.require(deadline == spec['deadline'],'supervisor uses exact caller deadline')
+    owner=ownership_prepare(ticket_path,spec)
+    try:
+        status=Q.supervise([sys.executable,'-B','-m',MODULE,'--worker',ticket_path.relative_to(ROOT).as_posix(),
+            '--sha',Q.sha(ticket_path)],ticket_path.parent,deadline,3*Q.GIB,2*Q.GIB)
+        R.require(status['status'] == 'CHILD_EXITED' and status['returncode'] == 0,'terminal phase failure stops opportunity; no retry')
+        R.require(time.monotonic() < deadline,'parent terminal deadline including successful child exit')
+        return status
+    except BaseException as error:
+        rollback_query(owner,error,('G0',) if spec['arm']['id'] == 'G0' else None)
+        raise
+
+
 def checked(card):
+    R.require(card['execution_identity']['path'] == 'manifests/d407_worker_execution_identity_v046.json','fresh V046 execution certificate')
     identity(card);R.check_sources(card['source_pins'])
     R.require(len({p['path'] for p in card['source_pins']}) == len(card['source_pins']),'unique source pins')
     R.require(R.path(card['output']).is_relative_to(ROOT/'work'),'private work output only')
@@ -151,7 +284,10 @@ def _derived_g0(spec,directory,M):
 
 def worker(spec_path,spec_sha):
     R.require(Q.sha(spec_path) == spec_sha,'worker ticket SHA');spec=R.read_json(spec_path)
+    R.require(spec['execution_identity']['path'] == 'manifests/d407_worker_execution_identity_v046.json','fresh V046 worker certificate')
     R.require(spec['parent_pid'] == os.getppid(),'owned supervised child');identity(spec);R.check_sources(spec['source_pins'])
+    R.require(any(p['path'] == 'work/research_hub_20261016/d407_execution_identity_v046.py'
+        and p['sha256'] == Q.sha(Path(__file__).with_name('d407_execution_identity_v046.py')) for p in spec['source_pins']),'pinned fresh V046 identity source')
     R.require(any(p['path'] == MODULE.replace('.','/')+'.py' and p['sha256'] == Q.sha(Path(__file__)) for p in spec['source_pins']),'pinned exact worker')
     R.require(time.monotonic() < spec['deadline'] and Q.host_available_bytes() >= 2*Q.GIB,'live resource admission')
     import numpy as np
@@ -161,21 +297,32 @@ def worker(spec_path,spec_sha):
     directory=spec_path.parent;case=spec['case'];arm=spec['arm'];aid=arm['id'];mode=arm['config']['mode']
     R.require(aid in MODES and mode == MODES[aid],'exact worker arm identity')
     config=dict(arm['config'],panel=spec['panel']);new=aid in NEW_IDS
+    owner=_read_ownership(spec_path,spec) if spec['phase'] == 'query' else None
+    if new and spec['phase'] == 'query':
+        class CallerBudget(M.Budget):
+            def __init__(self,seconds=240.,reserve=30.):
+                super().__init__(seconds,reserve)
+                self.deadline=min(self.deadline,spec['deadline'])
+                self.learning_deadline=min(self.learning_deadline,self.deadline-reserve)
+        M.Budget=CallerBudget
     if aid == 'G0' and spec['phase'] == 'fit':
         R.require(not ({'train','packet'} & set(spec)),'derived G0 no training packet')
         _derived_g0(spec,directory,M)
         R.require(time.monotonic() < spec['deadline'],'derived wrapper deadline');return 0
     if aid == 'G0' and spec['phase'] == 'query':
-        R.require(not ({'train','packet','truth_audit','y','mask'} & set(spec)),'G0 saved-output validation only')
-        seal=R.read_json(directory/'prediction_seal.json');artifact=directory/'prediction.npz'
-        R.require(seal['status'] == 'H_ONLY_SEALED' and seal['case'] == case and seal['arm'] == 'G0'
-            and seal['card_sha256'] == spec['card_sha256'] and Q.sha(artifact) == seal['artifact']['sha256'],'existing jointly charged G0 prediction seal')
-        z=R.load_npz(artifact)
-        R.require(z['ids'].tolist() == spec['ids'][case] and z['panel'].tolist() == spec['panel']
-            and z['prediction'].shape == (36,256) and np.isfinite(z['prediction']).all() and (z['prediction'] >= 0).all(),'own G0 saved query identity')
-        small_json(directory/'derived_query_check.json',dict(status='VERIFIED_EXISTING_JOINT_QUERY_NO_RECOMPUTATION',joint_case=case,
-            joint_arm='C',prediction_sha256=Q.sha(artifact),query_kernel_calls=0))
-        R.require(time.monotonic() < spec['deadline'],'G0 saved check deadline');return 0
+        try:
+            R.require(not ({'train','packet','truth_audit','y','mask'} & set(spec)),'G0 saved-output validation only')
+            seal=R.read_json(directory/'prediction_seal.json');artifact=directory/'prediction.npz'
+            R.require(seal['status'] == 'H_ONLY_SEALED' and seal['case'] == case and seal['arm'] == 'G0'
+                and seal['card_sha256'] == spec['card_sha256'] and seal['query_ownership'] == owner and Q.sha(artifact) == seal['artifact']['sha256'],'existing jointly charged G0 prediction seal')
+            z=R.load_npz(artifact)
+            R.require(z['ids'].tolist() == spec['ids'][case] and z['panel'].tolist() == spec['panel']
+                and z['prediction'].shape == (36,256) and np.isfinite(z['prediction']).all() and (z['prediction'] >= 0).all(),'own G0 saved query identity')
+            small_json(directory/'derived_query_check.json',dict(status='VERIFIED_EXISTING_JOINT_QUERY_NO_RECOMPUTATION',joint_case=case,
+                joint_arm='C',prediction_sha256=Q.sha(artifact),query_kernel_calls=0))
+            R.require(time.monotonic() < spec['deadline'],'G0 saved check deadline');return 0
+        except BaseException as error:
+            rollback_query(owner,error,('G0',));raise
     if not new:
         from work.research_hub_20261016 import d407_count_native_v044a as G
         from work.research_hub_20261016 import d407_scene_transfer_v044c_r5 as S5
@@ -224,7 +371,7 @@ def worker(spec_path,spec_sha):
                      'qualify_operator','validate_path','select_label','final_fit','pack_state','_evaluate'):
             setattr(M,name,nofit)
         M.TK.preprocess=nofit;M.K.H.fit=M.K.H.fit_once=nofit
-        publications={};seals=[]
+        publications={}
         try:
             if new:
                 archive=R.pin(spec['qualified_state']);expected=directory.parent/(aid+'_fit')
@@ -247,15 +394,13 @@ def worker(spec_path,spec_sha):
                 R.require(prediction.shape == (36,256) and np.isfinite(prediction).all() and (prediction >= 0).all(),'finite native H-only prediction')
                 dest=directory.parent/(model+'_query')
                 artifact=R.save_npz(dest/'prediction.npz',prediction=prediction,ids=np.asarray(spec['ids'][case]),panel=np.asarray(spec['panel']))
-                sealpath=dest/'prediction_seal.json';seals.append(sealpath)
+                sealpath=dest/'prediction_seal.json'
                 small_json(sealpath,dict(status='H_ONLY_SEALED',case=case,arm=model,card_sha256=spec['card_sha256'],artifact=artifact,
-                    joint_worker_arm=aid,builtin_publication=publications.get(model)))
+                    joint_worker_arm=aid,builtin_publication=publications.get(model),query_ownership=owner))
             R.require(time.monotonic() < spec['deadline'],'joint query30 INCLUDING all controller seals/hashes')
+            R.require(time.monotonic() < spec['deadline'],'worker terminal query deadline');return 0
         except BaseException as error:
-            for receipt in publications.values():
-                M.K.invalidate_publication(receipt,error)
-            for sealpath in seals:
-                record=R.read_json(sealpath);record.update(status='INCOMPLETE',reason=repr(error));small_json(sealpath,record)
+            rollback_query(owner,error)
             raise
     else:
         raise ValueError('fit/query phase only')
@@ -326,8 +471,10 @@ def execute(card):
                             R.qualified(result['report'],arm)
                             spec.update(state_arrays=dict(path=(fitdir/'state_arrays.npz').relative_to(ROOT).as_posix(),sha256=result['arrays']['sha256']),
                                 state_meta=dict(path=(fitdir/'state_meta.json').relative_to(ROOT).as_posix(),sha256=result['meta_sha256']))
+                    if phase == 'query' and aid != 'G0':
+                        spec['query_transaction']=uuid.uuid4().hex
                     ticket=directory/'worker_spec.json';small_json(ticket,spec)
-                    status=Q.supervise([sys.executable,'-B','-m',MODULE,'--worker',ticket.relative_to(ROOT).as_posix(),'--sha',Q.sha(ticket)],directory,end,3*Q.GIB,2*Q.GIB)
+                    status=supervise_phase(ticket,spec,end)
                     phases.append(dict(case=case,arm=aid,phase=phase,**status))
                     R.require(status['status'] == 'CHILD_EXITED' and status['returncode'] == 0,'terminal phase failure stops opportunity; no retry')
             audits[case]=audit_inner_equivalence(fold)

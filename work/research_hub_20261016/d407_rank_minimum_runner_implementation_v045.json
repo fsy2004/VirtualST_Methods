@@ -1,12 +1,18 @@
 {
-  "schema": "d407.rank.minimum.runner.implementation.v045",
+  "schema": "d407.rank.minimum.runner.implementation.v046.caller_clock_rollback",
   "status": "COMPLETE_SOURCE_AST_ONLY_UNEXECUTED",
   "source": "d407_rank_minimum_runner_v045.py",
-  "source_sha256": "26c6cc56ed812d53953e9cdc7754e2afa500ef1c77dc724260583bddb2078cfc",
-  "lines": 392,
+  "source_sha256": "c4fd9b273e14cdfabb1de5402dd28aeff027ea99c475db61b566bf5b6ce2cabe",
+  "lines": 539,
   "apis": {
     "small_json": "path, value",
     "_pin": "path",
+    "_query_path": "path",
+    "_query_models": "spec",
+    "_read_ownership": "ticket_path, spec",
+    "ownership_prepare": "ticket_path, spec",
+    "rollback_query": "owner, error, models=None",
+    "supervise_phase": "ticket_path, spec, deadline",
     "checked": "card",
     "qualified_certificate": "cert, full_required=False",
     "qualified_new": "report, arm, meta=None",
@@ -70,9 +76,11 @@
     "resources": "internal240incl30nested+publication;fitworker300;C/G0jointquery30includingallhashes/controllerseals;whole3600;private3GiB/OS2GiB",
     "G0": "independent own certificate+pointer; readC qualified archiveSHA only, no new fit/Hcache/kernel; query verifies existing joint outputs",
     "qualification": "mode-aware factor vs fullB;closedcertificate+12unnormalizedJprobes1e-4;fullSPD1e-10;<=100publication/C20others19;12trialsPERCOMMIT nottotal",
-    "publication": "modelbuiltin publication plus ID-panel-card controllerseals inside one querydeadline; alljointreceipts/seals revoked on terminalquerycheck failure",
+    "publication": "Worker and parent rollback exact UUID/path receipts discovered inside exclusively controller-owned query directories, including partial M.predict return/hardkill/bad status/late success; all owned controller seals are revoked; arrays/partials/unknown markers retained; C failure jointly revokes C/G0, G0 readcheck failure revokes G0 only",
     "scoring": "all27seals and successful supervisor first;once-onlyR.score;R.recheck saved scalarfsum;G/P/G0 remain in primarypool",
-    "inner_equivalence": "source-only exactrisk/predictionhash/label receipts audited C-P andG-C0; no extra fits"
+    "inner_equivalence": "source-only exactrisk/predictionhash/label receipts audited C-P andG-C0; no extra fits",
+    "metadata_bytes": 2097152,
+    "caller_clock": "Wrapper-local CallerBudget(M.Budget) clamps deadline and learning_deadline to absolute caller query deadline; M.Budget alone assigned, K/TK/model source/math unchanged; query final check/return inside rollback try; parent rejects late CHILD_EXITED/0"
   },
   "card_schema": {
     "status": "ROOT_FROZEN_RANK_RESPONSE_V045",
@@ -87,5 +95,28 @@
     "No card generated or released; no runner import or worker launch",
     "Old source files and mathematical contracts unchanged",
     "External supervisor is authoritative for hard process termination; terminal failure never scores"
-  ]
+  ],
+  "previous_source_sha256": "26c6cc56ed812d53953e9cdc7754e2afa500ef1c77dc724260583bddb2078cfc",
+  "execution_identity": {
+    "source": "work/research_hub_20261016/d407_execution_identity_v046.py",
+    "certificate": "manifests/d407_worker_execution_identity_v046.json",
+    "owner": "01a1972a-722c-7810-9c05-1981db8e0797",
+    "epoch": 7,
+    "old_identity_sources_modified": false
+  },
+  "parent_helper_contract": {
+    "supervise_phase": "(ticket_path, spec, deadline) -> status; exact written worker_spec.json, deadline == spec.deadline, exclusive controller-created query dirs; non-G0 query requires fresh query_transaction UUID; prepares ownership and supervises/revokes automatically",
+    "ownership_prepare": "(ticket_path, spec) -> owner dict or None for fit; called after writing ticket, before child spawn; G0 reuses C query ownership",
+    "rollback_query": "(owner, error, models=None) -> revoked repo-relative marker paths; no data/model reads; preserves arrays, partials, unknown/malformed/symlink markers",
+    "layout": "<fold>/<arm>_query/worker_spec.json; joint C owns C_query and G0_query; query_ownership.json in joint worker directory; parent holds exact owner dictionary across supervise"
+  },
+  "repair_admission": "e8d43390ba4a56e51acfa078e5484d91c468645588bad89554ee4f6f54c5d5fe",
+  "verification": {
+    "kind": "stdlib ast.parse only; no runner imports/models/data/numerical execution",
+    "independent_review": "PENDING_ROOT_REVIEW",
+    "behavior_checks": "NOT_RUN_SOURCE_ONLY_SCOPE",
+    "structural_checks": "PASS: one local M.Budget subclass; fresh v046 import; original2MiB; rollback path; unchanged M4898/TK8a9/contractbd943 bytes",
+    "git_diff_check": "PASS"
+  },
+  "full_goals": "BOTH_ACTIVE_UNPROVEN"
 }

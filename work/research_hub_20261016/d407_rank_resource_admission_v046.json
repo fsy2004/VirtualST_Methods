@@ -1,0 +1,25 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "07f1e79cec3cb2ead77e8b093fa53ff85d48c248a0b323d0e5ba175183458d91",
+    "admission_event_id": "V046.RANK_FULL_H_RESOURCE_BEGIN",
+    "node_id": "D407_RANK_FULL_H_INVENTED_RESOURCE_V046",
+    "node_version": "e1690d76763ea12ef8929e2083370f12456470a9eabb45b2715b47a7be746f69",
+    "semantic_key": "09dc6c5143f5d26e9dcf002c971264bb51848ed5fd88cf7b64cff64030f3be59",
+    "premise_key": "79ba7e16705513f08ae53a34e7a7a59522621bb179a8bd6065f6f677c4eb78fd",
+    "job": {
+      "card_sha": "d2ef9a96d888c70113b9046380cbd08a8490d838222bccbb0ce246700088f050",
+      "source_sha": "c4fd9b273e14cdfabb1de5402dd28aeff027ea99c475db61b566bf5b6ce2cabe",
+      "input_sha": "700aec230caf79c0d0b6924a1be28e1adb05efc9207027879804352be80930d7",
+      "config_sha": "def5416f6ac8e7d1ff5f37616fe8a123fdf7b2af9af829bbcc05d0595a8ee943",
+      "protocol_id": "D407_RANK_RETAINED_H_INVENTED_RESOURCE_V046"
+    },
+    "job_key": "d3ed4b470c39e93481f8a89ca5d75ca802e0ac4edf3bd47a6deceb7e6c991dbd",
+    "ordinal": 1,
+    "status": "RESERVED",
+    "real_fit": true,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

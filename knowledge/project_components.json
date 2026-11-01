@@ -48,7 +48,7 @@
       "id": "coordination:scientific_discovery_graph",
       "path": "tools/research_hub_20261016/scientific_loop_graph.md",
       "source": "tools/research_hub_20261016/scientific_loop_graph.py",
-      "status": "SOLE_V046_EPOCH7_JOURNAL390_93FINISHED_NO_LIVE_NUMERICS",
+      "status": "SOLE_V046_EPOCH7_JOURNAL402_ALL_ATTEMPTS_FINISHED_NO_LIVE_NUMERICS",
       "purpose": "Versioned actual research actions and typed evidence, one PLAN and writer",
       "inputs": [
         "source/config/input pins",
@@ -319,7 +319,7 @@
       "id": "method:mask_group_closed_rank_response",
       "path": "work/research_hub_20261016/d407_kernel_sharing_calibration_v045.md",
       "source": "work/research_hub_20261016/d407_rank_response_v045.py",
-      "status": "CURRENT_SCOPED_INVENTED_MOCK_GEOMETRY_PASS_ACTUAL_H_COST_UNKNOWN",
+      "status": "CURRENT_FROZEN_UNASSESSED_RESOURCE_OS_FLOOR_INCOMPLETE_NO_REPLAY",
       "purpose": "Full tissue distribution kernel and source-only mask-group multigene rank response",
       "inputs": [
         "B1/D1 fitting H/nativecounts/masks; held independent H-only"
@@ -334,7 +334,8 @@
         "reference:strong_R5LOCALG"
       ],
       "current_evidence": "work/d407_rank_response_constructed_v045/check_43f733351052/receipt.json",
-      "tested_source_sha": "4898cddc5e9bcdafc8f3370f25f042dabca536fc2d6a14d7e1f7ceff677baa63"
+      "tested_source_sha": "4898cddc5e9bcdafc8f3370f25f042dabca536fc2d6a14d7e1f7ceff677baa63",
+      "resource_evidence": "work/research_hub_20261016/d407_rank_resource_result_v046.json"
     },
     {
       "id": "reference:strong_R5LOCALG",
@@ -350,6 +351,25 @@
       ],
       "dependencies": [],
       "current_evidence": "work/research_hub_20261016/d407_distribution_result_v045.json"
+    },
+    {
+      "id": "construction:adjacent_patch_native_response",
+      "path": "work/research_hub_20261016/d407_whole_learning_v046.md",
+      "source": null,
+      "status": "INTERNAL_THEORY_INTEGRATED_NOT_IMPLEMENTED_NOT_SELECTED_UNPROVEN_UTILITY",
+      "purpose": "Arrangement-sensitive full-channel tissue kernel native response; exact shared patch-Gram calculation under constructive repair",
+      "inputs": [
+        "Source/theory only; same lawful existing local-grid H information"
+      ],
+      "outputs": [
+        "Complete internal estimator and exact computation obligations"
+      ],
+      "dependencies": [
+        "reference:strong_R5LOCALG",
+        "method:mask_group_closed_rank_response"
+      ],
+      "evidence_dependencies": [],
+      "current_evidence": "work/research_hub_20261016/d407_whole_integration_v046.json"
     }
   ],
   "resources": [
@@ -2863,6 +2883,7 @@
   "current_frontier_ids": [
     "method:mask_group_closed_rank_response",
     "reference:strong_R5LOCALG",
+    "construction:adjacent_patch_native_response",
     "coordination:scientific_discovery_graph"
   ]
 }

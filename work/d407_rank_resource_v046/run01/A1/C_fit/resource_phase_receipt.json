@@ -1,0 +1,19 @@
+{
+  "case": "A1",
+  "arm": "C",
+  "phase": "fit",
+  "status": "COMPUTATIONAL_INCOMPLETE",
+  "error": "ValueError('terminal phase failure stops opportunity; no retry')",
+  "retry": false,
+  "supervisor": {
+    "status": "CHILD_EXITED",
+    "returncode": 2,
+    "owned_pid": 19172,
+    "sampled_private_peak_bytes": 168955904,
+    "sampled_budget_peak_bytes": 168955904,
+    "budget_basis": "WINDOWS_PRIVATE_COMMIT",
+    "error": null,
+    "restart": false,
+    "terminal": true
+  }
+}

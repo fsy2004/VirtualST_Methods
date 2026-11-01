@@ -1,4 +1,4 @@
-# VirtualST sole research plan / 21.42
+# VirtualST sole research plan / 21.43
 
 ## L0: full outcomes
 Construct a useful substantial H/tissue/molecular/native H-only expression method
@@ -94,3 +94,36 @@ Final d407_kernel_sharing_calibration_v045.md/json contract (md bd943b...) close
 
 ## Current executed prerequisite and next task (21.42 precedence)
 Independent closedRRR check PASS28.703s with disclosed mockgeometry; no actualH or scientific gain. Frozen model4898/kernel8a9/checkerf04. Newrunner26c6cc is AST-only and BLOCKED on query absolute-clock/parent-owned rollback plus2MiB pregate repair. STATE/HANDOFF give exact authorized repair and source-only fullH resourceprofile before any realcard. ActualV045 compaction: oneV046 transfer; due integrated45/35 review before new scientific release. Preserve TEN negatives/unexecuted nuclearprototype/parked7.
+
+## Actual full-H resource attempt / 21.43 precedence
+Reviewed runnerc4fd9b and resource636b21 are committed73785cb; exact AST-extracted
+helper fault checks and independent final static review PASS at disclosed scope.
+Actual source-only retainedH/inventedcounts attempt07f1e7 (run01) ended C_fit:
+RESOURCE_NOT_ADMITTED/OSfloor, total26.266s, model18.031s; minimumOS2146455552B,
+externalprivatepeak168955904B. Acceptedpublications0/foldreceipts0; no actualRNA,
+query or score. This is NOT an11th scientific negative; actualH cost stillUNKNOWN.
+Original card/output/partial receipts frozen, no replay. Original2GiB/private3GiB
+caps retained; serverOFFLINE. No realcard before complete resource qualification.
+Next: sustain original Methods/strongR5 ancestry and whole-method constructive
+learning in d407_whole_learning_v046.md/json (Astra/low, source/theory only) while
+numerical resources are insufficient. Preserve complete frozen RRR4898/kernel8a9,
+not empirically refuted; no source/mode/parameter/panel/seed change to pass resources.
+A future resource operation requires a material changed resource premise plus NEW
+prospective card/graph/output, never resume run01. Full scientific goals unchanged.
+
+V046 internal whole-operation integration COMPLETE: d407_whole_integration_v046.json.
+Adjacent-patch tensor kernel has an independently verified exact sparse
+KE=<Ai P,P Aj>_F computation, PSD and14x14 positive/negative witnesses; source
+counts estimator/savedquery defined. No implementation/numerical release or
+utility inferred. Bank243f3a all3provider metadata confirms14x14 rowmajor/CLS
+separation; no cross-role registration or physical calibration inferred. LateViT
+features already carry positional/global information: analytic encoded-space
+separation is not an observed physical encoder collision. Finite-sample
+inductive-bias/transfer benefit remains a hypothesis. Offsetxcomposition
+selection counterexample is retained without unidentified donor correction.
+Both derivation actions finished originaljournal402; all source writers stopped,
+no reservations or numeric jobs. Resource run01 remains frozen; currentOS read
+2380200KiB provides no material improvement premise. Next actual resource work
+requires changed environment and NEW card/admission/output; no replay or realcard.
+Internal adjacency prototype is a separate future construction with its own
+contract/removal identity, not a silent replacement of unassessed frozen RRR.

@@ -1,0 +1,98 @@
+{
+  "schema": "d407.whole_operation.integration.v046",
+  "status": "COMPLETE_INTERNAL_SOURCE_THEORY_OPERATION_NOT_IMPLEMENTED_OR_SCIENTIFICALLY_QUALIFIED",
+  "goals": "BOTH_ACTIVE_UNPROVEN",
+  "plan": "21.43",
+  "source_proposal": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_whole_learning_v046.md",
+    "sha256": "6d25b6506293dac469f8eacd8a174061454a96747805525250b33a7fa454137c",
+    "bytes": 14909,
+    "scope": "FINAL_RECONCILED_OPERATION",
+    "artifact_id": "V046:work/research_hub_20261016/d407_whole_learning_v046.md"
+  },
+  "independent_challenge": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_whole_learning_challenge_v046.md",
+    "sha256": "40dd2b58445aeda400222ee64608b7e40b38a3376a9068d8b4c31d0942cc0a9d",
+    "bytes": 12047,
+    "scope": "FINAL_INDEPENDENT_CHALLENGE",
+    "artifact_id": "V046:work/research_hub_20261016/d407_whole_learning_challenge_v046.md"
+  },
+  "source_result": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_whole_learning_v046.json",
+    "sha256": "5d31894f5ed433fb236509a98bb41154a4dbf42bc16a78b143cb5f730b06054a",
+    "bytes": 2213,
+    "scope": "FINAL_SOURCE_METADATA",
+    "artifact_id": "V046:work/research_hub_20261016/d407_whole_learning_v046.json"
+  },
+  "challenge_result": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_whole_learning_challenge_v046.json",
+    "sha256": "6a0c7d5acd7996d349e989d3d2209cb4128afeae2b43878417a3547e6b1ab6f2",
+    "bytes": 3590,
+    "scope": "FINAL_CHALLENGE_METADATA",
+    "artifact_id": "V046:work/research_hub_20261016/d407_whole_learning_challenge_v046.json"
+  },
+  "actual_grid_metadata": {
+    "pin": {
+      "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_whole_histology_local_v043d\\run01\\H_bank\\bank.json",
+      "sha256": "243f3a73822a1844493324069d7bcfde213f14d59d40ab8453ec995626628a22",
+      "bytes": 268279,
+      "scope": "EXISTING_H_ONLY_GRID_PROVENANCE",
+      "artifact_id": "V046:work/research_hub_20261016/d407_whole_histology_local_v043d/run01/H_bank/bank.json"
+    },
+    "grid": "ROWMAJOR_14x14",
+    "CLS": "SEPARATE_FIRST_TOKEN",
+    "providers": [
+      {
+        "case": "A1",
+        "grid_hw": [
+          14,
+          14
+        ],
+        "token_order": "row_major_y_then_x",
+        "prefix_tokens": 1,
+        "spatial_tokens": 196
+      },
+      {
+        "case": "B1",
+        "grid_hw": [
+          14,
+          14
+        ],
+        "token_order": "row_major_y_then_x",
+        "prefix_tokens": 1,
+        "spatial_tokens": 196
+      },
+      {
+        "case": "D1",
+        "grid_hw": [
+          14,
+          14
+        ],
+        "token_order": "row_major_y_then_x",
+        "prefix_tokens": 1,
+        "spatial_tokens": 196
+      }
+    ],
+    "depth": "Metadata/source only, no array/weight/image reads"
+  },
+  "exact_next_implementation_contract": {
+    "topology": "14x14 local only; rowmajor horizontal r0..13,c0..12 then vertical r0..12,c0..13,364 undirected edges; no local-context registration",
+    "edge_weights": "w normalized nonnegative; q_e=w_a*w_b/Z. Z=math.fsum in fixed edge order. If no positive endpoints edge, A=0+zero-support indicator; positive endpoint underflow or nonfinite Z is computationalINCOMPLETE, never silently absence.",
+    "sparse_accumulation": "A[a,b]=A[b,a]=q/2. Perpair GaussianP196x196 once64tiles. For each edge accumulate AiP rows and PAj columns in declared edgeorder; KE=fsum of rowmajor elementwise product; KL=wi^T P wj. P plus2intermediates921984B excluding scratch.",
+    "learning": "Fully fold-local source2LODO/kernel/scales/bandwidth; maskgroupnative FE/RRR; unchanged absolute native selector, probes/globalcertificate/G0; own saved source state and complete H-only query",
+    "spatial_removal": "Prospectively named ARRANGEMENT_REMOVAL_OLD_PRODUCT_KERNEL, same preprocessing/weights/bandwidth/penalty; full own fit/query/seal in allreferencepool, not uncharged posthoc scalar. Would be additional control beyond existing8; no realcard frozen.",
+    "budgets": "Original240fitincl30reserve/300worker/30jointquery/OS2GiB/private3GiB/100MAX/12trialsPERCOMMIT; no measured admission claimed"
+  },
+  "interpretation_limits": [
+    "ViTlate197 tokens contain position/global attention; equal encoded-multiset analytic witness is not proved reachable for distinct physical tissue arrangements",
+    "New kernel changes finite-sample inductive bias under same lawful H; no claim additional raw information or observed repeated real tissue defect",
+    "Conditional squared-error mean/rank regularization is not identified latent biological coexpression",
+    "Two-source offset/composition uncertainty persists; retain raw endpoint and descriptive residual decomposition without retuning",
+    "Actual rank run01 OSfloor incomplete is not scientific rejection or permission for numeric tuning"
+  ],
+  "current_frozen_RRR": "4898/kernel8a9 preserved; no source/mode/parameter/panel/seed changes",
+  "next": "Preserve failed rank resource opportunity; future actual numerical work needs materially improved resource premise and newprospective card/graph/output. Internal adjacency prototype is separate future construction, not selected mainline or silent replacement.",
+  "graph_revision": 402,
+  "all_attempts_finished": true,
+  "new_numeric_work_after_resource_failure": false
+}

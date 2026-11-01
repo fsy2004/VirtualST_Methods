@@ -13,8 +13,10 @@ C2.596214142460294,gain-21.1947%;independent saved-only fsumPASS. Previous compl
 programme C5.959147595361158 also negative. Both sources/cards/results frozen.
 Current full-kernel mask-group closed RRR model4898/kernel8a9 has independent
 invented check PASS28.703s with disclosed mock nested geometry. ActualH cost and
-scientific gain remain unknown. PLAN21.42/STATE govern runner clock/rollback repair
-and source-only retainedH+inventedcounts resource before any new realcard.
+scientific gain remain unknown. Reviewed runner/resource source committed73785cb.
+Actual fullH/inventedcounts run01 stopped at OS2GiB floor before any accepted model;
+computational incomplete, no realcard/replay. PLAN21.43/STATE govern source/theory
+whole-operation construction while preserving frozen RRR and its unassessed utility.
 
 V046 sole owner epoch7 after actualACK/originaljournal390; V045 permanentALLSTOP.
 Root45/app35 integrated review COMPLETE, prior40/30 preserved.

@@ -1,0 +1,46 @@
+{
+  "schema": "d407.whole_learning.independent_challenge.v046",
+  "status": "SOURCE_THEORY_VERIFIED_WITH_LIMITS",
+  "graph_attempt_id": "0418777303abb1f445fe7c8cb7d60f9ee1c6a3d15cd007bd00557091c87ecc57",
+  "scope": "BLIND_STRONG_BASELINE_CHALLENGE_THEN_FINAL_NEW_CONSTRUCTION_REVIEW",
+  "reviewed_md_sha256": "6d25b6506293dac469f8eacd8a174061454a96747805525250b33a7fa454137c",
+  "reviewed_json_sha256": "5d31894f5ed433fb236509a98bb41154a4dbf42bc16a78b143cb5f730b06054a",
+  "initial_new_md_sha256": "f4b296c6375daebd87a95d162be5796d14d606eceec65460b1c05e0bdccec046",
+  "author_stop_md_sha256": "fb0154089cd107cd4a6e1083f91e5a81ec9c63d7f58dcf4523dae6da0d944067",
+  "findings": {
+    "algebraic_defects_remaining": [],
+    "baseline_equivalence": "R5LOCALG delegates S local map: P40=P0, gamma0, learned H metric plus graph-smoothed signed source fields and native anchor",
+    "calibration_identifiability": "Source1 FE=pooled exactly; rank vs full can be compared by held native risk but FE superiority is not identified by those folds",
+    "selector_counterexample": "Native integer y=b+x+a; donor1 x+-1,a0; donor2 x1,3,a-2; both ymean b. Rinner(t)=(t-1)^2+4t^2; rank0 wins over full t>2/5. Target donor x1,3,a0: Rnew(q)=(q-2)^2+(q-1)^2<5=rank0 for0<q<=1.",
+    "exact_factorization": "Ai symmetric q_edge/2; KE=tr(Ai P Aj P^T)=inner_F(Ai P,P Aj), KL=wi^T P wj",
+    "cost": "O(196^2*768+196*(Ei+Ej)+196^2) per spot pair, O(196^2+Ei+Ej) working memory; no empirical admission follows",
+    "positive_witness": "14x14 halfplane vs checker: same98/98 composition, edges175AA175BB14AB vs364AB; strict KE distance4*(175/364)^2*(1-r)^2; Knew distance half",
+    "negative_witness": "Same weighted unordered adjacent-pair histogram/local/context implies collision; D4 token automorphism is not physical encoder rotation invariance"
+  },
+  "usable_repair": "Preserve raw selector/native endpoint; report raw within+mean residual decomposition only descriptively, retain fixedG0 and pooled controls. Do not learn hidden donor-offset correction from two marginals. Use exact sparse factorization as new construction, never frozen-model retry.",
+  "remaining_joint": [
+    "Whether arrangement-sensitive directions have transferable observed-count response",
+    "Offset-composition selection uncertainty cannot be identified away from two source donors",
+    "Verify actual grid metadata and precise spatial-removal prospective identities/accounting",
+    "Actual-H host admission/runtime remains UNKNOWN"
+  ],
+  "fresh_read_depth": {
+    "strong_baseline": "R5 full operative source and R4 delegation/fit/predict; R3 targeted coordinates/hard_profile/evaluate; S feature/cost/field/training/save/query/predict",
+    "old_method": "targeted V045 contrast/FE/distribution/V2/RKHS/final sections and calibration T2-T4/final; combined truncations explicitly disclosed",
+    "native": "exact d407_joint_native_v043e.native and runner local mode mapping",
+    "new_method": "initial full memo; complete authorSTOP memo+JSON; root final delta and both live hashes",
+    "primary_literature": "none fresh; no independent reading claim for papers quoted by authors",
+    "reused": "earlier current-turn static review model fit/query/calibration facts only"
+  },
+  "boundaries": {
+    "model_imports": 0,
+    "array_reads": 0,
+    "scientific_numerics": 0,
+    "worker_launches": 0,
+    "graph_writes": 0,
+    "source_code_edits": 0,
+    "scientific_utility": "UNASSESSED",
+    "frozen_RRR": "UNCHANGED_UNASSESSED",
+    "full_goals": "BOTH_ACTIVE_UNPROVEN"
+  }
+}

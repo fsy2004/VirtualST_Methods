@@ -1,7 +1,7 @@
 # Active ownership and scientific frontier
 
-V046 01a1972a-722c-7810-9c05-1981db8e0797 solely owns SAME scientific_loop epoch7 after verified actualACK/originaljournal390. V045 and predecessors permanentALLSTOP.
-PLAN21.42/STATE/HANDOFF: TEN frozen scientific negatives; closedRRR4898/kernel8a9 scoped invented/mockgeometry PASS; actualH cost unknown. Integrated45/35 review COMPLETE (hub046_integrated_review.json); scoped coverage only. Runner26c6cc repair follows review. All fullgoals ACTIVE_UNPROVEN.
+V046 01a1972a-722c-7810-9c05-1981db8e0797 solely owns SAME scientific_loop epoch7; actualACK/originaljournal390 verified. V045 and predecessors permanentALLSTOP.
+PLAN21.43/STATE/HANDOFF: TEN frozen scientific negatives. Rank4898/kernel8a9 preserved; mockgeometry invented PASS only. Reviewed runnerc4fd9b/resource636b21 actual fullH invented run01 hit OS2GiB floor before any accepted publication; computational incomplete, NOT scientific negative; no replay or realcard. Whole-method v046 internal construction and independent challenge integrated (d407_whole_integration_v046.json); no implementation/utility claim. All writers stopped/no reservations/numerical job. Due45/35 integrated review COMPLETE. Both fullgoals ACTIVE_UNPROVEN.
 
 # VirtualST operating rules
 

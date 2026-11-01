@@ -1,0 +1,40 @@
+{
+  "scope": "INVENTED_ONLY_SCENE_R4_COMPOSITE_FITTING_AND_QUALIFICATION",
+  "model": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_scene_transfer_v044c_r4.py",
+    "sha256": "dedb6bc26c53a61e4bbff011c7f3ae80767529252079c75ac099ff906156472a",
+    "bytes": 14363,
+    "scope": "FROZEN_SCENE_R4",
+    "artifact_id": "work/research_hub_20261016/d407_scene_transfer_v044c_r4.py"
+  },
+  "checker": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_scene_transfer_r4_check_v044c.py",
+    "sha256": "5eabd06f4985eabb7f99d87a0cff673479ff5bab4622bf55aae931ad58e597f0",
+    "bytes": 25911,
+    "scope": "FROZEN_INDEPENDENT_R4_CHECKER",
+    "artifact_id": "work/research_hub_20261016/d407_scene_transfer_r4_check_v044c.py"
+  },
+  "predictor": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_scene_transfer_v044c.py",
+    "sha256": "3fae828aecf11ab1198eb69a1c07407b3f77e9bedabdd98c41612f2336215fb4",
+    "bytes": 24708,
+    "scope": "FROZEN_R2_PREDICTOR",
+    "artifact_id": "work/research_hub_20261016/d407_scene_transfer_v044c.py"
+  },
+  "helpers": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_scene_transfer_v044c_r3.py",
+    "sha256": "029a4284bd4ac7312082350cb010460f7f839ab021c2e1a2124e90566c8bf0c0",
+    "bytes": 18048,
+    "scope": "FROZEN_R3_NUMERICAL_HELPERS",
+    "artifact_id": "work/research_hub_20261016/d407_scene_transfer_v044c_r3.py"
+  },
+  "real_fit_authorized": false,
+  "qualification": "Exact J fitting/selection/probes; scientific rawMSE20percent endpoint unchanged",
+  "caps": {
+    "seconds": 180,
+    "private_bytes": 3221225472,
+    "OS_reserve": 2147483648,
+    "device": "CPU",
+    "dtype": "float64"
+  }
+}

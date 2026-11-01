@@ -1,0 +1,169 @@
+{
+  "status": "PASS",
+  "supervision": {
+    "status": "CHILD_EXITED",
+    "returncode": 0,
+    "owned_pid": 48612,
+    "sampled_private_peak_bytes": 790286336,
+    "sampled_budget_peak_bytes": 790286336,
+    "budget_basis": "WINDOWS_PRIVATE_COMMIT",
+    "error": null,
+    "restart": false,
+    "terminal": true
+  },
+  "worker": {
+    "status": "PASS",
+    "scope": "EXACT_COMPLETED_MODEL_READ_ONLY_TERMINAL_QUALIFICATION",
+    "model_arrays": {
+      "path": "work/research_hub_20261016/d407_native_program_local_v044d/run01/A1/C_fit/state_arrays.npz",
+      "sha256": "8ecf1bc92b5569e1490cb576f13de10ed1f792c0c3474d025377268d57b290a6"
+    },
+    "model_meta": {
+      "path": "work/research_hub_20261016/d407_native_program_local_v044d/run01/A1/C_fit/state_meta.json",
+      "sha256": "e2a0c56c045890e14e3ccc0b2f19e626b2c3c34c1ae83dfa8c3c8f64f148201b"
+    },
+    "old_card_sha256": "1f9c066317a2a626620714d0cbe0421b3c86363667ff4d1bb376454d9e6e5a74",
+    "source_preprocessing_bitwise_equal": {
+      "projection": true,
+      "channel_mean": true,
+      "channel_scale": true,
+      "channel_active": true,
+      "mplus": true,
+      "D": true,
+      "Q": true,
+      "parameter_lower": true,
+      "parameter_upper": true,
+      "initial_theta": true,
+      "active_parameters": true,
+      "source_observed_gene_counts": true
+    },
+    "decoded_model_parameters_bitwise_equal": true,
+    "raw_theta_exactly_preserved": true,
+    "floating_affine_preimage_adjustments": 0,
+    "original_unit_vector_not_archived": true,
+    "canonical_requalification_only": true,
+    "recovered_report": {
+      "status": "QUALIFIED",
+      "accepted_steps": 100,
+      "learning_complete": true,
+      "learning_complete_evidence": "Original QUALIFIED source controlflow and state metadata; original detailed trajectory unavailable",
+      "seconds": null,
+      "original_optimizer_trace_available": false,
+      "original_exact_elapsed_available": false,
+      "original_worker_success": false,
+      "selected_J": 0.683766511039372,
+      "selected_R": 0.5045261285475972,
+      "final_projected_gradient_J_infinity": 0.03185529829398104,
+      "probe": {
+        "planned_trials": 12,
+        "completed_trials": 12,
+        "feasible_trials": 12,
+        "all_trials_completed": true,
+        "training_update": false,
+        "threshold": 0.0001,
+        "maximum_relative_selection_decrease": 0.0,
+        "steps": [
+          {
+            "k": 0,
+            "step": 256.0,
+            "J": 251.102645065109,
+            "R": 966.6432308600827,
+            "relative_decrease": -250.4188785540696
+          },
+          {
+            "k": 1,
+            "step": 128.0,
+            "J": 27.517577943285605,
+            "R": 97.48314202623943,
+            "relative_decrease": -26.833811432246232
+          },
+          {
+            "k": 2,
+            "step": 64.0,
+            "J": 5.130219076844465,
+            "R": 12.737856495901863,
+            "relative_decrease": -4.446452565805093
+          },
+          {
+            "k": 3,
+            "step": 32.0,
+            "J": 2.4866462653973427,
+            "R": 3.5931275594885785,
+            "relative_decrease": -1.8028797543579707
+          },
+          {
+            "k": 4,
+            "step": 16.0,
+            "J": 2.286107084094348,
+            "R": 3.5083261685525278,
+            "relative_decrease": -1.6023405730549758
+          },
+          {
+            "k": 5,
+            "step": 8.0,
+            "J": 2.041978291825508,
+            "R": 3.4130424799545667,
+            "relative_decrease": -1.358211780786136
+          },
+          {
+            "k": 6,
+            "step": 4.0,
+            "J": 1.7094661692844018,
+            "R": 2.960496208158515,
+            "relative_decrease": -1.0256996582450297
+          },
+          {
+            "k": 7,
+            "step": 2.0,
+            "J": 1.2101857174007502,
+            "R": 1.9825922529835347,
+            "relative_decrease": -0.5264192063613782
+          },
+          {
+            "k": 8,
+            "step": 1.0,
+            "J": 0.9105984815012995,
+            "R": 1.2310928912635073,
+            "relative_decrease": -0.2268319704619275
+          },
+          {
+            "k": 9,
+            "step": 0.5,
+            "J": 0.7602774336753602,
+            "R": 0.7692384886499387,
+            "relative_decrease": -0.07651092263598813
+          },
+          {
+            "k": 10,
+            "step": 0.25,
+            "J": 0.7057110993152504,
+            "R": 0.5784400156730565,
+            "relative_decrease": -0.02194458827587842
+          },
+          {
+            "k": 11,
+            "step": 0.125,
+            "J": 0.6888123120646753,
+            "R": 0.5213765052136464,
+            "relative_decrease": -0.005045801025303276
+          }
+        ]
+      },
+      "recovery_seconds": 7.312999999994645,
+      "parameter_updates_during_recovery": 0,
+      "source_train_only": [
+        "B1",
+        "D1"
+      ],
+      "held_A1_RNA_read": false
+    },
+    "private_vectors": {
+      "file": "private_requalification_vectors.npz",
+      "sha256": "d0938bc6f976adf401b7ca949fd04d4205e466e1a80686d9b5baf619abd0cd74"
+    },
+    "no_optimizer_called": true,
+    "no_probe_adopted": true,
+    "scientific_gain_claimed": false,
+    "limitation": "Original per-trial/accepted trajectory was not published and cannot be reconstructed. Original model passed controller diagnostic checks and model fit240s guard before metadata fault; original worker did not complete final publication/deadline success check. This is new read-only qualification, not fabricated original logs."
+  }
+}

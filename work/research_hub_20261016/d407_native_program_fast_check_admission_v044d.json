@@ -1,0 +1,24 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "bce2ab93ff477a74844355957cd9e1d278d7c62481122dcdffa0f25e5b0845d6",
+    "admission_event_id": "V044d.BEGIN_EQUIVALENT_FAST_ACTUAL_CHECK",
+    "node_id": "D407_NATIVE_PROGRAM_EQUIVALENT_FAST_CHECK_V044D",
+    "node_version": "355b40f498f50a1ee9a7ce67213c4212a0343f453ba49181ebae360f335b593c",
+    "semantic_key": "138f76b5c635b2580d72fdc4ae080dfbf42ea07bc580c504c9d909af370ce2bb",
+    "premise_key": "ce5b9f7f009ebe4b115cd72755a8534315baafc28875820cc9544314a1029011",
+    "job": {
+      "card_sha": "943b9dc241cd0c00363486ff8e38b93c839acd3f8b14f6b82068df059f8982c8",
+      "source_sha": "ec8db64b9e459eda76290df5f63f770ef1e11d00ba27fc25aee06bfd4a770b69",
+      "input_sha": "d0d3a0aebf3a57ccb7cb0863fc72057aa66a1b2dbca6289f593d5441a4c61cd8",
+      "config_sha": "523bdca05e05979feace1fed108194ae35451eba572b8f323d690a5d8d7490b4"
+    },
+    "job_key": "84f247b0af2898175caf62a2dc615232bdae78d892cd6084fd09b67791a8abd4",
+    "ordinal": 1,
+    "status": "RESERVED",
+    "real_fit": false,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

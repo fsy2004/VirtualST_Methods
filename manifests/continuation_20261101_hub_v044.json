@@ -1,0 +1,23 @@
+{
+  "schema": "virtualst.continuation_receipt.v3",
+  "event": "HUB_V044_20261101_OBSERVED_AUTOMATIC_COMPACTION",
+  "parent_thread_id": "01a1942c-6b0d-7571-a01d-3fa877ee1380",
+  "child_create_calls": 0,
+  "child_thread_id": null,
+  "checkpoint": {
+    "path": "work/research_hub_20261016/hub044_compaction_checkpoint.json",
+    "bytes": 40508,
+    "sha256": "159df71f5f165049e54476fe0dd23e18f993354f1bd19171d2499ed241f34df8"
+  },
+  "critical_pins_count": 165,
+  "parked_pins_count": 7,
+  "root_event_count": 44,
+  "app_count_before_creation": 33,
+  "requested_child_model": "gpt-6.1-sol",
+  "requested_child_effort": "high",
+  "next_reviews": {
+    "root": 45,
+    "app": 35
+  },
+  "final_ack_dispatched": false
+}

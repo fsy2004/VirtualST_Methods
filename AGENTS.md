@@ -1,35 +1,14 @@
-FINAL TRANSFER PREPARED V043 -> V044: actual successor 01a1942c-6b0d-7571-a01d-3fa877ee1380
-independently READY69+7, no mismatches. Root43/app33; next45/35. V043 owns epoch4
-until actual-ID FINAL_ACK and one graph-only OWNER_TRANSFER epoch5, then permanent
-ALLSTOP. Child READONLY until ACK/final canonical overrides/parked7/epoch5 verified.
-Both full goals and precise next count-head numerical repair remain ACTIVE_UNPROVEN.
-No source/model/scoring job; no replay. manifests/continuation_20261101_hub_v043.json.
+# Observed V044 compaction / pending one V045 successor
 
-# Current V044 owner / 2026-11-01
-
-V044 01a1942c-6b0d-7571-a01d-3fa877ee1380 owns the same journal epoch5 after
-independently verified actual ACK/final pins/transfer revision306. V043 and all
-predecessors are permanent ALLSTOP. Root43/app33; next reviews45/35. Current
-STATE/PLAN21.31 govern whole-method construction. G run02 completed all3/all5,
-saved-only fsum PASS, gain0.398percent: scientific negative against20percent.
-G run01 stays frozen/no score; no G retuning/replay. Motif full-pooled completed
-all3/all6 with gain-30.1765percent; no routed/parameter fallback. Seven complete
-adaptive negatives retained. New scene R2 implementation/checks are unproven, with
-no real scene card. Future strong controls include
-frozen new G_C. Source checks/analytic examples are not real minimum passage.
-Takeover evidence: work/research_hub_20261016/hub044_takeover.json.
-
-## Historical V043 transfer checkpoint
-
-V043 01a192cf-2fe8-7b32-b0df-0bfe778c0c84 sole owner epoch4 pending actual-ID
-FINAL_ACK and one same-journal transfer to one actual successor epoch5; then V043
-permanent ALLSTOP. Prior owners stay ALLSTOP. Root43/app32 before ONE successor33,
-next reviews45/35. All writers/jobs stopped, graphrev305 no RESERVED attempts.
-Five complete minimum comparisons failed20%; G run01 optimization incomplete,
-NO score. Both full goals/confirmation/manuscript/repro ACTIVE_UNPROVEN.
-Read current PLAN21.28/STATE/HANDOFF, which supersede old A1 weak-pool claims.
-Receipt manifests/continuation_20261101_hub_v043.json. Historical flags do not
-create another event. Same sole repo/local limits, parked7 and sealed cases persist.
+V044 owns epoch5/rev357 until verified actual child READY, final ACK and ONE
+same-journal transfer to6; then permanentALLSTOP. Root44/app33 before ONE34,
+next45/35. No jobs/RESERVED attempts. Eight real scientific negatives; programme
+run01 FAILED_EXECUTION/no score after completed qualified A1/C saved. Fixed-model
+read-only recovery PASS; original trace MISSING_NOT_RECONSTRUCTED. Exact next:
+PLAN21.34/STATE: independent synthetic IO check, new remaining-only controller/card,
+reuse A1/C without refit, remaining23 wrappers cold, all24 seals then score.
+Both full goals/confirmation/manuscript/repro ACTIVE_UNPROVEN. Same repo/resource/
+sealedcases/parked7/modelpolicy. Receipt continuation_20261101_hub_v044.json.
 
 # VirtualST operating rules
 
@@ -77,7 +56,7 @@ Read current thread registry before dispatch; independent scopes only. Root inte
 
 Authorized owned-private sync checks actual diff/staging/branch, sensitive patterns, bytes and relevant validation; verify account/private destination/remote result. No force/public/PR/contact/automation beyond scope. Raw data/weights/restricted papers/credentials remain outside Git.
 
-At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. Current counters and review cadence are in coordination/research_hub_20261016/reanchor_cycle.json. The current transfer receipt is manifests/continuation_20261031_hub_v040.json. Historical flags create no new event.
+At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. Current counters and review cadence are in coordination/research_hub_20261016/reanchor_cycle.json. The current transfer receipt is manifests/continuation_20261101_hub_v044.json. Historical flags create no new event.
 
 D403 latest human correction: sustain broad-direction and small whole-mechanism construction, independent counterexample/repair and actual integration. The prepared S0 real pilot is HELD and NEVER launched. Production/code checks do not establish scientific maturity; current action is scientific construction, with original two goals unchanged.
 

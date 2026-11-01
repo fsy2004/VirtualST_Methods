@@ -1,0 +1,41 @@
+{
+  "schema": "d407.program_report_io.check.v044d",
+  "status": "PASS",
+  "source": {
+    "path": "work\\research_hub_20261016\\d407_program_report_io_v044d.py",
+    "sha256": "b0a09f8e479ce682efff79c0e42fa4226bb3e8c660f5b27f814d1a6c1cc2a91f"
+  },
+  "checker": {
+    "path": "work\\research_hub_20261016\\d407_program_report_io_check_v044d.py",
+    "sha256": "510e7ac291631769c710af997fa00cfddb17c9a0f8b28cb06a6d7a71e07f0ff6"
+  },
+  "output": "work\\research_hub_20261016\\d407_program_report_io_check_v044d\\check_05e87ddb47e2",
+  "fixture": {
+    "optimizer_dimension": 2181,
+    "iterations": 100,
+    "full_indented_json_bytes": 65097905,
+    "compressed_bytes": 19507156,
+    "uncompressed_archive_bytes": 43345459,
+    "compact_fit_result_bytes": 8210
+  },
+  "checks": {
+    "full_lossless_gzip_roundtrip": true,
+    "raw_and_compressed_SHA_lengths": true,
+    "unchanged_Q_2MiB_guard": true,
+    "exact_Rqualified_numeric_paths": true,
+    "stage_library_summary_and_initialmean_preserved": true,
+    "all12probe_values_preserved_no_vectors": true,
+    "source_report_unmodified": true,
+    "unknown_existing_archive_not_overwritten": true,
+    "tamper_rejected": true,
+    "bounded_expansion_rejected": true,
+    "finite_JSON_rejected_before_write": true,
+    "archive_private_untracked_ignored": true,
+    "lost_original_trace_never_regenerated": true
+  },
+  "io_scope": "Only synthetic JSON/gzip in OWNnewcheck outputdir. No model/H/RNA/realstates/fitting/oldoutput reads or writes; Gitchecks READONLY.",
+  "atomic_json_source_sha256_before": "ee7a1a563eee4ddea36e701abaa9678695cab3b0ee7d303e9cd3c5d492e26bc8",
+  "atomic_json_source_sha256_after": "ee7a1a563eee4ddea36e701abaa9678695cab3b0ee7d303e9cd3c5d492e26bc8",
+  "seconds": 16.14100000000326,
+  "scientific_evidence": false
+}

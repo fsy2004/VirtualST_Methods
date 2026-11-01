@@ -1,15 +1,15 @@
 {
   "schema": "virtualst.thread_registry.v2",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "SEVEN_COMPLETE_NEGATIVES_SCENE_WHOLE_CONSTRUCTION_NO_REAL_JOB",
+  "coordination_status": "ALL_WRITERS_STOPPED_NO_JOBS",
   "central_hub": {
     "thread_id": "01a1942c-6b0d-7571-a01d-3fa877ee1380",
     "host": "local",
     "title": "VirtualST central hub V044 count-native minimum",
-    "canonical_ownership": "OWNER_EPOCH5_VERIFIED_ACTUAL_ACK",
+    "canonical_ownership": "OWNER_EPOCH5_PENDING_ONE_TRANSFER",
     "latest_decision": "D407",
-    "status": "ACTIVE",
-    "continuation_receipt": "manifests/continuation_20261101_hub_v043.json",
+    "status": "STOPPED_FOR_ACTUAL_COMPACTION",
+    "continuation_receipt": "manifests/continuation_20261101_hub_v044.json",
     "predecessor_thread_id": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
     "predecessor_canonical_writes": "PERMANENT_ALLSTOP"
   },
@@ -30,7 +30,7 @@
   "current_scientific_process": null,
   "resource_repair_queue": "CANCELLED_BY_DIRECT_USER_D363_RESET",
   "current_scientific_frontier": {
-    "status": "SEVEN_REAL_NEGATIVES_NEXT_WHOLE_SCENE_CONSTRUCTION",
+    "status": "PROGRAMME_METADATA_FAULT_FIXED_MODEL_RECOVERED_NO_SCORE",
     "exact_next": "STATE.md"
   },
   "maintenance_job": null,
@@ -38,7 +38,7 @@
   "model_policy": "knowledge/model_policy.json",
   "latest_decision": "D407",
   "maintenance_completion": "archive/project_reset_20261024/cleanup_summary.json",
-  "source_agents": "NEW_SCENE_SOURCE_IMPLEMENTATION_AND_INDEPENDENT_CHECKER_ACTIVE",
+  "source_agents": "ALL_CURRENT_SOURCE_AND_MATH_OWNERS_COMPLETED_ALLSTOP",
   "sidebar": {
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究"
@@ -319,15 +319,15 @@
       "id": "/root/count_head_acceleration",
       "requested_model": "gpt-6.1-sol",
       "effort": "high",
-      "write_scope": "NEW d407_scene_transfer_v044c.py + implementation note only",
-      "status": "ACTIVE_NEW_V044C_SOURCE_ONLY"
+      "write_scope": "d407_existing_H_information_v044d and native_error_geometry_v044d only",
+      "status": "COMPLETE_FROZEN_ALLSTOP_AT_V044_COMPACTION"
     },
     {
       "id": "/root/cold_warm_verification",
       "requested_model": "gpt-6.1-sol",
       "effort": "high",
       "write_scope": "NEW d407_scene_transfer_check_v044c.py and own invented output only",
-      "status": "ACTIVE_NEW_V044C_CHECKER_PREPARATION_WAIT_GRAPH_ADMISSION"
+      "status": "COMPLETE_FROZEN_ALLSTOP_AT_V044_COMPACTION"
     },
     {
       "id": "/root/whole_method_next",
@@ -340,8 +340,15 @@
       "id": "/root/whole_next_challenge",
       "requested_model": "gpt-6-astra",
       "effort": "low",
-      "write_scope": "d407_whole_next_challenge_v044.md/json and d407_scene_reconstruction_v044.md/json only",
-      "status": "COMPLETE_FROZEN_ALLSTOP"
+      "write_scope": "ONLY d407_next_native_operation_v044d.md/json",
+      "status": "COMPLETE_FROZEN_ALLSTOP_AT_V044_COMPACTION"
+    },
+    {
+      "id": "/root/program_law_challenge",
+      "requested_model": "gpt-6-astra",
+      "effort": "low",
+      "write_scope": "ONLY d407_next_native_challenge_v044d.md/json",
+      "status": "COMPLETE_FROZEN_ALLSTOP_AT_V044_COMPACTION"
     }
   ],
   "capacity_retry": {
@@ -654,8 +661,8 @@
   "v040_verified_private_source": "1103cc432a50d058c51285117aa1d33912e78b4c",
   "d406_actual_graph": {
     "directory": "coordination/research_hub_20261016/scientific_loop",
-    "root_owner": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
-    "owner_epoch": 4,
+    "root_owner": "01a1942c-6b0d-7571-a01d-3fa877ee1380",
+    "owner_epoch": 5,
     "actual_consumer_attempt": "c4cb2ba43c7c7702737889137049be252bd75e9dfe6447861573bb233dc53c8a",
     "consumer_status": "VERIFIED_SCOPED_IMPLEMENTATION_RELIABILITY",
     "KL_attempt": "71fa6c23b1a8d473f3c85b349c93aeb36710168d296cb1b4bd21dc5dc78e8c6a",
@@ -671,12 +678,12 @@
     "next_epoch": 3,
     "review40_30": "work/research_hub_20261016/hub041_integrated_review.json",
     "current_attempt": null,
-    "current_status": "COUNT_G_RUN01_OPTIMIZATION_INCOMPLETE_NO_SCORE",
+    "current_status": "PROGRAMME_SAVED_MODEL_RECOVERY_PASS_NO_SCORE",
     "Count_control": "VERIFIED_SCOPED11_CHECKS_NO_REAL_GAIN",
-    "revision": 305,
+    "revision": 357,
     "context_control": "VERIFIED_SCOPED10_CHECKS_NO_REAL_GAIN",
-    "owner": "01a192cf-2fe8-7b32-b0df-0bfe778c0c84",
-    "epoch": 4,
+    "owner": "01a1942c-6b0d-7571-a01d-3fa877ee1380",
+    "epoch": 5,
     "next_node": "D407_POST_CONSISTENCY_SUBSTANTIVE_RECONSTRUCTION"
   },
   "v041_scopes": [

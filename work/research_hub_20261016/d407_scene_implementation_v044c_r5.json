@@ -1,0 +1,134 @@
+{
+  "schema": "d407.scene_implementation.v044c_r5",
+  "status": "IMPLEMENTED_NAMED_DEVELOPER_CHECKS_ONLY",
+  "source": {
+    "path": "work/research_hub_20261016/d407_scene_transfer_v044c_r5.py",
+    "sha256": "49b0619bd97a3773eacdef6b042d82b2ccc2df0f3988e30284e20e0174e192e3"
+  },
+  "immutable_dependencies": {
+    "R2": "3fae828aecf11ab1198eb69a1c07407b3f77e9bedabdd98c41612f2336215fb4",
+    "R3": "029a4284bd4ac7312082350cb010460f7f839ab021c2e1a2124e90566c8bf0c0",
+    "R4": "dedb6bc26c53a61e4bbff011c7f3ae80767529252079c75ac099ff906156472a"
+  },
+  "change": "Only numerical fitting optimizer replaced by genuine SciPy L-BFGS-B active/free bound algorithm; all whole scene/cache/field/finite40/gamma derivative/predictor/scoring contracts preserved.",
+  "solver": {
+    "method": "L-BFGS-B",
+    "jac": true,
+    "bounds": "unitbox active coordinates only",
+    "maxcor": 16,
+    "maxls": 12,
+    "maxiter": [
+      10,
+      10,
+      10,
+      70
+    ],
+    "ftol": 0.0,
+    "gtol": 1e-12,
+    "maxfun": "infinity; no call-count stopping cap"
+  },
+  "transactions": [
+    "Exact-u/phase/tau snapshot cache; FG never publishes. Cached requests still checkdeadline/log hits.",
+    "Phase initial is nottrial; at most12NEW full trial calls between commits including internal libraryrestart; thirteenth refused beforeevaluation; cachehit does not resetcounter.",
+    "Only NEW_X callback with exactqualifiedcachedrecord can commit, after explicit oldgradient\u00b7actualdelta slope<0/strictFdecrease/Armijo1e-4/feasibility/finite/phaseidentity/deadline checks.",
+    "No library result.x/success/nit is used as an accepted model; librarymetadata descriptive only.",
+    "Root final clarification: zeroaccepted PG1e-12 only when GLOBALaccepted0; once GLOBALaccepted>0, each CURRENTphaseobjective recomputed at lastcommittedu maypassPG<=1e-4 even with0phaseaccepted.",
+    "EqualF/nonzeroDelta never publishescandidate orcountsaccepted; only OLDcurrentphasePG under GLOBALthreshold may permit stopping atOLD, otherwiseincomplete.",
+    "Numericalfail/expiredcallback/13thnewtrial/premature librarysuccess withoutownPG/cap remainsINCOMPLETE; no NaN/fakegradient retry or automaticfallback."
+  ],
+  "unchanged": "Coldseed405/sourceboxes/wholepredictor; warm10+10+10/hard70 MAX100; entry-origin240TOTALseconds includingcache/30secondprobe reserve/210learning/300externalworker; all12Jpanel*2^-k unnormalized probes+1e-4; root1e-8/SPD1e-10; rawMSE20%externalendpoint.",
+  "interfaces": {
+    "fit": "fit(fields,config)->state|None,report",
+    "predict": "newfit_version then frozenS.predict",
+    "solver_phase": "SolverPhase(...).fun/callback/run/report; cache+current+new_trials ownedperphase",
+    "budget": "newmodule clock/evaluate bindings; immutable parentinit only",
+    "reports": "stagesFG_requests/cachehits/callback_receipts/librarymetadata; accepted step old/newF/slope/Armijobound/u/evaluationIDs/newtrialcount; exactreturnedJprobes and descriptive rawR"
+  },
+  "developer_checks": {
+    "status": "PASS_FOR_NAMED_CONTRACTS_NOT_SCIENTIFIC_GAIN",
+    "genuine_bound_QP": {
+      "status": "QUALIFIED",
+      "known_KKT": [
+        0.0,
+        0.55
+      ],
+      "actual_first2": [
+        0.0,
+        0.5499999971757573
+      ],
+      "accepted_steps": 5,
+      "stage_accepted": [
+        5,
+        0,
+        0,
+        0
+      ],
+      "global_accepted_PG_semantics": true,
+      "strict_callback_Armijo": true,
+      "actual_SciPy_options_spy": [
+        {
+          "method": "L-BFGS-B",
+          "jac": true,
+          "options": {
+            "maxcor": 16,
+            "maxls": 12,
+            "maxiter": 10,
+            "ftol": 0.0,
+            "gtol": 1e-12,
+            "maxfun": "infinity"
+          }
+        }
+      ]
+    },
+    "duplicate_FG_snapshot_integrity": true,
+    "new12triallimit_across_restart": true,
+    "thirteenth_not_evaluated": true,
+    "false_success_resultx_notpublished": true,
+    "late_callback_notcommitted": true,
+    "actual_cold_fixture": {
+      "input": "Onlyinvented8sites/two3site sources+2querysites/4patchtokens/8channels/3genes; noactualH/countloads",
+      "status": "QUALIFIED",
+      "stop_reason": "ALL_PHASES_COMPLETE",
+      "seconds": 23.687999999994645,
+      "accepted_steps": 100,
+      "stage_accepted": [
+        10,
+        10,
+        10,
+        70
+      ],
+      "stage_status": [
+        "ACCEPTED_CAP",
+        "ACCEPTED_CAP",
+        "ACCEPTED_CAP",
+        "ACCEPTED_CAP"
+      ],
+      "complete_evaluations": 157,
+      "FG_requests": 144,
+      "FG_cachehits": 4,
+      "rejected_trials": 40,
+      "Jprobe_maxdecrease": 5.981283353926957e-06,
+      "all12returnedJprobes": true,
+      "exact_probe_u": true,
+      "savednewH_npz_exact": true,
+      "unsupported_zero": true
+    },
+    "total_seconds": 23.76600000000326,
+    "os_available_bytes": 3307503616,
+    "private_bytes": 793411584,
+    "peak_pagefile_bytes": 797614080,
+    "torch": "2.6.0+cu124",
+    "scipy": "1.16.3",
+    "dtype_device": "CPUfloat64",
+    "blas_threads": 1
+  },
+  "preserved_history": "R2/R3/R4 sources/checkers/outcomes unchanged; earlyQP prior phase-local threshold check producedincomplete, root correctedGLOBALaccepted semantics beforefreeze. No failedtheta reused. No actual real-data study.",
+  "limitations": [
+    "Independent new-source/checker journaladmission pending; no realfit/card/release/scientificbenefit.",
+    "Established L-BFGS-B is numerical repair ofwholelearning, not the scientific innovation or guarantee of adequatefit.",
+    "Exact strictfloatingArmijo or12newcall/time limits may still causeincomplete; Jprobes are directional finite adequacy not globalstationarity.",
+    "SourceH+denoisedRNAfield/privateartifact, capture/registration/source2ensemble limitations remain unchanged."
+  ],
+  "boundaries": "Only NEW R5source/note; no frozen source/canonical/Git/journal/parked7 mutation.",
+  "scientific_evidence": false
+}

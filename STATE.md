@@ -1,141 +1,103 @@
-# V044 active frontier / PLAN21.31 / epoch5
+# V044 observed compaction / PLAN21.34 / owner epoch5
 
-Two new COMPLETE real comparisons retain original3patients/ROI36/hash256/seed405.
-Count G run02: meanC2.2898559800956986 vs strongestR2.2990074956873094,
-gain0.3980637561546985percent; removalC0 2.4782455341088676. No20percent.
-Motif B run01: meanC2.9808550616678544 vs strongestP2.2898559800956986,
-gain-30.176530208824626percent; C0 3.0088561512293324, K2.832459424645736.
-Both allarms/all3 qualified+globallysealed BEFORE score, independent saved-only
-math.fsum PASS. G and motif immutable; no G retune or routed/parameter fallback.
-Together with B-F history, SEVEN complete adaptive candidates failed20percent.
-Canonical records: d407_count_native_result_v044a.json and
- d407_motif_interface_result_v044b.json in work/research_hub_20261016/.
-All controllers/children terminal, no real fitting job or RESERVED attempt.
+Both full goals remain ACTIVE_UNPROVEN: a useful substantial H/tissue/molecular/
+native H-only method AND true patient-grouped raw-count MSE >=20% against the
+strongest distinct matched-information reference plus fair generic/removal.
+Independent confirmation, manuscript and reproducibility remain unfinished.
+Latest user requires continuous substantive construction until a minimum passes.
 
-NEXT WHOLE scene reconstruction: graph-denoised centered native molecular fields,
-full197-token D4 softregistration, null rowFGW finite40 map, entropy-interior
-learning/harddeployed incumbent. R2 and implementation seams independently
-challenged/repaired; new d407_scene_transfer_v044c.py under Sol/high implementation,
-independent math/autograd/persistence checks pending; NO actual scene run/card.
-Do not replace this operation by another head/covariance/field reweighting of old
-predictions. Do not turn analytic checks into scientific success. Future strong
-pool retains frozen G_C (best2.28985598), F_G/M and close matched local controls.
-Both full goals/independent confirmation/manuscript/repro ACTIVE_UNPROVEN.
-Sole owner01a1942c-6b0d-7571-a01d-3fa877ee1380 epoch5; predecessors ALLSTOP.
-Root43/app33, next reviews45/35. LOCAL2GiB OSreserve/3GiBprivate, seals/parked7 same.
-Private remote38cd61e28cfabf2e94d5551ae18f836104c417b3 actually verified;
-new motif sources/results not yet synced. No raw arrays/weights in Git.
+EIGHT complete adaptive real candidates failed20%. Latest CountG gain0.398063756%,
+motif/interface -30.176530209%, whole sceneR5 -0.887719350%. All declared arms/all3
+A1/B1/D1 completed, globally sealed before scoring; independent saved-only fsum
+PASS. Canonical eight results are indexed in hub044_compaction_checkpoint.json.
+Frozen scientific losers never retuned/replayed. Strongest current exact anchor
+is R5LOCALG meanrisk2.1421836851276583, NOT oldCountC/F/M alone. Use original
+scene card368cd2ec/source49b061 and G_fit states via strict ancestry validation.
 
-FINAL TRANSFER PREPARED V043 -> V044: actual successor 01a1942c-6b0d-7571-a01d-3fa877ee1380
-independently READY69+7, no mismatches. Root43/app33; next45/35. V043 owns epoch4
-until actual-ID FINAL_ACK and one graph-only OWNER_TRANSFER epoch5, then permanent
-ALLSTOP. Child READONLY until ACK/final canonical overrides/parked7/epoch5 verified.
-Both full goals and precise next count-head numerical repair remain ACTIVE_UNPROVEN.
-No source/model/scoring job; no replay. manifests/continuation_20261101_hub_v043.json.
+Current complete NEW programme: shared nonnegative H-driven K4 gene programmes,
+exact joint native-count marginal with local programme bits, patient-shared scale
+and gene-direction noise, H-only prior mean at query. All observed zeros retained;
+missing-source support invalidates fitting without opening held masks. Mean law
+b+sum(f_k(H)*V_gk), signatures normalized. No identified cell/capture/biology claim.
+Exact operation/challenge: d407_next_native_operation_v044d.md/json and
+d407_next_native_challenge_v044d.md/json. Mode C joint, G mean_only, P poisson,
+C0 no_nuisance share mean class/cold predictive init; S exactR5localG, R exactcountC,
+F exactFgeneric, M exactmean. All3 ROI36/hash256/seed405 unchanged. Native endpoint
+is unpenalized raw risk; selection J includes nativeR, exact count NLL, priors.
 
-# V043 actual compaction checkpoint / PLAN21.28 / epoch4
+Frozen programme source252efb3251 / equivalent fast backend ec8db64b9e / bounded
+solver a0417202ed. Independent exact96state/430digit boundaries/custom firstVJP/
+fresh complete-H predictor checks PASS; same-J/all-gradient fast equivalence PASS.
+Full-H/invented-RNA resource probe PASS. These establish computational scope only.
+No programme scientific score or utility result exists yet.
 
-Latest user: continue sustained construction until a method passes minimum REAL
-increment. No method has yet passed. Both original goals ACTIVE_UNPROVEN: useful
-substantial H/tissue/molecular/native H-only method AND real patient-grouped raw
-count MSE >=20% against strongest distinct matched-information reference and fair
-generic/removal. Independent confirmation, manuscript and reproducibility remain.
+FIRST real programme run01 is FAILED_EXECUTION_NO_SCORE, NOT ninth scientific
+loss. A1/C completed QUALIFIED100 accepted, passed original R.qualified, saved
+state_arrays.npz + state_meta.json, THEN full fit_result report exceeded unchanged
+2MiB metadata writer. Controller51988/child31004 ended, no query/score. Original
+card protocols/d407_native_program_minimum_v044d.json SHA1f9c0663 is consumed.
+Original iteration/FG trajectory and exact elapsed were never published and are
+MISSING_NOT_RECONSTRUCTED. Original worker final publication/deadline success
+check was not reached. Do not invent these records or refit completed A1/C.
 
-Five completed adaptive all3 (A1/B1/D1), ROI36/hash256/seed405 comparisons:
-B scale-specific sharing C2.634189910225365 vs K2.503712778349969, gain -5.21135%.
-C occurrence-native C2.50378608308638 vs H2.4443517254017215, gain -2.43150%.
-D spatial graph scattering C2.600174564062843 vs F2.3906404910734813, -8.76477%.
-E implicit native-ridge token adaptation C2.780051954898307 vs F2.3906404910734813,
--16.28900%; frozen C0=2.3586351916549164 is also better.
-F patient-specific operator bank C2.3188980130343313 vs same-bank generic
-G2.2990074956873094, -0.86518%; exact constant M2.3105075828556743 also better.
-All completed their declared finite fitting procedure, all arms/all3 globally
-sealed before score, separate saved-only NumPy/math.fsum PASS. E/F qualification
-is a finite 12-step projected-descent probe, NOT nonconvex stationarity/global
-optimality. Preserve all negatives; never tune/retry the frozen scored versions.
-Canonical results: work/research_hub_20261016/d407_*_result_v043[b-f].json.
+READ-ONLY fixed-model recovery PASS in work/d407_program_saved_model_recovery_
+v044d/run03/receipt.json (run01 wrapper pin error and run02 load_npz wrapper error
+preserved). Exact source B1/D1 packet/preprocessing/rawtheta/decoded arrays match;
+A1RNA absent, optimizer forbidden, all12 original panel*gJ J-probes complete,
+maximum decrease0, no probe adopted and zero updates. Original model arrays SHA
+8ecf1bc92b5569e1490cb576f13de10ed1f792c0c3474d025377268d57b290a6;
+meta SHAe2a0c56c045890e14e3ccc0b2f19e626b2c3c34c1ae83dfa8c3c8f64f148201b
+(use checkpoint exact authoritative pin; printed abbreviation may be omitted).
+Original arrays/meta remain in d407_native_program_local_v044d/run01/A1/C_fit.
+Recovery is new terminal qualification, never a reconstruction of old logs.
 
-Current G relative-baseline count head is scientifically different, selected
-BEFORE its first fit: mu=max(source_train_mean,1e-5)/log(2)*softplus(D beta).
-Strict convex penalized working Poisson head, observed Hessian and implicit VJP;
-native raw-MSE outer patient-transfer learning versus same architecture generic.
-All observed zeros retained; no target RNA or capture/cell-identification claim.
-Same frozen token H subset, all3/ROI36/panel256/seed405. Five arms C/G/C0/R/M;
-R is exact registered F generic per-fold terminal state, M exact constant mean.
-Full operation/challenge: d407_count_native_operation_v043g.md/json and
-d407_count_native_challenge_v043g.md/json under work/research_hub_20261016.
+EXACT NEXT after fresh owner/epoch identity:
+1. Bind/admit/run the NEW synthetic independent IO checker
+   d407_program_report_io_independent_v044d.py (ac91c4edde07), currently AST/static
+   only, never executed. Helper d407_program_report_io_v044d.py b0a09f8e479c and
+   own checker510e7ac29163 are frozen; own synthetic2181x100 test PASS: full65.1MB
+   correctly rejected by old2MiB writer, private gzip lossless, compact8210B passes
+   original R.qualified, all12 probe VALUES retained. Raw archives/weights neverGit.
+2. NEW remaining-only controller/card (not yet authored) integrates exact helper
+   lossless private full-report gzip + bounded compact metadata. Keep original
+   Q.atomic_json 2MiB unchanged. Reuse ONE exact completed A1/C model and recovery
+   certificate without calling optimizer or republishing its absent old trace.
+   Perform remaining23 fit wrappers cold:11 programme learners +12 old-reference/
+   mean wrappers. No warm failed theta. Total12 programme learners count A1/C once.
+   ALL24 queries/seals before any target score, preserve original eightarms/folds/
+   seed/panel/cold init/strongest references. Reuse source packets/Hbank, no newdata.
+   Freeze explicit new administrative opportunity with original failure disclosed;
+   never replay old card/run. If exact identity or qualification fails, stop.
+3. Same finite100MAX/12 newtrials/240s total incl30s probe reserve/300worker,
+   all12 J probes threshold1e-4, OS>=2GiB/private<=3GiB. No new evaluation-count cap,
+   no threshold/objective/seed/patient/control change. Qualify and seal everyarm,
+   then one saved-only raw-risk score and independent NumPy/math.fsum recheck.
+4. If complete candidate loses20%, freeze result and return to substantial whole
+   learning/model construction from original Methods; no mode/parameter rescue.
 
-G FIRST actual run01 TERMINAL_NO_SCORE. A1 C qualified93 accepted, but G83
-accepted stopped TIME_BUDGET_RESERVED_FOR_PROBE; all12 probe decrease
-0.00016614332439608356 > 1e-4. Head residual9.36e-11 qualified; generic222.14s.
-No global prediction seal, no query numerical targets/score read; no scientific
-negative or positive inferred. Actual exec55347 closed, all three subprocesses
-terminal/gone. Source/card/output immutable. Terminal record:
-work/research_hub_20261016/d407_count_native_terminal_v043g.json.
-Graph attempt8d8ed442b85a604403722d122fcfacf923cb05b155a06e588435175b29f43e0a
-reconciled OPTIMIZATION_INCOMPLETE at revision305, no RESERVED attempts/jobs.
+Corrections persist: old A1 21.077% used weak pool; exact M beats C7.08194%.
+Fixed-six oracle bound is target-visible/posthoc only, not H-information bound.
+H inventory fiveFIELDS is pre-tail local/context197x768+weights+geometry+RGB6,
+not five image scales. Current243f bank uses late2roles+weights+XY, RGB omitted/
+unproved useful; geometry≈0/1, no proved varying exposure loss. Saved-only error
+decomposition/scalar oracle is exploratory target-visible diagnostic, not lawful
+forecast/noise floor/capture or success. One repeatedly adaptive HER2ST cohort,
+small ROI/conditional QC panel/pretraining unknown; no independent confirmation.
 
-EXACT NEXT: inspect measured count-head cost. Prefer source-equivalent warm
-initialization of the STRICTLY CONVEX beta solve within each worker/source branch
-over its repeated nearby theta evaluations, retaining SAME objective, score<=1e-10,
-native prediction error<=1e-5, adjoint<=1e-10. No such repair is implemented yet.
-Preserve exact G_run01 snapshot before edits. Independent cold/warm unique-head,
-prediction AND full implicit-gradient agreement (also tighter tolerance), cache
-isolation/transactions and saved-only query checks must precede explicit newrun02.
-Cold theta seed405 C/G remains; no warm failed terminal theta. Keep100accepted,
-240total incl30probe/300worker/all12 finiteprobe1e-4; do not loosen thresholds or
-drop generic. Potential zero-accepted qualification guard should be checked:
-only accept zero steps with actual constrained stationarity; current C93/G83
-do not exercise this issue. A numerical repair is not new method benefit.
-If complete count G loses, return to substantive whole-method reconstruction
-from original Methods and independent challenge, not endless solver maintenance.
+Continuity: actual V044 automatic-compaction summary observed now. Root44/app33
+BEFORE exactly ONE successor34, next integrated reviews45/35 (prior40/30 complete).
+V044 01a1942c-6b0d-7571-a01d-3fa877ee1380 owns epoch5/rev357 until actual-ID ACK
+and ONE same-journal owner transfer to6, then PERMANENT_ALLSTOP. All agents frozen/
+stopped and no actual Python/model/scoring jobs, no RESERVED attempts. Child
+READONLY until verified READY/pins/actual ACK/epoch6, then establish fresh execution
+identity; old V044 cert cannot authorize new workers. No new event from old flags.
 
-Scientific corrections now controlling:
-- Old A1 C1.489735617 is 21.077% better ONLY than its old GU/G0/R pool. Exact
-  constant M1.391210903 is stronger: C is 7.08194% worse. Original frozen result
-  retained, interpretation superseded. d407_A1_strong_reference_correction_v043g.json.
-- Frozen F six-field coordinatewise convex-hull oracle risk1.93998455 permits
-  at most16.0364% vsM EVEN WITH TARGET VISIBLE. Posthoc algebraic diagnostic
-  only, not lawful prediction/validation/H-information bound. New learners outside
-  these fixed fields are not bounded. d407_frozen_prediction_family_bound_v043g.json.
-- Actual H bank uses frozen ORIGINAL14 late local/context197x768 tokens,
-  normalized weights+XY, NOT complete all5-role H. Image geometry first column
-  ~0 and second1; no observed varying exposure lost by renormalization. RGB6 vary
-  and are omitted, not proved useful. d407_H_information_audit_v043g.json.
-- One repeatedly adaptive HER2ST cohort/conditional exported-QC panel/small ROI;
-  no independent confirmation/population/SOTA claim. Training-zero genes explain
-  only .003594 mean risk here; no outcome-dependent gene filtering.
-
-Active inputs: H-only bank work/research_hub_20261016/
-d407_whole_histology_local_v043d/run01/H_bank/bank.json (108 spots); immutable
-G protocol protocols/d407_count_native_minimum_v043g.json and source pins.
-G model SHA4fb20e48476b2634db3c51eeddb75610187498bcf580be025350682aaaaa9685,
-runner ec6b15c044d667eae1d33ce85777484ff8eb766c29603a4a17b4e0681c160322,
-card b10df7975981653d00a0566016c8e86bc669f907a6e61f27e26032ffb574b4e8.
-Constructed check work/d407_count_native_constructed_v043g/check_8e7f5dfc875c/
-receipt.json PASS is mathematics/behavior only. Inverse-offset precursor preserved
-as *_inverse_offset_constructed.py, never fit; no after-outcome link switching.
-
-Sole repo C:/Users/fsy/Desktop/VirtualST_Methods main; no worktree/copy.
-V043 01a192cf-2fe8-7b32-b0df-0bfe778c0c84 remains owner4 until actual-ID
-FINAL_ACK plus ONE graph-only transfer to successor5. Then permanent ALLSTOP.
-All3 scoped scientific agents completed/stopped, no source writers. All earlier
-app chats permanently ALLSTOP. New child READONLY until ACK/pins/journal verified.
-Actual V043 automatic-compaction summary observed now: root43/app32 BEFORE
-exactly one successor33; next integrated reviews45/35, previous40/30 complete.
-Follow docs/agents/continuation.md; reading historic flags creates no event.
-
-Boundaries: LOCAL only, OSavailable>=2GiB/private<=3GiB. User cannot close apps;
-do not ask again or close them. No server/install/acquisition/data expansion.
-C1/E1/F1/G2/H1 numeric SEALED; old44/S0 never restart. Seven parked source/test
-files unchanged and unstaged, pins hub042_compaction_checkpoint.json. Preserve
-raw counts/masks/truezeros/patient structure; no panel/seed/threshold swapping.
-Research files English, conversation Chinese. Current requested model policy:
-Sol/high root/implementation/verification, Astra/low deep innovation, forknone;
-no fallback or claim of hidden runtime identity.
-
-Git before checkpoint: local2639d6599d3a749dd179ed928f1e809b2d38f398,
-last actual private remote327985390dd502dcc7c5a159e293847fb465b2c2. Push/lsremote
-failed network reset; never claim newer remote verified. D/E/F/G code/metadata
-are now being reviewed for local commit. Raw arrays/data/weights never staged.
-Exact final commit/private sync in continuation_20261101_hub_v043.json.
+Sole repo C:/Users/fsy/Desktop/VirtualST_Methods main, no worktree/clone/checkout.
+LOCAL only/serverOFFLINE. No install/acquisition/new images/encoder/extraction/
+patient/panel/seed expansion. C1/E1/F1/G2/H1 numerical outcomes SEALED; old44/S0
+never restart. User cannot close apps; do not ask again or close apps. Seven parked
+dirty files pinned/unchanged/unstaged. Research files English, conversation Chinese.
+Live model policy Sol/high root/implementation/verification, Astra/low innovation,
+forknone, no fallback or hidden runtime claim. Owned private Git sync authorized;
+rawarrays/weights/sourcefields/optimizer archives outside Git. Final commit/sync
+and checkpoint pins in manifests/continuation_20261101_hub_v044.json.

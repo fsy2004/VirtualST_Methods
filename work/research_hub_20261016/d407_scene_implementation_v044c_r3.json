@@ -1,0 +1,130 @@
+{
+  "schema": "d407.scene_implementation.v044c_r3",
+  "status": "IMPLEMENTED_NAMED_DEVELOPER_CHECKS_ONLY",
+  "source": {
+    "path": "work/research_hub_20261016/d407_scene_transfer_v044c_r3.py",
+    "sha256": "029a4284bd4ac7312082350cb010460f7f839ab021c2e1a2124e90566c8bf0c0"
+  },
+  "immutable_prediction_base": {
+    "path": "work/research_hub_20261016/d407_scene_transfer_v044c.py",
+    "sha256": "3fae828aecf11ab1198eb69a1c07407b3f77e9bedabdd98c41612f2336215fb4"
+  },
+  "specification": "Final R3 controlling corrections plus root removal of accidental evaluation cap BEFORE sourcefreeze/realdata.240 is TOTAL SECONDS incl30secondprobe reserve; no callcap.",
+  "changes": [
+    "Delegate full R2 H costs/source fields/40map/savedquery unchanged; no oldsource edits or monkeypatch.",
+    "Exact hard-gamma b/A composite derivative in interior; saturation/boundary derivative0; rawclip<=0 derivative0; BOTH rawR andJ gradients.",
+    "Unit-box L-BFGS10; reset each warm10/10/10/hard70 phase; hard starts best accepted hardJ; warm trajectory continues.",
+    "Strict Armijo12 with badcurvature skip; rejected/expired trials cannot publish accepted state/incumbent.",
+    "MAX100 accepted, phaseinitial PGinfinity<=1e-12 enables0steps, afteraccepted PG<=1e-4; failed search/time is incomplete.",
+    "Entry-origin240s includingH/cache/saving,30sreserve means210slearning; external300watchdog not usable learning time; NO optional model-evaluation cap, all calls charged/recorded with finite1217 theoretical bound.",
+    "ReturnedbestJ exact reevaluation and12original probes u-lenpanel*2^-k*g_R, no normdivision/.01factor/adoption; maxrelative rawdecline<=1e-4.",
+    "Old prediction schema plus fit_version/R3 solvermetadata; PRIVATE source artifacts OUTSIDE GIT."
+  ],
+  "interfaces": {
+    "fit": "fit(fields,config)->state|None,report; QUALIFIED or OPTIMIZATION_INCOMPLETE; mode/panel/seed405; default240seconds with fixed30secondreserve",
+    "predict": "predict(state,h,config) verifiesR3 version then S.predict",
+    "helpers": [
+      "hard_profile",
+      "coordinates",
+      "theta_from_unit",
+      "evaluate",
+      "projected_norm",
+      "lbfgs_direction",
+      "boundary_filter",
+      "EvaluationBudget",
+      "optimize"
+    ],
+    "evaluate": "One complete shared l/j evaluation returns F/g,R/g_R,J/g_J,gamma/root/field diagnostics",
+    "optimize": "Cold initialize only; problem/mode/config/start_time/budget ->theta|None,gamma|None,report"
+  },
+  "inactive_parameters": {
+    "local": [
+      10,
+      13,
+      14
+    ],
+    "unsmoothed": [
+      11
+    ],
+    "scene": [],
+    "same_orientation": []
+  },
+  "developer_checks": {
+    "status": "PASS_FOR_NAMED_BEHAVIOR_NOT_SCIENTIFIC_GAIN",
+    "input": "Only invented8sites/two3site sources+2querysites/4patchtokens/8inputchannels/3genes; no actualH/count loads",
+    "hard_gamma_interior_clipped_chain_FD_error": 4.666017572318992e-11,
+    "preserved_before_correction": {
+      "status": "OPTIMIZATION_INCOMPLETE",
+      "stop_reason": "LEARNING_EVALUATIONS_RESERVED_FOR_PROBE",
+      "seconds": 33.5,
+      "accepted_steps": 80,
+      "warm30_hard50": true,
+      "complete_evaluations": 223,
+      "all12probes": true,
+      "maximum_relative_raw_risk_decrease": 0.00017450389093482958,
+      "reason": "Accidental240-evaluation cap corrected prefreeze by root; oldincomplete preserved; nofailedtheta reuse."
+    },
+    "actual_constant": {
+      "status": "QUALIFIED",
+      "accepted_steps": 0,
+      "phase_statuses": [
+        "STATIONARY",
+        "STATIONARY",
+        "STATIONARY",
+        "STATIONARY"
+      ],
+      "complete_evaluations": 17,
+      "all12strongprobes": true,
+      "genuine_PG0": true,
+      "newH_npz_roundtrip_exact": true,
+      "prediction_constant_error": 4.440892098500626e-16
+    },
+    "actual_nonconstant_cold": {
+      "status": "OPTIMIZATION_INCOMPLETE",
+      "stop_reason": "RAW_RISK_PROBE_INCOMPLETE_OR_FAILED",
+      "seconds": 43.062999999994645,
+      "accepted_steps": 100,
+      "stage_accepted": [
+        10,
+        10,
+        10,
+        70
+      ],
+      "stage_status": [
+        "ACCEPTED_CAP",
+        "ACCEPTED_CAP",
+        "ACCEPTED_CAP",
+        "ACCEPTED_CAP"
+      ],
+      "complete_evaluations": 288,
+      "rejected_trials": 171,
+      "maximum_relative_raw_risk_decrease": 0.0003725000935126637,
+      "all12returnedincumbent_strongprobes": true,
+      "strict_Armijo_receipts": true,
+      "probe_u_exact_from_returned_rawgradient": true
+    },
+    "orchestration": {
+      "rejectedtrial_cannot_publish_betterhardJ": true,
+      "strict_accepted_steps": 1,
+      "rejected_trials": 1,
+      "selected_evaluation": 3,
+      "entrydeadline_notreset": true,
+      "expired_eval_charged_notcommitted": true
+    },
+    "total_seconds": 45.703000000008615,
+    "os_available_bytes": 3244875776,
+    "private_bytes": 738430976,
+    "peak_pagefile_bytes": 738811904,
+    "torch": "2.6.0+cu124",
+    "device": "CPU float64",
+    "blas_threads": 1
+  },
+  "limitations": [
+    "Independent new-source admission/checks pending; no real data fit/card/release.",
+    "Finite PG/probe adequacy is local/directional, not a globaloptimum or useful native benefit.",
+    "Synchronous operations checked before/after; late operation cannot publish qualified state. Caller must enforce external300s watchdog.",
+    "All prior R2 information/graph/capture/registration/source2-cardinality limitations persist."
+  ],
+  "boundaries": "Only NEW R3source/note; frozenR2/motif/KRR/G/canonical/Git/journal/parked7 unchanged.",
+  "scientific_evidence": false
+}

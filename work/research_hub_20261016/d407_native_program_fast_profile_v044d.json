@@ -1,0 +1,730 @@
+{
+  "schema": "d407.native_program.fast.profile.v044d",
+  "kind": "ONE_ENTIRELY_SYNTHETIC_N36_G256_LIKELIHOOD_DETAILS",
+  "seed": 405,
+  "shape": {
+    "sites": 36,
+    "genes": 256,
+    "programs": 4,
+    "local_states": 32,
+    "patient_states": 3
+  },
+  "old_source_sha256": "252efb3251bfe9299c938c8024f8c195d5ed51817fa73e9eafd0c43ca0a68597",
+  "seconds": 1.625,
+  "profile": [
+    {
+      "file": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_native_program_v044d.py",
+      "line": 120,
+      "name": "likelihood_details",
+      "primitive_calls": 1,
+      "calls": 1,
+      "total_seconds": 0.0431035,
+      "cumulative_seconds": 1.6247281
+    },
+    {
+      "file": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_native_program_v044d.py",
+      "line": 61,
+      "name": "paired_score",
+      "primitive_calls": 240,
+      "calls": 240,
+      "total_seconds": 0.072438,
+      "cumulative_seconds": 0.9179129
+    },
+    {
+      "file": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_native_program_v044d.py",
+      "line": 30,
+      "name": "fsum_axis",
+      "primitive_calls": 1446,
+      "calls": 1446,
+      "total_seconds": 0.0236125,
+      "cumulative_seconds": 0.8271084000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.fsum>",
+      "primitive_calls": 55188,
+      "calls": 55188,
+      "total_seconds": 0.7966078000000001,
+      "cumulative_seconds": 0.7966078000000001
+    },
+    {
+      "file": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_native_program_v044d.py",
+      "line": 96,
+      "name": "patient_marginal",
+      "primitive_calls": 1,
+      "calls": 1,
+      "total_seconds": 0.0002235,
+      "cumulative_seconds": 0.5391673
+    },
+    {
+      "file": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_native_program_v044d.py",
+      "line": 74,
+      "name": "_decimal_patient",
+      "primitive_calls": 2,
+      "calls": 2,
+      "total_seconds": 0.0251648,
+      "cumulative_seconds": 0.5388841000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'exp' of 'decimal.Decimal' objects>",
+      "primitive_calls": 6922,
+      "calls": 6922,
+      "total_seconds": 0.46792750000000005,
+      "cumulative_seconds": 0.46792750000000005
+    },
+    {
+      "file": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_native_program_v044d.py",
+      "line": 40,
+      "name": "atanhc",
+      "primitive_calls": 240,
+      "calls": 240,
+      "total_seconds": 0.0655515,
+      "cumulative_seconds": 0.07360090000000001
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\einsumfunc.py",
+      "line": 1244,
+      "name": "einsum",
+      "primitive_calls": 196,
+      "calls": 196,
+      "total_seconds": 0.000182,
+      "cumulative_seconds": 0.0382867
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy._core._multiarray_umath.c_einsum>",
+      "primitive_calls": 196,
+      "calls": 196,
+      "total_seconds": 0.038104700000000005,
+      "cumulative_seconds": 0.038104700000000005
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'ln' of 'decimal.Decimal' objects>",
+      "primitive_calls": 436,
+      "calls": 436,
+      "total_seconds": 0.029713200000000002,
+      "cumulative_seconds": 0.029713200000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.sum>",
+      "primitive_calls": 920,
+      "calls": 920,
+      "total_seconds": 0.0074729,
+      "cumulative_seconds": 0.0233788
+    },
+    {
+      "file": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_native_program_v044d.py",
+      "line": 47,
+      "name": "tanhc",
+      "primitive_calls": 240,
+      "calls": 240,
+      "total_seconds": 0.0052087,
+      "cumulative_seconds": 0.012756600000000002
+    },
+    {
+      "file": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_native_program_v044d.py",
+      "line": 78,
+      "name": "<lambda>",
+      "primitive_calls": 4682,
+      "calls": 4682,
+      "total_seconds": 0.0017336,
+      "cumulative_seconds": 0.006976700000000001
+    },
+    {
+      "file": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_native_program_v044d.py",
+      "line": 42,
+      "name": "<genexpr>",
+      "primitive_calls": 1680,
+      "calls": 1680,
+      "total_seconds": 0.006318000000000001,
+      "cumulative_seconds": 0.006318000000000001
+    },
+    {
+      "file": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_native_program_v044d.py",
+      "line": 54,
+      "name": "logcosh",
+      "primitive_calls": 240,
+      "calls": 240,
+      "total_seconds": 0.0057178,
+      "cumulative_seconds": 0.005991300000000001
+    },
+    {
+      "file": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_native_program_v044d.py",
+      "line": 49,
+      "name": "<genexpr>",
+      "primitive_calls": 1680,
+      "calls": 1680,
+      "total_seconds": 0.0054542,
+      "cumulative_seconds": 0.005737900000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.array>",
+      "primitive_calls": 1453,
+      "calls": 1453,
+      "total_seconds": 0.005320500000000001,
+      "cumulative_seconds": 0.005320500000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method from_float>",
+      "primitive_calls": 4682,
+      "calls": 4682,
+      "total_seconds": 0.0052431000000000005,
+      "cumulative_seconds": 0.0052431000000000005
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 2548,
+      "name": "all",
+      "primitive_calls": 480,
+      "calls": 480,
+      "total_seconds": 0.0006341000000000001,
+      "cumulative_seconds": 0.0043726
+    },
+    {
+      "file": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_native_program_v044d.py",
+      "line": 88,
+      "name": "<genexpr>",
+      "primitive_calls": 7128,
+      "calls": 7128,
+      "total_seconds": 0.00385,
+      "cumulative_seconds": 0.00385
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 86,
+      "name": "_wrapreduction_any_all",
+      "primitive_calls": 480,
+      "calls": 480,
+      "total_seconds": 0.0011466,
+      "cumulative_seconds": 0.0037385
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'reduce' of 'numpy.ufunc' objects>",
+      "primitive_calls": 493,
+      "calls": 493,
+      "total_seconds": 0.0027725000000000002,
+      "cumulative_seconds": 0.0027725000000000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'reshape' of 'numpy.ndarray' objects>",
+      "primitive_calls": 2895,
+      "calls": 2895,
+      "total_seconds": 0.0026519,
+      "cumulative_seconds": 0.0026519
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.lgamma>",
+      "primitive_calls": 8954,
+      "calls": 8954,
+      "total_seconds": 0.0022173,
+      "cumulative_seconds": 0.0022173
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\numeric.py",
+      "line": 679,
+      "name": "flatnonzero",
+      "primitive_calls": 255,
+      "calls": 255,
+      "total_seconds": 0.0005896,
+      "cumulative_seconds": 0.0021651
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.asarray>",
+      "primitive_calls": 2175,
+      "calls": 2175,
+      "total_seconds": 0.0009266000000000001,
+      "cumulative_seconds": 0.0009266000000000001
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1993,
+      "name": "nonzero",
+      "primitive_calls": 255,
+      "calls": 255,
+      "total_seconds": 0.0001376,
+      "cumulative_seconds": 0.0008439000000000001
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 48,
+      "name": "_wrapfunc",
+      "primitive_calls": 255,
+      "calls": 255,
+      "total_seconds": 0.0001873,
+      "cumulative_seconds": 0.0007063000000000001
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1879,
+      "name": "ravel",
+      "primitive_calls": 255,
+      "calls": 255,
+      "total_seconds": 0.000272,
+      "cumulative_seconds": 0.0006717
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.sqrt>",
+      "primitive_calls": 726,
+      "calls": 726,
+      "total_seconds": 0.0004738,
+      "cumulative_seconds": 0.0004738
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'copy' of 'numpy.ndarray' objects>",
+      "primitive_calls": 432,
+      "calls": 432,
+      "total_seconds": 0.000469,
+      "cumulative_seconds": 0.000469
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'nonzero' of 'numpy.ndarray' objects>",
+      "primitive_calls": 255,
+      "calls": 255,
+      "total_seconds": 0.000442,
+      "cumulative_seconds": 0.000442
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.max>",
+      "primitive_calls": 219,
+      "calls": 219,
+      "total_seconds": 0.00041170000000000003,
+      "cumulative_seconds": 0.00041170000000000003
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 2304,
+      "name": "sum",
+      "primitive_calls": 3,
+      "calls": 3,
+      "total_seconds": 1.98e-05,
+      "cumulative_seconds": 0.0003459
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 66,
+      "name": "_wrapreduction",
+      "primitive_calls": 3,
+      "calls": 3,
+      "total_seconds": 5.41e-05,
+      "cumulative_seconds": 0.0003215
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.factorial>",
+      "primitive_calls": 1440,
+      "calls": 1440,
+      "total_seconds": 0.0002837,
+      "cumulative_seconds": 0.0002837
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'ravel' of 'numpy.ndarray' objects>",
+      "primitive_calls": 255,
+      "calls": 255,
+      "total_seconds": 0.0002335,
+      "cumulative_seconds": 0.0002335
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\einsumfunc.py",
+      "line": 1236,
+      "name": "_einsum_dispatcher",
+      "primitive_calls": 983,
+      "calls": 983,
+      "total_seconds": 0.0002064,
+      "cumulative_seconds": 0.0002064
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\numeric.py",
+      "line": 97,
+      "name": "zeros_like",
+      "primitive_calls": 3,
+      "calls": 3,
+      "total_seconds": 0.0001772,
+      "cumulative_seconds": 0.0001817
+    },
+    {
+      "file": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_native_program_v044d.py",
+      "line": 26,
+      "name": "guard",
+      "primitive_calls": 226,
+      "calls": 226,
+      "total_seconds": 0.00010980000000000001,
+      "cumulative_seconds": 0.000172
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'items' of 'dict' objects>",
+      "primitive_calls": 483,
+      "calls": 483,
+      "total_seconds": 0.0001676,
+      "cumulative_seconds": 0.0001676
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.log>",
+      "primitive_calls": 240,
+      "calls": 240,
+      "total_seconds": 0.000154,
+      "cumulative_seconds": 0.000154
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\numeric.py",
+      "line": 1493,
+      "name": "moveaxis",
+      "primitive_calls": 3,
+      "calls": 3,
+      "total_seconds": 5.0900000000000004e-05,
+      "cumulative_seconds": 0.0001375
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.isinstance>",
+      "primitive_calls": 264,
+      "calls": 264,
+      "total_seconds": 0.0001122,
+      "cumulative_seconds": 0.0001122
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'all' of 'numpy.ndarray' objects>",
+      "primitive_calls": 10,
+      "calls": 10,
+      "total_seconds": 1.9900000000000003e-05,
+      "cumulative_seconds": 0.0001095
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\multiarray.py",
+      "line": 115,
+      "name": "empty_like",
+      "primitive_calls": 723,
+      "calls": 723,
+      "total_seconds": 0.00010250000000000001,
+      "cumulative_seconds": 0.00010250000000000001
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\_methods.py",
+      "line": 64,
+      "name": "_all",
+      "primitive_calls": 10,
+      "calls": 10,
+      "total_seconds": 8.8e-06,
+      "cumulative_seconds": 8.960000000000001e-05
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 2543,
+      "name": "_all_dispatcher",
+      "primitive_calls": 480,
+      "calls": 480,
+      "total_seconds": 8.83e-05,
+      "cumulative_seconds": 8.83e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.all>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "total_seconds": 9e-06,
+      "cumulative_seconds": 8.37e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.getattr>",
+      "primitive_calls": 255,
+      "calls": 255,
+      "total_seconds": 7.7e-05,
+      "cumulative_seconds": 7.7e-05
+    },
+    {
+      "file": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_native_program_v044d.py",
+      "line": 158,
+      "name": "<genexpr>",
+      "primitive_calls": 5,
+      "calls": 5,
+      "total_seconds": 5e-05,
+      "cumulative_seconds": 7.47e-05
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\multiarray.py",
+      "line": 403,
+      "name": "where",
+      "primitive_calls": 483,
+      "calls": 483,
+      "total_seconds": 7.22e-05,
+      "cumulative_seconds": 7.22e-05
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\numeric.py",
+      "line": 1431,
+      "name": "normalize_axis_tuple",
+      "primitive_calls": 6,
+      "calls": 6,
+      "total_seconds": 4.49e-05,
+      "cumulative_seconds": 7.02e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'append' of 'list' objects>",
+      "primitive_calls": 234,
+      "calls": 234,
+      "total_seconds": 6.97e-05,
+      "cumulative_seconds": 6.97e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.asanyarray>",
+      "primitive_calls": 255,
+      "calls": 255,
+      "total_seconds": 6.230000000000001e-05,
+      "cumulative_seconds": 6.230000000000001e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method time.monotonic>",
+      "primitive_calls": 226,
+      "calls": 226,
+      "total_seconds": 6.220000000000001e-05,
+      "cumulative_seconds": 6.220000000000001e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'sqrt' of 'decimal.Decimal' objects>",
+      "primitive_calls": 2,
+      "calls": 2,
+      "total_seconds": 3.7800000000000004e-05,
+      "cumulative_seconds": 3.7800000000000004e-05
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\numeric.py",
+      "line": 675,
+      "name": "_flatnonzero_dispatcher",
+      "primitive_calls": 255,
+      "calls": 255,
+      "total_seconds": 3.6400000000000004e-05,
+      "cumulative_seconds": 3.6400000000000004e-05
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1875,
+      "name": "_ravel_dispatcher",
+      "primitive_calls": 255,
+      "calls": 255,
+      "total_seconds": 3.1700000000000005e-05,
+      "cumulative_seconds": 3.1700000000000005e-05
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 1989,
+      "name": "_nonzero_dispatcher",
+      "primitive_calls": 255,
+      "calls": 255,
+      "total_seconds": 2.82e-05,
+      "cumulative_seconds": 2.82e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'disable' of '_lsprof.Profiler' objects>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "total_seconds": 1.79e-05,
+      "cumulative_seconds": 1.79e-05
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\numeric.py",
+      "line": 1480,
+      "name": "<genexpr>",
+      "primitive_calls": 12,
+      "calls": 12,
+      "total_seconds": 6.1e-06,
+      "cumulative_seconds": 1.69e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method decimal.localcontext>",
+      "primitive_calls": 2,
+      "calls": 2,
+      "total_seconds": 1.41e-05,
+      "cumulative_seconds": 1.41e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.lib.array_utils.normalize_axis_index>",
+      "primitive_calls": 6,
+      "calls": 6,
+      "total_seconds": 1.08e-05,
+      "cumulative_seconds": 1.08e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.sorted>",
+      "primitive_calls": 3,
+      "calls": 3,
+      "total_seconds": 8.1e-06,
+      "cumulative_seconds": 8.1e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.abs>",
+      "primitive_calls": 4,
+      "calls": 4,
+      "total_seconds": 7.2000000000000005e-06,
+      "cumulative_seconds": 7.2000000000000005e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method builtins.len>",
+      "primitive_calls": 24,
+      "calls": 24,
+      "total_seconds": 6.6e-06,
+      "cumulative_seconds": 6.6e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'transpose' of 'numpy.ndarray' objects>",
+      "primitive_calls": 3,
+      "calls": 3,
+      "total_seconds": 5.9e-06,
+      "cumulative_seconds": 5.9e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method '__exit__' of 'decimal.ContextManager' objects>",
+      "primitive_calls": 2,
+      "calls": 2,
+      "total_seconds": 5.3e-06,
+      "cumulative_seconds": 5.3e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method numpy.zeros>",
+      "primitive_calls": 4,
+      "calls": 4,
+      "total_seconds": 4.800000000000001e-06,
+      "cumulative_seconds": 4.800000000000001e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<method 'insert' of 'list' objects>",
+      "primitive_calls": 3,
+      "calls": 3,
+      "total_seconds": 1.8000000000000001e-06,
+      "cumulative_seconds": 1.8000000000000001e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method _operator.index>",
+      "primitive_calls": 6,
+      "calls": 6,
+      "total_seconds": 1.7e-06,
+      "cumulative_seconds": 1.7e-06
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\numeric.py",
+      "line": 1489,
+      "name": "_moveaxis_dispatcher",
+      "primitive_calls": 3,
+      "calls": 3,
+      "total_seconds": 1.4000000000000001e-06,
+      "cumulative_seconds": 1.4000000000000001e-06
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py",
+      "line": 2299,
+      "name": "_sum_dispatcher",
+      "primitive_calls": 3,
+      "calls": 3,
+      "total_seconds": 1.4000000000000001e-06,
+      "cumulative_seconds": 1.4000000000000001e-06
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.log10>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "total_seconds": 1.3e-06,
+      "cumulative_seconds": 1.3e-06
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\multiarray.py",
+      "line": 1085,
+      "name": "copyto",
+      "primitive_calls": 3,
+      "calls": 3,
+      "total_seconds": 6.000000000000001e-07,
+      "cumulative_seconds": 6.000000000000001e-07
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "name": "<built-in method math.ceil>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "total_seconds": 6.000000000000001e-07,
+      "cumulative_seconds": 6.000000000000001e-07
+    },
+    {
+      "file": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\numeric.py",
+      "line": 91,
+      "name": "_zeros_like_dispatcher",
+      "primitive_calls": 3,
+      "calls": 3,
+      "total_seconds": 5.000000000000001e-07,
+      "cumulative_seconds": 5.000000000000001e-07
+    }
+  ],
+  "logP": -16810.942557585757,
+  "scientific_evidence": false,
+  "no_actual_H_or_RNA": true
+}

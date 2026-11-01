@@ -1,0 +1,680 @@
+{
+  "schema": "d407.native_error_geometry.v044d",
+  "status": "SAVED_ONLY_TARGET_VISIBLE_POSTHOC_DIAGNOSTIC",
+  "inputs": [
+    {
+      "path": "work\\research_hub_20261016\\d407_scene_transfer_local_v044c\\run01\\score\\result.json",
+      "sha256": "89cb590676c1d963e9e01552982e12e43fa1e8aad427c87f91207a58beccba8a"
+    },
+    {
+      "path": "work\\research_hub_20261016\\d407_scene_transfer_local_v044c\\run01\\score\\A1_saved.npz",
+      "sha256": "a8c768942df80ac1b0832c7ee5c6d512283e63873e434b732bedf4eb5b817e12",
+      "expected_saved_sha256": "a8c768942df80ac1b0832c7ee5c6d512283e63873e434b732bedf4eb5b817e12"
+    },
+    {
+      "path": "work\\research_hub_20261016\\d407_scene_transfer_local_v044c\\run01\\score\\B1_saved.npz",
+      "sha256": "f7bbdf21f706b3874199d6fa8f92bb503e49330aa04c8e4aa888506fe25cdf9d",
+      "expected_saved_sha256": "f7bbdf21f706b3874199d6fa8f92bb503e49330aa04c8e4aa888506fe25cdf9d"
+    },
+    {
+      "path": "work\\research_hub_20261016\\d407_scene_transfer_local_v044c\\run01\\score\\D1_saved.npz",
+      "sha256": "170b6ab28adfa08ab399640b5de93c78dfc935cfbeb0ca36b7425f392aa3763e",
+      "expected_saved_sha256": "170b6ab28adfa08ab399640b5de93c78dfc935cfbeb0ca36b7425f392aa3763e"
+    }
+  ],
+  "reader": {
+    "path": "work\\research_hub_20261016\\d407_native_error_geometry_v044d.py",
+    "sha256": "e6938a63f03232caa3d3485c6aa39f3e1983420a9e24cc5988dc0ea3e6435bd6"
+  },
+  "card_sha256_recorded_in_frozen_result": "368cd2ec44c35b67d0aaf9c0e0dfd38a58c72f4076dbad1c22d6d90b3b8c8f3b",
+  "card_content_reopened": false,
+  "identity_verification": "NPZ SHA matches frozen result; card hash retained, same ordered256 panel across cases,36 unique savedIDs/case, masks/observedzeros matchresult. Actualcard file outside allowedinputs was NOTopened, so no independent card-ID/panel revalidation claimed.",
+  "scope": {
+    "cases": [
+      "A1",
+      "B1",
+      "D1"
+    ],
+    "arms": [
+      "C",
+      "G",
+      "C0",
+      "P",
+      "R",
+      "M"
+    ],
+    "genes": 256,
+    "all_genes_and_observed_true_zeros_included": true,
+    "unit": "raw_count_squared",
+    "primary_aggregation": "arithmetic mean of three patient observed-entry MSEs; no pooled-entry weighting or per-case reference oracle",
+    "independent_inference_unit": "patient, not spots/genes; adaptive3patient sample gives no independent confirmation"
+  },
+  "algebra": "For each gene use its OBSERVED mask: sum_g n_g/N*(mean(pred_g)-mean(y_g))^2 + sum_observed[((pred-mean_pred_g)-(y-mean_y_g))^2]/N; cross term theoretically0. Means are empirical withinpatient values, not true conditional means.",
+  "per_case": {
+    "A1": {
+      "metadata": {
+        "shape": [
+          36,
+          256
+        ],
+        "observed_entries": 9216,
+        "measured_zeros": 7295,
+        "missing_entries": 0,
+        "ordered_ids": [
+          "14x17",
+          "13x17",
+          "16x17",
+          "12x17",
+          "17x17",
+          "15x17",
+          "15x18",
+          "14x18",
+          "16x18",
+          "17x18",
+          "13x18",
+          "12x18",
+          "15x19",
+          "13x19",
+          "16x19",
+          "17x19",
+          "12x19",
+          "14x19",
+          "17x20",
+          "16x20",
+          "13x20",
+          "14x20",
+          "15x20",
+          "12x20",
+          "16x21",
+          "17x21",
+          "12x21",
+          "14x21",
+          "13x21",
+          "15x21",
+          "15x22",
+          "14x22",
+          "13x22",
+          "16x22",
+          "12x22",
+          "17x22"
+        ],
+        "ordered_ID_sha256": "5e8a6757ab321b57d0ba9d98b577c68100257bc99e97ad7b0d0bb2b2bed5f1c2",
+        "ordered_panel_sha256": "e3beff483d7bdf84c4f23f1980d4ecbf9c43e6b549716f7e29329ca722499405",
+        "mask_sha256": "f9de1ef79c9d385cf14b1a1b1fd761391f3e985ce004b1a5942cb94a9275ba17",
+        "mask_dtype": "bool",
+        "all256genes_retained": true,
+        "source_risks_unchanged": {
+          "C": 1.3839771584309268,
+          "G": 1.3839494474712108,
+          "C0": 1.381632811441591,
+          "P": 1.8849208635636667,
+          "R": 1.9383294611173136,
+          "M": 1.391210903053353
+        }
+      },
+      "arms": {
+        "C": {
+          "raw_mse": 1.3839771584309268,
+          "empirical_gene_mean_offset_mse": 0.7533184714101374,
+          "jointly_centered_site_residual_mse": 0.6306586870207894,
+          "cross_term_mse": -4.7327439848817996e-17,
+          "identity_error": 4.7327439848817996e-17,
+          "identity_error_omitting_theoretical_zero_cross": 0.0,
+          "mean_offset_fraction_of_total": 0.5443142372842383,
+          "centered_fraction_of_total": 0.45568576271576167,
+          "observed_entries": 9216,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 36,
+          "maximum_observed_sites_per_gene": 36,
+          "saved_risk_absolute_reproduction_error": 0.0
+        },
+        "G": {
+          "raw_mse": 1.3839494474712108,
+          "empirical_gene_mean_offset_mse": 0.7532847345038003,
+          "jointly_centered_site_residual_mse": 0.6306647129674107,
+          "cross_term_mse": -4.831312687028935e-17,
+          "identity_error": -6.27091755922263e-17,
+          "identity_error_omitting_theoretical_zero_cross": -1.1102230246251565e-16,
+          "mean_offset_fraction_of_total": 0.5443007588754215,
+          "centered_fraction_of_total": 0.4556992411245786,
+          "observed_entries": 9216,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 36,
+          "maximum_observed_sites_per_gene": 36,
+          "saved_risk_absolute_reproduction_error": 0.0
+        },
+        "C0": {
+          "raw_mse": 1.3816328114415912,
+          "empirical_gene_mean_offset_mse": 0.75114921227086,
+          "jointly_centered_site_residual_mse": 0.6304835991707312,
+          "cross_term_mse": -3.001628885776084e-17,
+          "identity_error": 1.410385913202765e-16,
+          "identity_error_omitting_theoretical_zero_cross": 1.1102230246251565e-16,
+          "mean_offset_fraction_of_total": 0.5436677574898596,
+          "centered_fraction_of_total": 0.4563322425101403,
+          "observed_entries": 9216,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 36,
+          "maximum_observed_sites_per_gene": 36,
+          "saved_risk_absolute_reproduction_error": 2.220446049250313e-16
+        },
+        "P": {
+          "raw_mse": 1.884920863563667,
+          "empirical_gene_mean_offset_mse": 1.1283550275397234,
+          "jointly_centered_site_residual_mse": 0.7565658360239438,
+          "cross_term_mse": -7.40007208439117e-17,
+          "identity_error": -1.480438840811196e-16,
+          "identity_error_omitting_theoretical_zero_cross": -2.220446049250313e-16,
+          "mean_offset_fraction_of_total": 0.5986219630496498,
+          "centered_fraction_of_total": 0.40137803695035035,
+          "observed_entries": 9216,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 36,
+          "maximum_observed_sites_per_gene": 36,
+          "saved_risk_absolute_reproduction_error": 2.220446049250313e-16
+        },
+        "R": {
+          "raw_mse": 1.9383294611173136,
+          "empirical_gene_mean_offset_mse": 1.2781816363185712,
+          "jointly_centered_site_residual_mse": 0.6601478247987425,
+          "cross_term_mse": 3.422201283603557e-17,
+          "identity_error": -3.422201283603557e-17,
+          "identity_error_omitting_theoretical_zero_cross": 0.0,
+          "mean_offset_fraction_of_total": 0.6594243455298808,
+          "centered_fraction_of_total": 0.34057565447011917,
+          "observed_entries": 9216,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 36,
+          "maximum_observed_sites_per_gene": 36,
+          "saved_risk_absolute_reproduction_error": 0.0
+        },
+        "M": {
+          "raw_mse": 1.391210903053353,
+          "empirical_gene_mean_offset_mse": 0.8145447186397727,
+          "jointly_centered_site_residual_mse": 0.5766661844135803,
+          "cross_term_mse": 2.56563291684358e-17,
+          "identity_error": -2.56563291684358e-17,
+          "identity_error_omitting_theoretical_zero_cross": 0.0,
+          "mean_offset_fraction_of_total": 0.5854933402635466,
+          "centered_fraction_of_total": 0.41450665973645345,
+          "observed_entries": 9216,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 36,
+          "maximum_observed_sites_per_gene": 36,
+          "saved_risk_absolute_reproduction_error": 0.0
+        }
+      }
+    },
+    "B1": {
+      "metadata": {
+        "shape": [
+          36,
+          256
+        ],
+        "observed_entries": 9216,
+        "measured_zeros": 8024,
+        "missing_entries": 0,
+        "ordered_ids": [
+          "11x21",
+          "10x21",
+          "9x21",
+          "8x21",
+          "7x21",
+          "12x21",
+          "11x22",
+          "12x22",
+          "10x22",
+          "7x22",
+          "8x22",
+          "9x22",
+          "11x23",
+          "9x23",
+          "12x23",
+          "10x23",
+          "8x23",
+          "7x23",
+          "10x24",
+          "11x24",
+          "9x24",
+          "8x24",
+          "7x24",
+          "12x24",
+          "11x25",
+          "7x25",
+          "10x25",
+          "8x25",
+          "9x25",
+          "12x25",
+          "11x26",
+          "7x26",
+          "9x26",
+          "10x26",
+          "8x26",
+          "12x26"
+        ],
+        "ordered_ID_sha256": "3e350b091864cc8cbec49ca71c1b0b3bf04916aca57f5b4ffaa19392bb8028ad",
+        "ordered_panel_sha256": "e3beff483d7bdf84c4f23f1980d4ecbf9c43e6b549716f7e29329ca722499405",
+        "mask_sha256": "f9de1ef79c9d385cf14b1a1b1fd761391f3e985ce004b1a5942cb94a9275ba17",
+        "mask_dtype": "bool",
+        "all256genes_retained": true,
+        "source_risks_unchanged": {
+          "C": 0.9431509025442525,
+          "G": 0.9431343981048678,
+          "C0": 0.9414719663982685,
+          "P": 0.8063448201230236,
+          "R": 0.9055576695553893,
+          "M": 1.2772051539076315
+        }
+      },
+      "arms": {
+        "C": {
+          "raw_mse": 0.9431509025442525,
+          "empirical_gene_mean_offset_mse": 0.4451660895698407,
+          "jointly_centered_site_residual_mse": 0.4979848129744118,
+          "cross_term_mse": 1.7510226046939717e-17,
+          "identity_error": -1.7510226046939717e-17,
+          "identity_error_omitting_theoretical_zero_cross": 0.0,
+          "mean_offset_fraction_of_total": 0.4719987950697567,
+          "centered_fraction_of_total": 0.5280012049302433,
+          "observed_entries": 9216,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 36,
+          "maximum_observed_sites_per_gene": 36,
+          "saved_risk_absolute_reproduction_error": 0.0
+        },
+        "G": {
+          "raw_mse": 0.9431343981048678,
+          "empirical_gene_mean_offset_mse": 0.44514208578059666,
+          "jointly_centered_site_residual_mse": 0.4979923123242711,
+          "cross_term_mse": -9.172199531623314e-17,
+          "identity_error": 9.172199531623314e-17,
+          "identity_error_omitting_theoretical_zero_cross": 0.0,
+          "mean_offset_fraction_of_total": 0.47198160376194975,
+          "centered_fraction_of_total": 0.5280183962380502,
+          "observed_entries": 9216,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 36,
+          "maximum_observed_sites_per_gene": 36,
+          "saved_risk_absolute_reproduction_error": 0.0
+        },
+        "C0": {
+          "raw_mse": 0.9414719663982685,
+          "empirical_gene_mean_offset_mse": 0.4433520308399552,
+          "jointly_centered_site_residual_mse": 0.49811993555831324,
+          "cross_term_mse": -1.431308560909835e-17,
+          "identity_error": 1.431308560909835e-17,
+          "identity_error_omitting_theoretical_zero_cross": 0.0,
+          "mean_offset_fraction_of_total": 0.47091368268357464,
+          "centered_fraction_of_total": 0.5290863173164254,
+          "observed_entries": 9216,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 36,
+          "maximum_observed_sites_per_gene": 36,
+          "saved_risk_absolute_reproduction_error": 0.0
+        },
+        "P": {
+          "raw_mse": 0.8063448201230237,
+          "empirical_gene_mean_offset_mse": 0.32784022643720484,
+          "jointly_centered_site_residual_mse": 0.47850459368581877,
+          "cross_term_mse": 2.1762776668358663e-17,
+          "identity_error": 3.3748374562899164e-17,
+          "identity_error_omitting_theoretical_zero_cross": 5.551115123125783e-17,
+          "mean_offset_fraction_of_total": 0.4065757207780989,
+          "centered_fraction_of_total": 0.593424279221901,
+          "observed_entries": 9216,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 36,
+          "maximum_observed_sites_per_gene": 36,
+          "saved_risk_absolute_reproduction_error": 1.1102230246251565e-16
+        },
+        "R": {
+          "raw_mse": 0.9055576695553891,
+          "empirical_gene_mean_offset_mse": 0.42586488314800075,
+          "jointly_centered_site_residual_mse": 0.4796927864073884,
+          "cross_term_mse": -4.229141692337364e-17,
+          "identity_error": -1.321973430788419e-17,
+          "identity_error_omitting_theoretical_zero_cross": -5.551115123125783e-17,
+          "mean_offset_fraction_of_total": 0.4702791412026713,
+          "centered_fraction_of_total": 0.5297208587973288,
+          "observed_entries": 9216,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 36,
+          "maximum_observed_sites_per_gene": 36,
+          "saved_risk_absolute_reproduction_error": 2.220446049250313e-16
+        },
+        "M": {
+          "raw_mse": 1.2772051539076315,
+          "empirical_gene_mean_offset_mse": 0.8037531863150389,
+          "jointly_centered_site_residual_mse": 0.47345196759259256,
+          "cross_term_mse": -1.8730831935101414e-17,
+          "identity_error": 1.8730831935101414e-17,
+          "identity_error_omitting_theoretical_zero_cross": 0.0,
+          "mean_offset_fraction_of_total": 0.6293062503356974,
+          "centered_fraction_of_total": 0.3706937496643026,
+          "observed_entries": 9216,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 36,
+          "maximum_observed_sites_per_gene": 36,
+          "saved_risk_absolute_reproduction_error": 0.0
+        }
+      }
+    },
+    "D1": {
+      "metadata": {
+        "shape": [
+          36,
+          256
+        ],
+        "observed_entries": 8960,
+        "measured_zeros": 6251,
+        "missing_entries": 256,
+        "ordered_ids": [
+          "11x16",
+          "12x16",
+          "10x16",
+          "13x16",
+          "14x16",
+          "15x16",
+          "11x17",
+          "10x17",
+          "12x17",
+          "13x17",
+          "15x17",
+          "14x17",
+          "11x18",
+          "10x18",
+          "14x18",
+          "12x18",
+          "15x18",
+          "13x18",
+          "11x19",
+          "12x19",
+          "13x19",
+          "15x19",
+          "14x19",
+          "10x19",
+          "11x20",
+          "15x20",
+          "12x20",
+          "13x20",
+          "14x20",
+          "10x20",
+          "10x21",
+          "11x21",
+          "12x21",
+          "14x21",
+          "13x21",
+          "15x21"
+        ],
+        "ordered_ID_sha256": "1ecbe8dfa0858671aa19223ba9d37928a8cdce15b285604f98b1ef36758dfa33",
+        "ordered_panel_sha256": "e3beff483d7bdf84c4f23f1980d4ecbf9c43e6b549716f7e29329ca722499405",
+        "mask_sha256": "18fb44476f60712d7963280ae98ce9021237635ff91bf6ae634db2296b1e70c0",
+        "mask_dtype": "bool",
+        "all256genes_retained": true,
+        "source_risks_unchanged": {
+          "C": 4.156472731652252,
+          "G": 4.099467209806897,
+          "C0": 4.170700291312975,
+          "P": 4.178302256600405,
+          "R": 4.053135356389225,
+          "M": 4.263106691606039
+        }
+      },
+      "arms": {
+        "C": {
+          "raw_mse": 4.156472731652252,
+          "empirical_gene_mean_offset_mse": 1.9603595690068467,
+          "jointly_centered_site_residual_mse": 2.1961131626454047,
+          "cross_term_mse": -1.2866197081260098e-16,
+          "identity_error": 5.727511806626635e-16,
+          "identity_error_omitting_theoretical_zero_cross": 4.440892098500626e-16,
+          "mean_offset_fraction_of_total": 0.4716401852172331,
+          "centered_fraction_of_total": 0.5283598147827668,
+          "observed_entries": 8960,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 35,
+          "maximum_observed_sites_per_gene": 35,
+          "saved_risk_absolute_reproduction_error": 0.0
+        },
+        "G": {
+          "raw_mse": 4.099467209806898,
+          "empirical_gene_mean_offset_mse": 1.9272371885685535,
+          "jointly_centered_site_residual_mse": 2.1722300212383443,
+          "cross_term_mse": -1.0059848005885967e-16,
+          "identity_error": 1.0059848005885967e-16,
+          "identity_error_omitting_theoretical_zero_cross": 0.0,
+          "mean_offset_fraction_of_total": 0.47011894227575357,
+          "centered_fraction_of_total": 0.5298810577242464,
+          "observed_entries": 8960,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 35,
+          "maximum_observed_sites_per_gene": 35,
+          "saved_risk_absolute_reproduction_error": 8.881784197001252e-16
+        },
+        "C0": {
+          "raw_mse": 4.170700291312975,
+          "empirical_gene_mean_offset_mse": 1.9624201779302293,
+          "jointly_centered_site_residual_mse": 2.208280113382745,
+          "cross_term_mse": -4.585402624191918e-17,
+          "identity_error": 4.585402624191918e-17,
+          "identity_error_omitting_theoretical_zero_cross": 0.0,
+          "mean_offset_fraction_of_total": 0.47052534127606693,
+          "centered_fraction_of_total": 0.529474658723933,
+          "observed_entries": 8960,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 35,
+          "maximum_observed_sites_per_gene": 35,
+          "saved_risk_absolute_reproduction_error": 0.0
+        },
+        "P": {
+          "raw_mse": 4.178302256600405,
+          "empirical_gene_mean_offset_mse": 1.8371496416566941,
+          "jointly_centered_site_residual_mse": 2.341152614943711,
+          "cross_term_mse": -2.4211071146504627e-16,
+          "identity_error": 2.4211071146504627e-16,
+          "identity_error_omitting_theoretical_zero_cross": 0.0,
+          "mean_offset_fraction_of_total": 0.43968806678707234,
+          "centered_fraction_of_total": 0.5603119332129276,
+          "observed_entries": 8960,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 35,
+          "maximum_observed_sites_per_gene": 35,
+          "saved_risk_absolute_reproduction_error": 0.0
+        },
+        "R": {
+          "raw_mse": 4.053135356389225,
+          "empirical_gene_mean_offset_mse": 1.7456012651814834,
+          "jointly_centered_site_residual_mse": 2.3075340912077418,
+          "cross_term_mse": -1.1814902939958932e-16,
+          "identity_error": -3.259401804504733e-16,
+          "identity_error_omitting_theoretical_zero_cross": -4.440892098500626e-16,
+          "mean_offset_fraction_of_total": 0.43067924253498635,
+          "centered_fraction_of_total": 0.5693207574650136,
+          "observed_entries": 8960,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 35,
+          "maximum_observed_sites_per_gene": 35,
+          "saved_risk_absolute_reproduction_error": 0.0
+        },
+        "M": {
+          "raw_mse": 4.263106691606039,
+          "empirical_gene_mean_offset_mse": 2.0542227630346095,
+          "jointly_centered_site_residual_mse": 2.2088839285714283,
+          "cross_term_mse": -1.7179067258514336e-16,
+          "identity_error": 1.0599690922852686e-15,
+          "identity_error_omitting_theoretical_zero_cross": 8.881784197001252e-16,
+          "mean_offset_fraction_of_total": 0.4818605096324068,
+          "centered_fraction_of_total": 0.518139490367593,
+          "observed_entries": 8960,
+          "genes_with_observations": 256,
+          "minimum_observed_sites_per_gene": 35,
+          "maximum_observed_sites_per_gene": 35,
+          "saved_risk_absolute_reproduction_error": 0.0
+        }
+      }
+    }
+  },
+  "equal_patient_aggregate": {
+    "C": {
+      "raw_mse": 2.161200264209144,
+      "empirical_gene_mean_offset_mse": 1.0529480433289418,
+      "jointly_centered_site_residual_mse": 1.108252220880202,
+      "cross_term_mse": -5.282639487149308e-17,
+      "mean_offset_fraction_of_total": 0.48720521682623935,
+      "centered_fraction_of_total": 0.5127947831737605
+    },
+    "G": {
+      "raw_mse": 2.1421836851276588,
+      "empirical_gene_mean_offset_mse": 1.0418880029509834,
+      "jointly_centered_site_residual_mse": 1.1002956821766754,
+      "cross_term_mse": -8.021120074846072e-17,
+      "mean_offset_fraction_of_total": 0.4863672570118068,
+      "centered_fraction_of_total": 0.5136327429881932
+    },
+    "C0": {
+      "raw_mse": 2.1646016897176117,
+      "empirical_gene_mean_offset_mse": 1.0523071403470148,
+      "jointly_centered_site_residual_mse": 1.1122945493705965,
+      "cross_term_mse": -3.006113356959279e-17,
+      "mean_offset_fraction_of_total": 0.4861435456443241,
+      "centered_fraction_of_total": 0.5138564543556757
+    },
+    "P": {
+      "raw_mse": 2.2898559800956986,
+      "empirical_gene_mean_offset_mse": 1.0977816318778741,
+      "jointly_centered_site_residual_mse": 1.1920743482178244,
+      "cross_term_mse": -9.811621854686644e-17,
+      "mean_offset_fraction_of_total": 0.47941077579560054,
+      "centered_fraction_of_total": 0.5205892242043995
+    },
+    "R": {
+      "raw_mse": 2.299007495687309,
+      "empirical_gene_mean_offset_mse": 1.1498825948826852,
+      "jointly_centered_site_residual_mse": 1.1491249008046243,
+      "cross_term_mse": -4.207281116230913e-17,
+      "mean_offset_fraction_of_total": 0.5001647872135003,
+      "centered_fraction_of_total": 0.49983521278649984
+    },
+    "M": {
+      "raw_mse": 2.3105075828556743,
+      "empirical_gene_mean_offset_mse": 1.2241735559964737,
+      "jointly_centered_site_residual_mse": 1.0863340268592003,
+      "cross_term_mse": -5.495505845060299e-17,
+      "mean_offset_fraction_of_total": 0.529828841541154,
+      "centered_fraction_of_total": 0.47017115845884594
+    }
+  },
+  "fixed_C_minus_G_components": {
+    "raw_mse": 0.01901657908148513,
+    "empirical_gene_mean_offset_mse": 0.01106004037795838,
+    "jointly_centered_site_residual_mse": 0.007956538703526528
+  },
+  "fixed_C_minus_M_components": {
+    "raw_mse": -0.14930731864653035,
+    "empirical_gene_mean_offset_mse": -0.17122551266753194,
+    "jointly_centered_site_residual_mse": 0.02191819402100159
+  },
+  "target_visible_scalar_diagnostic": {
+    "label": "TARGET_VISIBLE_POSTHOC_FIXED_PREDICTOR",
+    "arm": "G",
+    "selection": "current frozen strongest R5localG fixed BEFORE this diagnostic; no otherarm scalars",
+    "freedom": "EXACTLY3 scalars: ONE perpatient across ALLobserved36x256entries; no gene/site/subgroup tuning",
+    "formula": "c_p=sum_observed(y*pred_G)/sum_observed(pred_G^2)>0; exact leastsquares along this ONE frozen allgene/spatial prediction field",
+    "per_case": {
+      "A1": {
+        "scalar": 0.6452823703234959,
+        "unscaled_raw_mse": 1.3839494474712108,
+        "target_visible_scaled_raw_mse": 1.1472500702281196,
+        "absolute_risk_reduction": 0.2366993772430912,
+        "fractional_reduction_vs_fixed_G": 0.17103180876699986,
+        "analytic_numerator": 11187.262638461074,
+        "analytic_denominator": 17337.003384816828,
+        "analytic_formula_mse": 1.1472500702281196,
+        "scaled_mean_offset_mse": 0.5488246030971734,
+        "scaled_centered_residual_mse": 0.5984254671309464,
+        "mean_offset_reduction": 0.2044601314066269,
+        "centered_residual_change": -0.032239245836464314
+      },
+      "B1": {
+        "scalar": 0.5458171103988728,
+        "unscaled_raw_mse": 0.9431343981048678,
+        "target_visible_scaled_raw_mse": 0.5791615064619003,
+        "absolute_risk_reduction": 0.3639728916429674,
+        "fractional_reduction_vs_fixed_G": 0.3859183721581291,
+        "analytic_numerator": 8875.587562483879,
+        "analytic_denominator": 16261.101737902221,
+        "analytic_formula_mse": 0.5791615064619005,
+        "scaled_mean_offset_mse": 0.0959645785678384,
+        "scaled_centered_residual_mse": 0.48319692789406193,
+        "mean_offset_reduction": 0.34917750721275825,
+        "centered_residual_change": -0.014795384430209169
+      },
+      "D1": {
+        "scalar": 1.8111132626509951,
+        "unscaled_raw_mse": 4.099467209806898,
+        "target_visible_scaled_raw_mse": 3.433452509558824,
+        "absolute_risk_reduction": 0.6660147002480739,
+        "fractional_reduction_vs_fixed_G": 0.16246372178677482,
+        "analytic_numerator": 16427.61175013617,
+        "analytic_denominator": 9070.449700142139,
+        "analytic_formula_mse": 3.4334525095588235,
+        "scaled_mean_offset_mse": 1.2766768486938496,
+        "scaled_centered_residual_mse": 2.156775660864974,
+        "mean_offset_reduction": 0.650560339874704,
+        "centered_residual_change": -0.015454360373370335
+      }
+    },
+    "equal_patient_aggregate": {
+      "unscaled_raw_mse": 2.1421836851276588,
+      "target_visible_scaled_raw_mse": 1.7199546954162814,
+      "absolute_risk_reduction": 0.4222289897113775,
+      "scaled_mean_offset_mse": 0.6404886767862871,
+      "scaled_centered_residual_mse": 1.079466018629994,
+      "mean_offset_reduction": 0.40139932616469637,
+      "centered_residual_change": -0.02082966354668127,
+      "fractional_reduction_of_patient_mean_fixed_G": 0.19710214051332187
+    },
+    "interpretation": "These scalars measure how far along each fixed prediction ray targetRNA can improve squared error. They are not lawful H-only forecasts, technicalcapture estimates, biologicalcauses, H-information bounds, newmodel gains, validation or20percent success. No scaled prediction/calibration array is published or reused."
+  },
+  "numerical_audit": {
+    "arithmetic": "math.fsum for all gene means/SSE/cross/aggregate and scalar formulas",
+    "maximum_saved_rawrisk_reproduction_error": 8.881784197001252e-16,
+    "maximum_identity_error": 1.0599690922852686e-15,
+    "maximum_abs_cross_term": 2.4211071146504627e-16,
+    "all_input_file_bytes_unchanged": true
+  },
+  "original_scientific_result": {
+    "patient_mean_risks": {
+      "C": 2.161200264209144,
+      "G": 2.1421836851276583,
+      "C0": 2.1646016897176117,
+      "P": 2.2898559800956986,
+      "R": 2.2990074956873094,
+      "M": 2.3105075828556743
+    },
+    "strongest_reference": "G",
+    "gain": -0.00887719349816285,
+    "full_goals": "BOTH_ACTIVE_UNPROVEN"
+  },
+  "limitations": [
+    "Mean-offset term includes empirical gene-level mismatch, countnoise and tissue-composition effects; it does not identify nuisance versus biology.",
+    "Jointly centered term includes observed count noise and misspecifiedspatialcontrast; no noise floor or true conditionalmean is identified from one observed RNA matrix.",
+    "A common scalar explanatory fit cannot prove that H predicts thatscalar or that its cause istechnicalcapture. Residual gene-level mismatch after it is descriptive, not proof of H-predictable programs.",
+    "No per-gene rankings, selections, exclusions, threshold/panel changes or newfit/prediction/release follow from this diagnostic.",
+    "All source outputs are immutable/adaptive; this diagnostic is not independent validation, a positive minsignal, or a way to rescue the R5 scientificnegative."
+  ],
+  "actions": {
+    "allowed_saved_archives": 3,
+    "source_count_arrays_or_othercases": 0,
+    "Harrays": 0,
+    "model_imports": 0,
+    "fits": 0,
+    "new_model_predictions": 0,
+    "score_alterations": 0,
+    "prediction_array_writes": 0,
+    "gene_correlations_or_rankings": 0,
+    "canonical_Git_or_oldsource_changes": 0
+  },
+  "scientific_evidence": false,
+  "seconds": 0.20300000000861473
+}

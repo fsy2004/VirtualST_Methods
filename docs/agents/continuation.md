@@ -1,21 +1,14 @@
-FINAL TRANSFER PREPARED V043 -> V044: actual successor 01a1942c-6b0d-7571-a01d-3fa877ee1380
-independently READY69+7, no mismatches. Root43/app33; next45/35. V043 owns epoch4
-until actual-ID FINAL_ACK and one graph-only OWNER_TRANSFER epoch5, then permanent
-ALLSTOP. Child READONLY until ACK/final canonical overrides/parked7/epoch5 verified.
-Both full goals and precise next count-head numerical repair remain ACTIVE_UNPROVEN.
-No source/model/scoring job; no replay. manifests/continuation_20261101_hub_v043.json.
+# Observed V044 compaction / pending one V045 successor
 
-# Current observed V043 compaction / 2026-11-01
-
-V043 01a192cf-2fe8-7b32-b0df-0bfe778c0c84 sole owner epoch4 pending actual-ID
-FINAL_ACK and one same-journal transfer to one actual successor epoch5; then V043
-permanent ALLSTOP. Prior owners stay ALLSTOP. Root43/app32 before ONE successor33,
-next reviews45/35. All writers/jobs stopped, graphrev305 no RESERVED attempts.
-Five complete minimum comparisons failed20%; G run01 optimization incomplete,
-NO score. Both full goals/confirmation/manuscript/repro ACTIVE_UNPROVEN.
-Read current PLAN21.28/STATE/HANDOFF, which supersede old A1 weak-pool claims.
-Receipt manifests/continuation_20261101_hub_v043.json. Historical flags do not
-create another event. Same sole repo/local limits, parked7 and sealed cases persist.
+V044 owns epoch5/rev357 until verified actual child READY, final ACK and ONE
+same-journal transfer to6; then permanentALLSTOP. Root44/app33 before ONE34,
+next45/35. No jobs/RESERVED attempts. Eight real scientific negatives; programme
+run01 FAILED_EXECUTION/no score after completed qualified A1/C saved. Fixed-model
+read-only recovery PASS; original trace MISSING_NOT_RECONSTRUCTED. Exact next:
+PLAN21.34/STATE: independent synthetic IO check, new remaining-only controller/card,
+reuse A1/C without refit, remaining23 wrappers cold, all24 seals then score.
+Both full goals/confirmation/manuscript/repro ACTIVE_UNPROVEN. Same repo/resource/
+sealedcases/parked7/modelpolicy. Receipt continuation_20261101_hub_v044.json.
 
 # Continue after an observed actual compaction
 

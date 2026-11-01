@@ -1,0 +1,24 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "ebc3b53fe9cc1c986e821bf8be6e3fd417d6f7ea8a7e80316c55344ef62d37fd",
+    "admission_event_id": "V044c.BEGIN_R4_ACTUAL_SOURCE_CHECK",
+    "node_id": "D407_SCENE_R4_COMPOSITE_FITTING_CHECK_V044C",
+    "node_version": "4f5eda85c01ae11c33dd55a5472dfbfc2bfb10cfab5eb552d8df9542fa277c46",
+    "semantic_key": "01d72b150646aa1d0714c4398a231c205ed9c5589cb158b1927a8d7e9feb0862",
+    "premise_key": "b03820b0cb132ccfc210fbfc18a2b8907072a816948c7881eeee9f6f564a796a",
+    "job": {
+      "card_sha": "b16fbf903cbab2429dff7104a838afd618c8ec77e2425db811d53e04f8964a70",
+      "source_sha": "dedb6bc26c53a61e4bbff011c7f3ae80767529252079c75ac099ff906156472a",
+      "input_sha": "d0d3a0aebf3a57ccb7cb0863fc72057aa66a1b2dbca6289f593d5441a4c61cd8",
+      "config_sha": "523bdca05e05979feace1fed108194ae35451eba572b8f323d690a5d8d7490b4"
+    },
+    "job_key": "22d9a0e0cb47def4d57dfba8b9c47717673c0a06bd9d167c56cbe86bf2745b37",
+    "ordinal": 1,
+    "status": "RESERVED",
+    "real_fit": false,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

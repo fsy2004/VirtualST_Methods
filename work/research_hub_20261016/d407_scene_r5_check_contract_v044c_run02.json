@@ -1,0 +1,39 @@
+{
+  "scope": "INVENTED_ONLY_GENUINE_BOUND_SOLVER_TRANSACTIONS_AND_ONE_COLD_FIT",
+  "model": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_scene_transfer_v044c_r5.py",
+    "sha256": "49b0619bd97a3773eacdef6b042d82b2ccc2df0f3988e30284e20e0174e192e3",
+    "bytes": 18762,
+    "scope": "FROZEN_R5_BOUND_SOLVER",
+    "artifact_id": "work/research_hub_20261016/d407_scene_transfer_v044c_r5.py"
+  },
+  "checker": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_scene_transfer_r5_check_v044c.py",
+    "sha256": "f3f5a9cca085d97b1ebb1849a74b1857a60bc9c0852f96788e738c32496d0cb8",
+    "bytes": 23528,
+    "scope": "FROZEN_REPAIRED_R5_CHECKER",
+    "artifact_id": "work/research_hub_20261016/d407_scene_transfer_r5_check_v044c.py"
+  },
+  "real_fit_authorized": false,
+  "mathematics_reused": [
+    "R2 field/finite40/warm gradients",
+    "R4 hard gamma J chain/objective consistency"
+  ],
+  "caps": {
+    "seconds": 180,
+    "private_bytes": 3221225472,
+    "OS_reserve": 2147483648,
+    "device": "CPU",
+    "dtype": "float64"
+  },
+  "scientific_endpoint": "unchanged raw native MSE20percent",
+  "predispatch_review": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\d407_scene_r5_predispatch_checker_review_v044c.json",
+    "sha256": "bcef3dc2d1fc4d561d72238d3956908d004aff88f0805fb391e8e60155e023a2",
+    "bytes": 819,
+    "scope": "ACTUAL_STATIC_REVIEW_AND_EXACT_REVERSE_PATCH",
+    "artifact_id": "work/research_hub_20261016/d407_scene_r5_predispatch_checker_review_v044c.json"
+  },
+  "prior_numeric_dispatch": false,
+  "repair": "Remove one false newest-evaluation membership assertion; qualification/identity/Armijo/caps unchanged"
+}

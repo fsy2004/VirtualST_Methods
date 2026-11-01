@@ -1,0 +1,24 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "1e6fb5ff02c67196b578d4d0688e641b7e0ab43caf4cffdf977593fbaa1526c7",
+    "admission_event_id": "V044c.BEGIN_R5_REPAIRED_ACTUAL_CHECK",
+    "node_id": "D407_SCENE_R5_BOUND_SOLVER_CHECK_V044C",
+    "node_version": "dce403591bf27ae2d459a996e2f1af37052053f9622af697e217361bda4a93d0",
+    "semantic_key": "b236818cb7ec28c9cb637927878e8bccdcd094304d91110c343862383e3c4a22",
+    "premise_key": "ecc443f13931155da585d5e7ad6233ac72b20e0e0f5ac5e9682f6f0d188201fe",
+    "job": {
+      "card_sha": "a39eca42976ff022eb48b4fce3630d06a4664c6a5c3f295701006908a17e62cc",
+      "source_sha": "49b0619bd97a3773eacdef6b042d82b2ccc2df0f3988e30284e20e0174e192e3",
+      "input_sha": "d0d3a0aebf3a57ccb7cb0863fc72057aa66a1b2dbca6289f593d5441a4c61cd8",
+      "config_sha": "523bdca05e05979feace1fed108194ae35451eba572b8f323d690a5d8d7490b4"
+    },
+    "job_key": "49d56118fa6fa0f517d771ef3d2c6a7d3b9301e3f6c1a232b954de701b625e94",
+    "ordinal": 2,
+    "status": "RESERVED",
+    "real_fit": false,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

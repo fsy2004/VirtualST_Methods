@@ -11,7 +11,7 @@
   ],
   "real_fits": 0,
   "arrays_read": false,
-  "status": "FINAL_R3_SPEC_FROZEN_NEW_SOURCE_INVENTED_ONLY",
+  "status": "R5_BOUND_AWARE_NUMERICAL_SPEC_FROZEN_PRE_REAL",
   "integrated_review": "d407_scene_challenge_v044.md/json fully read",
   "controlling_repairs": [
     "full anchor and centered-field linear weights/covariance",
@@ -23,5 +23,7 @@
     "explicit transductive fitting-H scaler and source2 ensemble limit"
   ],
   "seam_freeze": "patch-only common scaler floor1e-5; direct group sums; prelogmean all-orientation normalizer; explicit removal/missing conventions; deterministic subgradients; optional named warm-direction diagnostic only",
-  "r3": "exact clipped composite chain; max100accepted with genuine phase stationarity;240seconds TOTAL fromentry inclcache and30seconds probe reserve;worker300;optional240evalcap;12steps panel_count*2^-k UNNORMALIZED unitbox raw gradient;max decline1e-4"
+  "r3": "exact clipped composite chain;max100accepted genuine phase stationarity;240seconds TOTAL fromentry inclcache/30seconds probe reserve;worker300;NO evaluation count cap;12 panel_count*2^-k unnormalized unitbox rawgradient probes;maxdecline1e-4",
+  "r4": "J gradient and J decline for all12 unchanged panel-sized probes;rawR alongsameprobes descriptive;scientificrawMSE20percentunchanged;verified scalar J optimum fails historical rawscreen",
+  "r5": "SciPy genuine L-BFGS-B maxcor16 maxls12 plus wrapper hard12-newtrial cap;exact callback Armijo/strictdecrease/deadline transactionalcommit;unchanged100MAX240seconds30reserve300worker12Jprobes1e-4"
 }

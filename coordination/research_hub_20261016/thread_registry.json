@@ -30,25 +30,23 @@
   "authorized_internal_messages": true,
   "scientific_environment_jobs_pending": false,
   "current_scientific_process": {
-    "status": "TERMINAL_ALL24_SEALED_SCORE_FSUM_PASS",
-    "controller_pid": 44540,
-    "live": false,
-    "result": "work/research_hub_20261016/d407_program_remaining_result_v045.json"
+    "status": "RUNNING",
+    "tool_session": 11816,
+    "attempt": "24b12666b06a18944cd72b4a26cb3b9ad763f06f7fcfa830d617f02815c4b7f0",
+    "output": "work/research_hub_20261016/d407_distribution_native_local_v045/run01"
   },
   "resource_repair_queue": "CANCELLED_BY_DIRECT_USER_D363_RESET",
   "current_scientific_frontier": {
-    "status": "DISTRIBUTION_RESPONSE_COMPLETE_MATH_SOURCE_UNEXECUTED",
-    "plan": "21.36",
-    "source": "work/research_hub_20261016/d407_distribution_response_v045.py",
-    "checker": "work/research_hub_20261016/d407_distribution_response_check_v045.py",
-    "next": "Close exclusive publication/partial evidence and final source SHA; admit independent invented check only"
+    "status": "FIRST_DISTRIBUTION_REAL_FROZEN_RUNNING_NO_SCORE",
+    "card": "protocols/d407_distribution_minimum_v045.json",
+    "plan": "21.38"
   },
   "maintenance_job": null,
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/thread_registry.json",
   "model_policy": "knowledge/model_policy.json",
   "latest_decision": "D407",
   "maintenance_completion": "archive/project_reset_20261024/cleanup_summary.json",
-  "source_agents": "TWO_SOL_HIGH_SEPARATE_IMPLEMENTATION_AND_INDEPENDENT_CHECKER",
+  "source_agents": "ALL_IMPLEMENTATION_WRITERS_STOPPED_FROZEN_REAL_RUN",
   "sidebar": {
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究"

@@ -1,4 +1,4 @@
-# VirtualST sole research plan / 21.37
+# VirtualST sole research plan / 21.38
 
 ## L0: full outcomes
 Construct a useful substantial H/tissue/molecular/native H-only expression method
@@ -41,10 +41,15 @@ marginal/RNA calibration. Finite-rank and unseen-offset limitations remain expli
 Pooled samepaired ridge, additiveFE removal, supersetGpolyFE and strongestS/prior
 references retained; identicalsameFE is not a distinct control. Full-kernel Nystrom
 alternative remains complete unselected, not empirically rejected.
-New implementation d407_distribution_response_v045.py SHA243f1d46c53d9eb627ac83e5105c354d089c933ae2a5e5d890b95c853c3d57e5 now has actual independent invented streamedcheck02 PASS29 assertions/publicC256/newH,97.984s/private943796224B. Oldcheck01resourcefailure retained and only fixture memory changed. Exact receipt STATE. Controls algebra/features checked; fullpublicothermode fits still unexecuted. No scientific gain inferred.
-Next complete allarm controller (Sol/high sourceonly) and retainedH+inventedcounts
-fourmode fullfit/save/query resource closure, then freeze smallest real comparative
-card only after actual production seams pass. No real admission currently.
+Current equivalent NumPy-only source Mda726/helper0f103/runner9dd has actual
+independent CPU04 exactoldtoy comparison PASS32 and all4same-worker retainedH/
+inventedcounts fit-save-query PASS. No model/formula/seed/threshold change from
+initial243f; unusedTorch imports removed. Old resource failures/bytes retained.
+FIRST real all3/all8 card b130643e now RUNNING, attempt24b12666..., output STATE.
+Freeze all source/math/arms/thresholds throughout; all24seals before once-only
+score and independent saved-fsum. No current utility result. Complete negative
+returns to substantive whole construction, no mode/parameter rescue. Fullkernel
+and response-guided mathematical alternatives remain unselected and untested.
 
 ## L3: next operations
 1. Read exact strong R5LOCALG/ancestors, programme failure and relevant original

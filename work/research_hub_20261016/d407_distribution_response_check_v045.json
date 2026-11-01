@@ -4,11 +4,22 @@
   "scope": "INDEPENDENT_INVENTED_ONLY_IMPLEMENTATION_CHECK",
   "real_execution_admission": false,
   "numeric_executed": false,
-  "revision": "equivalent_fixture_streaming_memory_repair_after_check01_RESOURCE_NOT_ADMITTED",
+  "revision": "unused_torch_dependency_removal_equivalence_plus_original_invented_oracle",
   "previous_attempt": "check01 HARD_RESOURCE_STOP OS available<2GiB; private peak1079197696; no complete PASS; original checker snapshotted as d407_distribution_response_check_v045_failed_memory01.py; partial evidence preserved by root",
   "memory_repair": "Preallocate final float32 H tensor; generate original left-associated sine formula by row/role and compare each row bitwise against the original one-row broadcast formula. Independent weighted moment oracle uses two row-streamed passes. No full-role float64 or centered-square allocation.",
   "contract_sha256": "efc3a95a8649f0dbd1e089af4f05a00e551adb38999bbb015aa48f317e7cbac1",
-  "implementation_sha256": "243f1d46c53d9eb627ac83e5105c354d089c933ae2a5e5d890b95c853c3d57e5",
+  "implementation_sha256": "da7265dfca15bcc1047d7b900f96d7a34342dd64288473f7a6c0bee0f8ecd24b",
+  "previous_passing_version": "checker1c998/M243f exact Git cca1052d7f5f493818151a862edc12bb2a73e762; original invented29 checks PASS. This changed version has not run.",
+  "encoded_helper_sha256": "0f103bd82b40c496c225832507bb1420df8bfb337f96cf880232c01b39d6e2f5",
+  "runner_sha256": "9dd068f892c09eabfe684b73014f4a49d6bc1b833ad0defc9077d55010cce056",
+  "dependency_static_proof": "d407_distribution_dependency_equivalence_v045.static_proof():18 exact definitions; _fit/predict differ only P-to-E dependency qualifiers; encoded schema/type/hash AST same; no old model import",
+  "old_invented_oracle": {
+    "path": "work/d407_distribution_constructed_v045/check_1f23736c6775/invented_saved_state.npz",
+    "sha256": "68ffa7dca72c2b406dec359a41db59b4dad2715cf9b5fc084595f04b8658dbad",
+    "receipt": "work/d407_distribution_constructed_v045/check_1f23736c6775/receipt.json",
+    "receipt_sha256": "cbec7bb1fedd30c0b735c5d41f444a7c115eaf6209d5b10278961f674361e769",
+    "comparison": "all12 saved numerical arrays plus numerical qualification/probeJ/R fields exact; exclude administrative paths/sourcehash/time/resource telemetry; never reconstruct old logs"
+  },
   "entrypoint": "perform(outputdir): direct root-supervised process, no nested subprocess",
   "identity": "Caller must first validate fresh V045 epoch6 identity and exact source pins",
   "root_supervision": "180 seconds, private<=3GiB, OS available>=2GiB",
@@ -24,8 +35,10 @@
     "infinity normal residual; all-zero stationary state has0 accepted steps",
     "public save/reload/new-H query; no source bank/RNA; query batching/order invariance",
     "first/late failed Cholesky, deadline and OS reserve failures cannot qualify/commit",
-    "unknown existing destination preserved; postpublication deadline retains failed bytes without qualified return"
+    "unknown existing destination preserved; postpublication deadline retains failed bytes without qualified return",
+    "fresh new model/controller imports leave torch absent; never import old model",
+    "new public fit exactly equals pinned prior invented transform/B/alpha/gradient/probeJ/R"
   ],
   "scientific_evidence": false,
-  "limitations": "This repaired source is AST-only and numerically unexecuted. Previous source attempt was resource-not-admitted with no complete PASS. Tests are invented computational checks, not scientific validation or actual-H resource qualification. Public numerical fit exercises C; matched-control algebra and feature schemas are checked independently."
+  "limitations": "This dependency-refactored checker source is AST-only and numerically unexecuted. Previous streamed checker passed29 invented checks; that does not establish this revision's runtime passage. Tests are invented computational checks, not scientific validation or actual-H resource qualification. Public numerical fit exercises C; matched-control algebra and feature schemas are checked independently."
 }

@@ -16,11 +16,11 @@ import numpy as np
 import psutil
 from scipy.linalg import solve_triangular
 from threadpoolctl import threadpool_limits
-from work.research_hub_20261016 import d407_native_program_v044d as P
+from work.research_hub_20261016 import d407_encoded_Hfield_v045 as E
 
-H = P.H
-HField = P.HField
-make_Hfield = P.make_Hfield
+H = E.H
+HField = E.HField
+make_Hfield = E.make_Hfield
 SCHEMA = 'd407.distribution_response.v045.T10'
 MODES = ('paired_fe', 'paired_pooled', 'additive_fe', 'gpoly_fe')
 FEATURE_DIMS = dict(paired_fe=1088, paired_pooled=1088, additive_fe=64, gpoly_fe=2144)
@@ -39,7 +39,7 @@ def require(condition, message):
 
 
 def array_sha(value):
-    return P.S.array_sha(value)
+    return E.array_sha(value)
 
 
 class Budget:
@@ -259,8 +259,8 @@ def _fit(fields,config,budget,report):
                 bank=str(bank.path),bank_sha256=H.sha(bank.path),whole_H_universe=universe,
                 source_cases=[f['case'] for f in fields],source_ids=[list(f['ids']) for f in fields],
                 source_mask_sha256=[array_sha(np.asarray(f['mask'])) for f in fields],source_target_sha256=[array_sha(np.asarray(f['y'])) for f in fields],
-                encoding_contract=P.encoding_contract(bank),source_panel_scale=panel_scale,
-                implementation_sha256=H.sha(__file__),loader_sha256=H.sha(H.__file__),Hfield_source_sha256=H.sha(P.__file__),
+                encoding_contract=E.encoding_contract(bank),source_panel_scale=panel_scale,
+                implementation_sha256=H.sha(__file__),loader_sha256=H.sha(H.__file__),Hfield_source_sha256=H.sha(E.__file__),
                 arrays_sha256={key:array_sha(v) for key,v in arrays.items()},fitting=report.copy(),scientific_evidence=False)
     budget.check(True)
     return dict(arrays=arrays,meta=meta)
@@ -345,7 +345,7 @@ def predict(state,h,config):
     bank,_ = H.rows([h])
     # Preserve actual dtype for encoding compatibility; only bounded H payload copied.
     field = make_Hfield(roi_id=h['case'],ids=h['ids'],complete_ids=h['ids'],
-                        tokens=np.asarray(bank.data['tokens'][h['rows']]),weights=np.asarray(bank.data['weights'][h['rows']]),encoding=P.encoding_contract(bank))
+                        tokens=np.asarray(bank.data['tokens'][h['rows']]),weights=np.asarray(bank.data['weights'][h['rows']]),encoding=E.encoding_contract(bank))
     return predict_Hfield(state,field,h.get('requested_ids',config.get('requested_ids')))
 
 

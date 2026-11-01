@@ -1,8 +1,8 @@
 {
   "id": "D407_DISTRIBUTION_RESPONSE_IMPLEMENTATION_V045",
-  "status": "SOURCE_ONLY_UNEXECUTED",
+  "status": "IMPORT_ONLY_EFFICIENCY_REPAIR_STATIC_AST_CHECKED_UNEXECUTED",
   "source": "work/research_hub_20261016/d407_distribution_response_v045.py",
-  "source_sha256": "243f1d46c53d9eb627ac83e5105c354d089c933ae2a5e5d890b95c853c3d57e5",
+  "source_sha256": "da7265dfca15bcc1047d7b900f96d7a34342dd64288473f7a6c0bee0f8ecd24b",
   "contract": "work/research_hub_20261016/d407_whole_alternative_v045.md",
   "contract_sha256": "efc3a95a8649f0dbd1e089af4f05a00e551adb38999bbb015aa48f317e7cbac1",
   "owned_new_files": [
@@ -44,5 +44,140 @@
     "No real run admission or scientific gain claim"
   ],
   "publication_repair": "Exclusive os.link nooverwrite; retain own partial hardlink/archive on failure; INCOMPLETE receipt through exclusivelyowned descriptor; reload requires matching QUALIFIED publicationreceipt; postpublication budgetcheck; no failedbytes deletion",
-  "saved_state_validation": "Exact12arrays inventory/shapes/dtypes and finite; contract/mode/lambda/gene/encoding identity; compressed32MiB/expanded32MiB/member10MiB/header16KiB/metadata2MiB caps; ZIP inventory and primitive NPY headers inspected before allocations; qualified immutablearchive hash receipt mandatory"
+  "saved_state_validation": "Exact12arrays inventory/shapes/dtypes and finite; contract/mode/lambda/gene/encoding identity; compressed32MiB/expanded32MiB/member10MiB/header16KiB/metadata2MiB caps; ZIP inventory and primitive NPY headers inspected before allocations; qualified immutablearchive hash receipt mandatory",
+  "efficiency_equivalence": {
+    "status": "STATIC_AST_EQUIVALENCE_PASS_NO_IMPORT",
+    "old_model_git": "cca1052",
+    "old_model_sha256": "243f1d46c53d9eb627ac83e5105c354d089c933ae2a5e5d890b95c853c3d57e5",
+    "new_model_sha256": "da7265dfca15bcc1047d7b900f96d7a34342dd64288473f7a6c0bee0f8ecd24b",
+    "helper_sha256": "0f103bd82b40c496c225832507bb1420df8bfb337f96cf880232c01b39d6e2f5",
+    "exact_unchanged_function_bodies": [
+      {
+        "name": "Incomplete",
+        "old_ast_sha256": "46534050eca6ddf3442fba86509b45c9a391ca04fba96045f7076c7d9f410233",
+        "new_ast_sha256": "46534050eca6ddf3442fba86509b45c9a391ca04fba96045f7076c7d9f410233",
+        "normalized_new_ast_sha256": "46534050eca6ddf3442fba86509b45c9a391ca04fba96045f7076c7d9f410233"
+      },
+      {
+        "name": "require",
+        "old_ast_sha256": "0f4163611ce0bc40358ee49a9ef0fc10b5a6a2c2f0ec03bd30dfdc6b54a6af7f",
+        "new_ast_sha256": "0f4163611ce0bc40358ee49a9ef0fc10b5a6a2c2f0ec03bd30dfdc6b54a6af7f",
+        "normalized_new_ast_sha256": "0f4163611ce0bc40358ee49a9ef0fc10b5a6a2c2f0ec03bd30dfdc6b54a6af7f"
+      },
+      {
+        "name": "Budget",
+        "old_ast_sha256": "d2ac01101463f17cf9e83960524c453ecb07ad8adffec4458216254bae9ef1b1",
+        "new_ast_sha256": "d2ac01101463f17cf9e83960524c453ecb07ad8adffec4458216254bae9ef1b1",
+        "normalized_new_ast_sha256": "d2ac01101463f17cf9e83960524c453ecb07ad8adffec4458216254bae9ef1b1"
+      },
+      {
+        "name": "_raw",
+        "old_ast_sha256": "a1b619bb6745f7ec8cb7d5d6c396d4e7da5616cdfc10a120eb7639e81c9a1948",
+        "new_ast_sha256": "a1b619bb6745f7ec8cb7d5d6c396d4e7da5616cdfc10a120eb7639e81c9a1948",
+        "normalized_new_ast_sha256": "a1b619bb6745f7ec8cb7d5d6c396d4e7da5616cdfc10a120eb7639e81c9a1948"
+      },
+      {
+        "name": "_universe",
+        "old_ast_sha256": "da03f060e0b31b36fc2c7f56a868e27bab8492fb9be4204dc5376ffad2b143e9",
+        "new_ast_sha256": "da03f060e0b31b36fc2c7f56a868e27bab8492fb9be4204dc5376ffad2b143e9",
+        "normalized_new_ast_sha256": "da03f060e0b31b36fc2c7f56a868e27bab8492fb9be4204dc5376ffad2b143e9"
+      },
+      {
+        "name": "_fields",
+        "old_ast_sha256": "914993959ef6704355cf2f613f01d4146663c56ecc69ce57831f9bbe086eec0f",
+        "new_ast_sha256": "914993959ef6704355cf2f613f01d4146663c56ecc69ce57831f9bbe086eec0f",
+        "normalized_new_ast_sha256": "914993959ef6704355cf2f613f01d4146663c56ecc69ce57831f9bbe086eec0f"
+      },
+      {
+        "name": "fit_transform",
+        "old_ast_sha256": "f8b994c66c3ab1810b4b826f918b4c082ff3ed9bd7913e0f3a2bc7a2c99b6be9",
+        "new_ast_sha256": "f8b994c66c3ab1810b4b826f918b4c082ff3ed9bd7913e0f3a2bc7a2c99b6be9",
+        "normalized_new_ast_sha256": "f8b994c66c3ab1810b4b826f918b4c082ff3ed9bd7913e0f3a2bc7a2c99b6be9"
+      },
+      {
+        "name": "_embedding",
+        "old_ast_sha256": "9b51ec708063f6fbd00ab8bc6b9fa4225c559406f4bfe582a5493eae2d846e52",
+        "new_ast_sha256": "9b51ec708063f6fbd00ab8bc6b9fa4225c559406f4bfe582a5493eae2d846e52",
+        "normalized_new_ast_sha256": "9b51ec708063f6fbd00ab8bc6b9fa4225c559406f4bfe582a5493eae2d846e52"
+      },
+      {
+        "name": "features",
+        "old_ast_sha256": "d27dc788c54653364f1e40b76941f872dc5b86d515e250ad00ead6c0dd7fb207",
+        "new_ast_sha256": "d27dc788c54653364f1e40b76941f872dc5b86d515e250ad00ead6c0dd7fb207",
+        "normalized_new_ast_sha256": "d27dc788c54653364f1e40b76941f872dc5b86d515e250ad00ead6c0dd7fb207"
+      },
+      {
+        "name": "prepare_problem",
+        "old_ast_sha256": "e32ab650569b922c8102591d038d735f9b4e1f42fc9ae6643644d777d9d72368",
+        "new_ast_sha256": "e32ab650569b922c8102591d038d735f9b4e1f42fc9ae6643644d777d9d72368",
+        "normalized_new_ast_sha256": "e32ab650569b922c8102591d038d735f9b4e1f42fc9ae6643644d777d9d72368"
+      },
+      {
+        "name": "gene_design",
+        "old_ast_sha256": "90404bd75a14e626dc68b6f1635d521a050b70e9448e6d6980bc5708d4d76ff7",
+        "new_ast_sha256": "90404bd75a14e626dc68b6f1635d521a050b70e9448e6d6980bc5708d4d76ff7",
+        "normalized_new_ast_sha256": "90404bd75a14e626dc68b6f1635d521a050b70e9448e6d6980bc5708d4d76ff7"
+      },
+      {
+        "name": "evaluate",
+        "old_ast_sha256": "88b7b55f33f16202206c79b04eedc02984f13d5e74df659b0d7f403d107d32c6",
+        "new_ast_sha256": "88b7b55f33f16202206c79b04eedc02984f13d5e74df659b0d7f403d107d32c6",
+        "normalized_new_ast_sha256": "88b7b55f33f16202206c79b04eedc02984f13d5e74df659b0d7f403d107d32c6"
+      },
+      {
+        "name": "fit",
+        "old_ast_sha256": "833f4aa44b629329a69b118de32f5f967807ef35995a464d1301548d373091e9",
+        "new_ast_sha256": "833f4aa44b629329a69b118de32f5f967807ef35995a464d1301548d373091e9",
+        "normalized_new_ast_sha256": "833f4aa44b629329a69b118de32f5f967807ef35995a464d1301548d373091e9"
+      },
+      {
+        "name": "_validate_state",
+        "old_ast_sha256": "9699ec8e9540d19d493607e024d6ddac678290e813eb587a65175faf6ec0b702",
+        "new_ast_sha256": "9699ec8e9540d19d493607e024d6ddac678290e813eb587a65175faf6ec0b702",
+        "normalized_new_ast_sha256": "9699ec8e9540d19d493607e024d6ddac678290e813eb587a65175faf6ec0b702"
+      },
+      {
+        "name": "_array_specs",
+        "old_ast_sha256": "4ae2663696fa22fa0b575139082cbcab8d04dc0ea9228790734e16a92021b5d0",
+        "new_ast_sha256": "4ae2663696fa22fa0b575139082cbcab8d04dc0ea9228790734e16a92021b5d0",
+        "normalized_new_ast_sha256": "4ae2663696fa22fa0b575139082cbcab8d04dc0ea9228790734e16a92021b5d0"
+      },
+      {
+        "name": "predict_Hfield",
+        "old_ast_sha256": "6475913e27e1234860441731bb921f46f3fc6cbb58fdd83d4f8e3ef16813201e",
+        "new_ast_sha256": "6475913e27e1234860441731bb921f46f3fc6cbb58fdd83d4f8e3ef16813201e",
+        "normalized_new_ast_sha256": "6475913e27e1234860441731bb921f46f3fc6cbb58fdd83d4f8e3ef16813201e"
+      },
+      {
+        "name": "save_state",
+        "old_ast_sha256": "efe2456db134af5690f40004957aebf05df8e79f960c5fb21f34b5407f8d5e21",
+        "new_ast_sha256": "efe2456db134af5690f40004957aebf05df8e79f960c5fb21f34b5407f8d5e21",
+        "normalized_new_ast_sha256": "efe2456db134af5690f40004957aebf05df8e79f960c5fb21f34b5407f8d5e21"
+      },
+      {
+        "name": "load_state",
+        "old_ast_sha256": "c076575193f010e87d6e768bd004ff01f2fbb0ab3c5cadb6ecffd2f00888c846",
+        "new_ast_sha256": "c076575193f010e87d6e768bd004ff01f2fbb0ab3c5cadb6ecffd2f00888c846",
+        "normalized_new_ast_sha256": "c076575193f010e87d6e768bd004ff01f2fbb0ab3c5cadb6ecffd2f00888c846"
+      }
+    ],
+    "helper_qualifier_only_bodies": [
+      {
+        "name": "_fit",
+        "old_ast_sha256": "ba0da703a9bf99eabf6428e5e387fab918c39a94b7d0472b479a8adbda01699b",
+        "new_ast_sha256": "7a745c24423f65711f0d6b37f2cec84c2978dddff7113eaef891b4e624f7309e",
+        "normalized_new_ast_sha256": "ba0da703a9bf99eabf6428e5e387fab918c39a94b7d0472b479a8adbda01699b"
+      },
+      {
+        "name": "predict",
+        "old_ast_sha256": "990fb108185ed7f449754b7fc32055c144a00dfcbfb6cc602db1e7f84045cfb5",
+        "new_ast_sha256": "9564087c294ace130c7953b5e88eccdc49c37058ddee895e9dabd8d4b88c4a96",
+        "normalized_new_ast_sha256": "990fb108185ed7f449754b7fc32055c144a00dfcbfb6cc602db1e7f84045cfb5"
+      }
+    ],
+    "array_sha": "old P.S.array_sha delegated to exact copied scene array_sha via E.array_sha; same bytes/hash law",
+    "helper_equivalence": "encoding_contract and HField ASTexact; make_Hfield exact after S.array_sha qualifier removal; array_sha ASTexact",
+    "numerical_execution": false,
+    "project_modules_imported": false
+  }
 }

@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "card": {
+    "path": "protocols/d407_distribution_minimum_v045.json",
+    "bytes": 43366,
+    "sha256": "b130643e5cc73ee9b16b5e99ce2a0d57e8def97ea7fee714016101c9fd87a3af"
+  },
+  "fresh_child_identity": {
+    "owner": "01a19538-993b-7fd1-9b08-16114103927c",
+    "epoch": 6,
+    "authority_event_sha256": "2d4d385dc517f5ecbc98ef5c3bc9037be176ff119e5515b7146322615e102c8b",
+    "original_receipt_sha256": "c7169424f3dc248c77953420360891d0dd8d9fc4eb6a7c89a10a63f018d01160",
+    "actual_ack_destination": "01a19538-993b-7fd1-9b08-16114103927c",
+    "current_revision": 383,
+    "graph_writes": 0
+  },
+  "ancestry": [
+    {
+      "case": "A1",
+      "live_seals": {
+        "S": {
+          "registered_card_sha": "368cd2ec44c35b67d0aaf9c0e0dfd38a58c72f4076dbad1c22d6d90b3b8c8f3b",
+          "arrays_sha": "fa43e773f5d1667eeb0bf38fffd5faf16f6a38d1e5cd48216e4663663a1b31e2",
+          "meta_sha": "2580da426de3533bcfc4bb438171f9f5cdabe8ec9fc23e0c6e8077dd8116b815"
+        },
+        "R": {
+          "registered_card_sha": "4e55e6e5be9e6e3656f9502e4e5912c80acd7ebcc27b4aacc46380ed5097d2ed",
+          "arrays_sha": "472c326ef60f9ce820cb0b8c97b494c9230ebd91ad4d3073bc5531450c52bc62",
+          "meta_sha": "f79bb0b1fd3d9092890cbe3cc53687eca93fba35e251b88d91124ee21ee978f0"
+        },
+        "F": {
+          "registered_card_sha": "70d0d0894d8455341d9c9411526d65328568e2787f35b540d60a8b55673b1005",
+          "arrays_sha": "8033abf05964f0b2074029613b2efb9da76521ab4585761a7a0df4f83c284782",
+          "meta_sha": "84337031969e1db2babca5f069353420ad09372ff2ba2cc63a7597df91b56ee2"
+        }
+      },
+      "original_actual_proof": {
+        "path": "work/research_hub_20261016/d407_native_program_production_closure_v044d.json",
+        "bytes": 2142,
+        "sha256": "7dafcf7e197facf43ba4b8f230a1fff221285534d07c7850f487990abf7a9372"
+      },
+      "scope": "Actual prior full ancestry validation reused at unchanged seals; worker original validators rerun before query"
+    },
+    {
+      "case": "B1",
+      "live_seals": {
+        "S": {
+          "registered_card_sha": "368cd2ec44c35b67d0aaf9c0e0dfd38a58c72f4076dbad1c22d6d90b3b8c8f3b",
+          "arrays_sha": "45ece6f8f56d6d165f4d9f56464d5accfff09107fe5251b409b58e5f4a6d35e9",
+          "meta_sha": "56979a767034816906e1247f31bf91131303346121917b9c2daa0626ebad6134"
+        },
+        "R": {
+          "registered_card_sha": "4e55e6e5be9e6e3656f9502e4e5912c80acd7ebcc27b4aacc46380ed5097d2ed",
+          "arrays_sha": "3196a6ef11c35bca4a1a182820af079d047351e935ea6c98a7bcf86baace96bd",
+          "meta_sha": "16f62a83197eafc6bd39f61806ab04414709445489933ec35ce729a7ed435ebe"
+        },
+        "F": {
+          "registered_card_sha": "70d0d0894d8455341d9c9411526d65328568e2787f35b540d60a8b55673b1005",
+          "arrays_sha": "9b1afbd48cd6e94c857b48612791b78193303abd4cbc3dc132cdce437c91ded2",
+          "meta_sha": "be2c5d070d3fb96fcd20a406923144b7398eae622604b74890e0a3412ef22ea0"
+        }
+      },
+      "original_actual_proof": {
+        "path": "work/research_hub_20261016/d407_native_program_production_closure_v044d.json",
+        "bytes": 2142,
+        "sha256": "7dafcf7e197facf43ba4b8f230a1fff221285534d07c7850f487990abf7a9372"
+      },
+      "scope": "Actual prior full ancestry validation reused at unchanged seals; worker original validators rerun before query"
+    },
+    {
+      "case": "D1",
+      "live_seals": {
+        "S": {
+          "registered_card_sha": "368cd2ec44c35b67d0aaf9c0e0dfd38a58c72f4076dbad1c22d6d90b3b8c8f3b",
+          "arrays_sha": "c24c22a3deaffbce8fc9142e295fe88a6cfe5b755b2ad42ac14c00ff1f710b35",
+          "meta_sha": "76b9bba102ec7e92a4b783897ee9bd3d6481360cac6d507bb1427b69ec88e461"
+        },
+        "R": {
+          "registered_card_sha": "4e55e6e5be9e6e3656f9502e4e5912c80acd7ebcc27b4aacc46380ed5097d2ed",
+          "arrays_sha": "27eb3a4c7b154befee733dcf4c835fd3540ebf6709a9dd0e8a25296c8d101478",
+          "meta_sha": "c6338a8109da9bb926b09784c41955deb2fd2e232c09c731ff876ee012cd0ab7"
+        },
+        "F": {
+          "registered_card_sha": "70d0d0894d8455341d9c9411526d65328568e2787f35b540d60a8b55673b1005",
+          "arrays_sha": "b1232ac07433872b19fa90671399053778f2928085582feaf16f6fe5ba7160d9",
+          "meta_sha": "d380038bf964f6aca7db4d979fb950cc37fbb4479704ef569c927f7fe503121a"
+        }
+      },
+      "original_actual_proof": {
+        "path": "work/research_hub_20261016/d407_native_program_production_closure_v044d.json",
+        "bytes": 2142,
+        "sha256": "7dafcf7e197facf43ba4b8f230a1fff221285534d07c7850f487990abf7a9372"
+      },
+      "scope": "Actual prior full ancestry validation reused at unchanged seals; worker original validators rerun before query"
+    }
+  ],
+  "resource": {
+    "path": "work/d407_distribution_resource_v045/run02_cpu/receipt.json",
+    "bytes": 3069,
+    "sha256": "07b81a838d64c6686d9576afeb116e94a9870a57bcd09eab00af52aced3a4e27"
+  },
+  "real_fit_dispatched": false,
+  "scientific_gain_claimed": false
+}

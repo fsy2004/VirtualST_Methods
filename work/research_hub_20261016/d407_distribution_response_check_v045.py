@@ -10,6 +10,7 @@ import importlib
 import json
 import math
 from pathlib import Path
+import sys
 import time
 from types import SimpleNamespace
 from unittest.mock import patch
@@ -17,7 +18,11 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[2]
 MODULE = 'work.research_hub_20261016.d407_distribution_response_v045'
 CONTRACT_SHA = 'efc3a95a8649f0dbd1e089af4f05a00e551adb38999bbb015aa48f317e7cbac1'
-IMPLEMENTATION_SHA = '243f1d46c53d9eb627ac83e5105c354d089c933ae2a5e5d890b95c853c3d57e5'
+IMPLEMENTATION_SHA = 'da7265dfca15bcc1047d7b900f96d7a34342dd64288473f7a6c0bee0f8ecd24b'
+ORACLE_STATE = 'work/d407_distribution_constructed_v045/check_1f23736c6775/invented_saved_state.npz'
+ORACLE_STATE_SHA = '68ffa7dca72c2b406dec359a41db59b4dad2715cf9b5fc084595f04b8658dbad'
+ORACLE_RECEIPT = 'work/d407_distribution_constructed_v045/check_1f23736c6775/receipt.json'
+ORACLE_RECEIPT_SHA = 'cbec7bb1fedd30c0b735c5d41f444a7c115eaf6209d5b10278961f674361e769'
 
 
 def demand(value, message):
@@ -217,6 +222,21 @@ def public_checks(np,M,bank,fields,out):
             state,report=M.fit(fields,config)
         demand(state is not None and report['status']=='QUALIFIED','public fit must qualify invented complete transaction')
         demand(report['completed_gene_solves']==256 and report['accepted_steps'] in (0,1),'one atomic all-gene transaction')
+        # Sole allowed prior output: this exact invented-fixture oracle. Never
+        # import its old model or inspect any other outputs. Paths/timing/resource
+        # telemetry are administrative and are NOT reconstructed or compared.
+        demand(sha(ROOT/ORACLE_STATE)==ORACLE_STATE_SHA and sha(ROOT/ORACLE_RECEIPT)==ORACLE_RECEIPT_SHA,'original invented oracle exact pins')
+        prior_receipt=json.loads((ROOT/ORACLE_RECEIPT).read_text(encoding='utf8'))
+        demand(prior_receipt['status']=='PASS','original invented oracle completed PASS')
+        prior=M.load_state(ROOT/ORACLE_STATE)
+        demand(set(prior['arrays'])==set(state['arrays']),'old/new saved numerical array inventory')
+        for name,old_array in prior['arrays'].items():
+            demand(np.array_equal(old_array,state['arrays'][name]),'efficiency-only revision must preserve exact numerical array '+name)
+        old_fit=prior['meta']['fitting']
+        for name in ('initial_J','J','R','accepted_steps','completed_gene_solves','numerical_trials','relative_normal_residuals',
+                     'full_gradient_norm','full_gradient_infinity','source_native_panel_scale','probe_step_panel_size',
+                     'probe_direction_norm','probes','maximum_positive_relative_J_drop','finite_trace'):
+            demand(report[name]==old_fit[name],'old/new exact numerical qualification field '+name)
         z=M.features((np.stack([M._embedding(bank,r,state['arrays']) for r in range(72)])-state['arrays']['embedding_mean'])/state['arrays']['embedding_scale'],'paired_fe')
         problem=M.prepare_problem(z,fields,'paired_fe');got=M.evaluate(problem,state['arrays']['B'],UnitBudget())
         gradient=got['gradient'];probes=report.get('probes',report.get('probe',{}).get('steps',[]))
@@ -292,7 +312,7 @@ def public_checks(np,M,bank,fields,out):
         demand(failed is None and receipt['status']!='QUALIFIED' and receipt['accepted_steps']==0,'publication deadline cannot return qualified predictor')
         retained=set(out.iterdir())-before
         demand(retained and any(p.is_file() and p.stat().st_size>0 for p in retained),'own failed publication/partial evidence retained')
-    return ['public_fit_all256_atomic','unbounded12_panelgJ_probes_J_and_R','infinity_residual','save_reload_newH_no_RNA','query_batch_order','failed_first_late_solve_no_commit','deadline_no_qualification','OSreserve_no_qualification','stationary_zero_accepted_steps','unknown_destination_preserved','postpublication_fail_noqualified_evidence_retained']
+    return ['public_fit_all256_atomic','old_invented_oracle_exact_transform_B_alpha_gradient','old_invented_oracle_exact_J_R_probes_no_history_reconstruction','unbounded12_panelgJ_probes_J_and_R','infinity_residual','save_reload_newH_no_RNA','query_batch_order','failed_first_late_solve_no_commit','deadline_no_qualification','OSreserve_no_qualification','stationary_zero_accepted_steps','unknown_destination_preserved','postpublication_fail_noqualified_evidence_retained']
 
 
 def perform(outputdir):
@@ -306,7 +326,14 @@ def perform(outputdir):
     try:
         demand(sha(ROOT/'work/research_hub_20261016/d407_whole_alternative_v045.md')==CONTRACT_SHA,'final mathematical contract pin')
         demand(sha(ROOT/'work/research_hub_20261016/d407_distribution_response_v045.py')==IMPLEMENTATION_SHA,'exact implementation source pin')
+        demand('torch' not in sys.modules,'fresh checker process must not preload old torch model')
+        dep=importlib.import_module('work.research_hub_20261016.d407_distribution_dependency_equivalence_v045')
+        receipt['dependency_static_proof']=dep.static_proof()
         M=importlib.import_module(MODULE)
+        demand('torch' not in sys.modules,'new model import must omit torch')
+        importlib.import_module('work.research_hub_20261016.d407_distribution_minimum_runner_v045')
+        demand('torch' not in sys.modules,'new worker/controller import must omit torch')
+        receipt['checks'].append('fresh_new_model_and_runner_no_torch')
         with threadpool_limits(limits=1):
             receipt['checks']+=algebra_checks(np,M)
             receipt['checks']+=feature_checks(np,M)

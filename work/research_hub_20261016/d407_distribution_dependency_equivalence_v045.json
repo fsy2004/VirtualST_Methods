@@ -1,0 +1,14 @@
+{
+  "id": "d407_distribution_dependency_equivalence_v045",
+  "status": "STATIC_AST_EQUIVALENCE_PASS_RUNTIME_IMPORT_NOT_EXECUTED",
+  "old_source_commit": "cca1052d7f5f493818151a862edc12bb2a73e762",
+  "model_sha256": "da7265dfca15bcc1047d7b900f96d7a34342dd64288473f7a6c0bee0f8ecd24b",
+  "helper_sha256": "0f103bd82b40c496c225832507bb1420df8bfb337f96cf880232c01b39d6e2f5",
+  "runner_sha256": "9dd068f892c09eabfe684b73014f4a49d6bc1b833ad0defc9077d55010cce056",
+  "static_proof": "18 model definitions exactAST; _fit/predict only dependency qualifier alias P->E; numerical function/solver/budget/probe/query/save/load bodies unchanged. Hash wrapper delegates exact oldscene hash body; Hfield encoding/schema/dataclass/make equivalent.",
+  "runtime_entry": "perform(outputdir), root fresh-bound supervised process only; assert torch absent before/after newmodel and newrunner imports",
+  "old_model_imported": false,
+  "numeric_execution": false,
+  "source_reads": "Git source text plus three pinned live source files only; no model/data/score source opened",
+  "scope_limit": "Static proof does not establish runtime memory savings or scientific gain. Existing invented numerical checker separately compares exact old saved invented model arrays/probes. Old runner is not fetched from cca1052 because it was authored later."
+}

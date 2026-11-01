@@ -1,39 +1,45 @@
-# V045 active / epoch6 / PLAN21.37
+# V045 active / epoch6 / PLAN21.38
 
-Full goals useful substantial H/native method and real grouped>=20% strongest
-matched-control improvement remain ACTIVE_UNPROVEN; confirmation/manuscript/repro open.
-Nine complete scientific negatives. Latest programme C5.959147595361158 versus
-strongestR5LOCALG2.1421836851276583 (-178.180981245%), C04.959888239552199.
-All3/all8 sealed first, independent saved-fsumPASS. Exact programme result:
-work/research_hub_20261016/d407_program_remaining_result_v045.json. Frozen/norescue.
-Original run01 IO failure no score; completedA1/C reused once nooptimizer, oldtrace
-MISSING_NOT_RECONSTRUCTED and original final worker success unestablished.
+Two original goals remain ACTIVE_UNPROVEN: substantial useful H/native method and
+real grouped>=20% strongest matched-control improvement; confirmation/manuscript/repro open.
+NINE complete scientific negatives. Latest programme C5.959147595361158 vs
+strongestR5LOCALG2.1421836851276583; gain-178.180981245%;all3/all8sealed/fsumPASS.
+Original programme IO failure separately preserved; saved A1/C reused once without
+optimizer, oldtrace MISSING_NOT_RECONSTRUCTED, original final worker success absent.
 
-New complete distribution-response method: finalT10 d407_whole_alternative_v045.md
-SHAefc3a95a8649f0dbd1e089af4f05a00e551adb38999bbb015aa48f317e7cbac1.
-Implementation d407_distribution_response_v045.py SHA243f1d46c53d9eb627ac83e5105c354d089c933ae2a5e5d890b95c853c3d57e5.
-196patch/full768 RFF role measures/same-spot outer products, source-only scalers,
-mask-specific FE with nativeentryweights/lambda/G/exactdualSPD, absolute supported-
-donor anchor. Typed newH prediction, exclusive archive/qualifiedsidecar, boundedload.
-Full-kernel Nyström alternative retained unselected, not empirical loser.
+Current NEW distribution-response complete operation is FROZEN/RUNNING FIRST REAL
+minimum all3/all8. Card protocols/d407_distribution_minimum_v045.json
+SHAb130643e5cc73ee9b16b5e99ce2a0d57e8def97ea7fee714016101c9fd87a3af.
+Attempt24b12666b06a18944cd72b4a26cb3b9ad763f06f7fcfa830d617f02815c4b7f0.
+Toolsession11816;output work/research_hub_20261016/d407_distribution_native_local_v045/run01.
+No score before ALL24seal. No source/math/arm/parameter/threshold changes allowed
+inside frozen opportunity; every phase original caps. Complete negative returns
+to substantive construction; technical incomplete retained separately, no replay.
 
-Actual independent invented streamedcheck02 PASS29 assertions/publicC256/save-
-newH/fullgradient/12originalpanelgJ/provenance/failedtransaction;97.984s, sampled
-private943796224B, no realRNA. Receipt work/d407_distribution_constructed_v045/
-check_1f23736c6775/receipt.json. Earliercheck01 HARD_RESOURCE_STOP/OS2G floor,
-exactfailedchecker+partial retained; checkerfixture streamed, modelUNCHANGED.
-Controls have independent algebra/features evidence, not all publicfits yet.
+Source Mda7265dfca15bcc1047d7b900f96d7a34342dd64288473f7a6c0bee0f8ecd24b;
+helper0f103bd82b40c496c225832507bb1420df8bfb337f96cf880232c01b39d6e2f5;
+runner9dd068f892c09eabfe684b73014f4a49d6bc1b833ad0defc9077d55010cce056;
+mathefc3a95a8649f0dbd1e089af4f05a00e551adb38999bbb015aa48f317e7cbac1.
+Native masked FE dualSPD on paired196patch rolemeasure RFF, originalentryweights/
+lambdaG; pooled/supersetGpoly/additiveFE and exactS/R/F/M controls fixed.
+Current numerical proof: independent invented CPU04 PASS32 checks, exact oldtoy
+transform/B/alpha/gJ/J/Rprobes equality,18ASTunchanged, freshnewworker noTorch.
+Receipt work/d407_distribution_constructed_v045/check_678d4d445824/receipt.json;
+95.032s/private297807872B. Actual retainedH/inventedcounts fourmode fit-save-query
+closure PASS8phases/178.266s/private143040512B at work/d407_distribution_resource_
+v045/run02_cpu/receipt.json. No utility claim from either test.
+Earlier checker01/resource01/CPU03 OSreserve failures preserved, no scientific
+loss inferred; OS floor never relaxed, no app closure. Unused Torch dependency
+removed with exact numerical proof. Old model243f andchecker1c998 in Gitcca1052;
+oldrunneraeec exactbyte recovered snapshot *_executed01.py (not originallyGit).
+Independent fullkernel/response-guided alternative preserved, no implementation
+branch switch while current real card runs.
 
-CURRENT: Sol/high authors complete all3/all8 controller, no numeric job or RESERVED
-attempt. Next fixed-source retainedH+inventedcounts all4 completefit/save/query
-resource closure, then freeze prospective real minimum only if ready. No new real
-card/admission yet; next result not counted/predicted. PLAN21.37 controls.
-
-Actual sole owner01a19538-993b-7fd1-9b08-16114103927c epoch6, unique transfer358;
+Actualowner01a19538-993b-7fd1-9b08-16114103927c epoch6; transfer358 verified;
 V044/predecessors permanentALLSTOP. Root44/app34,next45/35,prior40/30 complete.
-Sole repo/main LOCAL/serverOFFLINE; OS>=2GiB/private<=3GiB,100MAX/12newtrial/
-240TOTALincl30probe/300worker/all12panelgJ1e-4 unchanged. No appclosure/installs/
-acquisition/newimages/encoder/data/patient/panel/seed. Parked7 unchanged/unstaged;
-C1/E1/F1/G2/H1 sealed;old44/S0neverrestart. AdaptiveHER2ST/smallROI/QCpanel/
-pretrainingunknown limits. Englishfiles/Chinesechat. Scientific commitf3575f5
-actually privatepush+lsremote verified; later source-check changes pending sync.
+Sole repo/main LOCAL/serverOFFLINE. OS>=2GiB/private<=3GiB,100MAX/12newtrial/
+240totalincl30probe/300worker/12unnormalizedpanelgJ1e-4. No appclose/install/
+acquisition/images/encoder/data/patient/panel/seed expansion. Parked7 unchanged/
+unstaged;C1/E1/F1/G2/H1SEALED;old44/S0NEVER. Repeated adaptiveHER2ST/smallROI/
+conditionalQCpanel/pretrainingunknown;not independent confirmation. Englishfiles.
+Private sourcecheckpoint cca1052 actually push+lsremote verified; later work pending sync.

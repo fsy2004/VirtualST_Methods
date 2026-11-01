@@ -1,4 +1,4 @@
-# V045 active / epoch6 / PLAN21.39
+# V045 active / epoch6 / PLAN21.40
 
 Both original scientific goals remain ACTIVE_UNPROVEN, plus confirmation/manuscript/repro.
 TEN complete adaptive real candidates failed20%. Latest full distribution response:
@@ -19,9 +19,7 @@ v045.md/json. No new source implementation/numeric/test/real card released. Curr
 RFF finite version remains a preserved complete scientific negative, not resource excuse.
 
 Current frozen RFF source Mda726/helper0f103/runner9dd;mathefc3;realcardb130643e.
-Private checkpoint a16bcbe contains exact source and prospective card; local commit
-verified. Push attempts reset; remote last ACTUALLY verified cca1052d7f5f493818151a862edc12bb2a73e762.
-Results and current-state metadata pending final sync. Old243f/checker1c998 inGitcca;
+Private remote main ad1823e29dfce57eaca2b4b270878fa5ea2201fe actually push+lsremote verified (GitIPv4). Contains exactsource/prospectivecard/tenthresult/currentmath. Old243f/checker1c998 inGitcca;
 oldrunneraeec exact recovered snapshot *_executed01.py is now in locala16b.
 Independent CPU equivalence04 passed32 invented assertions including exactoldtoy
 arrays/J/R/gJ/probes,noTorch;95.032s/private297807872B. Same-worker retainedH+
@@ -37,3 +35,7 @@ LOCAL/serverOFFLINE. OS>=2GiB/private<=3GiB;100MAX/12newtrial/240TOTALincl30prob
 newimages/encoder/data/patient/panel/seed. Parked7 unchanged/unstaged;C1/E1/F1/G2/H1
 sealed,old44/S0NEVER. AdaptiveHER2ST/smallROI/QCpanel/pretrainingunknown limits.
 Englishresearchfiles,Chinesechat,live modelpolicy controls requested roles.
+
+New kernel implementation source e61eb576bf5d71584549ed56283440975d2fd042e80ba1cd0cef0fc317766e89 authored AST-only; independent checker still source-authoring. No model import/numeric/data operation released. PER COMMIT trials summary<=12 distinct from cumulativetrials; fourfactorial modes allprimaryreferences exceptC, G/Premovals. Query30/fullkernel runtime unknown.
+
+V2.3 full-kernel sourcee61eb576 and independentchecker250e68e authored AST-only/UNEXECUTED. Startup RAM preflight rejected BEFORE contract/admission, no consumedattempt/job. Root identified BEFORE numeric a load-bearing gain-calibration weakness: isotropic F=a||B-BLS||² with tau=.01||gradF0||op yields only1%topSV shrink and can retain all noise singular directions. Preserve this complete unexecuted version; source-only Astra d407_kernel_sharing_calibration_v045.md/json constructs principled source-only calibration/estimator repair, no new real card or parameter rescue. Original solver/strongcontrols/caps remain requirements; wait for complete repaired operation before test. Private remote ad1823e29dfce57eaca2b4b270878fa5ea2201fe verifiedpush/lsremote.

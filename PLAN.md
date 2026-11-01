@@ -1,4 +1,4 @@
-# VirtualST sole research plan / 21.39
+# VirtualST sole research plan / 21.40
 
 ## L0: full outcomes
 Construct a useful substantial H/tissue/molecular/native H-only expression method
@@ -85,3 +85,6 @@ user-selected final mainline, frozen confirmation, evidence-backed manuscript an
 reproduction. All underlying USER_RESEARCH_PROMPT stages0–8 remain retained.
 
 Actual invented sourcecheck01: HARD_RESOURCE_STOP at OSavailable2GiB floor; private peak1,079,197,696B. No complete PASS/utility. Graph attempt finished RESOURCE_NOT_ADMITTED, exact executed checker snapshot and partial output retained. Independent checker owner streams identical invented72spot/256gene fixture and moments to reduce temporaries; model243f1d46 unchanged. New check requires fresh contract/admission; original consumed check never replayed. No server eligibility inferred from synthetic checker.
+
+## Current constructive joint before any V2.3 numeric release
+CompleteV2.3 math/sourcee61/checker250 exist AST-only. No numerical admission occurred (RAM preflight). Root analytic isotropic witness: fixed tau1%initial gradient spectrum may retain all noise directions and provide weak shared-response denoising. Sustain source-only calibration/whole-estimator repair in d407_kernel_sharing_calibration_v045.md/json; source2donor only/nativeunits/strongtau0controls/exactfinitework/preproc boundaries. PreserveV2.3 unexecuted, no alternative constant or target tuning; no source/test/real release until this load-bearing joint closes.

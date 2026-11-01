@@ -1,0 +1,25 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "e50147547a4d8d829d5a191bb751eb552005f60644a228ff9820c93bbd73701b",
+    "admission_event_id": "V045.REMAINING_ONLY_BEGIN",
+    "node_id": "D407_PROGRAM_REMAINING_ADMINISTRATIVE_V045",
+    "node_version": "e90dabafb49e89074d8a15a113e2756d81f017e70223cf9ffb04eee28fdfa165",
+    "semantic_key": "85a28a114690b1d42ca4055765295858e6a810919b0f39e29d3cdd8421e6d4c3",
+    "premise_key": "c405b47aca7fbce1e3f8c6418e679aef47cf9cb8d02c6a7beed555e28f4fdc49",
+    "job": {
+      "card_sha": "57086db0d514cc37649520a55ab82a723fa799ac3585fc1a30eed6f4e8d1d24d",
+      "source_sha": "202308b572b1a51c6b5781af3579a0f48bf5119e153137be4c6555c7e62d44fe",
+      "input_sha": "0d8bd2de9c24cefde0f147413f96b84783b84d2f9f30b425944e4ead159f4994",
+      "config_sha": "9d4e8105bda9b6e8d9471f65336525ac95bdf003e74e95ef8df6c0a84799522f",
+      "protocol_id": "D407_SAME_PROGRAMME_REMAINING_ONLY_V045"
+    },
+    "job_key": "0553e41be2dd984b95dc700c0348b6da1245114e53cf5e30dfe93765b3616d16",
+    "ordinal": 1,
+    "status": "RESERVED",
+    "real_fit": true,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

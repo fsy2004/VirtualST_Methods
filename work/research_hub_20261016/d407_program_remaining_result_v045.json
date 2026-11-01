@@ -1,0 +1,209 @@
+{
+  "kind": "REAL_DEVELOPMENT",
+  "synthetic": false,
+  "status": "COMPLETE_FINITE_PROCEDURE_REAL_NEGATIVE_NO_20PERCENT",
+  "comparison": {
+    "protocol_sha": "57086db0d514cc37649520a55ab82a723fa799ac3585fc1a30eed6f4e8d1d24d",
+    "panel_sha": "e3beff483d7bdf84c4f23f1980d4ecbf9c43e6b549716f7e29329ca722499405",
+    "information_sha": "e425a4fe02c974581c9198ed6cb71c9937ff1f6fab755a63ee9f7c8c2f220192",
+    "reference_identity": "eab2c8862aaf4208e496bdff057a76580ba2ef4511b2eeeafc5e80a047dcb954",
+    "candidate_source_sha": "ec8db64b9e459eda76290df5f63f770ef1e11d00ba27fc25aee06bfd4a770b69",
+    "reference_source_sha": "49b0619bd97a3773eacdef6b042d82b2ccc2df0f3988e30284e20e0174e192e3",
+    "estimand": "native_raw_count_MSE",
+    "units": "raw_count_squared",
+    "direction": "lower",
+    "aggregation": "equal_independent_group_mean",
+    "group_unit": "patient",
+    "target_transform": "none",
+    "candidate_metric": "native_raw_count_MSE",
+    "reference_metric": "native_raw_count_MSE",
+    "candidate_units": "raw_count_squared",
+    "reference_units": "raw_count_squared",
+    "candidate_by_group": {
+      "A1": 1.7270004737956628,
+      "B1": 9.474347979465891,
+      "D1": 6.676094332821919
+    },
+    "reference_by_group": {
+      "A1": 1.3839494474712108,
+      "B1": 0.9431343981048678,
+      "D1": 4.099467209806897
+    },
+    "prospective": true,
+    "independent_groups": false,
+    "strongest_distinct_reference": false,
+    "matched_information": true,
+    "adequate_fitting": true,
+    "controls_complete": true,
+    "qualification_scope": "Declared max100 bounded updates plus all12 sameJ directional probes/value-equivalent backend; no global/multidirection optimum claim. Science is rawR not J.",
+    "reference_scope": "Strongest aggregate G/P/S/R/F/M, dedicated nuisance C0 removal"
+  },
+  "risks": {
+    "A1": {
+      "C": 1.7270004737956628,
+      "G": 3.9799744514046194,
+      "P": 1.424803572812251,
+      "C0": 1.7297189278781033,
+      "S": 1.3839494474712108,
+      "R": 1.8849208635636667,
+      "F": 1.9383294611173136,
+      "M": 1.391210903053353
+    },
+    "B1": {
+      "C": 9.474347979465891,
+      "G": 5.532890332153181,
+      "P": 10.721251168243661,
+      "C0": 3.8087253306946116,
+      "S": 0.9431343981048678,
+      "R": 0.8063448201230236,
+      "F": 0.9055576695553893,
+      "M": 1.2772051539076315
+    },
+    "D1": {
+      "C": 6.676094332821919,
+      "G": 7.884027634233465,
+      "P": 8.03704326549689,
+      "C0": 9.34122046008388,
+      "S": 4.099467209806897,
+      "R": 4.178302256600405,
+      "F": 4.053135356389225,
+      "M": 4.263106691606039
+    }
+  },
+  "patient_mean_risks": {
+    "C": 5.959147595361158,
+    "G": 5.798964139263755,
+    "P": 6.727699335517602,
+    "C0": 4.959888239552199,
+    "S": 2.1421836851276583,
+    "R": 2.2898559800956986,
+    "F": 2.2990074956873094,
+    "M": 2.3105075828556743
+  },
+  "strongest_reference": "S",
+  "gain": -1.7818098124512778,
+  "removal_gain": -0.2014681193500394,
+  "fitting": {
+    "A1": {
+      "C": {
+        "accepted_steps": 100,
+        "seconds": null,
+        "selected_J": 0.683766511039372,
+        "selected_R": 0.5045261285475972,
+        "final_projected_gradient_J_infinity": 0.03185529829398104,
+        "maximum_J_probe_decrease": 0.0
+      },
+      "G": {
+        "accepted_steps": 100,
+        "seconds": 1.8440000000118744,
+        "selected_J": 0.11388331482189241,
+        "selected_R": 0.4474945397156724,
+        "final_projected_gradient_J_infinity": 0.013941135409076932,
+        "maximum_J_probe_decrease": 0.0
+      },
+      "P": {
+        "accepted_steps": 100,
+        "seconds": 3.4219999999913853,
+        "selected_J": 0.6766972296393011,
+        "selected_R": 0.4732500994585081,
+        "final_projected_gradient_J_infinity": 0.02433187760081368,
+        "maximum_J_probe_decrease": 0.0
+      },
+      "C0": {
+        "accepted_steps": 100,
+        "seconds": 90.95300000000861,
+        "selected_J": 0.676784493555118,
+        "selected_R": 0.4741198886965392,
+        "final_projected_gradient_J_infinity": 0.03794272845563296,
+        "maximum_J_probe_decrease": 0.0
+      }
+    },
+    "B1": {
+      "C": {
+        "accepted_steps": 100,
+        "seconds": 183.9210000000021,
+        "selected_J": 0.8028195990784354,
+        "selected_R": 0.6849622958658426,
+        "final_projected_gradient_J_infinity": 0.03242483559441678,
+        "maximum_J_probe_decrease": 0.0
+      },
+      "G": {
+        "accepted_steps": 100,
+        "seconds": 1.8439999999827705,
+        "selected_J": 0.1525584966354757,
+        "selected_R": 0.6624523164602512,
+        "final_projected_gradient_J_infinity": 0.015880221178295795,
+        "maximum_J_probe_decrease": 0.0
+      },
+      "P": {
+        "accepted_steps": 100,
+        "seconds": 3.452999999979511,
+        "selected_J": 0.7990024895042708,
+        "selected_R": 0.63473758517457,
+        "final_projected_gradient_J_infinity": 0.02720843469537837,
+        "maximum_J_probe_decrease": 0.0
+      },
+      "C0": {
+        "accepted_steps": 100,
+        "seconds": 88.67200000002049,
+        "selected_J": 0.8280701176254642,
+        "selected_R": 0.75075683648492,
+        "final_projected_gradient_J_infinity": 0.01510843453941696,
+        "maximum_J_probe_decrease": 0.0
+      }
+    },
+    "D1": {
+      "C": {
+        "accepted_steps": 100,
+        "seconds": 172.625,
+        "selected_J": 0.6397407997833637,
+        "selected_R": 0.29562060214819186,
+        "final_projected_gradient_J_infinity": 0.04733440849876225,
+        "maximum_J_probe_decrease": 0.0
+      },
+      "G": {
+        "accepted_steps": 100,
+        "seconds": 2.0940000000118744,
+        "selected_J": 0.1969987688275079,
+        "selected_R": 0.298982165371526,
+        "final_projected_gradient_J_infinity": 0.05566749226263157,
+        "maximum_J_probe_decrease": 0.0
+      },
+      "P": {
+        "accepted_steps": 100,
+        "seconds": 3.5780000000086147,
+        "selected_J": 0.6407562824203957,
+        "selected_R": 0.2951167151804682,
+        "final_projected_gradient_J_infinity": 0.03488254297346405,
+        "maximum_J_probe_decrease": 0.0
+      },
+      "C0": {
+        "accepted_steps": 100,
+        "seconds": 95.71900000001187,
+        "selected_J": 0.6444173582457741,
+        "selected_R": 0.3004170773188186,
+        "final_projected_gradient_J_infinity": 0.07803706350940776,
+        "maximum_J_probe_decrease": 0.0
+      }
+    }
+  },
+  "global_seal_before_score": true,
+  "saved_only_fsum": "PASS",
+  "wrapper_fits": 23,
+  "reused_completed_model": 1,
+  "fresh_queries": 24,
+  "new_cold_learners": 11,
+  "total_programme_models": 12,
+  "original_A1_C_trace": "MISSING_NOT_RECONSTRUCTED",
+  "original_A1_C_worker_success": false,
+  "registered_reference_loads": 9,
+  "constant_fits": 3,
+  "limitations": [
+    "Eightpriorcompleteadaptivecandidatesfailed20; sameoneHER2STcohort3patients/ROI36/hash256/QCconditionedpanel/pretrainingoverlaplimit",
+    "Onlymeanclasspreserved;jointlikelihoodcanstillharmmeanestimation ifnoise lawwrong; factors/populationamplitude notbiologicallyidentified",
+    "Hindependentnewpatientmultipliercannotbeestimatedfromquery; targetvisibleoracle scalars NEVERused",
+    "Positiveconditionalcovariancerestriction andK4canmissantagonistic/manyprogramsignals; no hiddenstaterescue",
+    "Noexternalconfirmation/SOTA/NatureMethodsgrade/geneprogramme/capturecausalityclaim; fullgoals remainopen"
+  ],
+  "full_goals": "BOTH_ACTIVE_UNPROVEN_CONFIRMATION_MANUSCRIPT_REPRO"
+}

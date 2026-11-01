@@ -1,21 +1,14 @@
-FINAL TRANSFER PREPARED V044 -> V045: actual successor 01a19538-993b-7fd1-9b08-16114103927c
-READONLY pending independent READY, actual-ID FINAL_ACK and same-journal epoch6.
-V044 still owns epoch5; after transfer permanentALLSTOP. Actual root44/app34,
-next integrated reviews45/35. Eight real negatives; programme NO score, exact saved
-A1/C recovery PASS; no refit. STATE/PLAN21.34 exact remaining-only continuation.
-Receipt manifests/continuation_20261101_hub_v044.json. No new scientific jobs.
+# Active ownership and scientific frontier
 
-# Observed V044 compaction / pending one V045 successor
-
-V044 owns epoch5/rev357 until verified actual child READY, final ACK and ONE
-same-journal transfer to6; then permanentALLSTOP. Root44/app33 before ONE34,
-next45/35. No jobs/RESERVED attempts. Eight real scientific negatives; programme
-run01 FAILED_EXECUTION/no score after completed qualified A1/C saved. Fixed-model
-read-only recovery PASS; original trace MISSING_NOT_RECONSTRUCTED. Exact next:
-PLAN21.34/STATE: independent synthetic IO check, new remaining-only controller/card,
-reuse A1/C without refit, remaining23 wrappers cold, all24 seals then score.
-Both full goals/confirmation/manuscript/repro ACTIVE_UNPROVEN. Same repo/resource/
-sealedcases/parked7/modelpolicy. Receipt continuation_20261101_hub_v044.json.
+V045 actual01a19538-993b-7fd1-9b08-16114103927c owns epoch6 of the SAME scientific_loop.
+Actual FINAL_ACK/unique transfer358/165critical+7parked verified; V044/predecessors
+permanentALLSTOP. Current PLAN21.35/STATE govern. Nine complete adaptive candidates
+failed20%; programme C5.959147595361158 vs strongest S2.1421836851276583.
+All3/all8 sealed first and independent saved-only fsum PASS. Preserve original
+programme IO failure and missing old A1/C trace separately; exact model reused once.
+Current work: sustained independent whole scientific construction and original
+Methods learning, constructive repairs and integration; no new real card released.
+Root44/app34, next integrated45/35; historical flags create no new event.
 
 # Continue after an observed actual compaction
 

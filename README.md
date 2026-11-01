@@ -7,12 +7,12 @@ against strongest distinct same-information plus fair generic/removal controls.
 Start with [STATE](STATE.md), [sole PLAN](PLAN.md), [HANDOFF](HANDOFF_N3.md),
 [PROJECT_MAP](PROJECT_MAP.md), [live model policy](knowledge/model_policy.json).
 Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; LOCAL/serverOFFLINE.
-Eight complete adaptive candidates failed20%. Exact R5localG strongest prior
-reference meanrisk2.1421836851276583. Programme first real run ended publication
-IO failure, no query/score: completed A1/C model saved and requalified read-only,
-original iteration trace unavailable. Next is new remaining-only controller/card
-with lossless private report archive, completed model reused without refitting.
-All24 predictions must seal before scoring; no success claim yet.
+Nine complete adaptive candidates failed20%. Exact R5localG remains strongest
+prior reference meanrisk2.1421836851276583. Completed programme all3/all8 candidate
+meanrisk5.959147595361158, gain-178.18%; independent saved-only fsum PASS.
+Original publication IO failure preserved; its completed A1/C reused once without
+optimizer and absent trace remains explicit. Current PLAN21.35 sustains whole-method
+construction after this scientific negative. No new real card released.
 
 Actual compaction root44/app33 before one successor34; prior integrated review40/30,
 next45/35. Follow [continuation](docs/agents/continuation.md), one writer/graph.

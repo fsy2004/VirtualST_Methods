@@ -1,0 +1,277 @@
+{
+  "status": "ADAPTIVE_SMALL_ROI_PATIENT_GROUPED_RESULT",
+  "card_sha256": "57086db0d514cc37649520a55ab82a723fa799ac3585fc1a30eed6f4e8d1d24d",
+  "arms": [
+    {
+      "id": "C",
+      "role": "candidate",
+      "module": "work.research_hub_20261016.d407_native_program_v044d_fast",
+      "config": {
+        "mode": "joint",
+        "seed": 405,
+        "solver_seconds": 240
+      },
+      "accepted_statuses": [
+        "QUALIFIED"
+      ],
+      "diagnostic_bounds": [
+        {
+          "path": "accepted_steps",
+          "max": 100
+        },
+        {
+          "path": "probe.completed_trials",
+          "min": 12,
+          "max": 12
+        },
+        {
+          "path": "probe.feasible_trials",
+          "min": 12,
+          "max": 12
+        },
+        {
+          "path": "probe.maximum_relative_selection_decrease",
+          "max": 0.0001
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "role": "reference",
+      "module": "work.research_hub_20261016.d407_native_program_v044d_fast",
+      "config": {
+        "mode": "mean_only",
+        "seed": 405,
+        "solver_seconds": 240
+      },
+      "accepted_statuses": [
+        "QUALIFIED"
+      ],
+      "diagnostic_bounds": [
+        {
+          "path": "accepted_steps",
+          "max": 100
+        },
+        {
+          "path": "probe.completed_trials",
+          "min": 12,
+          "max": 12
+        },
+        {
+          "path": "probe.feasible_trials",
+          "min": 12,
+          "max": 12
+        },
+        {
+          "path": "probe.maximum_relative_selection_decrease",
+          "max": 0.0001
+        }
+      ]
+    },
+    {
+      "id": "P",
+      "role": "reference",
+      "module": "work.research_hub_20261016.d407_native_program_v044d_fast",
+      "config": {
+        "mode": "poisson",
+        "seed": 405,
+        "solver_seconds": 240
+      },
+      "accepted_statuses": [
+        "QUALIFIED"
+      ],
+      "diagnostic_bounds": [
+        {
+          "path": "accepted_steps",
+          "max": 100
+        },
+        {
+          "path": "probe.completed_trials",
+          "min": 12,
+          "max": 12
+        },
+        {
+          "path": "probe.feasible_trials",
+          "min": 12,
+          "max": 12
+        },
+        {
+          "path": "probe.maximum_relative_selection_decrease",
+          "max": 0.0001
+        }
+      ]
+    },
+    {
+      "id": "C0",
+      "role": "removal",
+      "module": "work.research_hub_20261016.d407_native_program_v044d_fast",
+      "config": {
+        "mode": "no_nuisance",
+        "seed": 405,
+        "solver_seconds": 240
+      },
+      "accepted_statuses": [
+        "QUALIFIED"
+      ],
+      "diagnostic_bounds": [
+        {
+          "path": "accepted_steps",
+          "max": 100
+        },
+        {
+          "path": "probe.completed_trials",
+          "min": 12,
+          "max": 12
+        },
+        {
+          "path": "probe.feasible_trials",
+          "min": 12,
+          "max": 12
+        },
+        {
+          "path": "probe.maximum_relative_selection_decrease",
+          "max": 0.0001
+        }
+      ]
+    },
+    {
+      "id": "S",
+      "role": "reference",
+      "module": "work.research_hub_20261016.d407_scene_transfer_v044c_r5",
+      "config": {
+        "mode": "reference_scene_local",
+        "seed": 405
+      },
+      "accepted_statuses": [
+        "QUALIFIED"
+      ],
+      "diagnostic_bounds": [
+        {
+          "path": "reference_validated",
+          "min": 1,
+          "max": 1
+        }
+      ]
+    },
+    {
+      "id": "R",
+      "role": "reference",
+      "module": "work.research_hub_20261016.d407_count_native_v044a",
+      "config": {
+        "mode": "reference_count",
+        "seed": 405
+      },
+      "accepted_statuses": [
+        "QUALIFIED"
+      ],
+      "diagnostic_bounds": [
+        {
+          "path": "final_head_residual",
+          "max": 1e-10
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "role": "reference",
+      "module": "work.research_hub_20261016.d407_patient_operator_v043f",
+      "config": {
+        "mode": "reference_linear",
+        "seed": 405
+      },
+      "accepted_statuses": [
+        "QUALIFIED"
+      ],
+      "diagnostic_bounds": [
+        {
+          "path": "final_head_residual",
+          "max": 1e-08
+        }
+      ]
+    },
+    {
+      "id": "M",
+      "role": "reference",
+      "module": "work.research_hub_20261016.d407_patient_operator_v043f",
+      "config": {
+        "mode": "mean",
+        "seed": 405
+      },
+      "accepted_statuses": [
+        "QUALIFIED"
+      ],
+      "diagnostic_bounds": [
+        {
+          "path": "final_head_residual",
+          "max": 1e-10
+        }
+      ]
+    }
+  ],
+  "risks": {
+    "A1": {
+      "C": 1.7270004737956628,
+      "G": 3.9799744514046194,
+      "P": 1.424803572812251,
+      "C0": 1.7297189278781033,
+      "S": 1.3839494474712108,
+      "R": 1.8849208635636667,
+      "F": 1.9383294611173136,
+      "M": 1.391210903053353
+    },
+    "B1": {
+      "C": 9.474347979465891,
+      "G": 5.532890332153181,
+      "P": 10.721251168243661,
+      "C0": 3.8087253306946116,
+      "S": 0.9431343981048678,
+      "R": 0.8063448201230236,
+      "F": 0.9055576695553893,
+      "M": 1.2772051539076315
+    },
+    "D1": {
+      "C": 6.676094332821919,
+      "G": 7.884027634233465,
+      "P": 8.03704326549689,
+      "C0": 9.34122046008388,
+      "S": 4.099467209806897,
+      "R": 4.178302256600405,
+      "F": 4.053135356389225,
+      "M": 4.263106691606039
+    }
+  },
+  "saved": {
+    "A1": {
+      "file": "A1_saved.npz",
+      "sha256": "998799fd0df475333f978b846fbe2e4d0b50d2a69a3afeae3e98cd811598e70b",
+      "observed": 9216,
+      "measured_zeros": 7295
+    },
+    "B1": {
+      "file": "B1_saved.npz",
+      "sha256": "0fc4d4aac05052c433dab6edb8a1c7a8024c1ccb23d307983117460db6178d8e",
+      "observed": 9216,
+      "measured_zeros": 8024
+    },
+    "D1": {
+      "file": "D1_saved.npz",
+      "sha256": "9b95fb3ff8794332b312a100172f8138a55e09194b3d8ff1f96037482f2c5a0a",
+      "observed": 8960,
+      "measured_zeros": 6251
+    }
+  },
+  "patient_mean_risks": {
+    "C": 5.959147595361158,
+    "G": 5.798964139263755,
+    "P": 6.727699335517602,
+    "C0": 4.959888239552199,
+    "S": 2.1421836851276583,
+    "R": 2.2898559800956986,
+    "F": 2.2990074956873094,
+    "M": 2.3105075828556743
+  },
+  "strongest_reference": "S",
+  "gain": -1.7818098124512778,
+  "endpoint": "1-mean_patient_C/min_reference_mean_patient_R",
+  "full_goals": "BOTH_ACTIVE_UNPROVEN"
+}

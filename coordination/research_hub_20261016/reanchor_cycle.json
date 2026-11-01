@@ -1,10 +1,10 @@
 {
   "schema": "virtualst.reanchor_cycle.v2",
-  "observed_event_count": 44,
+  "observed_event_count": 45,
   "last_completed_project_review_count": 40,
   "next_due_after_this_review": 45,
   "conversation_creation_review": {
-    "confirmed_creation_count": 34,
+    "confirmed_creation_count": 35,
     "last_completed_review_creation_count": 30,
     "next_due_creation_count": 35
   },
@@ -18,15 +18,12 @@
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/reanchor_cycle.json",
   "each_actual_compaction_recovery_retained": true,
   "last_event": {
-    "id": "HUB_V044_20261101_OBSERVED_AUTOMATIC_COMPACTION",
-    "parent_thread_id": "01a1942c-6b0d-7571-a01d-3fa877ee1380",
-    "receipt": "manifests/continuation_20261101_hub_v044.json",
-    "observed_basis": "Actual runtime automatic-compaction summary delivered in V044 current turn",
+    "id": "HUB_V045_20261101_OBSERVED_AUTOMATIC_COMPACTION",
+    "parent_thread_id": "01a19538-993b-7fd1-9b08-16114103927c",
+    "receipt": "manifests/continuation_20261101_hub_v045.json",
+    "observed_basis": "Actual runtime automatic-compaction summary delivered in V045 current turn",
     "child_create_calls": 1,
-    "unique_child_thread_id": "01a19538-993b-7fd1-9b08-16114103927c",
-    "final_ack_dispatched": false,
-    "read_only_ready_verified": true,
-    "final_ack_prepared": true
+    "unique_child_thread_id": "01a1972a-722c-7810-9c05-1981db8e0797"
   },
   "previous_manual_review": {
     "decision": "D369",
@@ -35,11 +32,10 @@
     "compaction_or_creation_event": false
   },
   "due_review": {
-    "root_count": 40,
-    "app_count_after_one_successor": 30,
-    "status": "COMPLETE_BOUNDED_INTEGRATED_REVIEW",
-    "prior_complete": "35/25",
-    "scope": "Fresh integrated project/original Methods/source/evidence review with honest reused/fresh coverage; no invented completion.",
-    "record": "work/research_hub_20261016/hub041_integrated_review.json"
+    "root_count": 45,
+    "app_count_after_one_successor": 35,
+    "status": "DUE_AFTER_ATOMIC_TRANSFER_BEFORE_NEW_SCIENTIFIC_RELEASE",
+    "prior_complete": "40/30",
+    "scope": "integrated code/math/literature/data/resources/evidence/ownership/Git/navigation with honest reused/fresh coverage"
   }
 }

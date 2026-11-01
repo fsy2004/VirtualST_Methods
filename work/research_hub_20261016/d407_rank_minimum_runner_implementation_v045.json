@@ -1,0 +1,91 @@
+{
+  "schema": "d407.rank.minimum.runner.implementation.v045",
+  "status": "COMPLETE_SOURCE_AST_ONLY_UNEXECUTED",
+  "source": "d407_rank_minimum_runner_v045.py",
+  "source_sha256": "26c6cc56ed812d53953e9cdc7754e2afa500ef1c77dc724260583bddb2078cfc",
+  "lines": 392,
+  "apis": {
+    "small_json": "path, value",
+    "_pin": "path",
+    "checked": "card",
+    "qualified_certificate": "cert, full_required=False",
+    "qualified_new": "report, arm, meta=None",
+    "_derived_g0": "spec, directory, M",
+    "worker": "spec_path, spec_sha",
+    "audit_inner_equivalence": "fold",
+    "collect_seals": "card",
+    "execute": "card",
+    "_mechanistic": "result",
+    "score": "card",
+    "recheck": "output",
+    "main": ""
+  },
+  "numeric_execution": false,
+  "data_or_model_imports": false,
+  "actual_H_runtime": "UNPROVEN",
+  "scientific_gain": "UNPROVEN",
+  "model_sha256": "4898cddc5e9bcdafc8f3370f25f042dabca536fc2d6a14d7e1f7ceff677baa63",
+  "kernel_sha256": "8a9d5271851339b2073b52abf75b2f1936c09e1da8df4a69fa621e81f531a028",
+  "mathematics_sha256": "bd943b4673f88e93ce0e6d3b610e580d2f10a4c8b540381c0bd4fd14d5fee700",
+  "arms": [
+    "C",
+    "G",
+    "P",
+    "C0",
+    "G0",
+    "S",
+    "R",
+    "F",
+    "M"
+  ],
+  "candidate": "C",
+  "primary_references": [
+    "G",
+    "P",
+    "C0",
+    "G0",
+    "S",
+    "R",
+    "F",
+    "M"
+  ],
+  "removals": [
+    "G",
+    "P",
+    "G0"
+  ],
+  "wrapper_counts": {
+    "fit_wrappers": 27,
+    "fresh_source_learners": 12,
+    "derived_G0_views": 3,
+    "strict_existing_or_mean_reference_wrappers": 12,
+    "joint_C_G0_queries": 3,
+    "other_prediction_query_calls": 21,
+    "G0_saved_only_query_checks": 3,
+    "prediction_outputs": 27,
+    "worker_phases": 54
+  },
+  "contracts": {
+    "native_scope": "original all3/ROI36/hash256/seed405/counts/masks/immutableS-R-F ancestry",
+    "resources": "internal240incl30nested+publication;fitworker300;C/G0jointquery30includingallhashes/controllerseals;whole3600;private3GiB/OS2GiB",
+    "G0": "independent own certificate+pointer; readC qualified archiveSHA only, no new fit/Hcache/kernel; query verifies existing joint outputs",
+    "qualification": "mode-aware factor vs fullB;closedcertificate+12unnormalizedJprobes1e-4;fullSPD1e-10;<=100publication/C20others19;12trialsPERCOMMIT nottotal",
+    "publication": "modelbuiltin publication plus ID-panel-card controllerseals inside one querydeadline; alljointreceipts/seals revoked on terminalquerycheck failure",
+    "scoring": "all27seals and successful supervisor first;once-onlyR.score;R.recheck saved scalarfsum;G/P/G0 remain in primarypool",
+    "inner_equivalence": "source-only exactrisk/predictionhash/label receipts audited C-P andG-C0; no extra fits"
+  },
+  "card_schema": {
+    "status": "ROOT_FROZEN_RANK_RESPONSE_V045",
+    "variant": "CLOSED_MASK_GROUP_RRR_SOURCE_LODO_V045",
+    "removal_arms": [
+      "G",
+      "P",
+      "G0"
+    ]
+  },
+  "limitations": [
+    "No card generated or released; no runner import or worker launch",
+    "Old source files and mathematical contracts unchanged",
+    "External supervisor is authoritative for hard process termination; terminal failure never scores"
+  ]
+}

@@ -1,19 +1,19 @@
 {
   "schema": "virtualst.thread_registry.v2",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "READY_VERIFIED_PARENT_STOP_ON_ACK_ONE_GRAPH_TRANSFER_ONLY",
+  "coordination_status": "V046_READONLY_RECOVERY_PARENT_METADATA_ONLY_NO_SCIENTIFIC_WRITES",
   "central_hub": {
     "thread_id": "01a19538-993b-7fd1-9b08-16114103927c",
     "host": "local",
     "title": "VirtualST central hub V045",
     "canonical_ownership": "OWNER_EPOCH6_ACTUAL_ACK_VERIFIED",
     "latest_decision": "D407",
-    "status": "ACTIVE",
+    "status": "HANDOFF_METADATA_ONLY_PENDING_READY_ACK_ONE_TRANSFER",
     "continuation_receipt": "manifests/continuation_20261101_hub_v044.json",
     "predecessor_thread_id": "01a1942c-6b0d-7571-a01d-3fa877ee1380",
     "predecessor_canonical_writes": "PERMANENT_ALLSTOP",
-    "successor_thread_id": "01a19538-993b-7fd1-9b08-16114103927c",
-    "successor_state": "READONLY_READY165_PLUS7_AWAITING_ACTUAL_ACK_EPOCH6"
+    "successor_thread_id": "01a1972a-722c-7810-9c05-1981db8e0797",
+    "successor_state": "READONLY_RECOVERY"
   },
   "method_worker": {
     "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
@@ -35,16 +35,15 @@
   },
   "resource_repair_queue": "CANCELLED_BY_DIRECT_USER_D363_RESET",
   "current_scientific_frontier": {
-    "status": "TEN_NEGATIVES_SUSTAIN_FULL_KERNEL_MULTIGENE_CONSTRUCTION",
-    "plan": "21.39",
-    "result": "work/research_hub_20261016/d407_distribution_result_v045.json"
+    "status": "CLOSED_RRR_INVENTED_PASS_RUNNER_CLOCK_ROLLBACK_REPAIR_PENDING_ACTUAL_H_UNKNOWN",
+    "plan": "21.42"
   },
   "maintenance_job": null,
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/thread_registry.json",
   "model_policy": "knowledge/model_policy.json",
   "latest_decision": "D407",
   "maintenance_completion": "archive/project_reset_20261024/cleanup_summary.json",
-  "source_agents": "TWO_ASTRA_LOW_FULL_OPERATION_AND_CONSTRUCTIVE_CHALLENGE_NO_NUMERICS",
+  "source_agents": "NO_LIVE_SOURCE_AGENTS_AFTER_OBSERVED_COMPACTION",
   "sidebar": {
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究"
@@ -414,8 +413,11 @@
     "scientific_execution": "NONE"
   },
   "pending_successor": {
-    "thread_id": "01a1942c-6b0d-7571-a01d-3fa877ee1380",
-    "status": "INDEPENDENT_READY69_PARKED7_READONLY_UNTIL_ACTUAL_ACK_EPOCH5"
+    "thread_id": "01a1972a-722c-7810-9c05-1981db8e0797",
+    "host": "local",
+    "title": "VirtualST central hub V046",
+    "status": "READONLY_UNTIL_ACTUAL_ACK_AND_EPOCH7",
+    "receipt": "manifests/continuation_20261101_hub_v045.json"
   },
   "predecessor_v035": {
     "thread_id": "01a1768c-c596-7430-bd7a-51d543082be3",

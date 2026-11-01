@@ -1,0 +1,23 @@
+{
+  "schema": "virtualst.continuation_receipt.v3",
+  "event": "HUB_V045_20261101_OBSERVED_AUTOMATIC_COMPACTION",
+  "parent_thread_id": "01a19538-993b-7fd1-9b08-16114103927c",
+  "child_create_calls": 1,
+  "child_thread_id": "01a1972a-722c-7810-9c05-1981db8e0797",
+  "checkpoint": {
+    "path": "work/research_hub_20261016/hub045_compaction_checkpoint.json",
+    "bytes": 7998,
+    "sha256": "dcc8226aefcae4f1d5fa354e725067c5ad36d3d70b0391fec74ef22ff1e52b4e"
+  },
+  "critical_pins_count": 29,
+  "parked_pins_count": 7,
+  "root_event_count": 45,
+  "app_count_before_creation": 34,
+  "requested_child_model": "gpt-6.1-sol",
+  "requested_child_effort": "high",
+  "creation_status": "ACTUAL_ONE_CHILD_CREATED_READONLY_RECOVERY",
+  "review_due": "45/35_AFTER_ATOMIC_TRANSFER_BEFORE_SCIENTIFIC_RELEASE",
+  "child_host": "local",
+  "confirmed_app_creation_count": 35,
+  "actual_creation_receipt": "manifests/d406_v045_v046_actual_creation.json"
+}

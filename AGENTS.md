@@ -1,14 +1,11 @@
 # Active ownership and scientific frontier
 
-V045 actual01a19538-993b-7fd1-9b08-16114103927c owns SAME scientific_loop epoch6.
-Unique transfer358/actualACK verified;V044/predecessors permanentALLSTOP.
-PLAN21.39/STATE authoritative: TEN complete adaptive scientific negatives;
-latestRFF distribution C2.596214142460294 vsstrongS2.1421836851276583(-21.1947%).
-All3/all8 qualified/sealedfirst/independentfsumPASS. Freeze this version, no rescue.
-Current full-kernel multigene response V2.3 complete math/independentchallenge,
-separate Sol/high implementation+inventedchecker authoring; no numericrelease.
-All original goals/confirmation/manuscript/repro ACTIVE_UNPROVEN.
-Root44/app34,next45/35,prior40/30;historicalflags create no new event.
+V045 01a19538-993b-7fd1-9b08-16114103927c owns SAME scientific_loop epoch6 pending one V046 transfer.
+PLAN21.42/STATE/HANDOFF current: TEN frozen scientific negatives; closedRRR4898
+independent invented check PASS (mockgeometry nestedfits), actualH runtime unknown.
+Runner26c6cc AST-only blocked on absoluteclock/ownedrollback/2MiB patch.
+No source/numerical work before atomic continuation; due integrated45/35 review.
+All fullgoals ACTIVE_UNPROVEN; predecessor permanentALLSTOP after transfer.
 
 # VirtualST operating rules
 

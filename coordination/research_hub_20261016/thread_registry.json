@@ -1,7 +1,7 @@
 {
   "schema": "virtualst.thread_registry.v2",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "V046_READONLY_RECOVERY_PARENT_METADATA_ONLY_NO_SCIENTIFIC_WRITES",
+  "coordination_status": "READY_VERIFIED_PARENT_STOP_ON_ACK_ONE_GRAPH_TRANSFER_ONLY",
   "central_hub": {
     "thread_id": "01a19538-993b-7fd1-9b08-16114103927c",
     "host": "local",
@@ -13,7 +13,7 @@
     "predecessor_thread_id": "01a1942c-6b0d-7571-a01d-3fa877ee1380",
     "predecessor_canonical_writes": "PERMANENT_ALLSTOP",
     "successor_thread_id": "01a1972a-722c-7810-9c05-1981db8e0797",
-    "successor_state": "READONLY_RECOVERY"
+    "successor_state": "READONLY_READY29_PLUS7_AWAITING_ACTUAL_ACK_EPOCH7"
   },
   "method_worker": {
     "thread_id": "01a14d5b-d9f9-77d1-b009-1565ef7d96b0",
@@ -416,7 +416,7 @@
     "thread_id": "01a1972a-722c-7810-9c05-1981db8e0797",
     "host": "local",
     "title": "VirtualST central hub V046",
-    "status": "READONLY_UNTIL_ACTUAL_ACK_AND_EPOCH7",
+    "status": "READONLY_READY_VERIFIED",
     "receipt": "manifests/continuation_20261101_hub_v045.json"
   },
   "predecessor_v035": {

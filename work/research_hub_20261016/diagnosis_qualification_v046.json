@@ -1,0 +1,62 @@
+{
+  "schema": "virtualst.finite_qualification_diagnosis.v046",
+  "status": "SOURCE_AND_EXISTING_METADATA_VERIFIED",
+  "rows": [
+    {
+      "case": "A1",
+      "path": "work/research_hub_20261016/d407_program_remaining_local_v045/run01/A1/C_fit/fit_result.json",
+      "sha256": "8cf49798677e61ea51c31e3ecfb7f189454166023fb4063515cb922635f5cad2",
+      "stage_status": null,
+      "accepted": 100,
+      "projected_gradient": 0.03185529829398104,
+      "probe_count": 12,
+      "probe_min_step": 0.125,
+      "last_J_probe_relative_decrease": -0.005045801025303276,
+      "probe_coordinates": "OMITTED_FROM_COMPACT_REPORT_UNIQUE_COUNT_UNKNOWN"
+    },
+    {
+      "case": "B1",
+      "path": "work/research_hub_20261016/d407_program_remaining_local_v045/run01/B1/C_fit/fit_result.json",
+      "sha256": "963124044b98d246d26de2db22e691e1d6721d9800078cad7b18e93b546b6baf",
+      "stage_status": "ACCEPTED_CAP",
+      "accepted": 100,
+      "projected_gradient": 0.03242483559441678,
+      "probe_count": 12,
+      "probe_min_step": 0.125,
+      "last_J_probe_relative_decrease": -0.004606467859345265,
+      "probe_coordinates": "OMITTED_FROM_COMPACT_REPORT_UNIQUE_COUNT_UNKNOWN"
+    },
+    {
+      "case": "D1",
+      "path": "work/research_hub_20261016/d407_program_remaining_local_v045/run01/D1/C_fit/fit_result.json",
+      "sha256": "c84e945c603cd7148cace2cf67188b74a110c9e2ee87d0088b543e31b6eaf09e",
+      "stage_status": "ACCEPTED_CAP",
+      "accepted": 100,
+      "projected_gradient": 0.04733440849876225,
+      "probe_count": 12,
+      "probe_min_step": 0.125,
+      "last_J_probe_relative_decrease": -0.009652441822064817,
+      "probe_coordinates": "OMITTED_FROM_COMPACT_REPORT_UNIQUE_COUNT_UNKNOWN"
+    }
+  ],
+  "source": "work/research_hub_20261016/d407_program_bounded_solver_v044d.py",
+  "source_scope": "solve lines43-77",
+  "analytic_witness": {
+    "objective": "J(x)=100*(x-1/2)^2, x in[0,1]",
+    "point": "3/5",
+    "gradient": 20,
+    "probe_min_step": "1/8",
+    "all_projected_trial_points": 0,
+    "initial_J": 1,
+    "all_trial_J": 25,
+    "projected_gradient_norm": "3/5",
+    "optimum_J": 0,
+    "meaning": "All declared finite directional probes can pass away from stationarity; not an actual programme parameter replay"
+  },
+  "limits": [
+    "Cannot infer untried smallstep improvement size in real model",
+    "Does not invalidate finite-protocol records or revive frozen cards",
+    "Cannot explain exact convex ridge negative",
+    "No optimizer/source/model/data change or fit"
+  ]
+}

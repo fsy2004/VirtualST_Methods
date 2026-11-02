@@ -1,0 +1,74 @@
+{
+  "schema": "virtualst.failure_cause_followup.v046",
+  "date": "2026-11-02",
+  "status": "BOUNDED_DISCRIMINATION_COMPLETE_NO_CONFIRMED_CODE_BUG",
+  "alignment_summary": {
+    "source_selection_rows": 952,
+    "ROI_rows": 108,
+    "exact_coordinate_matches": 108,
+    "coordinate_mismatches": 0,
+    "max_absolute_pixel_difference": 0,
+    "uniquely_matched_ROI_role_bindings": 216,
+    "local_cropped_at_image_boundary": 0,
+    "context_cropped_at_image_boundary": 0,
+    "definite_bug_found": false,
+    "answer": "The tested gridID/selectionPixelXY/coordinatearchive/bank-row chain is internally exact. A simple stored x-y swap, normalization/rescale, EXIF rotation or ROI/row ordering error is not supported by these checks.",
+    "all952_cached_assay_metadata_support_IDs_match_selection_order": true
+  },
+  "alignment_private_full_record": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\diagnosis_alignment_v046.json",
+    "sha256": "25b3d079d5692cd68b35ea19f2e596372ca4c82293bf102a6b3a59f6b20c785f",
+    "bytes": 132579,
+    "scope": "ACTUAL_BOUNDED_CAUSE_DIAGNOSIS",
+    "artifact_id": "DIAG2:work/research_hub_20261016/diagnosis_alignment_v046.json"
+  },
+  "alignment_read_commands": [
+    "Get-Content and rg targeted source sections listed in source_sections; no source modules imported",
+    "PowerShell here-string | python - : csv.DictReader original selection TSV; zipfile.ZipFile feature archive opens ONLY spot_ids.npy/grid_xy.npy/pixel_xy.npy with np.lib.format.read_array; np.load only Hbank positions.npy; PIL.Image.open(...).getexif() lazy header only",
+    "JSON parse exact distribution card, bank, recovery, original input manifest and prior fitting-audit metadata; parse converted assay.json provenance/support IDs only, never counts/mask member payloads"
+  ],
+  "physical_registration_gaps": [
+    "Raw prefix/tokens/weights were not read or rehashed. Recovery mapping consistency and historical member SHA proofs are metadata evidence; numeric token-to-pixel content or historical renderer execution was not independently rerun.",
+    "Prefix source row order is bound by complete source-ID digest and case identity. This review does not reconstruct the full HCase hash from raw historical tensor bytes.",
+    "No independent image/array fiducial landmark transform, capture footprint diameter, scanner micrometers-per-pixel or per-patient physical registration record is present in the inspected manifest/selection/provider recipe.",
+    "Local crop uses rounded lattice pitch square, context double-pitch square. This sampling area is not measured capture footprint. Correct stored center does not prove the H representation isolates cells contributing RNA.",
+    "Renderer align_corners=False samples continuous box coordinates with output-center half-step; implied input index x0+(u+.5)*side/224-.5. Selection pixel convention versus physical acquisition pixel-center convention is not independently calibrated. This subpixel convention alone is not evidence of the large observed loss.",
+    "Patch grids are role-relative14x14; local and context tokens represent different scales. They are not physically registered one-to-one cell measurements. No cross-scale cell match is asserted.",
+    "No image pixels were decoded or visually inspected, so tissue boundaries/landmarks and biological correspondence were not checked. Header/coordinate bounds alone do not prove alignment.",
+    "Renderer/adapters/current m1 source sections absent from latest distribution source pinset are current-source interpretation only; producer/full_field sources match card pins. Their matching declared render recipe is provenance evidence, not a freshly reconstructed original executable closure."
+  ],
+  "deployment_record": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\diagnosis_deployment_v046.json",
+    "sha256": "fd7d9a0035cc0a5cf2745e355e0949ff4f2c22e2bea13e51cce6d6e23b47d752",
+    "bytes": 2381,
+    "scope": "ACTUAL_BOUNDED_CAUSE_DIAGNOSIS",
+    "artifact_id": "DIAG2:work/research_hub_20261016/diagnosis_deployment_v046.json"
+  },
+  "qualification_record": {
+    "path": "C:\\Users\\fsy\\Desktop\\VirtualST_Methods\\work\\research_hub_20261016\\diagnosis_qualification_v046.json",
+    "sha256": "f30067411e83c24ec566a90a03b2ecd952c698a401cfc85e1403b84b47570427",
+    "bytes": 2580,
+    "scope": "ACTUAL_BOUNDED_CAUSE_DIAGNOSIS",
+    "artifact_id": "DIAG2:work/research_hub_20261016/diagnosis_qualification_v046.json"
+  },
+  "concrete_findings": [
+    "952 source rows and108ROI pixel positions/IDs agree;216samecase role bindings and all ROIcropbounds correct at declared metadata layer",
+    "FE solves source-specific-intercept centered objective but saved predictor has one averaged anchor; exact solution is not a certificate for absolute new-donor risk",
+    "Interaction CvsC0 excess+.061516 consists of meanbias+.084330 and centered improvement-.022814, distinct from CvsS whole-family centered loss",
+    "ProgramB1/D1 ACCEPTED_CAP100 and nonzeroPG .0324/.0473: finite12steps minimum.125 cannot certify stationarity",
+    "clip0 cannot increase squared error for a fixed rawprediction and nonnegative truth; centered source fields can change querymeans after nonmeanpreserving transport"
+  ],
+  "implementation_bug_found": false,
+  "causal_limits": [
+    "Bookkeeping match does not establish physical capture/landmark alignment",
+    "Objective/deployment differences are intended estimators, not serialization bugs",
+    "Actual query feature-mean extrapolation versus clipping-induced mean changes has not been measured from current compact receipts",
+    "Finite-qualification issue cannot explain exact ridge loss and does not authorize replay/threshold changes"
+  ],
+  "next_discriminator": "If existing saved component summaries are insufficient, prospectively authorize a read-only diagnostic of frozen saved transform/operator and original existing H feature means to partition preclip feature/anchor drift versus clipping; no fit/new learner/new target/newscore/retuning. This additional numerical diagnostic has NOT been run.",
+  "method_unchanged": true,
+  "new_fits": 0,
+  "new_predictions": 0,
+  "original_RNA_reads": 0,
+  "full_scientific_goals": "BOTH_ACTIVE_UNPROVEN"
+}

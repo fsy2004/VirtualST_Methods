@@ -144,3 +144,12 @@ Deliver one integrated evidence-based diagnosis plus existing source/number
 records in work/research_hub_20261016. Use Astra/low method/failure reasoning and
 Sol/high independent saved-error verification, explicitly scoped. Do not replace
 diagnosis with a new method proposal, literature inventory or engineering queue.
+
+2026-11-02 follow-up: diagnosis_followup_v046.md/json records952source/108ROI
+coordinate matches,216correctrolebindings; physicalregistration remainsunknown.
+FEprofiledobjective versus averaged deploymentanchor is an explicit guarantee
+gap. C-C0 loss ismeanbias despite centeredimprovement. Programme100cap+12coarse
+probes is notstationarity; preserve declaredfinite results and exactridge losses.
+Next discriminate existing queryfeaturemean/preclipanchor/clipping components
+with a NEW bounded diagnosticcontract, no refit/newpredictor/targetcalibration.
+No such additional numerical diagnostic has yet run; allwriters stopped at414.

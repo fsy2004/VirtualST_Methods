@@ -39,6 +39,16 @@ physical encoder collision, H information/noise ceiling or impossible20% claim.
 Original assay/crop physical registration/capturekernel and relative roles of
 representation, few-source transfer and measurement variation remain unresolved.
 
+Follow-up2026-11-02: diagnosis_followup_v046.md/json narrows causes.952source rows
+and108ROI pixelpositions agree exactly;216rolebindings correct; physicalcapture
+registration remains unverified. FE profiles source-specific intercepts butdeploys
+an averagedanchor; CvsC0 loss+.061516 ismeanbias+.084330 withcentered-.022814.
+ProgrammeB1/D1 ACCEPTED_CAP100 andnonzeroPG:12probes are notstationarity proof.
+No actual bookkeeping/serialization bug found; no new fit/prediction or replay.
+All sourcewriters stopped. Next discriminator is existing frozen-transform/query
+featuremean versus preclipanchor andclipping decomposition, under a NEW bounded
+diagnosticcontract only; not yet executed.
+
 Next work is to discriminate these causal branches with existing provenance,
 source-to-query/anchor/centered-path and optimization traces; no new model until
 observed error -> responsible operation -> discriminating effect is explicit.
@@ -57,7 +67,7 @@ and C1/E1/F1/G2/H1 numerical seals remain intact.
 
 Sole repo C:/Users/fsy/Desktop/VirtualST_Methods, branch main. V046 actual
 01a1972a-722c-7810-9c05-1981db8e0797 owner epoch7; originaljournal390 actualACK
-verified, predecessors permanentALLSTOP. Graph408 all attempts finished; source
+verified, predecessors permanentALLSTOP. Graph414 all attempts finished; source
 writers stopped/no live numerical or reserved jobs. Integrated45/35review done;
 next50/40. No new actualcompaction event. Sol/high routine/verification, Astra/low
 scientificfailure reasoning, no fallback/runtimeidentity assertion.

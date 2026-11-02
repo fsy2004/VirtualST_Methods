@@ -1,7 +1,7 @@
 # Active ownership and task priority
 
 V046 01a1972a-722c-7810-9c05-1981db8e0797 solely owns SAME scientific_loop epoch7; actualACK/originaljournal390 verified. Predecessors permanentALLSTOP.
-Latest direct user priority is diagnose why repeated versions lack reliable improvement/useful new method. PLAN21.44 and diagnosis_integrated_v046.md/json govern; no new model, adjacency implementation, card, fit/tuning or resource retry. Saved-only actual error audit and correspondence/deployment follow-up (diagnosis_followup_v046.md/json) complete, graph414 all attempts finished/writers stopped. Both scientific goals ACTIVE_UNPROVEN. Ten real negatives and rank resource interruption remain separate and frozen; parked7 protected.
+Latest direct user priority is diagnose why repeated versions lack reliable improvement/useful new method. PLAN21.44 and diagnosis_integrated_v046.md/json govern; no new model, adjacency implementation, card, fit/tuning or resource retry. Saved-only actual error audit and correspondence/deployment and exact mean-path follow-ups (diagnosis_mean_path_summary_v046.md/json) complete, graph417 all attempts finished/writers stopped. Both scientific goals ACTIVE_UNPROVEN. Ten real negatives and rank resource interruption remain separate and frozen; parked7 protected.
 
 # VirtualST operating rules
 

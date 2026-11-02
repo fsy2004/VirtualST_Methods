@@ -5,6 +5,21 @@ method. The active task is failure diagnosis; no new adjacency implementation,
 model card, fitting, tuning or resource retry. Both long-term goals remain
 ACTIVE_UNPROVEN, with independent confirmation/manuscript/reproduction open.
 
+Latest exact mean-path diagnostic COMPLETE: diagnosis_mean_path_summary_v046.md/json.
+Six frozenC/C0 outputs reconstructed identically(maxerror0), no fit/newlearner/
+newscore opportunity. Existing Htoken/weight and6savedoperator loads disclosed;
+rawRNA0. Runtime18.438s,externalprivate100368384B,OSmin6058291200B.
+Cgene-meanbias path macro1.224174(anchor)->1.227677(raw)->1.212409(clip);
+C0sameanchor->1.168533->1.128079. Clip helps all6cases. C rawresponse harmsA1
+(.814545->1.368892), helpsB1/D1. Source embedding floors notactive; queryRMS
+1.18..1.96 alone does not explain direction. Within-source learned slopes do
+not transfer consistently to between-source mean adjustment in these outputs.
+Original staticreview hash recovered exactly in *_static_review_v046.json before
+result-review append; original release/source/admission remain immutable.
+No implementation inconsistency or biological cause inferred. Allwriters stopped;
+no reservations/jobs. Next diagnosis should examine why source-group response
+relations fail across donors, separating mean andpositional paths; no newmodel.
+
 Current evidence-based diagnosis:
 - Ten completed adaptive comparisons:9 lose own declared primary reference;
   count only+.398%;5 have negative recorded removal gain. Different reference/
@@ -67,7 +82,7 @@ and C1/E1/F1/G2/H1 numerical seals remain intact.
 
 Sole repo C:/Users/fsy/Desktop/VirtualST_Methods, branch main. V046 actual
 01a1972a-722c-7810-9c05-1981db8e0797 owner epoch7; originaljournal390 actualACK
-verified, predecessors permanentALLSTOP. Graph414 all attempts finished; source
+verified, predecessors permanentALLSTOP. Graph417 all attempts finished; source
 writers stopped/no live numerical or reserved jobs. Integrated45/35review done;
 next50/40. No new actualcompaction event. Sol/high routine/verification, Astra/low
 scientificfailure reasoning, no fallback/runtimeidentity assertion.

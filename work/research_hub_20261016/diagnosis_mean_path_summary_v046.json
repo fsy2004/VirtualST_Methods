@@ -1,0 +1,80 @@
+{
+  "schema": "virtualst.frozen_mean_path_interpretation.v046",
+  "status": "COMPLETE_DIAGNOSTIC_NOT_NEW_MODEL",
+  "receipt": {
+    "path": "work/diagnosis_mean_path_v046/run01/receipt.json",
+    "bytes": 28494,
+    "sha256": "be645637e500b07fa5d390e30aff62e13d68ec1c60cd96591c369ed1509b9ce6"
+  },
+  "source_sha256": "fd8bcc405274ead804724fb0f7c1793c62b7bd2013b832934aeb192ccf0f8c85",
+  "macro_gene_mean_bias": {
+    "C": {
+      "source_mean_anchor": 1.224173555996473,
+      "after_existing_raw_response": 1.2276766152854492,
+      "after_existing_clip": 1.2124090252152222,
+      "raw_response_change": 0.003503059288976207,
+      "clipping_change": -0.015267590070227044
+    },
+    "C0": {
+      "source_mean_anchor": 1.224173555996473,
+      "after_existing_raw_response": 1.1685328841992548,
+      "after_existing_clip": 1.1280792080348059,
+      "raw_response_change": -0.05564067179721821,
+      "clipping_change": -0.04045367616444895
+    }
+  },
+  "identity_max_errors": {
+    "alpha_max_error": 3.552713678800501e-15,
+    "reconstructed_prediction_max_abs_error": 0.0,
+    "mean_identity_max_error": 3.375077994860476e-14,
+    "bias_partition_error": 8.881784197001252e-16
+  },
+  "case_C_path": {
+    "A1": {
+      "source_mean_anchor": 0.8145447186397708,
+      "after_existing_raw_response": 1.3688916896104608,
+      "after_existing_clip": 1.3596622346195495
+    },
+    "B1": {
+      "source_mean_anchor": 0.8037531863150353,
+      "after_existing_raw_response": 0.6867551140794546,
+      "after_existing_clip": 0.6770912255099004
+    },
+    "D1": {
+      "source_mean_anchor": 2.0542227630346126,
+      "after_existing_raw_response": 1.6273830421664321,
+      "after_existing_clip": 1.6004736155162167
+    }
+  },
+  "observations": [
+    "All6existing clippedoutputs reproduced exactly; savedalpha equals derived sourcecenteredanchor",
+    "Clipping lowers gene-mean bias in all6cases; fixedpoint clipping cannotincreaseSSE",
+    "C rawresponse worsensA1meanbias and improvesB1/D1; crosspatientmeanresponse notstable",
+    "Embedding RMSfloor1e-6inactive; allfrozenembedding scales>.013; queryRMS1.18..1.96. These summaries do not establish density shift or exclude representation defects",
+    "HighestfeatureRMSqueryB1 stillimprovesrawmeanbias, so a simple shift-norm ranking is not a sufficient explanation"
+  ],
+  "C_minus_C0_bias_gap": {
+    "preclip_response_difference": 0.05914373108619442,
+    "difference_in_clipping_benefit": 0.025186086094221904,
+    "total": 0.08432981718041632
+  },
+  "interpretation": "The intended use of within-source slopes to map between-source mean differences is an empirically unstable transfer assumption in these outputs. This is a diagnosed operation-level failure path, not a biological causal attribution or serialization defect.",
+  "boundary": [
+    "C0refitscoefficients; interaction block alone is not isolated",
+    "Algebraic path/order and cross terms are not unique causal shares",
+    "Htoken/weight and savedoperator archives read; rawRNA/images/encoder runs0",
+    "No target-dependentcorrection, gene selection, newfit, newcandidate or scientificscorecard",
+    "Noise, assay and biological versus representation causes remain unidentified"
+  ],
+  "execution": {
+    "seconds": 18.438000000000102,
+    "private_peak": 89473024,
+    "OS_min": 6058291200,
+    "existing_operator_reconstructions": 6,
+    "fit_calls": 0,
+    "new_predictor_opportunities": 0,
+    "original_RNA_reads": 0,
+    "persisted_arrays": 0
+  },
+  "next": "Examine existing source-group learning constraints and mean/positional transfer separately before proposing any new operation; do not remove clipping or adjust query means using truth."
+}

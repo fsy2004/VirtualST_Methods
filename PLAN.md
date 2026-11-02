@@ -153,3 +153,9 @@ probes is notstationarity; preserve declaredfinite results and exactridge losses
 Next discriminate existing queryfeaturemean/preclipanchor/clipping components
 with a NEW bounded diagnosticcontract, no refit/newpredictor/targetcalibration.
 No such additional numerical diagnostic has yet run; allwriters stopped at414.
+
+Exact mean-path diagnostic now COMPLETE (diagnosis_mean_path_summary_v046.md/json):
+6frozenoutputs match exactly; existingH/operator reads, no fit/newscore. Clipping
+helps allcases. Source FEresponse harmsA1gene-mean but helpsB1/D1; simple uniform
+normalization/clipping cause unsupported. Next diagnose response transport across
+source domains rather than propose new model. Allwriters stopped, journal417.

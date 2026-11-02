@@ -1,7 +1,7 @@
 {
   "schema": "virtualst.thread_registry.v2",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "V046_USER_FAILURE_DIAGNOSIS_EVIDENCE_COMPLETE_ALL_WRITERS_STOPPED",
+  "coordination_status": "V046_EXACT_MEAN_PATH_DIAGNOSTIC_COMPLETE_ALL_WRITERS_STOPPED",
   "central_hub": {
     "thread_id": "01a1972a-722c-7810-9c05-1981db8e0797",
     "host": "local",
@@ -41,7 +41,7 @@
   "model_policy": "knowledge/model_policy.json",
   "latest_decision": "D407",
   "maintenance_completion": "archive/project_reset_20261024/cleanup_summary.json",
-  "source_agents": "ALL_STOPPED_NO_MODEL_OR_NUMERIC_JOB",
+  "source_agents": "ALL_STOPPED_NO_LIVE_OR_RESERVED_JOB",
   "sidebar": {
     "section_id": "24e5a793-f3cd-4b58-813a-5197171c5776",
     "name": "VirtualST 方法研究"
@@ -951,9 +951,10 @@
     "numeric_jobs": false,
     "internal_integration": "work/research_hub_20261016/d407_whole_integration_v046.json",
     "diagnosis": "work/research_hub_20261016/diagnosis_integrated_v046.json",
-    "graph_revision": 414,
+    "graph_revision": 417,
     "followup": "work/research_hub_20261016/diagnosis_followup_v046.json",
-    "all_writers_stopped": true
+    "all_writers_stopped": true,
+    "mean_path": "work/research_hub_20261016/diagnosis_mean_path_summary_v046.json"
   },
-  "immediate_next": "DIAGNOSIS_ONLY_NO_NEW_MODEL"
+  "immediate_next": "Diagnose unstable source-to-query response transfer in mean andpositional paths; clip is not an error-increasing culprit here; no newmodel or retuning"
 }

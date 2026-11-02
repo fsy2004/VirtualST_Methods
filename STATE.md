@@ -5,6 +5,21 @@ method. The active task is failure diagnosis; no new adjacency implementation,
 model card, fitting, tuning or resource retry. Both long-term goals remain
 ACTIVE_UNPROVEN, with independent confirmation/manuscript/reproduction open.
 
+Latest sourcewithin/between transfer diagnostic COMPLETE: diagnosis_transfer_gap_summary_v046.md/json.
+Csourcewithin correlations .950/.960/.952; held .001/-.035/-.083; error relative
+own observed centeredvariance increases from .142/.126/.159 to1.498/1.698/1.124.
+B1fold trainA1/D1 trueD1-A1averagecountcontrast+.368589, rawresponse-.281113;
+acrossgenecontrastcorr-.756 and error2.006xzeroresponse contrast. Omittedsource
+sharedanchorerror1.099671 vswithin.175246, ridge.224613 andJ.399859; exactidentities
+verified. Thislocates an objective/deployment gap evenontrainingdonors, not acode
+bug or proofaddingbetweenlosswouldsolve. C0stillslightlyworseheldcentered thanC.
+Sixheldoutputs exact; originalsourceJ/rawR/clipR match.17.281s/externalprivate
+96489472B/OSmin6848405504B. ExistingH/operators andpreviouslyscoredcopiesread,
+no fit,newmodel,scorecard,predictAPI orarrayspublished. Review/resultreviewPASS.
+Nextscientific responsibility: explicitly discriminate within andbetween-source
+prediction assumptions before newconstruction; biological/technicalcausesunknown.
+Allwriters stopped/no pendingjobs. Fullscientific goals ACTIVE_UNPROVEN.
+
 Latest exact mean-path diagnostic COMPLETE: diagnosis_mean_path_summary_v046.md/json.
 Six frozenC/C0 outputs reconstructed identically(maxerror0), no fit/newlearner/
 newscore opportunity. Existing Htoken/weight and6savedoperator loads disclosed;
@@ -82,7 +97,7 @@ and C1/E1/F1/G2/H1 numerical seals remain intact.
 
 Sole repo C:/Users/fsy/Desktop/VirtualST_Methods, branch main. V046 actual
 01a1972a-722c-7810-9c05-1981db8e0797 owner epoch7; originaljournal390 actualACK
-verified, predecessors permanentALLSTOP. Graph417 all attempts finished; source
+verified, predecessors permanentALLSTOP. Graph420 all attempts finished; source
 writers stopped/no live numerical or reserved jobs. Integrated45/35review done;
 next50/40. No new actualcompaction event. Sol/high routine/verification, Astra/low
 scientificfailure reasoning, no fallback/runtimeidentity assertion.

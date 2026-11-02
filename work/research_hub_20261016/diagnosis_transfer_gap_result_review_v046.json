@@ -1,0 +1,32 @@
+{
+  "review_scope": "Independent result metadata inspection only, all six case/arm records; no rerun or arrays",
+  "static_review_unchanged": true,
+  "receipt_sha256": "67b55cb9ca4293cd2c9528eb8dee2e59082b875cd3f169b1e8772c45ecd2631e",
+  "interpretation": "Good fitted within-source patterns do not transfer to held observed patterns. The source between-donor contrast is already unconstrained by intended FE profile objective and can be reversed. This is an observed finite-predictor gap, not an implementation discrepancy.",
+  "status": "PASS",
+  "stop": true,
+  "source_sha256": "7b78ea93921311e7c9ffc0be7957dbc1d35eba8ebcf7d6eebc7f913809ce5f73",
+  "limits": [
+    "No causal proof of noise overfitting, domain mechanism, capture or biology",
+    "No guarantee adding a between-source loss fixes transfer; two donors cannot identify clean between slope and pooled reference already loses",
+    "No universal explanation for all ten historical methods",
+    "No noise ceiling, new predictor, new score opportunity, parameter rescue or run request",
+    "Existing H/token reads occurred in original diagnostic; reviewer read metadata only; rawRNA/newtarget acquisitions zero"
+  ],
+  "receipt_path": "work/diagnosis_transfer_gap_v046/run01/receipt.json",
+  "verified": [
+    "All6 J/source unclippedR/clippedR/anchor and quartercontrast identities below1e-10; held output error exactly0",
+    "C source within ratios .141813854/.125825350/.158853181 and correlations .949817/.959855/.952152",
+    "C held clipped within ratios1.497572903/1.698351172/1.124426668 and correlations .0011169/-.0350925/-.0830129",
+    "B1 sourceD1-A1 mean truecontrast .368588790 versus rawresponse -.281112692; contrast correlation -.756364054; contrast-error ratio2.005973430",
+    "B1 omitted anchor term1.099670573 plus within .175246408 equals rawR1.274916981; J=.175246408+.224612819=.399859227",
+    "C0 source within fit weaker with ratios .343535/.356580/.395272; held centered residual modestly worse thanC in all3, so interaction is not universally harmful to spatial component"
+  ],
+  "runtime": {
+    "OS_min": 6848405504,
+    "seconds": 17.281,
+    "external_peak_provenance": "Root supplied supervisor observation; not independently present in internal receipt",
+    "external_private_peak": 96489472,
+    "internal_private_peak": 92045312
+  }
+}

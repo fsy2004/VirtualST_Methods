@@ -159,3 +159,10 @@ Exact mean-path diagnostic now COMPLETE (diagnosis_mean_path_summary_v046.md/jso
 helps allcases. Source FEresponse harmsA1gene-mean but helpsB1/D1; simple uniform
 normalization/clipping cause unsupported. Next diagnose response transport across
 source domains rather than propose new model. Allwriters stopped, journal417.
+
+Source/held transfer diagnostic COMPLETE: diagnosis_transfer_gap_summary_v046.md/json.
+Strongsourcewithin fit(.95-.96correlation) failsheld; B1sourcepair meancontrast
+alreadyreverse. ProfiledFEobjective excludes sharedanchorerror observed1.09967
+versuswithin.17525. Exacttrainingcertificates thereforedo notvalidate required
+absolute-count transfer. Preservepooledcontrolfailure andCsmallcenteredbenefit;
+no newmethod/targetcalibration/fit. Allwriters stopped,journal420.

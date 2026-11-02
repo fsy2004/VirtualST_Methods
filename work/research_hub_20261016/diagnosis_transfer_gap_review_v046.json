@@ -1,0 +1,38 @@
+{
+  "review_scope": "Full237-line independent static algebra and input/output review; no execution/import/arrays",
+  "immutable": true,
+  "result_review_destination": "work/research_hub_20261016/diagnosis_transfer_gap_result_review_v046.json",
+  "stop": true,
+  "material_findings": [],
+  "source_path": "work/research_hub_20261016/diagnosis_transfer_gap_v046.py",
+  "source_sha256": "7b78ea93921311e7c9ffc0be7957dbc1d35eba8ebcf7d6eebc7f913809ce5f73",
+  "interpretation_limits": [
+    "Good source within fit and poor held fit establishes descriptive generalization gap, not causal noise-overfit/domain-shift diagnosis",
+    "Two source donors do not identify a clean between-donor response law",
+    "Clipping changes centered statistics; raw and existing clipped held patterns correctly separated",
+    "C0 refits coefficients; no pure causal interaction attribution",
+    "Output sourcewithin_SSE label represents normalized observed-entry squared error, not an unnormalized sum",
+    "R-squared is derivable as1-within_MSE_over_truth_variance; script persists ratio without claiming ordinary independent-observation R-squared"
+  ],
+  "verified": [
+    "Exact reviewed source and immutable helper SHA gates; helper main never invoked; fresh admission owner epoch and RESERVED check; separate exclusive OUT",
+    "Gene-specific source/query observed means; full36-row H transform preserved including masked D1 row",
+    "Source within loss averages per-patient observed-entry MSE, exactly original1/(2Np) weights",
+    "Ridge .01/256 times squared B norm; reconstructed J checked against original fitting receipt",
+    "Sharedanchor un-clipped source R=within+sum ng/(2Np)*(alpha-ai)^2, with alpha mean of source intercepts",
+    "Quarter between-source contrast identity checked only after verifying all ng/Np=1/256",
+    "Source and held centered variance/covariance identities and errors normalized by their own truth variance; zero variance returns null",
+    "Between-source zero-response contrast is descriptive, not fitted baseline or new score opportunity",
+    "Original held clipped arrays reconstruct<=1e-10 and original score identity checked",
+    "No fit/predict APIs; frozen load_state/_embedding/features used; no coefficient/prediction/target arrays persisted",
+    "Frozen H bank/member/directmodule/state/publication/saved score hashes and masks/IDs/panel checked",
+    "180s/private1.5GiB/OS2GiB cooperative guard inherited; root external supervisor required"
+  ],
+  "status": "PASS",
+  "data_disclosure": {
+    "existing_scored_truth": "Identity and diagnostic algebra only",
+    "original_raw_RNA": 0,
+    "new_target_acquisition": 0,
+    "existing_H_tokens_weights": "Read during proposed diagnostic, not zero original-data reads"
+  }
+}

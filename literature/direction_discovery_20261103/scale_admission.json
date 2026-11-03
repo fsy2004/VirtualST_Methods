@@ -1,0 +1,24 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "793224d9efc116b76a6027d991288ae5720671e1d444c8e2b471f105572a98cb",
+    "admission_event_id": "NOV03.scale.BEGIN",
+    "node_id": "NOV03_SCALE_LEARNING",
+    "node_version": "fa4c5c36abfdf3582f262e6eb6207837492d51df74484b57d8d007f996139843",
+    "semantic_key": "97bd337f30672e3ecf6d5799cf6b55064371d7d00cfbd42fb79d0994577a3cfa",
+    "premise_key": "dc322715194331c3283c9e593795d2ea13206674f76377ffae825712ee7f186c",
+    "job": {
+      "card_sha": "3c55345e22a117c59b8043aed525720c3562a9bfd455fb30526dfa255d3011fa",
+      "source_sha": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "input_sha": "a472cf2124526b9b3e2b41494edbeec4d4b4489cf5681426c791e046763a7677",
+      "config_sha": "c7bfbb3ea29fd518e75e4272581faa5296b3f49f68bee418807e91b41316d760"
+    },
+    "job_key": "ca3e17284ce7ecd7352e10fea62482a6fc92f140a3889cf4361d33b25cf23394",
+    "ordinal": 1,
+    "status": "RESERVED",
+    "real_fit": false,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

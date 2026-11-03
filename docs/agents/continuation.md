@@ -1,10 +1,10 @@
 # Current continuation
 
-V046 sole owner epoch7, actualFINAL_ACK and unique originaljournal390 verified; takeover work/research_hub_20261016/hub046_takeover_verified.json. V045 and predecessors permanentALLSTOP. Original receipts/checkpoint remain immutable. Integrated45/35 review COMPLETE; see work/research_hub_20261016/hub046_integrated_review.json. Current PLAN21.44/STATE/HANDOFF and direct-user failure-diagnosis priority govern; no new compaction event observed in V046.
+V046 sole owner epoch7, actualFINAL_ACK and unique originaljournal390 verified; takeover work/research_hub_20261016/hub046_takeover_verified.json. V045 and predecessors permanentALLSTOP. Original receipts/checkpoint remain immutable. Integrated45/35 review COMPLETE; see work/research_hub_20261016/hub046_integrated_review.json. Current PLAN21.45/STATE/HANDOFF and direct-user original-learning/constructive-ideas priority govern; no new compaction event observed in V046.
 
 # Continue after an observed actual compaction
 
-One repository, one active plan and one hub. D396 requested root/continuation6.1-sol/high; deep innovation6-astra/low; implementation/verification6.1-sol/high; optional6.1-terra/high for evidenced visual/computer-use/writing work. Exact routing: knowledge/model_policy.json. No automatic fallback/runtime-identity assertion.
+One repository, one active plan and one hub. Latest direct user requests gpt-6-astra/low for root, continuation and every delegated role; this supersedes historicalD396 routing. Exact routing: knowledge/model_policy.json. No automatic fallback/runtime-identity assertion.
 
 1. On a real automatic-compaction summary, reread full USER_RESEARCH_PROMPT and current compact PLAN separately; then current principles, STATE, HANDOFF and live Git. Recover user corrections, scientific question, failures and unfinished task.
 2. Stop writers or safely finish/cancel current maintenance/model work. Preserve accepted/partial status. Save one compact active checkpoint: owner/roles, source commit or one dirty pinset, active data/config/evidence references, negative-result ledger and exact next task. Do not copy every old pinset/source tree/history.

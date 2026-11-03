@@ -732,3 +732,8 @@ work/research_hub_20261016/d407_* -text whitespace=blank-at-eol,-blank-at-eof,sp
 
 # V046 preserve executed diagnostic source and pinned report bytes.
 work/research_hub_20261016/diagnosis_* -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+
+# Nov03 source/primary-reading metadata retains exact pinned bytes.
+work/research_hub_20261016/nov03_* -text whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+literature/direction_discovery_20261103/** -text whitespace=-blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
+archive/plan_history/** -text whitespace=-blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol

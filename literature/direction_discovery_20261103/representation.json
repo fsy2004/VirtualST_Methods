@@ -1,0 +1,118 @@
+{
+  "status": "OPEN_CONSTRUCTION",
+  "date": "2026-11-03",
+  "sources": [
+    {
+      "path": "work/skill_model_reset_20261014/research/HESpotEx__model__models.py",
+      "sha256": "a35e670335ac9afc11b481ac82a7cc05a99ba197fc1307ac3657f718fc2cf201",
+      "acquisition": "reused local primary cache; fresh selected reading Nov3"
+    },
+    {
+      "path": "work/skill_model_reset_20261014/research/HESpotEx__model__expression_embedding.py",
+      "sha256": "8790de7d92a9b97735649e626a9e6c429fe5d927a5bfc3854861b368f3978e46",
+      "acquisition": "reused local primary cache; fresh selected reading Nov3"
+    },
+    {
+      "path": "work/skill_model_reset_20261014/research/hespotex_cached_supplement.txt",
+      "sha256": "407e4ba652b0d5abde63395d50563ec2698dbe6119f62f767c29bcd5d4a8947b",
+      "acquisition": "reused local primary cache; fresh selected reading Nov3"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v012_fusion/reference/bleep/paper.layout.txt",
+      "sha256": "08726840794a01408c99af34f200a6e2aa2610773d9e4424815f0e89f0eec281",
+      "acquisition": "reused local primary cache; fresh selected reading Nov3"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v012_fusion/reference/bleep/models.py",
+      "sha256": "e87fd4bb3f33d168608abf121d78e326482d19d60e0e0de25387ce3231450ba7",
+      "acquisition": "reused local primary cache; fresh selected reading Nov3"
+    },
+    {
+      "path": "work/cross_domain_literature_20261016/v012_fusion/reference/bleep/BLEEP_inference.ipynb",
+      "sha256": "d2af9c1de276bd99ff37122d3025ece53de144c027132e58ea2169626762caf8",
+      "acquisition": "reused local primary cache; fresh selected reading Nov3"
+    }
+  ],
+  "primary_urls": [
+    "https://github.com/wwYinYin/HESpotEx",
+    "https://papers.nips.cc/paper_files/paper/2023/file/df656d6ed77b565e8dcdfbf568aead0a-Paper-Conference.pdf",
+    "https://github.com/bowang-lab/BLEEP"
+  ],
+  "new_primary_downloads": true,
+  "scientific_execution": false,
+  "coverage": "Three methods; selected cached HESpotEx/BLEEP primary reading plus fresh pinned DiffBulk invoked code; not exhaustive",
+  "duplicate_warning": "native molecular retrieval already developed and failed; bag mean overlaps current amplitude/crossfit construction",
+  "next_decisive_question": "Does a full image-bag native mean learner improve over the current global amplitude operation and identical teacher-free architecture?",
+  "report": "representation.md",
+  "diffbulk_primary": [
+    {
+      "url": "https://raw.githubusercontent.com/Bochong01/DiffBulk/5a0f2ef2cf0815f5c231815905529bc48e587ef0/Downstream/model.py",
+      "sha256": "8812fc2619baafcd6c271d21beeb70c928f53658f2f7a7849f3d2aebf07bfb97",
+      "private_cache_path": "work/research_hub_20261016/nov03_primary/DiffBulk_Downstream__model.py"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bochong01/DiffBulk/5a0f2ef2cf0815f5c231815905529bc48e587ef0/Downstream/train.py",
+      "sha256": "be9997db2ff96094db113fa0243347a73038ceeb33c5b711f66f5e7e48e712e2",
+      "private_cache_path": "work/research_hub_20261016/nov03_primary/DiffBulk_Downstream__train.py"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bochong01/DiffBulk/5a0f2ef2cf0815f5c231815905529bc48e587ef0/Downstream/test.py",
+      "sha256": "5bd00b9f2428a1f3e4e4647f631dbec054684c06f3fd43a984da0d1519522f20",
+      "private_cache_path": "work/research_hub_20261016/nov03_primary/DiffBulk_Downstream__test.py"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bochong01/DiffBulk/5a0f2ef2cf0815f5c231815905529bc48e587ef0/Downstream/dataset.py",
+      "sha256": "017de739d948a3f39e1a62602be9853ac269eac8f1df5d31843f37d1980f31e6",
+      "private_cache_path": "work/research_hub_20261016/nov03_primary/DiffBulk_Downstream__dataset.py"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bochong01/DiffBulk/5a0f2ef2cf0815f5c231815905529bc48e587ef0/Pretrain/training/gene_encoder.py",
+      "sha256": "9d5f4cf41b62bc786413c941d0b56d5d454d4f7fd5230f8d8962e23a1b60e607",
+      "private_cache_path": "work/research_hub_20261016/nov03_primary/DiffBulk_Pretrain__training__gene_encoder.py"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bochong01/DiffBulk/5a0f2ef2cf0815f5c231815905529bc48e587ef0/Pretrain/training/training_loop.py",
+      "sha256": "a275f67e962f342ca6bbd779d85a7eb5718c483084ff4a4be8c23a7e53e7e492",
+      "private_cache_path": "work/research_hub_20261016/nov03_primary/DiffBulk_Pretrain__training__training_loop.py"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bochong01/DiffBulk/5a0f2ef2cf0815f5c231815905529bc48e587ef0/Downstream/utils.py",
+      "sha256": "e3ba24e2c8eb0b0a982dafbb7edbe097980479d64e61544b2f5198659e000cfa",
+      "private_cache_path": "work/research_hub_20261016/nov03_primary/DiffBulk_Downstream__utils.py"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bochong01/DiffBulk/5a0f2ef2cf0815f5c231815905529bc48e587ef0/Pretrain/training/networks_edm2.py",
+      "sha256": "89cf6023a3951009632c41d7078ac2354ffd4842026637b4b7ba536176fd87bc",
+      "private_cache_path": "work/research_hub_20261016/nov03_primary/DiffBulk_Pretrain__training__networks_edm2.py"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bochong01/DiffBulk/5a0f2ef2cf0815f5c231815905529bc48e587ef0/Pretrain/training/dataset.py",
+      "sha256": "e24338798fc17e14a3bb7fca9c0203e5ad7266dc8590abfa71dc0bc1cf95565c",
+      "private_cache_path": "work/research_hub_20261016/nov03_primary/DiffBulk_Pretrain__training__dataset.py"
+    }
+  ],
+  "new_primary_download_scope": "Nine small official source text files only; no code execution",
+  "diffbulk_deployment": "genes=None; image plus sampled noise, frozen diffusion and PLIP, trainable fusion",
+  "diffbulk_units": "loader docstring log1p; upstream transformation unverified; unmasked MSE",
+  "different_operation": "Masked supported continuous compatibility slopes, donor-crossfit teacher, H-only student auxiliary learning with native mean supervision",
+  "construction_status": "OPEN_CONSTRUCTION; inverse-generation ancestry audit and teacher transfer premise unresolved",
+  "diffusion_classifier": {
+    "url": "https://raw.githubusercontent.com/diffusion-classifier/diffusion-classifier/e9f772d78b75976112d88a1002c496f6ef0cb27e/eval_prob_adaptive.py",
+    "sha256": "e33802bbb289c74deb63ee199cb73f155ed09da60e24cd1dd918e7cce88a83dd",
+    "read_depth": "Fresh selected eval_prob_adaptive.py scoring, shared noise, adaptive candidate elimination; no distillation implementation read",
+    "paper": "https://arxiv.org/abs/2303.16203v3",
+    "acquired_bytes": 11373
+  },
+  "closest_prior_correction": "Denoising condition comparison/shared noise and classifier extraction overlap Diffusion Classifier ICCV2023; OPEN ADAPTATION, not novel principle",
+  "teacher_target_repair": {
+    "status": "OPEN_ADAPTATION_SUPPORT_UNRESOLVED",
+    "functional": "Fixed fitting-only anchor/direction/mask q_k(H), no sample Y in target evaluation",
+    "alignment": "Predetermined gene/quantile/mask IDs; separate teacher-fold auxiliary blocks; no held-label alignment",
+    "crossfit": "Teachers and anchors inside inner training donors; targets only excluded fitting H; shared native head unprofiled",
+    "small_donor_limit": "Candidate-specific conservative overlap gate, not universal impossibility: current pilot cannot discriminate if auxiliary zero. Retain adequately supported design or different predeclared fixed-teacher/weaker-assumption candidate.",
+    "deployment": "H encoder plus native decoder only",
+    "closest_control": "Identical no-auxiliary native student"
+  },
+  "final_status": "BOUNDED_SOURCE_THEORY_COMPLETE_SCIENCE_UNPROVEN_STOP",
+  "report_sha256": "fe2ff652c09abfe2dfe5901e09df00f2430bca4f56d486fbf1903ac695465df5"
+}

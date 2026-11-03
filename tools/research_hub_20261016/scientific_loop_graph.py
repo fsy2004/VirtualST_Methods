@@ -101,6 +101,16 @@ def _premise(node):
         assumptions=node['assumptions'],controls=node['controls'],premise=node['premise']))
 
 
+LEGACY_MODEL_ROUTING={'implementation':('gpt-6.1-sol','high'),'scientific_thinking':('gpt-6-astra','low')}
+ASTRA_MODEL_POLICY='ASTRA_LOW_ALL_ROLES_20261102'
+
+
+def _owner_matches_policy(state,node):
+    owner=node['owner'];role=owner.get('role')
+    expected=('gpt-6-astra','low') if state['policy'].get('model_routing_id')==ASTRA_MODEL_POLICY else LEGACY_MODEL_ROUTING.get(role)
+    return role in LEGACY_MODEL_ROUTING and (owner.get('model'),owner.get('effort'))==expected
+
+
 def _node(node):
     node=_copy(node)
     required={'id','semantic','unresolved_joint','owner','required_inputs','source_pins','assumptions','controls',
@@ -110,7 +120,9 @@ def _node(node):
     node['semantic_key']=semantic_key(node['semantic'])
     if node['status'] not in {'OPEN','HELD','PARKED'} or node['route'] not in ROUTES:raise GraphError('initial state/route')
     owner=node['owner']
-    if owner.get('role') not in ('implementation','scientific_thinking') or (owner.get('model'),owner.get('effort'))!=({'implementation':('gpt-6.1-sol','high'),'scientific_thinking':('gpt-6-astra','low')}[owner['role']]):raise GraphError('declared project model/role; no fallback')
+    # Parse both historical and new declarations; the event-ordered reducer
+    # enforces the policy active at admission without rewriting old node hashes.
+    if owner.get('role') not in LEGACY_MODEL_ROUTING or (owner.get('model'),owner.get('effort')) not in (LEGACY_MODEL_ROUTING.get(owner.get('role')),('gpt-6-astra','low')):raise GraphError('declared project model/role; no fallback')
     if not owner.get('id') or not isinstance(owner.get('write_scope'),list):raise GraphError('actual worker identity/write scope required')
     if node['output_contract'].get('kind') not in EVIDENCE_KINDS or not node['output_contract'].get('scope'):raise GraphError('typed output evidence contract')
     if node['action'] not in ('READ_PRIMARY','DERIVE','REPAIR_SOURCE','CHECK_SOURCE','RESOURCE_PROBE','REAL_FIT','WHOLE_RECONSTRUCTION'):raise GraphError('typed action required')
@@ -206,6 +218,7 @@ def _reduce(state,event):
         state.update(owner=p['owner'],owner_epoch=p['epoch'],plan=p['plan'])
     elif op=='NODE':
         node=p['node'];key=node['id'];old=state['nodes'].get(state['current'].get(key,''))
+        if not _owner_matches_policy(state,node):raise GraphError('node owner conflicts with event-ordered model policy')
         if old and old['version']==node['version']:return
         if old and old['version']!=node['version']:
             status=state['statuses'][key]['status']
@@ -238,10 +251,12 @@ def _reduce(state,event):
         for edge in p['proposal']['edges']:_reduce(state,dict(op='EDGE',payload=dict(edge=edge)))
     elif op=='REOPEN_OPPORTUNITY':
         node=p['node'];key=node['id'];_invalidate(state,key,'explicit root-authorized matched fitting-opportunity change, not scientific progress')
+        if not _owner_matches_policy(state,node):raise GraphError('reopened owner conflicts with model policy')
         state['nodes'][node['version']]=node;state['current'][key]=node['version']
         state['statuses'][key]=dict(status='OPEN',reason='authorized new card/config fitting opportunity; hypothesis unchanged; earlier failure retained')
     elif op=='BEGIN':
         a=p['attempt'];state['attempts'][a['id']]=a
+        if not _owner_matches_policy(state,state['nodes'][a['node_version']]):raise GraphError('new admission requires current model policy owner')
         if a['real_fit']:state['consumed_runs'][a['job_key']]=a['id']
         state['statuses'][a['node_id']]=dict(status='RUNNING',attempt_id=a['id'],reason='intent durably reserved; liveness UNKNOWN')
     elif op=='FINISH':
@@ -270,6 +285,11 @@ def _reduce(state,event):
         state['goals'][p['goal']]='EVIDENCE_RECORDED_ROOT_SCIENTIFIC_DECISION_PENDING'
     elif op=='OWNER_TRANSFER':
         state.update(owner=p['new_owner'],owner_epoch=p['new_epoch'])
+    elif op=='MODEL_POLICY':
+        if p.get('policy_id')!=ASTRA_MODEL_POLICY:raise GraphError('unknown versioned model policy')
+        if any(a['status']=='RESERVED' for a in state['attempts'].values()):raise GraphError('finish existing attempts before model policy transition')
+        state['policy']['model_routing_id']=p['policy_id']
+        state['policy']['model_routing_authority']=_copy(p['authority_pin'])
     else:raise GraphError('unknown event operation')
 
 
@@ -373,6 +393,11 @@ class ScientificGraph:
     def apply(self,event,*,event_id,expected_revision,after_append=None):
         e=_copy(event);op=e.get('op');p=e.get('payload',{})
         if op=='NODE':p['node']=_node(p['node'])
+        elif op=='MODEL_POLICY':
+            _verify_pin(p['authority_pin'])
+            authority=json.loads(Path(p['authority_pin']['path']).read_text(encoding='utf-8-sig'))
+            roles=('routine','algorithm_model_paradigm_and_code','scientific_thinking_and_failure_mechanisms','verification','optional_visual_document_work')
+            if authority.get('allowed_models')!=['gpt-6-astra'] or authority.get('automatic_fallback_allowed') is not False or any((authority.get(k,{}).get('model'),authority.get(k,{}).get('reasoning_effort'))!=('gpt-6-astra','low') for k in roles):raise GraphError('explicit all-role Astra/low authority required')
         elif op=='EDGE':
             edge=p['edge'];state=self.read()
             if edge.get('kind') not in DEPENDENCIES|FEEDBACK or not edge.get('id') or any(edge.get(k) not in state['current'] for k in ('producer','consumer')):raise GraphError('typed existing-node edge')
@@ -466,6 +491,7 @@ class ScientificGraph:
         if node_id in visited:return []
         visited.add(node_id)
         n=state['nodes'][state['current'][node_id]];blocks=self._pin_blockers(state,node_id)
+        if state['statuses'][node_id]['status']=='OPEN' and not _owner_matches_policy(state,n):blocks.append('MODEL_POLICY_REBIND_REQUIRED:'+node_id)
         def valid_receipt(e):
             try:
                 _verify_pin(e['tool_receipt'])

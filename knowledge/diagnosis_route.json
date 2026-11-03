@@ -1,0 +1,56 @@
+{
+  "schema": "virtualst.diagnosis_route.v1",
+  "date": "2026-11-02",
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "entry": "STATE.md",
+  "confirmed": [
+    {
+      "id": "D1",
+      "finding": "Exact coordinate/ID bookkeeping matches; physical registration not proved",
+      "evidence": "work/research_hub_20261016/diagnosis_alignment_v046.md"
+    },
+    {
+      "id": "D2",
+      "finding": "Current extra errors differ by lineage; mean and positional components must be separated",
+      "evidence": "work/research_hub_20261016/diagnosis_integrated_v046.json"
+    },
+    {
+      "id": "D3",
+      "finding": "Clipping helps all6; frozen outputs reconstruct exactly",
+      "evidence": "work/research_hub_20261016/diagnosis_mean_path_summary_v046.json"
+    },
+    {
+      "id": "D4",
+      "finding": "Sourcewithin strong fit fails held; sourcebetween contrast can already be reverse",
+      "evidence": "work/research_hub_20261016/diagnosis_transfer_gap_summary_v046.json"
+    }
+  ],
+  "next": [
+    {
+      "id": "Q1",
+      "question": "Does held feature-mean change lie outside the within-source response support?",
+      "scope": "Prospective frozen-state diagnostic only; no refit or model selection"
+    },
+    {
+      "id": "Q2",
+      "question": "Are fitted response directions stable across source domains after accounting for different transforms?",
+      "scope": "Compare functions on existing H, not incompatible raw coefficient coordinates; preserve all folds"
+    },
+    {
+      "id": "Q3",
+      "question": "Which historical lineages actually tested these constraints?",
+      "scope": "Merge into existing history/indexes; no duplicate method count or universal failure claim"
+    }
+  ],
+  "engineering_dependency": "scientific_loop_graph.py _node D396 model validator needs backward-compatible new-admission routing; preserve original replay",
+  "protected": [
+    "parked7",
+    "frozen negatives",
+    "raw data/weights",
+    "old44/S0",
+    "sealed C1/E1/F1/G2/H1"
+  ],
+  "status": "RETAINED_DIAGNOSTIC_INPUT_TO_CONSTRUCTION",
+  "current_constructive_entry": "literature/direction_discovery_20261103/synthesis.json"
+}

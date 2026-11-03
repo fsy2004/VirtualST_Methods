@@ -48,7 +48,7 @@
       "id": "coordination:scientific_discovery_graph",
       "path": "tools/research_hub_20261016/scientific_loop_graph.md",
       "source": "tools/research_hub_20261016/scientific_loop_graph.py",
-      "status": "SOLE_V046_EPOCH7_JOURNAL408_ALL_ATTEMPTS_FINISHED_NO_LIVE_NUMERICS",
+      "status": "SOLE_V046_EPOCH7_JOURNAL427_ALL_ASTRA_NEW_ADMISSIONS_HISTORICAL_REPLAY_PRESERVED",
       "purpose": "Versioned actual research actions and typed evidence, one PLAN and writer",
       "inputs": [
         "source/config/input pins",
@@ -376,7 +376,7 @@
       "id": "diagnosis:repeated_failures",
       "path": "work/research_hub_20261016/diagnosis_integrated_v046.md",
       "source": "work/research_hub_20261016/diagnosis_saved_errors_v046.py",
-      "status": "CURRENT_USER_PRIORITY_EVIDENCE_COMPLETE_CAUSAL_BRANCHES_OPEN_NO_NEW_MODEL",
+      "status": "COMPLETED_BOUNDED_DIAGNOSIS_RETAINED_FOR_CONSTRUCTIVE_LEARNING",
       "purpose": "Locate repeated failure causes using exact existing controls and saved weighted residual partitions",
       "inputs": [
         "Ten frozen result receipts",
@@ -393,6 +393,28 @@
       ],
       "evidence_dependencies": [],
       "current_evidence": "work/research_hub_20261016/diagnosis_saved_errors_receipt_v046.json"
+    },
+    {
+      "id": "construction:nov03_original_method_adaptations",
+      "path": "literature/direction_discovery_20261103/synthesis.md",
+      "source": null,
+      "status": "OPEN_CONSTRUCTION_AND_ADAPTATION_NO_EXECUTION",
+      "purpose": "Original-method comparison, useful differences andvalue tests",
+      "inputs": [
+        "PrimaryMethods/code",
+        "Existingfailure diagnostics",
+        "Currentuserrequirements"
+      ],
+      "outputs": [
+        "Fixedcase context alternative",
+        "Molecular-image compatibility teacher adaptation",
+        "Matched value tests andremaining joints"
+      ],
+      "dependencies": [
+        "diagnosis:repeated_failures",
+        "reference:strong_R5LOCALG"
+      ],
+      "current_evidence": "literature/direction_discovery_20261103/synthesis.json"
     }
   ],
   "resources": [
@@ -2904,8 +2926,8 @@
     }
   },
   "current_frontier_ids": [
+    "construction:nov03_original_method_adaptations",
     "diagnosis:repeated_failures",
-    "reference:strong_R5LOCALG",
     "coordination:scientific_discovery_graph"
   ]
 }

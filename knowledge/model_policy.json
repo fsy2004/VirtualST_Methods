@@ -1,35 +1,29 @@
 {
   "schema": "virtualst.explicit_model_policy.v2",
-  "date": "2026-10-29",
-  "authority": "D396 direct-user model and role revision; supersedes D328/D363 routing",
+  "date": "2026-11-02",
+  "authority": "Latest direct user: all work uses gpt-6-astra/low; supersedes D396 role routing",
   "routine": {
-    "model": "gpt-6.1-sol",
-    "reasoning_effort": "high"
+    "model": "gpt-6-astra",
+    "reasoning_effort": "low"
   },
   "algorithm_model_paradigm_and_code": {
-    "model": "gpt-6.1-sol",
-    "reasoning_effort": "high",
-    "meaning": "Organization, implementation and integration; Astra/low supplies deep innovation"
+    "model": "gpt-6-astra",
+    "reasoning_effort": "low"
   },
   "scientific_thinking_and_failure_mechanisms": {
     "model": "gpt-6-astra",
-    "reasoning_effort": "low",
-    "meaning": "minimum available reasoning effort"
+    "reasoning_effort": "low"
   },
   "verification": {
-    "model": "gpt-6.1-sol",
-    "reasoning_effort": "high"
+    "model": "gpt-6-astra",
+    "reasoning_effort": "low"
   },
   "optional_visual_document_work": {
-    "model": "gpt-6.1-terra",
-    "reasoning_effort": "high",
-    "selection": "Use for a concrete visual-reasoning, technical-drawing, computer-use or writing task when useful; not automatic fallback",
-    "official_source": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+    "model": "gpt-6-astra",
+    "reasoning_effort": "low"
   },
   "allowed_models": [
-    "gpt-6.1-sol",
-    "gpt-6-astra",
-    "gpt-6.1-terra"
+    "gpt-6-astra"
   ],
   "fork_turns": "none",
   "automatic_fallback_allowed": false,

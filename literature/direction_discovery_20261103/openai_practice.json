@@ -1,0 +1,185 @@
+{
+  "date": "2026-11-03",
+  "status": "bounded_identified_source_chains_checked",
+  "admission": "d73dbc876afbfdef36df6c48eadf9bde75239f7a0e2306b99381017c3c54a758",
+  "queries": [
+    "site:openai.com science discovery FrontierScience prompts 2026",
+    "site:openai.com science Navier Stokes 2026 transcripts code",
+    "site:openai.com science discovery 2026 prompts github"
+  ],
+  "sources": [
+    {
+      "id": "early_science",
+      "version": "2025-11-20",
+      "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf",
+      "read_depth": "89-page paper: searched prompt, chatgpt.com, github; read matching contexts pp.8,12,38,54,65–66 and bibliography",
+      "limits": "Exact selected prompts printed in paper; whole paper/proofs not audited"
+    },
+    {
+      "id": "first_proof",
+      "version": "2026-02-20",
+      "url": "https://cdn.openai.com/pdf/26177a73-3b75-4828-8c91-e8f1cf27aaa0/oai_first_proof.pdf",
+      "read_depth": "Appendix A, printed pp.69–72, A.1–A.4",
+      "limits": "Public templates are post-deadline programmatic approximation, not original manual transcripts"
+    },
+    {
+      "id": "first_proof_context",
+      "version": null,
+      "url": "https://openai.com/index/first-proof-submissions/",
+      "read_depth": "Official process and correction paragraphs",
+      "limits": "Human selection, expert input; problem 2 subsequently judged incorrect"
+    },
+    {
+      "id": "spears",
+      "version": "2025-11-19",
+      "url": "https://cdn.openai.com/pdf/1c108ff1-863e-4a42-b970-a8474dcb8dd1/brian-spears-burn-wave-gpt-convo.pdf",
+      "read_depth": "111-page transcript: opening brief; printed p.41 and p.54 interventions; later code presence",
+      "limits": "Actual selected conversation turns read; no independent numerical reproduction"
+    },
+    {
+      "id": "january",
+      "version": "2026-01",
+      "url": "https://cdn.openai.com/pdf/f4b4a5da-b2de-418d-9fcd-6b293e9dc157/oai_ai-as-a-scientific-collaborator_jan-2026.pdf",
+      "read_depth": "20-page report: introduction, pp.5–8 and pp.11–13",
+      "limits": "Workflow/usage report, not full prompt or orchestration disclosure"
+    },
+    {
+      "id": "frontierscience",
+      "version": "2025-12-16",
+      "url": "https://openai.com/index/frontierscience/",
+      "read_depth": "Official benchmark scope and limitations",
+      "limits": "Does not measure genuinely novel hypothesis generation or physical experimental interaction"
+    },
+    {
+      "id": "navier_process",
+      "version": "2026-09-08; update 2026-09-10",
+      "url": "https://openai.com/index/navier-stokes-solution/",
+      "read_depth": "How we found the proof and concurrent-work sections",
+      "limits": "Process description; complete original prompts not publicly established"
+    },
+    {
+      "id": "navier_paper",
+      "version": null,
+      "url": "https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf",
+      "read_depth": "166-page PDF retrieved, not proof-audited",
+      "limits": "Retrieval is not independent theorem verification"
+    },
+    {
+      "id": "navier_code",
+      "version": null,
+      "url": "https://github.com/openai/NavierStokesAndEuler",
+      "read_depth": "README and file tree",
+      "limits": "Lean result formalizations and checking instructions; not agent orchestration code; not built"
+    },
+    {
+      "id": "geometry",
+      "version": "2026-05-20",
+      "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+      "read_depth": "Official discovery account",
+      "limits": "No exact user prompt recovered"
+    },
+    {
+      "id": "geometry_remarks",
+      "version": null,
+      "url": "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-remarks.pdf",
+      "read_depth": "19-page companion: opening, provenance and process footnote",
+      "limits": "Human-digested verification; reported one-shot mathematical generation followed by exposition edits"
+    },
+    {
+      "id": "physics",
+      "version": "2026-02-13",
+      "url": "https://openai.com/index/new-result-theoretical-physics/",
+      "read_depth": "Official process description",
+      "limits": "Candidate formula, later proof and author verification; no original user transcript recovered"
+    },
+    {
+      "id": "physics_paper",
+      "version": "v1 2026-02-12; v2 2026-03-09",
+      "url": "https://arxiv.org/abs/2602.12176",
+      "read_depth": "Abstract and version history",
+      "limits": "Not full mathematical audit"
+    },
+    {
+      "id": "chemistry",
+      "version": null,
+      "url": "https://openai.com/index/ai-chemist-improves-reaction/",
+      "read_depth": "Official process and linked-record description",
+      "limits": "Explicitly describes abridged/rewritten reasoning record"
+    },
+    {
+      "id": "chemistry_paper",
+      "version": null,
+      "url": "https://cdn.openai.com/pdf/7136bb75-6d47-4834-8fff-c07c0e06708a/tempo-improves-generality-and-decreases-oxidative-deboronation.pdf",
+      "read_depth": "20-page PDF retrieved; prompt locator search",
+      "limits": "Not a complete experimental or prompt audit"
+    },
+    {
+      "id": "chemistry_record",
+      "version": null,
+      "url": "https://cdn.openai.com/pdf/609ab000-868b-4d20-9b5b-b5bab8c5bf3a/blogpost_cot.pdf",
+      "read_depth": "15-page record retrieved; user-prompt locator search",
+      "limits": "Rewritten/abridged record, not raw CoT or exact user conversation"
+    },
+    {
+      "id": "protein",
+      "version": null,
+      "url": "https://openai.com/index/gpt-5-lowers-protein-synthesis-cost/",
+      "read_depth": "Lab-in-loop and executable-experiment validation sections",
+      "limits": "Experimental optimization; full prompt/data chain not audited"
+    },
+    {
+      "id": "guidance",
+      "version": null,
+      "url": "https://developers.openai.com/api/docs/guides/reasoning-best-practices",
+      "read_depth": "How to prompt reasoning models effectively",
+      "limits": "Contains historical o-series examples; not basis for changing project model policy"
+    },
+    {
+      "id": "science_index",
+      "version": null,
+      "url": "https://openai.com/science/",
+      "read_depth": "Current four linked case routes followed",
+      "limits": "Navigation inventory, not complete 2026 publication census"
+    }
+  ],
+  "shared_conversations": [
+    {
+      "url": "https://chatgpt.com/share/690928df-de04-8009-af7e-84dd7a122ae4",
+      "access": "zero readable lines",
+      "date": "2026-11-03"
+    },
+    {
+      "url": "https://chatgpt.com/share/68b006eb-ee0c-8005-903f-bf92065d7e03",
+      "access": "zero readable lines",
+      "date": "2026-11-03"
+    },
+    {
+      "url": "https://chatgpt.com/share/68f124d4-30b4-8005-b2d9-fcb64fc1e4ea",
+      "access": "zero readable lines",
+      "date": "2026-11-03"
+    },
+    {
+      "url": "https://chatgpt.com/share/68ec50da-cf00-8005-b5f6-b683506e5853",
+      "access": "zero readable lines",
+      "date": "2026-11-03"
+    },
+    {
+      "url": "https://chatgpt.com/share/690cb199-9018-8001-a73d-dfd44da5d64d",
+      "access": "zero readable lines",
+      "date": "2026-11-03"
+    },
+    {
+      "url": "https://chatgpt.com/share/690db28a-1b00-800c-b9e2-42490f586955",
+      "access": "400 Timeout fetching",
+      "date": "2026-11-03"
+    }
+  ],
+  "access_history": "Spears PDF first timed out, then retry succeeded. Coester bibliography entries duplicate one shared URL.",
+  "not_claimed": [
+    "all 2026 publications enumerated",
+    "private system prompts recovered",
+    "all proofs independently verified",
+    "complete raw transcripts audited",
+    "scientific experiments run"
+  ]
+}

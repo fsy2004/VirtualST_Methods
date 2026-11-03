@@ -52,3 +52,6 @@ Before implementation, each path needs one coherent operation, an explicit close
 ## Search and completion limits
 
 Direct EuropePMC/arxiv/GitHub primary access succeeded after connector transport failures. One targeted EuropePMC query returned142 metadata records across2025–2026-11-03; all142 were retrieved for that query. They include non-method studies and version pairs and are not142 independent methods. The broad name query also returned irrelevant homonyms; it is retained as a search-quality limitation. No systematic-review saturation, complete newest-paper coverage, clinical generalization or finished novelty audit is claimed. Primary source payloads and third-party code remain in the ignored private cache; only metadata, source hashes and our synthesis are intended for Git.
+
+## V047 integrated correction
+Global scope/native amplitude/full-field query already exists; earlier scope novelty is superseded by ancestry_global.md. Molecular teaching is also inherited. construction_v047.md now gives exact residual-ridge equivalence and conditional-mean probe gain, with explicit zero-gain and transport-failure cases. project_prompts.md and loop_graph.md/json integrate bounded source chains and actual scoped feedback. Complementary measurement design requires an existing public calibrated pool. All goals remain unproven.

@@ -1,0 +1,18 @@
+{
+  "event": "HUB_V046_20261103_OBSERVED_AUTOMATIC_COMPACTION",
+  "parent_thread_id": "01a1972a-722c-7810-9c05-1981db8e0797",
+  "child_create_calls": 1,
+  "child_thread_id": "01a1a113-dbfc-79e3-8bb8-3f16e584501d",
+  "checkpoint": {
+    "path": "work/research_hub_20261016/hub046_compaction_checkpoint.json",
+    "bytes": 8453,
+    "sha256": "c2232858e0933f0802901c2898dbab4b3a2276928ddb8e08e20103a24c89f4d3"
+  },
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "low",
+  "creation_status": "ACTUAL_SINGLE_CHILD_READONLY_RECOVERY",
+  "root_event_count": 46,
+  "app_count_before_creation": 35,
+  "child_host": "local",
+  "confirmed_app_creation_count": 36
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "d945a6d930d9ccc48d3c819097e1cf11027f5b9c4e6c6b61c0b21740e12f85b4",
+    "admission_event_id": "NOV03.claude.PRACTICE_BEGIN",
+    "node_id": "NOV03_CLAUDE_DISCOVERY_PRACTICE",
+    "node_version": "636fefcbcf91712613ebba432743772a2e82911a60fdf2c0db155336193ad491",
+    "semantic_key": "6ca464b72dc24e5fda576dcbc791a20b28eb2e8ba0b9d22769c1b97c5cf0640f",
+    "premise_key": "d871743f449f06117590e9d80eda49a7fca4b2c828f84aec4496c5cc2d956383",
+    "job": {
+      "card_sha": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+      "source_sha": "d222117fc368f3c37e3b809fe33c19e1981b89e91cf826af3305eec7f29b11fe",
+      "input_sha": "1682aad679be9a4e9f6fb8980d43bf9dfd48c460e393b3602ee3e97645198b24",
+      "config_sha": "c7bfbb3ea29fd518e75e4272581faa5296b3f49f68bee418807e91b41316d760"
+    },
+    "job_key": "f5369f68583bfb9175192c4d765804d6dd18a98f2434e608a4a0aed9a498e1bc",
+    "ordinal": 1,
+    "status": "RESERVED",
+    "real_fit": false,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

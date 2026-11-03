@@ -1,3 +1,5 @@
+Current owner: V047 01a1a113-dbfc-79e3-8bb8-3f16e584501d, original journal epoch8 event443; actual FINAL_ACK verified. V046 permanent ALLSTOP. Historical ownership below is superseded.
+
 # Latest direct-user instruction / 2026-11-02
 
 All new root/delegated organization, scientific reasoning, implementation and verification requests use gpt-6-astra/low, fork none, no fallback. This supersedes older D396 role routing below. Continue substantive root-cause diagnosis and organize existing records for retrieval. Historical execution identities and receipts remain immutable.

@@ -1,4 +1,4 @@
-# VirtualST sole research plan / 21.45
+# VirtualST sole research plan / 21.46
 
 ## L0: retained full outcomes
 Construct a substantial useful H/tissue/molecular H-only expression method and
@@ -81,3 +81,9 @@ integratedreviewdone; next50/40; no newactualcompaction observed. ResearchEnglis
 conversationChinese. PrivateownedGit syncauthorized, actualremoteverification
 required. Current read/output scopes and pendingwork live in STATE/HANDOFF and
 thread_registry; source hashes/Git preserve history instead of repeated packages.
+
+## Latest steering and actual continuation (21.46 precedence)
+Broad cross-field theory-finding, official OpenAI/Claude prompt-source chains and scientific loop/graph integration take priority. Ancestry audits establish that global-context/native-amplitude and general molecular teaching already exist; do not label those cores new. Five completed source/theory packets in literature/direction_discovery_20261103 await synthesis. Crossfield measurement-design is conditional, with public-existing-data/no-new-wetlab constraint retained. Preserve breadth and complete other in-scope operations. Exact pending work and observed V046 compaction are in work/research_hub_20261016/hub046_handoff.md. Graph442, no RESERVED jobs; sole owner V046epoch7 pending one actualV047 transfer. All goals unproven.
+
+## V047 active progress
+Actual epoch8 transfer443 verified; source/prompt synthesis and three typed feedback edges complete at446. construction_v047.md records complete analytic operations and equivalences, not scientific completion. Continue broader tissue/molecular construction and nonlinear-compatibility utility derivation; residual projection alone equals ordinary ridge. Existing public-data constraints and all frozen experiments remain. Both goals ACTIVE_UNPROVEN.

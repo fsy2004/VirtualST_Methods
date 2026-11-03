@@ -1,0 +1,6 @@
+# Scientific feedback graph integration
+Original scientific journal retained; epoch8 transfer at event443. Three actual typed feedback edges now distinguish ancestry refutation, linear-teacher equivalence and resource-dependent redirection. See loop_graph.json for IDs, endpoints and exact scopes; journal edges pin the source bytes.
+
+Scientific question -> primary mechanism -> complete operation -> load-bearing claim -> counterexample -> repair/reformulation -> independent evidence -> authorized real discriminator. Scheduling completion is separate from scientific validity. Feedback edges annotate scoped belief changes; the engine does not automatically invalidate every consumer for a feedback edge. Accordingly synthesis must explicitly revise the affected claim; no automatic efficacy or broad-family rejection is implied.
+
+Global scope was already implemented. Gaussian-linear compatibility carries only affine H features. Complementary observation design is conditional on existing public calibrated measurements. These facts redirect construction without erasing useful method families or releasing experiments. Original company workflows are selectively read process evidence; project prompts and this loop are our adaptations.

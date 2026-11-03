@@ -1,6 +1,8 @@
+Current owner: V047 01a1a113-dbfc-79e3-8bb8-3f16e584501d, original journal epoch8 event443; actual FINAL_ACK verified. V046 permanent ALLSTOP. Historical ownership below is superseded.
+
 # Current continuation
 
-V046 sole owner epoch7, actualFINAL_ACK and unique originaljournal390 verified; takeover work/research_hub_20261016/hub046_takeover_verified.json. V045 and predecessors permanentALLSTOP. Original receipts/checkpoint remain immutable. Integrated45/35 review COMPLETE; see work/research_hub_20261016/hub046_integrated_review.json. Current PLAN21.45/STATE/HANDOFF and direct-user original-learning/constructive-ideas priority govern; no new compaction event observed in V046.
+Actual V046 compaction observed2026-11-03. One V047 only; checkpoint/handoff in work/research_hub_20261016/hub046_*. Same originaljournal epoch7->8 after readonlyREADY and actualFINAL_ACK. Five source/theory packets complete, graph442 noRESERVED; latest broad scientific construction and prompt/loop synthesis pending. PLAN21.46 governs.
 
 # Continue after an observed actual compaction
 

@@ -1,10 +1,10 @@
 {
   "schema": "virtualst.reanchor_cycle.v2",
-  "observed_event_count": 45,
+  "observed_event_count": 46,
   "last_completed_project_review_count": 45,
   "next_due_after_this_review": 50,
   "conversation_creation_review": {
-    "confirmed_creation_count": 35,
+    "confirmed_creation_count": 36,
     "last_completed_review_creation_count": 35,
     "next_due_creation_count": 40
   },
@@ -18,14 +18,10 @@
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/reanchor_cycle.json",
   "each_actual_compaction_recovery_retained": true,
   "last_event": {
-    "id": "HUB_V045_20261101_OBSERVED_AUTOMATIC_COMPACTION",
-    "parent_thread_id": "01a19538-993b-7fd1-9b08-16114103927c",
-    "receipt": "manifests/continuation_20261101_hub_v045.json",
-    "observed_basis": "Actual runtime automatic-compaction summary delivered in V045 current turn",
+    "id": "HUB_V046_20261103_OBSERVED_AUTOMATIC_COMPACTION",
+    "receipt": "manifests/continuation_20261103_hub_v046.json",
     "child_create_calls": 1,
-    "unique_child_thread_id": "01a1972a-722c-7810-9c05-1981db8e0797",
-    "read_only_ready_verified": true,
-    "final_ack_prepared": true
+    "unique_child_thread_id": "01a1a113-dbfc-79e3-8bb8-3f16e584501d"
   },
   "previous_manual_review": {
     "decision": "D369",

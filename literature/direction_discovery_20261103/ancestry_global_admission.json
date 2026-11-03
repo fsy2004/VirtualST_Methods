@@ -1,0 +1,24 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "5cc7d0c6dcd8a768524f742e18e4b4028f922bdd98bb830580aac3b25acae3ea",
+    "admission_event_id": "NOV03.ANCESTRY_global.BEGIN",
+    "node_id": "NOV03_ANCESTRY_GLOBAL",
+    "node_version": "47dc343e18832433b4a0fde2cc3a82b5743aea6f4e28f8c1fa189dd613d944ec",
+    "semantic_key": "4db39da0615d618376cebb52e1814ceac0ea8b60ca995152f9054361c3b4327e",
+    "premise_key": "efdaf8b1066701a31be39d13ef02d790cfc8a87cad387de1d10dfea261dac0b7",
+    "job": {
+      "card_sha": "7f0033515d2c0c8ed65b8e0bd2de59723f26f27ea068ad5f032bb871df5f544f",
+      "source_sha": "21f0ed09c84db484930745dfcafc7cb1602a38dcc299e3967f6b644b8ae5687e",
+      "input_sha": "256ace776f81757eb0647b0858857389b45939505bfde596da83b2375b45b429",
+      "config_sha": "c7bfbb3ea29fd518e75e4272581faa5296b3f49f68bee418807e91b41316d760"
+    },
+    "job_key": "a366f326aa01778e3b0ad4295a83d2fcb277da583e47a2712e0b68ee61d46898",
+    "ordinal": 1,
+    "status": "RESERVED",
+    "real_fit": false,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

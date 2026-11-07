@@ -1,4 +1,4 @@
-# VirtualST sole research plan / 21.48
+# VirtualST sole research plan / 21.49
 
 ## L0 — Outcomes
 Deliver a useful complete H-only spatial-expression mechanism and >=20% patient-grouped native-count MSE improvement over the strongest distinct matched-information reference, with appropriate generic/removal comparisons. User confirmed equal priority on 2026-11-07. Independent confirmation, manuscript and reproducibility complete the project.
@@ -51,3 +51,6 @@ Latest explicit user choice: keep72 training ROIs (2026-11-07); no expansion to6
 
 ## Current completed real evidence and next construction
 Three prospectively fixed real operations and27 fits completed; aggregate MSE2.680319,3.874792,2.531489 versus strongestS2.142184. All independently recomputed. User explicitly keeps72 training regions; no source expansion. Persistent goal remains ACTIVE. Next reconstruct transferable tissue/molecular representation from the already cached full197 tokens, with actual earlier source comparisons; avoid further outcome-driven head sweeps. See current STATE for exact outcomes and next input.
+
+## Real04 evidence and next whole operation
+Four real comparisons/36fits complete. Full-token distribution2.419282 vsS2.142184; mean/std control2.402817. Source-zero gene errors negligible (<.23% ofS per group). Next construction is coupled native total/composition learning under exact masks, following inherited operation review and matched independent-head/constant-total controls. SectionH of construction_v047.md is current joint. Same72/256/36 constraints and active full goal retained.

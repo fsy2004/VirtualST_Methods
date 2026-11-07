@@ -1,5 +1,5 @@
 # V047 active / PLAN21.51 / 2026-11-07
-Owner01a1a113-dbfc-79e3-8bb8-3f16e584501d; original journal epoch8/revision480; no RESERVED. GoalACTIVE. D408 applies; reconfirm after actual compaction. No compaction observed this round. User keeps72 sourceROIs/three groups/256genes/36evaluationROIs. Real expression comparisons remain deferred during sustained construction.
+Owner01a1a113-dbfc-79e3-8bb8-3f16e584501d; original journal epoch8/revision482; no RESERVED. GoalACTIVE. D408 applies; reconfirm after actual compaction. No compaction observed this round. User keeps72 sourceROIs/three groups/256genes/36evaluationROIs. Real expression comparisons remain deferred during sustained construction.
 
 Progress on SAME mechanism: exact blocked posterior averaging over none/shared/gene source activity and fixed finite kappa prior; explicit H-to-mixture bridge using source-within covariance/raw means, affine archetypes and convex simplex coordinates. Constructed end-to-end H-to-native examples executed. Scalar oracle repair uses analytic no-activity evidence and peak-split quadrature; sampling unchanged by AST check and reused. Mean errors .03%/.28%; model-probability error up to1.83percentage points. Initial permutation assertion and flawed numerical oracle retained as test/reference failures. Results are not real accuracy gains.
 

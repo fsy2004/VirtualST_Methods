@@ -509,8 +509,8 @@
     },
     {
       "path": "tools/research_hub_20261016/check_morphology_bridge_v047.py",
-      "bytes": 7520,
-      "sha256": "8c888c776eddbed776995111b542452445f840b363e9ca6a39bd036c50212275"
+      "bytes": 7455,
+      "sha256": "1c231c0cacbfe2396735c71f1da73c8dafff2dafe384f526ed9728923f5ee12c"
     },
     {
       "path": "tools/research_hub_20261016/shared_morphology_construction_v047.py",
@@ -523,5 +523,13 @@
     "Only the independent scalar oracle changed afterward; sampling function ASTs verified identical",
     "Corrected oracle executed separately and compared with retained sampling results",
     "No real expression study was admitted"
-  ]
+  ],
+  "format_only_reuse": {
+    "path": "tools/research_hub_20261016/check_morphology_bridge_v047.py",
+    "before_sha256": "8c888c776eddbed776995111b542452445f840b363e9ca6a39bd036c50212275",
+    "after_sha256": "1c231c0cacbfe2396735c71f1da73c8dafff2dafe384f526ed9728923f5ee12c",
+    "same_ast": true,
+    "executed_source_git": "ab47530:tools/research_hub_20261016/check_morphology_bridge_v047.py",
+    "meaning": "Normalize duplicated CR bytes only; complete executable AST unchanged, no scientific/sampling rerun"
+  }
 }

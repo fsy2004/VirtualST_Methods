@@ -1,0 +1,318 @@
+{
+  "status": "TRAINING_H_GEOMETRY_DESCRIPTION",
+  "real_RNA_reads": 0,
+  "new_native_fits": 0,
+  "new_native_predictions": 0,
+  "real_H_rows_read": 108,
+  "source_rows_per_fold": 72,
+  "bank_pin": {
+    "path": "work/research_hub_20261016/d407_whole_histology_local_v043d/run01/H_bank/bank.json",
+    "bytes": 268279,
+    "sha256": "243f3a73822a1844493324069d7bcfde213f14d59d40ab8453ec995626628a22"
+  },
+  "results": {
+    "A1": [
+      {
+        "role": "local",
+        "source_cases": [
+          "B1",
+          "D1"
+        ],
+        "source_rows": 72,
+        "channels": 768,
+        "between_fraction": 0.03806051301942564,
+        "dimensions": {
+          "1": {
+            "within_variance_fraction": 0.08984218030623266,
+            "pooled_variance_fraction": 0.09136988235980913,
+            "source_mean_contrast_fraction": 0.07249393197248291,
+            "source_subspace_overlap": 0.24477433668413837
+          },
+          "2": {
+            "within_variance_fraction": 0.14645004201094336,
+            "pooled_variance_fraction": 0.1486480066248153,
+            "source_mean_contrast_fraction": 0.09909135369790921,
+            "source_subspace_overlap": 0.2351681856788985
+          },
+          "4": {
+            "within_variance_fraction": 0.24152259387586275,
+            "pooled_variance_fraction": 0.2449607733499678,
+            "source_mean_contrast_fraction": 0.12677986870547484,
+            "source_subspace_overlap": 0.4082859600733862
+          },
+          "8": {
+            "within_variance_fraction": 0.3331073227678287,
+            "pooled_variance_fraction": 0.3454246658813827,
+            "source_mean_contrast_fraction": 0.2211532131682837,
+            "source_subspace_overlap": 0.358541638707319
+          },
+          "16": {
+            "within_variance_fraction": 0.4378583509038814,
+            "pooled_variance_fraction": 0.45385490006163326,
+            "source_mean_contrast_fraction": 0.3435603596327171,
+            "source_subspace_overlap": 0.4238520077115646
+          },
+          "32": {
+            "within_variance_fraction": 0.5443312045937616,
+            "pooled_variance_fraction": 0.5588511296611423,
+            "source_mean_contrast_fraction": 0.5354127047256325,
+            "source_subspace_overlap": 0.4347952757670767
+          }
+        }
+      },
+      {
+        "role": "context",
+        "source_cases": [
+          "B1",
+          "D1"
+        ],
+        "source_rows": 72,
+        "channels": 768,
+        "between_fraction": 0.05275458447619602,
+        "dimensions": {
+          "1": {
+            "within_variance_fraction": 0.09234159627269303,
+            "pooled_variance_fraction": 0.0999843578645274,
+            "source_mean_contrast_fraction": 0.1132521147554969,
+            "source_subspace_overlap": 0.23106353461492576
+          },
+          "2": {
+            "within_variance_fraction": 0.16022829444122066,
+            "pooled_variance_fraction": 0.16613801833099184,
+            "source_mean_contrast_fraction": 0.1298631090024531,
+            "source_subspace_overlap": 0.166311137571075
+          },
+          "4": {
+            "within_variance_fraction": 0.2646356494818629,
+            "pooled_variance_fraction": 0.2704703370913983,
+            "source_mean_contrast_fraction": 0.14907393646985778,
+            "source_subspace_overlap": 0.40927735679893795
+          },
+          "8": {
+            "within_variance_fraction": 0.36041321327741194,
+            "pooled_variance_fraction": 0.38218882137230953,
+            "source_mean_contrast_fraction": 0.20675091449395158,
+            "source_subspace_overlap": 0.32650460690583877
+          },
+          "16": {
+            "within_variance_fraction": 0.46558195642652495,
+            "pooled_variance_fraction": 0.4878656451926938,
+            "source_mean_contrast_fraction": 0.36439667405916343,
+            "source_subspace_overlap": 0.3522392197954252
+          },
+          "32": {
+            "within_variance_fraction": 0.57049073455025,
+            "pooled_variance_fraction": 0.5902746751850029,
+            "source_mean_contrast_fraction": 0.5127837802811542,
+            "source_subspace_overlap": 0.378865544492601
+          }
+        }
+      }
+    ],
+    "B1": [
+      {
+        "role": "local",
+        "source_cases": [
+          "A1",
+          "D1"
+        ],
+        "source_rows": 72,
+        "channels": 768,
+        "between_fraction": 0.018968944010703544,
+        "dimensions": {
+          "1": {
+            "within_variance_fraction": 0.10088413808023189,
+            "pooled_variance_fraction": 0.09974977345250632,
+            "source_mean_contrast_fraction": 0.03189757976702152,
+            "source_subspace_overlap": 0.5045506742797581
+          },
+          "2": {
+            "within_variance_fraction": 0.15564995079305155,
+            "pooled_variance_fraction": 0.15664508886782744,
+            "source_mean_contrast_fraction": 0.12577617638236965,
+            "source_subspace_overlap": 0.36974156389181134
+          },
+          "4": {
+            "within_variance_fraction": 0.2418144949777501,
+            "pooled_variance_fraction": 0.24214350816180708,
+            "source_mean_contrast_fraction": 0.18398424380072012,
+            "source_subspace_overlap": 0.6487440759360134
+          },
+          "8": {
+            "within_variance_fraction": 0.33167148537665564,
+            "pooled_variance_fraction": 0.33407835236069866,
+            "source_mean_contrast_fraction": 0.23163885239617973,
+            "source_subspace_overlap": 0.5635096480093496
+          },
+          "16": {
+            "within_variance_fraction": 0.4329121070824366,
+            "pooled_variance_fraction": 0.43735794312450815,
+            "source_mean_contrast_fraction": 0.29566923824516206,
+            "source_subspace_overlap": 0.5757342028818115
+          },
+          "32": {
+            "within_variance_fraction": 0.5386511460314924,
+            "pooled_variance_fraction": 0.5445729186549841,
+            "source_mean_contrast_fraction": 0.39922299185241167,
+            "source_subspace_overlap": 0.5786131682752436
+          }
+        }
+      },
+      {
+        "role": "context",
+        "source_cases": [
+          "A1",
+          "D1"
+        ],
+        "source_rows": 72,
+        "channels": 768,
+        "between_fraction": 0.027138705726314365,
+        "dimensions": {
+          "1": {
+            "within_variance_fraction": 0.11509228109968597,
+            "pooled_variance_fraction": 0.11286540107954221,
+            "source_mean_contrast_fraction": 0.023850948009084914,
+            "source_subspace_overlap": 0.560346269528293
+          },
+          "2": {
+            "within_variance_fraction": 0.1814576360709954,
+            "pooled_variance_fraction": 0.18062138692738544,
+            "source_mean_contrast_fraction": 0.09041972851646948,
+            "source_subspace_overlap": 0.6971718051592435
+          },
+          "4": {
+            "within_variance_fraction": 0.26642456471474624,
+            "pooled_variance_fraction": 0.2654267842420993,
+            "source_mean_contrast_fraction": 0.12747067972603007,
+            "source_subspace_overlap": 0.5496467629950812
+          },
+          "8": {
+            "within_variance_fraction": 0.3578924550375808,
+            "pooled_variance_fraction": 0.3638335730994645,
+            "source_mean_contrast_fraction": 0.2960870301323797,
+            "source_subspace_overlap": 0.5055352112594638
+          },
+          "16": {
+            "within_variance_fraction": 0.4572174846478285,
+            "pooled_variance_fraction": 0.46548023652314396,
+            "source_mean_contrast_fraction": 0.33517353594419164,
+            "source_subspace_overlap": 0.48544181958381727
+          },
+          "32": {
+            "within_variance_fraction": 0.560087725720564,
+            "pooled_variance_fraction": 0.5688452540701361,
+            "source_mean_contrast_fraction": 0.4570616351205145,
+            "source_subspace_overlap": 0.5090519453955968
+          }
+        }
+      }
+    ],
+    "D1": [
+      {
+        "role": "local",
+        "source_cases": [
+          "A1",
+          "B1"
+        ],
+        "source_rows": 72,
+        "channels": 768,
+        "between_fraction": 0.04201353641458443,
+        "dimensions": {
+          "1": {
+            "within_variance_fraction": 0.08305564132157428,
+            "pooled_variance_fraction": 0.09044296026997639,
+            "source_mean_contrast_fraction": 0.13429761640877824,
+            "source_subspace_overlap": 0.09255380066310649
+          },
+          "2": {
+            "within_variance_fraction": 0.13976243646454642,
+            "pooled_variance_fraction": 0.14981581417557668,
+            "source_mean_contrast_fraction": 0.2125361920842404,
+            "source_subspace_overlap": 0.14283687913984403
+          },
+          "4": {
+            "within_variance_fraction": 0.2223474820109976,
+            "pooled_variance_fraction": 0.2294068835214474,
+            "source_mean_contrast_fraction": 0.22095201991408553,
+            "source_subspace_overlap": 0.36200878983812623
+          },
+          "8": {
+            "within_variance_fraction": 0.318041421454803,
+            "pooled_variance_fraction": 0.3328190116796692,
+            "source_mean_contrast_fraction": 0.2426841551008937,
+            "source_subspace_overlap": 0.32718677743776925
+          },
+          "16": {
+            "within_variance_fraction": 0.4207732940492248,
+            "pooled_variance_fraction": 0.4390566646095073,
+            "source_mean_contrast_fraction": 0.39175350597150355,
+            "source_subspace_overlap": 0.35316341689628733
+          },
+          "32": {
+            "within_variance_fraction": 0.5280239355421774,
+            "pooled_variance_fraction": 0.5446058093604527,
+            "source_mean_contrast_fraction": 0.4828372400994131,
+            "source_subspace_overlap": 0.3693915563218455
+          }
+        }
+      },
+      {
+        "role": "context",
+        "source_cases": [
+          "A1",
+          "B1"
+        ],
+        "source_rows": 72,
+        "channels": 768,
+        "between_fraction": 0.05652613260934621,
+        "dimensions": {
+          "1": {
+            "within_variance_fraction": 0.09945918353833087,
+            "pooled_variance_fraction": 0.11260746869069672,
+            "source_mean_contrast_fraction": 0.17228808622315178,
+            "source_subspace_overlap": 0.17668028992811938
+          },
+          "2": {
+            "within_variance_fraction": 0.1671050460183737,
+            "pooled_variance_fraction": 0.18206259265709013,
+            "source_mean_contrast_fraction": 0.24510994694441524,
+            "source_subspace_overlap": 0.1458286558429646
+          },
+          "4": {
+            "within_variance_fraction": 0.2633620801539845,
+            "pooled_variance_fraction": 0.2739340285650077,
+            "source_mean_contrast_fraction": 0.24926733255801461,
+            "source_subspace_overlap": 0.3356762068503484
+          },
+          "8": {
+            "within_variance_fraction": 0.3669212150803718,
+            "pooled_variance_fraction": 0.38949032424615093,
+            "source_mean_contrast_fraction": 0.28774503120584777,
+            "source_subspace_overlap": 0.29264590379491034
+          },
+          "16": {
+            "within_variance_fraction": 0.46458372475542287,
+            "pooled_variance_fraction": 0.48891121997753045,
+            "source_mean_contrast_fraction": 0.3662820912397348,
+            "source_subspace_overlap": 0.2867457564798238
+          },
+          "32": {
+            "within_variance_fraction": 0.565759026907016,
+            "pooled_variance_fraction": 0.5876672041611307,
+            "source_mean_contrast_fraction": 0.44471009036586223,
+            "source_subspace_overlap": 0.3159164415400417
+          }
+        }
+      }
+    ]
+  },
+  "seconds": 8.063000000000102,
+  "peak_private_bytes": 123265024,
+  "meaning": "Descriptions of source H geometry only; source mean differences may be biology or appearance, and are not labelled nuisance.",
+  "source_sha256": "cb99e854fff12f1efb58b67fcf9ebc5da071bf2b132081faf4c274c42a9eedcf",
+  "source_pin": {
+    "path": "tools/research_hub_20261016/describe_morphology_geometry_v047.py",
+    "bytes": 3830,
+    "sha256": "cb99e854fff12f1efb58b67fcf9ebc5da071bf2b132081faf4c274c42a9eedcf"
+  }
+}

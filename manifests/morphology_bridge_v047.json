@@ -1,0 +1,527 @@
+{
+  "synthetic": true,
+  "real_data_reads": 0,
+  "real_fits": 0,
+  "prior": [
+    {
+      "scope": "none",
+      "kappa": null,
+      "prior": 0.3333333333333333
+    },
+    {
+      "scope": "shared",
+      "kappa": 0.25,
+      "prior": 0.08333333333333333
+    },
+    {
+      "scope": "shared",
+      "kappa": 1.0,
+      "prior": 0.08333333333333333
+    },
+    {
+      "scope": "shared",
+      "kappa": 4.0,
+      "prior": 0.08333333333333333
+    },
+    {
+      "scope": "shared",
+      "kappa": 16.0,
+      "prior": 0.08333333333333333
+    },
+    {
+      "scope": "gene",
+      "kappa": 0.25,
+      "prior": 0.08333333333333333
+    },
+    {
+      "scope": "gene",
+      "kappa": 1.0,
+      "prior": 0.08333333333333333
+    },
+    {
+      "scope": "gene",
+      "kappa": 4.0,
+      "prior": 0.08333333333333333
+    },
+    {
+      "scope": "gene",
+      "kappa": 16.0,
+      "prior": 0.08333333333333333
+    }
+  ],
+  "seed": 405,
+  "conditional_model_probability_error": 1.762479051592436e-15,
+  "scalar_oracles": {
+    "varying": {
+      "exact_mean": 58.61927641980526,
+      "sample_mean": 58.63659365787571,
+      "relative_mean_error": 0.000295418830256855,
+      "maximum_model_probability_error": 0.00020343848987705582,
+      "exact_probabilities": [
+        1.2026122918345406e-17,
+        0.07893652068662216,
+        0.23973660813966824,
+        0.1766502711059755,
+        0.0046766000677318275,
+        0.07893652068662216,
+        0.23973660813966824,
+        0.1766502711059755,
+        0.0046766000677318275
+      ],
+      "sample_probabilities": [
+        1.1955645927737164e-17,
+        0.07895277250087397,
+        0.23953316964979118,
+        0.17683533995403658,
+        0.004678717895298816,
+        0.07895277250087397,
+        0.23953316964979118,
+        0.17683533995403658,
+        0.004678717895298816
+      ],
+      "superseded_oracle_mean": 58.61927641980668,
+      "superseded_oracle_probabilities": [
+        1.0997505644956957e-36,
+        0.07893652068662216,
+        0.23973660813966824,
+        0.1766502711059755,
+        0.0046766000677318275,
+        0.07893652068662216,
+        0.23973660813966824,
+        0.1766502711059755,
+        0.0046766000677318275
+      ]
+    },
+    "constant": {
+      "exact_mean": 79.99008812972208,
+      "sample_mean": 79.76782095683866,
+      "relative_mean_error": -0.0027786839354766446,
+      "maximum_model_probability_error": 0.018269836332056033,
+      "exact_probabilities": [
+        0.8109375645042001,
+        0.0023809358536840022,
+        0.009690437620745281,
+        0.026230457270208812,
+        0.056229387003258094,
+        0.0023809358536840022,
+        0.009690437620745281,
+        0.026230457270208812,
+        0.056229387003258094
+      ],
+      "sample_probabilities": [
+        0.8292074008362561,
+        0.0019257624250169304,
+        0.008192099502368485,
+        0.022686511784584473,
+        0.05259192586990246,
+        0.0019257624250169304,
+        0.008192099502368485,
+        0.022686511784584473,
+        0.05259192586990246
+      ],
+      "superseded_oracle_mean": 80.51694409216863,
+      "superseded_oracle_probabilities": [
+        1.0914592861633106e-15,
+        0.012593384018565818,
+        0.05125522473744021,
+        0.13873965603701754,
+        0.29741173520694286,
+        0.012593384018565818,
+        0.05125522473744021,
+        0.13873965603701754,
+        0.29741173520694286
+      ]
+    }
+  },
+  "adaptive_mechanism_witnesses": {
+    "shared": {
+      "constructed_mean_MSE": 6.616163897942229,
+      "scope_posterior": {
+        "none": 6.031843607432791e-27,
+        "shared": 0.9148556222901987,
+        "gene": 0.08514437770980136
+      },
+      "profile_mean": [
+        [
+          21.641043243352666,
+          104.70330000477384
+        ],
+        [
+          101.94404883690626,
+          21.082492671446094
+        ]
+      ]
+    },
+    "none": {
+      "constructed_mean_MSE": 0.21800418078808187,
+      "scope_posterior": {
+        "none": 0.8645317602145216,
+        "shared": 0.09551388658602267,
+        "gene": 0.039954353199456574
+      },
+      "profile_mean": [
+        [
+          20.678278823323502,
+          99.44535500798855
+        ],
+        [
+          99.75908538274015,
+          20.877756328348145
+        ]
+      ]
+    },
+    "gene": {
+      "constructed_mean_MSE": 4.140328901978681,
+      "scope_posterior": {
+        "none": 4.56044645559934e-25,
+        "shared": 9.579658870036956e-25,
+        "gene": 0.9999999999999998
+      },
+      "profile_mean": [
+        [
+          23.299771643609997,
+          100.44154293862327
+        ],
+        [
+          100.78042904285473,
+          22.801389647632693
+        ]
+      ]
+    }
+  },
+  "simplex_projection": {
+    "maximum_dual_gap": 0.0,
+    "maximum_squared_residual": 2.0,
+    "mean_squared_residual": 1.3333333333333333
+  },
+  "image_to_native_witnesses": {
+    "within_raw": {
+      "constructed_mean_MSE": 8.480078870865862,
+      "subspace": [
+        [
+          1.0
+        ],
+        [
+          0.0
+        ]
+      ],
+      "fitting_weights": [
+        [
+          [
+            0.1,
+            0.9000000000000002
+          ],
+          [
+            0.3,
+            0.7000000000000001
+          ],
+          [
+            0.49999999999999994,
+            0.49999999999999994
+          ]
+        ],
+        [
+          [
+            0.49999999999999994,
+            0.49999999999999994
+          ],
+          [
+            0.7000000000000001,
+            0.3
+          ],
+          [
+            0.9000000000000002,
+            0.1
+          ]
+        ]
+      ],
+      "query_weights": [
+        [
+          [
+            0.0,
+            1.0000000000000002
+          ],
+          [
+            0.0,
+            1.0000000000000002
+          ],
+          [
+            0.0,
+            1.0000000000000002
+          ]
+        ],
+        [
+          [
+            1.0000000000000002,
+            0.0
+          ],
+          [
+            1.0000000000000002,
+            0.0
+          ],
+          [
+            1.0000000000000002,
+            0.0
+          ]
+        ]
+      ],
+      "scope_posterior": {
+        "none": 1.378183968976329e-26,
+        "shared": 0.9037218531313528,
+        "gene": 0.09627814686864673
+      },
+      "diagnostic_only_label_permutation": [
+        1,
+        0
+      ]
+    },
+    "pooled": {
+      "constructed_mean_MSE": 1854.8637064885963,
+      "subspace": [
+        [
+          0.04030551703519203
+        ],
+        [
+          0.9991874024909069
+        ]
+      ],
+      "fitting_weights": [
+        [
+          [
+            0.9995982376823835,
+            0.0004017623176167786
+          ],
+          [
+            0.9987947130471501,
+            0.0012052869528503358
+          ],
+          [
+            0.9979911884119165,
+            0.0020088115880838933
+          ]
+        ],
+        [
+          [
+            0.0020088115880838586,
+            0.9979911884119159
+          ],
+          [
+            0.0012052869528503152,
+            0.9987947130471496
+          ],
+          [
+            0.00040176231761677176,
+            0.9995982376823834
+          ]
+        ]
+      ],
+      "query_weights": [
+        [
+          [
+            0.15341497969974255,
+            0.8465850203002573
+          ],
+          [
+            0.15341497969974255,
+            0.8465850203002573
+          ],
+          [
+            0.15341497969974255,
+            0.8465850203002573
+          ]
+        ],
+        [
+          [
+            0.1493973565235749,
+            0.8506026434764256
+          ],
+          [
+            0.1493973565235749,
+            0.8506026434764256
+          ],
+          [
+            0.1493973565235749,
+            0.8506026434764256
+          ]
+        ]
+      ],
+      "scope_posterior": {
+        "none": 0.4601484086330508,
+        "shared": 0.30248926686939226,
+        "gene": 0.23736232449755607
+      }
+    },
+    "case_centered": {
+      "constructed_mean_MSE": 1714.5555997527063,
+      "subspace": [
+        [
+          1.0
+        ],
+        [
+          0.0
+        ]
+      ],
+      "fitting_weights": [
+        [
+          [
+            0.3571428571428572,
+            0.6428571428571428
+          ],
+          [
+            0.5,
+            0.49999999999999994
+          ],
+          [
+            0.6428571428571423,
+            0.35714285714285715
+          ]
+        ],
+        [
+          [
+            0.35714285714285715,
+            0.6428571428571429
+          ],
+          [
+            0.49999999999999994,
+            0.5
+          ],
+          [
+            0.6428571428571428,
+            0.35714285714285715
+          ]
+        ]
+      ],
+      "query_weights": [
+        [
+          [
+            0.5000000000000001,
+            0.5000000000000001
+          ],
+          [
+            0.5000000000000001,
+            0.5000000000000001
+          ],
+          [
+            0.5000000000000001,
+            0.5000000000000001
+          ]
+        ],
+        [
+          [
+            0.5000000000000001,
+            0.5000000000000001
+          ],
+          [
+            0.5000000000000001,
+            0.5000000000000001
+          ],
+          [
+            0.5000000000000001,
+            0.5000000000000001
+          ]
+        ]
+      ],
+      "scope_posterior": {
+        "none": 5.136104942256698e-47,
+        "shared": 6.724502534333274e-08,
+        "gene": 0.9999999327549745
+      }
+    }
+  },
+  "status": "CONSTRUCTED_CHECKS_WITH_REPAIRED_INDEPENDENT_ORACLE",
+  "seconds": 28.0,
+  "constructed_sampling_calls": 8,
+  "limitations": [
+    "Finite model prior and one seed",
+    "Known separable geometry and orthogonal source appearance in image witness",
+    "Not actual encoder-token validation or real-data gain"
+  ],
+  "oracle_repair": {
+    "status": "ORACLE_REPAIR_ONLY_SAMPLER_UNCHANGED",
+    "before_source_sha256": "5fafe4f68c083747b8d4b9e9bd465976a585978a15af4c64e51e864fb6fd56be",
+    "after_source_sha256": "ca83fede7576debd72173b22e25acc3346893b8048775eb8430eb9d8934d184d",
+    "unchanged_sampling_functions": [
+      "model_prior",
+      "activity_log_factor",
+      "conditional_model_weights",
+      "sample_average"
+    ],
+    "cause": "Broad-interval numerical integration missed narrow no-activity posterior peak, producing false tiny evidence despite a misleading small quadrature error.",
+    "repair": "Use exact conjugate evidence/mean for no activity; split remaining log-scale quadrature at its unique posterior mode.",
+    "reused_sampling_receipt": "work/research_hub_20261016/morphology_bridge_v047_checks_before_oracle_fix.json",
+    "repair_implementation_note": "Initial string edit missed a CRLF-delimited branch; oracle-only TypeError occurred before sampling. Function replaced explicitly, all sampling ASTs still identical."
+  },
+  "source_pins_sampling_execution": [
+    {
+      "path": "tools/research_hub_20261016/check_morphology_bridge_v047.py",
+      "bytes": 7520,
+      "sha256": "8c888c776eddbed776995111b542452445f840b363e9ca6a39bd036c50212275"
+    },
+    {
+      "path": "tools/research_hub_20261016/shared_morphology_adaptive_v047.py",
+      "bytes": 4012,
+      "sha256": "5fafe4f68c083747b8d4b9e9bd465976a585978a15af4c64e51e864fb6fd56be"
+    },
+    {
+      "path": "tools/research_hub_20261016/morphology_bridge_v047.py",
+      "bytes": 3380,
+      "sha256": "495809f7267398955b337abc7b75cd4508bf9f6724f83142589f63e772c49bdc"
+    },
+    {
+      "path": "tools/research_hub_20261016/shared_morphology_construction_v047.py",
+      "bytes": 5941,
+      "sha256": "3f93b5e8b801d8f934cffe4f97824be182ac480ffb18dc45de8f64a84c1b536e"
+    }
+  ],
+  "oracle_source_pin": {
+    "path": "tools/research_hub_20261016/shared_morphology_adaptive_v047.py",
+    "bytes": 4384,
+    "sha256": "ca83fede7576debd72173b22e25acc3346893b8048775eb8430eb9d8934d184d"
+  },
+  "reused_sampling": true,
+  "sampling_functions_unchanged_verified": true,
+  "id": "V047_SCOPE_AVERAGE_AND_CONSTRUCTED_IMAGE_BRIDGE",
+  "execution_history": {
+    "first_attempt_session": 47196,
+    "first_attempt_exit": 1,
+    "first_attempt_sampling_calls": 6,
+    "first_attempt_reason": "Permutation-sensitive test assertion",
+    "completed_sampling_session": 64627,
+    "completed_sampling_exit": 0,
+    "completed_sampling_calls": 8,
+    "oracle_repair_sampling_calls": 0
+  },
+  "sampling_source_snapshot": {
+    "path": "archive/construct_history/shared_morphology_adaptive_pre_oraclefix_v047.py",
+    "bytes": 4012,
+    "sha256": "5fafe4f68c083747b8d4b9e9bd465976a585978a15af4c64e51e864fb6fd56be"
+  },
+  "current_source_pins": [
+    {
+      "path": "tools/research_hub_20261016/shared_morphology_adaptive_v047.py",
+      "bytes": 4384,
+      "sha256": "ca83fede7576debd72173b22e25acc3346893b8048775eb8430eb9d8934d184d"
+    },
+    {
+      "path": "tools/research_hub_20261016/morphology_bridge_v047.py",
+      "bytes": 3380,
+      "sha256": "495809f7267398955b337abc7b75cd4508bf9f6724f83142589f63e772c49bdc"
+    },
+    {
+      "path": "tools/research_hub_20261016/check_morphology_bridge_v047.py",
+      "bytes": 7520,
+      "sha256": "8c888c776eddbed776995111b542452445f840b363e9ca6a39bd036c50212275"
+    },
+    {
+      "path": "tools/research_hub_20261016/shared_morphology_construction_v047.py",
+      "bytes": 5941,
+      "sha256": "3f93b5e8b801d8f934cffe4f97824be182ac480ffb18dc45de8f64a84c1b536e"
+    }
+  ],
+  "execution_scope": [
+    "Completed sampling/H-bridge execution session64627 exit0 used the preserved pre-oracle helper snapshot",
+    "Only the independent scalar oracle changed afterward; sampling function ASTs verified identical",
+    "Corrected oracle executed separately and compared with retained sampling results",
+    "No real expression study was admitted"
+  ]
+}

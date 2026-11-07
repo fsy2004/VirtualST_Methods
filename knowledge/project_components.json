@@ -4,10 +4,33 @@
   "authority": "D396 two-outcome work breakdown; preserved D389/D391 evidence and unexecuted D392/D395 source",
   "active": [
     {
+      "id": "construction:shared_morphology_inference",
+      "path": "literature/direction_discovery_20261103/shared_morphology_v047.md",
+      "source": "tools/research_hub_20261016/shared_morphology_adaptive_v047.py",
+      "status": "OPEN_CONSTRUCTION_CONDITIONAL_HIGH_DIMENSIONAL_IMAGE_MAPPING_PENDING",
+      "purpose": "Posterior source scope/strength, shared molecular profiles and H-derived morphology",
+      "inputs": [
+        "Constructed H/count witnesses",
+        "Read-only source H geometry, no RNA"
+      ],
+      "outputs": [
+        "Checked conditional inference core",
+        "Constructed end-to-end bridge",
+        "Next conditional image-pattern equations"
+      ],
+      "dependencies": [
+        "scipy",
+        "numpy"
+      ],
+      "current_evidence": "manifests/morphology_bridge_v047.json",
+      "geometry_evidence": "manifests/morphology_geometry_v047.json",
+      "real_expression_study_released": false
+    },
+    {
       "id": "method:molecular_image_state",
       "path": "src/virtualst/molecular_image_state/README.md",
       "source": "src/virtualst/molecular_image_state/model.py",
-      "status": "COMPLETE_REFERENCE_IMPLEMENTATION_CONSTRUCTED_CHECKS_PASS",
+      "status": "REAL01_FINITE_NEGATIVE_RETAINED",
       "purpose": "Molecular-conditioned image observation learning and native-risk H-only state inference",
       "inputs": [
         "Fitting H features, raw counts and masks grouped by patient",
@@ -22,8 +45,9 @@
       "evidence_dependencies": [
         "manifests/molecular_image_state_v047_source_check.json"
       ],
-      "current_evidence": "manifests/molecular_image_state_v047_source_check.json",
-      "tested_source_sha": "04970cdfc4a12fcc1b4ce076d3c83a801f8a97b3c60d857a58960a6158be06db"
+      "current_evidence": "manifests/molecular_state_real_v047_01_result.json",
+      "tested_source_sha": "ab58cd5b631d584240bb2f95848744e15273669a04e4bf75c98f1057651dd101",
+      "construction_successor": "construction:shared_morphology_inference"
     },
     {
       "id": "method:conditional_native_countfield",

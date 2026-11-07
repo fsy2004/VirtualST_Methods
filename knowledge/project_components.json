@@ -4,6 +4,28 @@
   "authority": "D396 two-outcome work breakdown; preserved D389/D391 evidence and unexecuted D392/D395 source",
   "active": [
     {
+      "id": "method:molecular_image_state",
+      "path": "src/virtualst/molecular_image_state/README.md",
+      "source": "src/virtualst/molecular_image_state/model.py",
+      "status": "COMPLETE_REFERENCE_IMPLEMENTATION_CONSTRUCTED_CHECKS_PASS",
+      "purpose": "Molecular-conditioned image observation learning and native-risk H-only state inference",
+      "inputs": [
+        "Fitting H features, raw counts and masks grouped by patient",
+        "Optional actual optical-density pixels for both structured and generic observation arms"
+      ],
+      "outputs": [
+        "Saved H-only native predictor"
+      ],
+      "dependencies": [
+        "torch"
+      ],
+      "evidence_dependencies": [
+        "manifests/molecular_image_state_v047_source_check.json"
+      ],
+      "current_evidence": "manifests/molecular_image_state_v047_source_check.json",
+      "tested_source_sha": "04970cdfc4a12fcc1b4ce076d3c83a801f8a97b3c60d857a58960a6158be06db"
+    },
+    {
       "id": "method:conditional_native_countfield",
       "path": "work/research_hub_20261016/d405_countfield_whole_v040.md",
       "source": "work/research_hub_20261016/d405_countfield_whole_v040.py",

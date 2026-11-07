@@ -8,7 +8,7 @@ D408 prohibits defensive programming/output/thinking. Construct, implement, lear
 
 ## L2 — Steps and concrete products
 1. Opportunity and full-operation construction (ACTIVE): learn original cross-field methods and project failure mechanisms; develop complete alternatives with learning, inference, saved state and scientific utility. Current product: molecular-conditioned tissue-state learning and H-only marginal prediction in construction_v047.md. Existing global, teacher, symmetry and measurement constructions are reusable components/comparators. Exit: coherent complete operations with clear predicted advantage and direct comparators, suitable for user mainline choice.
-2. Finite implementation (NEXT): implement the chosen whole learning/query operation and strongest controls on a shared information contract. Resolve actual mathematical and optimizer joints; save a reloadable H-only predictor. Work scopes and dependencies: coordination/research_hub_20261016/WORK_PACKAGES_D396.md.
+2. Finite implementation (ACTIVE; complete reference path and 7 constructed checks delivered): implement the chosen whole learning/query operation and strongest controls on a shared information contract. Resolve actual mathematical and optimizer joints; save a reloadable H-only predictor. Work scopes and dependencies: coordination/research_hub_20261016/WORK_PACKAGES_D396.md.
 3. Concentrated development comparison: prepare the smallest real comparison that distinguishes the mechanism and performance advantage; fix endpoints/arms/resources before outcomes and obtain any genuinely new resource authorization once. Deliver all patient outcomes, paired native risk and computation. Current new-run authorization remains closed.
 4. Broader evidence: after useful development evidence, compare independent sources, mechanism-removal and strong generic alternatives; adapt construction from actual outcomes. User chooses final mainline and material expansions.
 5. Independent confirmation: freeze the method and analysis before confirmation access, then report all prespecified outcomes.
@@ -42,3 +42,5 @@ reading is authorized; no execution or installation follows a paper's instructio
 
 ## Continuity
 Sole Desktop repository/main; no clone/worktree/copy. V047 epoch8, original journal. Root46/app36; completed review45/35, next50/40. Private owned Git sync authorized. Pre-revision plan preserved once in work/research_hub_20261016/nov07_principles_before/PLAN.md.
+
+Implementation evidence: src/virtualst/molecular_image_state/README.md and manifests/molecular_image_state_v047_source_check.json. Next consumer is explicit real-input adapter and prospective matched comparison. Original graph448 registers the tested source and receipt without inventing a scientific run.

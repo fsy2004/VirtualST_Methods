@@ -7,7 +7,7 @@ All role requests: gpt-6-astra/low, fork none. This current section supersedes h
 | W1 Innovation/project workflow | V047 integration | D408 and nov07_innovation_workflow.md -> all packages | Applied; update only from useful evidence |
 | W2 Whole molecular/tissue mechanism | V047 mechanism owner | Joint observation law, objective, finite fitting, H-only query -> W3/W4 | ACTIVE molecular-conditioned state operation |
 | W3 Image/observation representation | V047 representation owner | Exact available H/geometry and representation -> W2/W4 | Reuse authorized inputs; no new extraction |
-| W4 Complete learning implementation | V047 implementation owner | Saved runnable predictor and strong controls -> W5 | After useful mechanism difference is explicit |
+| W4 Complete learning implementation | V047 implementation owner | Saved runnable predictor and strong controls -> W5 | Complete reference learner and 7 constructed checks delivered; real adapter next |
 | W5 Constructive integration | V047 integrator; distinct review if delegated | Repair concrete equation/interface failures -> W4/W6 | Necessary checks only |
 | W6 Grouped real comparison | Execution and saved-score roles, currently unassigned | All locked patient predictions and native scores -> W2/W7 | Prospective protocol/resource authorization needed |
 | W7 Confirmation and paper | V047 plus user scientific direction | Independent evidence, manuscript, reproduction | After development result and mainline choice |

@@ -1,4 +1,4 @@
-# VirtualST sole research plan / 21.49
+# VirtualST sole research plan / 21.50
 
 ## L0 — Outcomes
 Deliver a useful complete H-only spatial-expression mechanism and >=20% patient-grouped native-count MSE improvement over the strongest distinct matched-information reference, with appropriate generic/removal comparisons. User confirmed equal priority on 2026-11-07. Independent confirmation, manuscript and reproducibility complete the project.
@@ -15,7 +15,7 @@ D408 prohibits defensive programming/output/thinking. Construct, implement, lear
 6. Research delivery: claim-linked manuscript, figures, code/configuration and reproduction record; submit/publish only with explicit authorization.
 
 ## L3 — Immediate work
-Sustain one whole mechanism through original-method learning, shared failure reconstruction and substantive mathematical/learning repairs. The current six-study sequence advanced to real tests too early. New real admissions are deferred during this construction; the active goal continues. Keep72 fitting ROIs and the full prediction/mechanism objective. Select a complete operation by its useful deployed change, then conduct a concentrated real comparison. Details and the source of this agent workflow correction are below.
+Sustain the shared morphology/source-activity mechanism in literature/direction_discovery_20261103/shared_morphology_v047.md. Its conditional inference core, scale resampling and mechanism counterexamples now have actual constructed evidence; H-to-mixture mapping and learned/shrunk activity scope/strength remain open. Resolve those joints within this mechanism using original methods and gain-specific internal constructions. New real admissions remain deferred. Keep72/256/36 and both full goals; source fixtures are not scientific efficacy.
 
 ## Evidence and reuse
 Ten adaptive negatives remain available for learning. Native strong local anchor 2.1421836851276583 and transfer diagnostics remain in knowledge/diagnosis_route.json and work/research_hub_20261016/diagnosis_transfer_gap_summary_v046.md/json. Global scope and generic molecular teaching already exist; improve their operation rather than rename them. Source/practice integration: literature/direction_discovery_20261103/synthesis.md, project_prompts.md, loop_graph.md/json. Graph446 contains actual scoped feedback. Both outcomes require real evidence.

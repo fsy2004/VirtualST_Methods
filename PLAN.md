@@ -54,3 +54,5 @@ Three prospectively fixed real operations and27 fits completed; aggregate MSE2.6
 
 ## Real04 evidence and next whole operation
 Four real comparisons/36fits complete. Full-token distribution2.419282 vsS2.142184; mean/std control2.402817. Source-zero gene errors negligible (<.23% ofS per group). Next construction is coupled native total/composition learning under exact masks, following inherited operation review and matched independent-head/constant-total controls. SectionH of construction_v047.md is current joint. Same72/256/36 constraints and active full goal retained.
+
+Real05 completed9 finite100-step schedules: C3.321907/constant3.364183/independent2.216121 vsS2.142184. All hit optimizer limit, native results saved and fsumPASS. Graph467 records OPTIMIZATION_INCOMPLETE, not a family rejection. Next preconditioned Fisher/Gauss-Newton solver for exact same operation/objective under same100-update cap.

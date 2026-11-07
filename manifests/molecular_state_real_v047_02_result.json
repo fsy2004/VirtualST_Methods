@@ -1,0 +1,352 @@
+{
+  "kind": "REAL_DEVELOPMENT",
+  "synthetic": false,
+  "status": "COMPLETE_FINITE_COMPARISON",
+  "card_sha256": "69ad87dec104e15e8549045ae19f1359c1e27be0e76db39f350e325ca3f0af84",
+  "risks": {
+    "A1": {
+      "C": 6.216473631137021,
+      "NO_TEACHER": 6.077164350664848,
+      "DIRECT": 5.2978974235815475,
+      "S": 1.3839494474712108,
+      "R": 1.8849208635636667,
+      "F": 1.9383294611173136,
+      "M": 1.391210903053353,
+      "G": 2.9347794889891414,
+      "P": 2.3992924441096624,
+      "C0": 2.159870042962935,
+      "OLD_C": 2.223261886265369
+    },
+    "B1": {
+      "C": 1.1013747810914924,
+      "NO_TEACHER": 1.083608481334256,
+      "DIRECT": 0.930891715782519,
+      "S": 0.9431343981048678,
+      "R": 0.8063448201230236,
+      "F": 0.9055576695553893,
+      "M": 1.2772051539076315,
+      "G": 1.505634472608428,
+      "P": 1.0209829412848146,
+      "C0": 1.4924762198298458,
+      "OLD_C": 1.4811789294467124
+    },
+    "D1": {
+      "C": 4.306528969705103,
+      "NO_TEACHER": 4.320369851965124,
+      "DIRECT": 4.0730478103552015,
+      "S": 4.099467209806897,
+      "R": 4.178302256600405,
+      "F": 4.053135356389225,
+      "M": 4.263106691606039,
+      "G": 4.131750971911538,
+      "P": 4.305886482327608,
+      "C0": 3.9517478636211543,
+      "OLD_C": 4.0842016116688
+    }
+  },
+  "means": {
+    "C": 3.8747924606445387,
+    "NO_TEACHER": 3.827047561321409,
+    "DIRECT": 3.433945649906423,
+    "S": 2.1421836851276583,
+    "R": 2.2898559800956986,
+    "F": 2.2990074956873094,
+    "M": 2.3105075828556743,
+    "G": 2.8573883111697023,
+    "P": 2.575387289240695,
+    "C0": 2.5346980421379786,
+    "OLD_C": 2.596214142460294
+  },
+  "strongest_reference": "S",
+  "gain": -0.8088049533500343,
+  "removal_gains": {
+    "NO_TEACHER": -0.012475648279281826,
+    "DIRECT": -0.12837908798880648
+  },
+  "saved": {
+    "A1": {
+      "path": "work\\research_hub_20261016\\molecular_state_real_v047\\run02\\score\\A1.npz",
+      "sha256": "c50a12eeb3080cac159a6745ba020fd5e5200405ab642f8af384fd8c71156257"
+    },
+    "B1": {
+      "path": "work\\research_hub_20261016\\molecular_state_real_v047\\run02\\score\\B1.npz",
+      "sha256": "9baf2ca7b200db66221ef0b23aaae9f4a9dc19a8201d7957792cfb09dbdf4f54"
+    },
+    "D1": {
+      "path": "work\\research_hub_20261016\\molecular_state_real_v047\\run02\\score\\D1.npz",
+      "sha256": "c9e4cba412922db7b098ffcec37449a13c7825f1e2d3ca7337f83214908bb958"
+    }
+  },
+  "scope": "Repeatedly adaptive HER2ST A1/B1/D1,36ROI,256genes,native counts; not independent confirmation",
+  "comparison": {
+    "protocol_sha": "69ad87dec104e15e8549045ae19f1359c1e27be0e76db39f350e325ca3f0af84",
+    "panel_sha": "e3beff483d7bdf84c4f23f1980d4ecbf9c43e6b549716f7e29329ca722499405",
+    "information_sha": "04008b237b99974d21b7ee0bf13802c3ed4c7c2bb2f33c4cf92b56ba9b4e1823",
+    "reference_identity": "e19d62a45c0e8d53f616d63a71fd1eb93d61f13b9b4145f120189e7024424297",
+    "candidate_source_sha": "7f12307c2501229503aac0d19bf851fef7ed6609f8087aac7e8184c8f9d07e45",
+    "reference_source_sha": "49b0619bd97a3773eacdef6b042d82b2ccc2df0f3988e30284e20e0174e192e3",
+    "estimand": "native_raw_count_MSE",
+    "units": "raw_count_squared",
+    "direction": "lower",
+    "aggregation": "equal_independent_group_mean",
+    "group_unit": "patient",
+    "target_transform": "none",
+    "candidate_metric": "native_raw_count_MSE",
+    "reference_metric": "native_raw_count_MSE",
+    "candidate_units": "raw_count_squared",
+    "reference_units": "raw_count_squared",
+    "candidate_by_group": {
+      "A1": 6.216473631137021,
+      "B1": 1.1013747810914924,
+      "D1": 4.306528969705103
+    },
+    "reference_by_group": {
+      "A1": 1.3839494474712108,
+      "B1": 0.9431343981048678,
+      "D1": 4.099467209806897
+    },
+    "prospective": true,
+    "independent_groups": false,
+    "strongest_distinct_reference": false,
+    "matched_information": false,
+    "adequate_fitting": false,
+    "controls_complete": true,
+    "qualification_scope": "Prespecified100 total updates; masked NMF and image-stage complete; not optimizer convergence proof",
+    "reference_scope": "Fixed strong token reference plus fresh direct lowrank control; pooled candidate has less representation information"
+  },
+  "terminal": {
+    "status": "ALL9_PREDICTIONS_SEALED",
+    "card_sha256": "69ad87dec104e15e8549045ae19f1359c1e27be0e76db39f350e325ca3f0af84",
+    "fit_calls": 9,
+    "seconds": 9.29699999999957,
+    "peak_private_bytes": 772726784,
+    "phases": [
+      {
+        "case": "A1",
+        "arm": "C",
+        "seconds": 2.9539999999997235,
+        "nmf_steps": 50,
+        "image_steps": 50,
+        "first": {
+          "step": 1,
+          "native": 1.8883681315881198,
+          "teacher": 2.419427489117297,
+          "image": 1.0457326898393222,
+          "total": 2.234884149483782
+        },
+        "last": {
+          "step": 50,
+          "native": 0.6183631201690865,
+          "teacher": 1.4619658263714133,
+          "image": 0.9977049284823158,
+          "total": 0.8643301956544593
+        },
+        "nmf_first": 0.7593264331747458,
+        "nmf_last": 0.30811226530148417
+      },
+      {
+        "case": "A1",
+        "arm": "NO_TEACHER",
+        "seconds": 0.5619999999998981,
+        "nmf_steps": 50,
+        "image_steps": 50,
+        "first": {
+          "step": 1,
+          "native": 1.8883681315881198,
+          "teacher": 2.419427489117297,
+          "image": 1.0457326898393222,
+          "total": 1.992941400572052
+        },
+        "last": {
+          "step": 50,
+          "native": 0.6377139339635157,
+          "teacher": 1.48346286272914,
+          "image": 0.9978175020334763,
+          "total": 0.7374956841668634
+        },
+        "nmf_first": 0.7593264331747458,
+        "nmf_last": 0.30811226530148417
+      },
+      {
+        "case": "A1",
+        "arm": "DIRECT",
+        "seconds": 1.0160000000005311,
+        "nmf_steps": 0,
+        "image_steps": 100,
+        "first": {
+          "step": 1,
+          "native": 1.8859940482690098,
+          "teacher": 0.0,
+          "image": 1.0457326898393222,
+          "total": 1.8859940482690098
+        },
+        "last": {
+          "step": 100,
+          "native": 0.7431671692055292,
+          "teacher": 0.0,
+          "image": 0.9964950861424737,
+          "total": 0.7431671692055292
+        },
+        "nmf_first": null,
+        "nmf_last": null
+      },
+      {
+        "case": "B1",
+        "arm": "C",
+        "seconds": 0.5160000000005311,
+        "nmf_steps": 50,
+        "image_steps": 50,
+        "first": {
+          "step": 1,
+          "native": 1.9425990464096796,
+          "teacher": 2.3122266059780996,
+          "image": 1.0484119582074685,
+          "total": 2.2786629028282364
+        },
+        "last": {
+          "step": 50,
+          "native": 0.6684312057302371,
+          "teacher": 1.24559513400179,
+          "image": 0.9996784968217385,
+          "total": 0.89295856881259
+        },
+        "nmf_first": 1.0547056281170308,
+        "nmf_last": 0.3799978973179786
+      },
+      {
+        "case": "B1",
+        "arm": "NO_TEACHER",
+        "seconds": 0.6089999999994689,
+        "nmf_steps": 50,
+        "image_steps": 50,
+        "first": {
+          "step": 1,
+          "native": 1.9425990464096796,
+          "teacher": 2.3122266059780996,
+          "image": 1.0484119582074685,
+          "total": 2.0474402422304263
+        },
+        "last": {
+          "step": 50,
+          "native": 0.6812501699162448,
+          "teacher": 1.2920301288076117,
+          "image": 0.9998496898137454,
+          "total": 0.7812351388976193
+        },
+        "nmf_first": 1.0547056281170308,
+        "nmf_last": 0.3799978973179786
+      },
+      {
+        "case": "B1",
+        "arm": "DIRECT",
+        "seconds": 1.0619999999998981,
+        "nmf_steps": 0,
+        "image_steps": 100,
+        "first": {
+          "step": 1,
+          "native": 1.9409541644517212,
+          "teacher": 0.0,
+          "image": 1.0484119582074685,
+          "total": 1.9409541644517212
+        },
+        "last": {
+          "step": 100,
+          "native": 1.0693871339431902,
+          "teacher": 0.0,
+          "image": 0.9990575395750829,
+          "total": 1.0693871339431902
+        },
+        "nmf_first": null,
+        "nmf_last": null
+      },
+      {
+        "case": "D1",
+        "arm": "C",
+        "seconds": 0.5630000000001019,
+        "nmf_steps": 50,
+        "image_steps": 50,
+        "first": {
+          "step": 1,
+          "native": 0.6577690354864192,
+          "teacher": 1.8036702367742055,
+          "image": 1.04959141838206,
+          "total": 0.9430952010020457
+        },
+        "last": {
+          "step": 50,
+          "native": 0.29703880056961085,
+          "teacher": 0.8440979168424956,
+          "image": 1.0023936607933142,
+          "total": 0.48168795833319183
+        },
+        "nmf_first": 0.4768794120316201,
+        "nmf_last": 0.2112068341634839
+      },
+      {
+        "case": "D1",
+        "arm": "NO_TEACHER",
+        "seconds": 0.625,
+        "nmf_steps": 50,
+        "image_steps": 50,
+        "first": {
+          "step": 1,
+          "native": 0.6577690354864192,
+          "teacher": 1.8036702367742055,
+          "image": 1.04959141838206,
+          "total": 0.7627281773246252
+        },
+        "last": {
+          "step": 50,
+          "native": 0.31090962994499755,
+          "teacher": 1.057053205842069,
+          "image": 1.0023973713752965,
+          "total": 0.4111493670825272
+        },
+        "nmf_first": 0.4768794120316201,
+        "nmf_last": 0.2112068341634839
+      },
+      {
+        "case": "D1",
+        "arm": "DIRECT",
+        "seconds": 1.1409999999996217,
+        "nmf_steps": 0,
+        "image_steps": 100,
+        "first": {
+          "step": 1,
+          "native": 0.6566625632544975,
+          "teacher": 0.0,
+          "image": 1.04959141838206,
+          "total": 0.6566625632544975
+        },
+        "last": {
+          "step": 100,
+          "native": 0.4708578960006744,
+          "teacher": 0.0,
+          "image": 1.0001445203851238,
+          "total": 0.4708578960006744
+        },
+        "nmf_first": null,
+        "nmf_last": null
+      }
+    ]
+  },
+  "independent_check": {
+    "status": "SAVED_ONLY_FSUM_PASS",
+    "means": {
+      "C": 3.8747924606445387,
+      "NO_TEACHER": 3.827047561321409,
+      "DIRECT": 3.433945649906422,
+      "S": 2.1421836851276588,
+      "R": 2.2898559800956986,
+      "F": 2.299007495687309,
+      "M": 2.3105075828556743,
+      "G": 2.857388311169703,
+      "P": 2.575387289240695,
+      "C0": 2.5346980421379786,
+      "OLD_C": 2.5962141424602936
+    },
+    "gain": -0.8088049533500341,
+    "refit": false,
+    "original_target_reads": 0
+  }
+}

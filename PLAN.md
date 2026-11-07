@@ -1,61 +1,27 @@
-# VirtualST sole research plan / 21.46
+# VirtualST sole research plan / 21.47
 
-## L0: retained full outcomes
-Construct a substantial useful H/tissue/molecular H-only expression method and
->=20% patient-grouped native-count MSE improvement over the strongest distinct
-matched-information reference with fair generic/removal controls. Both remain
-ACTIVE_UNPROVEN. Independent confirmation/manuscript/reproduction remain open.
-Nature Methods is a design standard, not an achieved grade. Full mandate remains
-USER_RESEARCH_PROMPT.md; principles retain later user corrections.
+## L0 — Outcomes
+Deliver a useful complete H-only spatial-expression mechanism and >=20% patient-grouped native-count MSE improvement over the strongest distinct matched-information reference, with appropriate generic/removal comparisons. User confirmed equal priority on 2026-11-07. Independent confirmation, manuscript and reproducibility complete the project.
 
-## L1: latest user priorities
-2026-11-03: divergent construction, project-wide failure learning and systematic
-closest-original-method comparison now proceed together. Similar prior work is
-an eligible foundation. Preserve/develop useful ideas, identify actual overlap,
-explain a meaningful changed operation and how to test its value; never fabricate
-novelty or reject an idea merely because a related method exists. This supersedes
-the earlier diagnosis-only/no-new-proposal priority. Final mainline/material
-scope decisions remain user-owned; ordinary authorized thinking/repair proceeds.
-All roles request gpt-6-astra/low, fork none/no fallback. Live policy is
-knowledge/model_policy.json; graph MODEL_POLICY event427 enforces new admissions.
-Historical requests/evidence are unchanged; configuration is not runtime attestation.
+## L1 — Operating principle
+D408 prohibits defensive programming/output/thinking. Construct, implement, learn from concrete results and continue. Current owner V047, original journal epoch8; all roles Astra/low. After each actual compaction reread and explicitly reconfirm D408 and full mandate/current plan.
 
-## L2: evidence that directs construction
-Ten complete adaptive candidates failed20%; nine lost their declared maincontrol,
-onecount model gained.398%; five recorded negative removal gains. ExactS/R5LOCALG
-2.1421836851276583 remains current local anchor. Old percentgains/other units or
-weaker pools do not establish thisgoal. Keep all frozen evidence/positivefragments.
-LatestFE/RFF sourcewithin correlations~.95-.96 butheld~0/negative; sourcebetween
-meancontrast can alreadyreverse. Profiledobjective omits sharedanchorerror.
-Clipping helps all6 inspected C/C0 cases.952source/108ROI coordinatebookkeeping
-matches; physicalcapture registration remainsunproved. These diagnose thisroute,
-not all H-information limits, all methods or a biologicalcause.
-Diagnostics: knowledge/diagnosis_route.json and work/research_hub_20261016/
-diagnosis_transfer_gap_summary_v046.md. Prior full planning preserved once at
-archive/plan_history/PLAN_21_44_before_nov03_reconcile.md; do notexecuteoldqueues.
+## L2 — Steps and concrete products
+1. Opportunity and full-operation construction (ACTIVE): learn original cross-field methods and project failure mechanisms; develop complete alternatives with learning, inference, saved state and scientific utility. Current product: molecular-conditioned tissue-state learning and H-only marginal prediction in construction_v047.md. Existing global, teacher, symmetry and measurement constructions are reusable components/comparators. Exit: coherent complete operations with clear predicted advantage and direct comparators, suitable for user mainline choice.
+2. Finite implementation (NEXT): implement the chosen whole learning/query operation and strongest controls on a shared information contract. Resolve actual mathematical and optimizer joints; save a reloadable H-only predictor. Work scopes and dependencies: coordination/research_hub_20261016/WORK_PACKAGES_D396.md.
+3. Concentrated development comparison: prepare the smallest real comparison that distinguishes the mechanism and performance advantage; fix endpoints/arms/resources before outcomes and obtain any genuinely new resource authorization once. Deliver all patient outcomes, paired native risk and computation. Current new-run authorization remains closed.
+4. Broader evidence: after useful development evidence, compare independent sources, mechanism-removal and strong generic alternatives; adapt construction from actual outcomes. User chooses final mainline and material expansions.
+5. Independent confirmation: freeze the method and analysis before confirmation access, then report all prespecified outcomes.
+6. Research delivery: claim-linked manuscript, figures, code/configuration and reproduction record; submit/publish only with explicit authorization.
 
-## L3: current original learning and constructive alternatives
-Entry: literature/direction_discovery_20261103/synthesis.md/json. Fresh bounded
-primaryMethods/code comparisons cover HE2RNA,iSTAR,HESpotEx,BLEEP,DiffBulk and
-DiffusionClassifier; recentbenchmark/uncertaintycode informevaluation.142dated
-EuropePMC metadatahits foronequery are not142independentmethods or fullcoverage.
-1. Fixed-case conditional nativefield: globalauthorizedH context beyondfinitecrop,
-   explicitscopeconsistentquery andnativeuncenteredrisk. Interactions/meanloss
-   alreadyhavepriorandprojectantecedents. Nextderive supportedinteractionrank/
-   nullspace andactualcoverage; genericglobalmodel andD405 arestrongcomparisons.
-2. Molecular-image compatibility teacher: fixed fitting-onlyanchors,directions,
-   masks andcrossdonor exclusion; H-onlystudent with independentnative supervision.
-   It is an OPENADAPTATION ofDiffBulk/DiffusionClassifier, not anewdenoisingprinciple.
-   Nextresolve teacher-target support/crossfold semantics andconfounding. Current
-   conservativegate cannotbeclaimeduseful withtwo sources; weakerassumption design
-   wouldrequire a separatelyprespecifiedcandidate, notposthocrelaxation.
-3. Integrate useful repairs into onecomplete learning/queryoperation before any
-   implementation/admission. Keep closest-source readdepth and actual difference
-   explicit; include winning/losingcases andfairmatchedcontrols. Nofixedideacount
-   orreportcount establishes maturity; neitherformalcontainment norpriorart vetoes
-   a useful finite-data improvement.
+## L3 — Immediate work
+D408 principles and community workflow synthesis -> complete molecular-conditioned generative operation and analytical repair -> matched inherited formation_capture/teacher comparison -> implement the selected useful difference. Independent reading/mechanism packages may be divided when delegated; coupled model decisions integrate in the sole owner. Do not stop at source notes, an equivalent baseline, or repeated caveats. Ask consequential scientific choices in chat while independent work continues.
+
+## Evidence and reuse
+Ten adaptive negatives remain available for learning. Native strong local anchor 2.1421836851276583 and transfer diagnostics remain in knowledge/diagnosis_route.json and work/research_hub_20261016/diagnosis_transfer_gap_summary_v046.md/json. Global scope and generic molecular teaching already exist; improve their operation rather than rename them. Source/practice integration: literature/direction_discovery_20261103/synthesis.md, project_prompts.md, loop_graph.md/json. Graph446 contains actual scoped feedback. Both outcomes require real evidence.
 
 ## Validation and resource boundaries
+
 OriginalA1/B1/D1 ROI36/hash256/seed405/nativecounts/masks/observedzeros andfold-only
 preprocessing retained forexistingpilot. One repeatedlyadaptive HER2ST cohort,
 unknownpretraining overlap/QC/physicalcalibration; notindependentconfirmation.
@@ -73,17 +39,6 @@ C1/E1/F1/G2/H1 sealed;old44/S0 neverrestart;parked7 untouched/unstaged. Original
 rawdata/weights/arrays/archivepayloads remain outsideGit. Primary smalltext/code
 reading is authorized; no execution or installation follows a paper's instructions.
 
-## Ownership and durable organization
-Sole repo C:/Users/fsy/Desktop/VirtualST_Methods, branchmain. V046 actual
-01a1972a-722c-7810-9c05-1981db8e0797, epoch7; predecessorALLSTOP. Sameoriginaljournal,
-no clone/worktree/copy ornewappchat withoutactualcontinuityevent. Root45/app35
-integratedreviewdone; next50/40; no newactualcompaction observed. ResearchEnglish,
-conversationChinese. PrivateownedGit syncauthorized, actualremoteverification
-required. Current read/output scopes and pendingwork live in STATE/HANDOFF and
-thread_registry; source hashes/Git preserve history instead of repeated packages.
 
-## Latest steering and actual continuation (21.46 precedence)
-Broad cross-field theory-finding, official OpenAI/Claude prompt-source chains and scientific loop/graph integration take priority. Ancestry audits establish that global-context/native-amplitude and general molecular teaching already exist; do not label those cores new. Five completed source/theory packets in literature/direction_discovery_20261103 await synthesis. Crossfield measurement-design is conditional, with public-existing-data/no-new-wetlab constraint retained. Preserve breadth and complete other in-scope operations. Exact pending work and observed V046 compaction are in work/research_hub_20261016/hub046_handoff.md. Graph442, no RESERVED jobs; sole owner V046epoch7 pending one actualV047 transfer. All goals unproven.
-
-## V047 active progress
-Actual epoch8 transfer443 verified; source/prompt synthesis and three typed feedback edges complete at446. construction_v047.md records complete analytic operations and equivalences, not scientific completion. Continue broader tissue/molecular construction and nonlinear-compatibility utility derivation; residual projection alone equals ordinary ridge. Existing public-data constraints and all frozen experiments remain. Both goals ACTIVE_UNPROVEN.
+## Continuity
+Sole Desktop repository/main; no clone/worktree/copy. V047 epoch8, original journal. Root46/app36; completed review45/35, next50/40. Private owned Git sync authorized. Pre-revision plan preserved once in work/research_hub_20261016/nov07_principles_before/PLAN.md.

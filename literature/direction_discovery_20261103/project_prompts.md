@@ -1,3 +1,5 @@
+D408 applies: defensive programming/output/thinking are prohibited. Construct complete useful mechanisms and actual prediction improvements with equal priority. Each concrete criticism feeds a repair or a stronger operation; continue through PLAN21.47.
+
 # Original VirtualST scientific discovery prompt
 Status: original adaptation, not a company quotation or demonstrated discovery recipe. Source chains and exact reading/access limits remain in openai_practice.md and claude_practice.md. First Proof templates are post-deadline approximations; edited chemistry records and inaccessible shares are not raw campaign prompts.
 

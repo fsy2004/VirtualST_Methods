@@ -1,3 +1,20 @@
+# Work packages under PLAN21.47 / D408
+All role requests: gpt-6-astra/low, fork none. This current section supersedes historical role assignments below. These are responsibility packages, not claims that agents are running.
+
+| Package | Current responsible role | Product and next consumer | Dependency/status |
+|---|---|---|---|
+| W0 Original methods and failure reuse | V047 research | Specific reusable operation and source equations -> W2/W4 | Ongoing, targeted to construction |
+| W1 Innovation/project workflow | V047 integration | D408 and nov07_innovation_workflow.md -> all packages | Applied; update only from useful evidence |
+| W2 Whole molecular/tissue mechanism | V047 mechanism owner | Joint observation law, objective, finite fitting, H-only query -> W3/W4 | ACTIVE molecular-conditioned state operation |
+| W3 Image/observation representation | V047 representation owner | Exact available H/geometry and representation -> W2/W4 | Reuse authorized inputs; no new extraction |
+| W4 Complete learning implementation | V047 implementation owner | Saved runnable predictor and strong controls -> W5 | After useful mechanism difference is explicit |
+| W5 Constructive integration | V047 integrator; distinct review if delegated | Repair concrete equation/interface failures -> W4/W6 | Necessary checks only |
+| W6 Grouped real comparison | Execution and saved-score roles, currently unassigned | All locked patient predictions and native scores -> W2/W7 | Prospective protocol/resource authorization needed |
+| W7 Confirmation and paper | V047 plus user scientific direction | Independent evidence, manuscript, reproduction | After development result and mainline choice |
+
+Each delegated task receives a whole scientific question, exact inputs, exclusive output scope, consumer and completion condition. Parallelize independent learning/construction; sequence shared equations and implementation. Review returns a usable repair. The hub integrates scientific changes; no fixed agent count is a success criterion.
+
+## Historical D396 record (superseded role routing)
 # Two connected research outcomes and work ownership
 
 2026-10-29 / D396. This decomposes the sole PLAN; it is not a second plan.

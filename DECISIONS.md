@@ -453,3 +453,14 @@ server. Next substantive method and finite-learning reconstruction as new adapti
 version, preserving frozen failures/outcomes and all original goals.
 Actual V042 automatic compaction observed, root42/app31 before exactly one32;
 next reviews45/35 unchanged. User cannot close apps; no repeated memory request.
+
+## D408 / 2026-11-07 / Innovation and completed research outcomes
+
+Direct user instruction: defensive programming, defensive output and defensive thinking are completely prohibited. Prediction performance and a substantive new mechanism have equal priority (explicit user choice on 2026-11-07).
+
+- Programming implements the actual scientific operation and its known input contract. Remove speculative fallback layers, silent error suppression, duplicate guards and generic infrastructure that do not solve an observed task requirement. Make actual failures visible and repair their cause.
+- Thinking constructs and improves complete mechanisms. Develop the best workable version, learn across fields, and turn concrete counterexamples into changed equations or operations. Familiar foundations and incomplete initial versions are starting points for useful advances. Do not substitute novelty vetoes, imagined objections or repeated limitation inventories for construction.
+- Output leads with the actual result, scientific advance, next executable work and any decision the user needs. Remove boilerplate disclaimers, repeated defensive caveats and self-justifying audits. State evidence and uncertainty precisely where they affect a claim or action.
+- Continue authorized work through the project steps. A memo, checkpoint, commit or partial derivation does not complete the research objective. Retain important failed results and useful intermediates so the next construction improves on them.
+- Verification answers a concrete scientific or implementation question and immediately feeds the next operation. Use actual results and accurate source attribution; protect original data and respect explicit resource authorization.
+- After EVERY actual context compaction, reread this D408 section alongside the full mandate/current PLAN, explicitly reconfirm its application in the continuation record, and state the next substantive construction action. This is the agent's confirmation, not a request for the user to repeat approval. Never invent a compaction event.

@@ -1,13 +1,7 @@
-Current owner: V047 01a1a113-dbfc-79e3-8bb8-3f16e584501d, original journal epoch8 event443; actual FINAL_ACK verified. V046 permanent ALLSTOP. Historical ownership below is superseded.
+# Current operating authority
+V047 01a1a113-dbfc-79e3-8bb8-3f16e584501d solely owns original journal epoch8; V046 and predecessors permanent ALLSTOP. All roles request gpt-6-astra/low, fork none, no fallback; knowledge/model_policy.json governs routing.
 
-# Latest direct-user instruction / 2026-11-02
-
-All new root/delegated organization, scientific reasoning, implementation and verification requests use gpt-6-astra/low, fork none, no fallback. This supersedes older D396 role routing below. Continue substantive root-cause diagnosis and organize existing records for retrieval. Historical execution identities and receipts remain immutable.
-
-# Active ownership and task priority
-
-V046 01a1972a-722c-7810-9c05-1981db8e0797 solely owns SAME scientific_loop epoch7; actualACK/originaljournal390 verified. Predecessors permanentALLSTOP.
-Latest direct user priority combines divergent constructive ideas, failure diagnosis and closest original Methods/code learning. PLAN21.45 and literature/direction_discovery_20261103/synthesis.md/json govern; no scientific fit/card/data expansion is released by conceptual proposals. Saved-only actual error audit and correspondence/deployment and exact mean-path and source-transfer follow-ups (diagnosis_transfer_gap_summary_v046.md/json) complete, graph427 all research attempts finished/writers stopped; new admissions all Astra/low. Both scientific goals ACTIVE_UNPROVEN. Ten real negatives and rank resource interruption remain separate and frozen; parked7 protected.
+D408 (2026-11-07): defensive programming, defensive output and defensive thinking are completely prohibited. Build useful complete mechanisms and improve actual native prediction performance with equal priority. Apply protocols/RESEARCH_PRINCIPLES_20261014.md D408. After EVERY actual compaction, reread and explicitly reconfirm D408 in the continuation record before resuming substantive work. Proceed through the sole PLAN; ordinary progress needs no repeated approval.
 
 # VirtualST operating rules
 

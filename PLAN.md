@@ -1,4 +1,4 @@
-# VirtualST sole research plan / 21.47
+# VirtualST sole research plan / 21.48
 
 ## L0 — Outcomes
 Deliver a useful complete H-only spatial-expression mechanism and >=20% patient-grouped native-count MSE improvement over the strongest distinct matched-information reference, with appropriate generic/removal comparisons. User confirmed equal priority on 2026-11-07. Independent confirmation, manuscript and reproducibility complete the project.
@@ -46,3 +46,8 @@ Sole Desktop repository/main; no clone/worktree/copy. V047 epoch8, original jour
 Implementation evidence: src/virtualst/molecular_image_state/README.md and manifests/molecular_image_state_v047_source_check.json. Next consumer is explicit real-input adapter and prospective matched comparison. Original graph448 registers the tested source and receipt without inventing a scientific run.
 
 D409 / 2026-11-07: latest user explicitly requests continued work until actual results. Execute protocols/molecular_state_real_v047_01.json on existing local packets, then learn from outcomes; preserve sealed old studies. No new datasets, weights or server requested.
+
+Latest explicit user choice: keep72 training ROIs (2026-11-07); no expansion to604-657. Real02 anchored program completed, candidate3.874792 vsS2.142184, negative driven byA1 extrapolation; saved fsumPASS. Preserve it and construct explicit source-heterogeneity native inference.
+
+## Current completed real evidence and next construction
+Three prospectively fixed real operations and27 fits completed; aggregate MSE2.680319,3.874792,2.531489 versus strongestS2.142184. All independently recomputed. User explicitly keeps72 training regions; no source expansion. Persistent goal remains ACTIVE. Next reconstruct transferable tissue/molecular representation from the already cached full197 tokens, with actual earlier source comparisons; avoid further outcome-driven head sweeps. See current STATE for exact outcomes and next input.

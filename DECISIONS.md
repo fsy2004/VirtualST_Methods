@@ -464,3 +464,6 @@ Direct user instruction: defensive programming, defensive output and defensive t
 - Continue authorized work through the project steps. A memo, checkpoint, commit or partial derivation does not complete the research objective. Retain important failed results and useful intermediates so the next construction improves on them.
 - Verification answers a concrete scientific or implementation question and immediately feeds the next operation. Use actual results and accurate source attribution; protect original data and respect explicit resource authorization.
 - After EVERY actual context compaction, reread this D408 section alongside the full mandate/current PLAN, explicitly reconfirm its application in the continuation record, and state the next substantive construction action. This is the agent's confirmation, not a request for the user to repeat approval. Never invent a compaction event.
+
+## D409 / 2026-11-07 / Continue through actual results
+Latest user requests sustained work until actual results. The root proceeds with a new prospectively frozen local comparison on existing A1/B1/D1 packets, candidate and removal controls, plus frozen strong reference predictions. Existing acquisitions/server limits remain. Protocol molecular_state_real_v047_01.json defines this new study; old studies remain frozen.

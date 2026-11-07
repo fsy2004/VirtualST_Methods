@@ -741,3 +741,6 @@ archive/plan_history/** -text whitespace=-blank-at-eol,-blank-at-eof,space-befor
 # V047 tested molecular image-state source bytes.
 src/virtualst/molecular_image_state/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 tests/molecular_image_state/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Executed V047 real runner bytes.
+tools/research_hub_20261016/molecular_state_real_v047.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

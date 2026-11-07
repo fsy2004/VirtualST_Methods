@@ -162,7 +162,7 @@ class Learner(nn.Module):
         total=cfg.image_weight*image_error+state_kl+nuisance_kl+cfg.molecular_weight*reconstruction+cfg.distill_weight*distill+cfg.native_weight*native_risk
         return total,terms
 
-    def fit(self,cases,*,panel,steps=100,learning_rate=1e-3):
+    def fit(self,cases,*,panel,steps=100,learning_rate=1e-3,progress=None):
         cfg=self.cfg;groups=defaultdict(list)
         if steps<0 or learning_rate<=0:raise ValueError('finite nonnegative steps and positive learning rate required')
         if len(panel)!=cfg.genes or len(set(panel))!=len(panel):raise ValueError('ordered unique panel required')
@@ -194,6 +194,7 @@ class Learner(nn.Module):
             loss=torch.stack(patient_losses).mean()
             if not torch.isfinite(loss):raise FloatingPointError('nonfinite joint objective')
             loss.backward();optimizer.step();history.append(float(loss.detach()))
+            if progress is not None:progress(step+1,history[-1])
         if not all(torch.isfinite(p).all() for p in self.deployment.parameters()):
             raise FloatingPointError('nonfinite fitted predictor')
         # A separate deployment object prevents retained teachers/optimizers.

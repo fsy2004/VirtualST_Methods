@@ -1,8 +1,8 @@
 # Current continuation
 
-V052 01a1bb3b-4dd3-78d3-86d6-8da4bdd96a64 solely owns original journal epoch13 after actual parent FINAL_ACK and transfer event506. V051 and predecessors permanent ALLSTOP. Receipt: manifests/nov08_graph_owner_transfer_v051_v052.json. READY: work/research_hub_20261016/hub051_child_readonly_READY.json. Takeover: work/research_hub_20261016/hub052_takeover_verified.json.
+V053 01a1bb6f-0cfc-7752-8d9d-d6f3780a5cc8 solely owns original journal epoch14 after actual FINAL_ACK and transfer event507. V052 and predecessors permanent ALLSTOP. All roles request gpt-6-astra/high; no hidden-runtime attestation. Receipt: manifests/nov08_graph_owner_transfer_v052_v053.json. READY: work/research_hub_20261016/hub052_child_readonly_READY.json. Takeover: work/research_hub_20261016/hub053_takeover_verified.json.
 
-Root51/app41; integrated review50/40 complete; next55/45. Full mandate/PLAN/D408 restored; critical10/parked7 and original journal verified. Continue canonical learning_progress_v048.json. New model experiments deferred. Creation is not another compaction.
+Root52/app42; integrated review50/40 complete; next55/45. Full mandate/PLAN/D408 restored; critical10/parked7 and original journal verified. Continue canonical learning_progress_v048.json. New model experiments deferred. Creation is not another compaction.
 
 # Continue after an observed actual compaction
 

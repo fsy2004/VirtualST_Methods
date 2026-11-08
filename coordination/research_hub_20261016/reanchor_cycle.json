@@ -4,7 +4,7 @@
   "last_completed_project_review_count": 50,
   "next_due_after_this_review": 55,
   "conversation_creation_review": {
-    "confirmed_creation_count": 41,
+    "confirmed_creation_count": 42,
     "last_completed_review_creation_count": 40,
     "next_due_creation_count": 45
   },
@@ -20,8 +20,11 @@
   "last_event": {
     "id": "HUB_V052_20261108_OBSERVED_AUTOMATIC_COMPACTION",
     "receipt": "manifests/continuation_20261108_hub_v052.json",
-    "child_create_calls": 0,
-    "status": "PREPARED_NO_CHILD"
+    "child_create_calls": 1,
+    "status": "TRANSFERRED_PARENT_ALLSTOP_CHILD_VERIFIED",
+    "unique_child_thread_id": "01a1bb6f-0cfc-7752-8d9d-d6f3780a5cc8",
+    "owner": "01a1bb6f-0cfc-7752-8d9d-d6f3780a5cc8",
+    "owner_epoch": 14
   },
   "previous_manual_review": {
     "decision": "D369",

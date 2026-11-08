@@ -1764,6 +1764,14 @@
           "sha256": "7fd3f2aed214eae1c854c4b73b51c0cfb05b6e582ee3fab4430a97572a0143f9",
           "reader": "V052",
           "reading_basis": "Entire source read; no execution"
+        },
+        {
+          "path": "zeta23/Zeta23/Chebyshev.lean",
+          "blob": "5f527e07a44c44619e45eb142a7aa0d20a239b39",
+          "bytes": 63245,
+          "sha256": "daa9a056ca00730d6318fc12f6587cb420c31b8c0426b3b851c993731e47c270",
+          "reader": "V052",
+          "reading_basis": "Entire normalized text0:59281 read in four contiguous segments; no execution"
         }
       ],
       "partial_files": [],
@@ -1775,9 +1783,9 @@
       "internal_source_intake": "work/research_hub_20261016/nov08_deep/discovery/formal_math/internal_lean_intake.json",
       "internal_source_intake_status": "130of326Lean files acquired/blob verified;196missing; no live downloader",
       "V051_transfer": "ExplicitFormula proves normalization/sign dictionary and uses separate absolute integrability bridge. Fourier twice integration by parts supplies inverse-square decay; Gamma series via locally uniform product convergence justifies log differentiation. Monotonicity/tail bounds are derived from summable terms, not assumed from numeric convergence. For our Bayesian count inference, establish proper posterior and deployed-response moments before exchanging expectations/marginalization; precision of computation remains separate from patient uncertainty.",
-      "V052_transfer": "Effective replaces existential links with named rational constants and separate small/large-domain arguments. StrongPNTPrefix constructs zero-free Blaschke quotient and logarithm before a derivative bound. Residue calculus explicitly restricts its limUnder residue to simple poles, proves normal-form and boundary-integral equivalence, then sums finite principal parts. GammaChi tracks conductor cancellation and uniform constants across allowed parities/moduli. Transfer: preserve mathematical object and domain when normalizing posterior moments; bound denominator and response numerators separately before reporting finite prediction precision. ZetaBounds establishes Euler-Maclaurin integral derivatives through a local integrable log-weighted envelope before analytic continuation and upper/lower bounds. Its totalized inverse bound alone does not prove nonvanishing; the separate positive lower bound does. Posterior response sensitivities likewise need a nonzero normalizer and dominated derivatives. ThmE separates abstract PaperInputsChi from proofs realizing those hypotheses; IntMuChi cancels log q analytically and controls shifted second moments by the actual main scale. Imported rectangle geometry, additive tactic, first-order Euler-Maclaurin and Fourier decay files fully read. MV derives a bilinear bound by polarization and balancing scale with factor2 relative to a diagonal bound; Sobolev proves cutoff approximation with derivative integrability and an explicit dominating function. Final wrappers distinguish hypotheses carried by an abstract theorem from downstream proofs that discharge them. Assembly tracks tilde versus hat matrix units and finite perturbation losses before asymptotic wrappers; ZeroSide separates distinct indices, multiplicities and conjugate-pair blocks. Our exact positive/simplex two-state witness shows E[W theta] can exceed each state rank, motivating a full direct-response comparator rather than a rank-limited product-of-means control. Theorem D/E multiplicity wrappers retain the c=2/c=3 rank-trace inequalities and changed error coefficients; weaker Cauchy-Schwarz exports remain separate from multiplicity-aware constants. The concrete bridges instantiate every LocalHyps/Facts field for actual taper data before reusing abstract assembly, with constants and normalization identities retained. Eigen/Duality use a Hermitian transform of a skew kernel and Euclidean norm identities; their weighted Hilbert constants are sufficient rather than sharp. Poisson summation proof constructs a compactly supported convolution whose Fourier transform is the sampled-product kernel, proves product integrability before Fubini, and establishes summability by inverse-square decay. D/DE endgames require the actual window realization and a strictly positive ratio limit; MainChi separates common archimedean terms and conjugated-character prime legs before reassembly.",
+      "V052_transfer": "Effective replaces existential links with named rational constants and separate small/large-domain arguments. StrongPNTPrefix constructs zero-free Blaschke quotient and logarithm before a derivative bound. Residue calculus explicitly restricts its limUnder residue to simple poles, proves normal-form and boundary-integral equivalence, then sums finite principal parts. GammaChi tracks conductor cancellation and uniform constants across allowed parities/moduli. Transfer: preserve mathematical object and domain when normalizing posterior moments; bound denominator and response numerators separately before reporting finite prediction precision. ZetaBounds establishes Euler-Maclaurin integral derivatives through a local integrable log-weighted envelope before analytic continuation and upper/lower bounds. Its totalized inverse bound alone does not prove nonvanishing; the separate positive lower bound does. Posterior response sensitivities likewise need a nonzero normalizer and dominated derivatives. ThmE separates abstract PaperInputsChi from proofs realizing those hypotheses; IntMuChi cancels log q analytically and controls shifted second moments by the actual main scale. Imported rectangle geometry, additive tactic, first-order Euler-Maclaurin and Fourier decay files fully read. MV derives a bilinear bound by polarization and balancing scale with factor2 relative to a diagonal bound; Sobolev proves cutoff approximation with derivative integrability and an explicit dominating function. Final wrappers distinguish hypotheses carried by an abstract theorem from downstream proofs that discharge them. Assembly tracks tilde versus hat matrix units and finite perturbation losses before asymptotic wrappers; ZeroSide separates distinct indices, multiplicities and conjugate-pair blocks. Our exact positive/simplex two-state witness shows E[W theta] can exceed each state rank, motivating a full direct-response comparator rather than a rank-limited product-of-means control. Theorem D/E multiplicity wrappers retain the c=2/c=3 rank-trace inequalities and changed error coefficients; weaker Cauchy-Schwarz exports remain separate from multiplicity-aware constants. The concrete bridges instantiate every LocalHyps/Facts field for actual taper data before reusing abstract assembly, with constants and normalization identities retained. Eigen/Duality use a Hermitian transform of a skew kernel and Euclidean norm identities; their weighted Hilbert constants are sufficient rather than sharp. Poisson summation proof constructs a compactly supported convolution whose Fourier transform is the sampled-product kernel, proves product integrability before Fubini, and establishes summability by inverse-square decay. D/DE endgames require the actual window realization and a strictly positive ratio limit; MainChi separates common archimedean terms and conjugated-character prime legs before reassembly. Chebyshev uses Abel summation plus a nonnegative proper-prime-power defect controlled by a summable/telescoping majorant; explicit constants are retained before asymptotics. This is full source reading, not independent theorem compilation.",
       "unread_direct_internal_imports": [
-        "zeta23/Zeta23/Chebyshev.lean",
+        "zeta23/Zeta23/FromPNTPlus/Mertens.lean",
         "zeta23/Zeta23/MV/EigenIdentity.lean",
         "zeta23/Zeta23/MV/Quadratic.lean",
         "zeta23/Zeta23/MV/Spacing.lean",
@@ -4309,10 +4317,288 @@
         "Library root MIT license retained; TCL evaluation file notes Apache2 incorporated work. Source payloads remain outsideGit; no imports/training performed."
       ],
       "remaining": "All27 downloaded source/config/license blobs fully read. External library implementation and exact historical paper-run configuration/results are not reproduced."
+    },
+    {
+      "id": "ctpf2014_full_operative_code",
+      "reader": "V052",
+      "repo": "premgopalan/collabtm",
+      "commit": "cfc9a83b21cd3fedc1bf13bbda86a8b239ef517d",
+      "intake": "work/research_hub_20261016/nov08_deep/theory/ctpf/intake.json",
+      "status": "ALL_SELECTED_OPERATIVE_CPP_HEADERS_BUILD_ENTRY_AND8_LDA_MEMBERS_FULL_READ_NO_EXECUTION",
+      "files_full_read": [
+        {
+          "path": "AUTHORS",
+          "blob": "72e4f69d6a184bb66bcd950eb51ad90f45ae3eac",
+          "bytes": 116,
+          "sha256": "0c2f0494b91ba10edb9750ccbc498cef63ede6e6bc5ab2900179c9ffe3b427b4"
+        },
+        {
+          "path": "Makefile.am",
+          "blob": "0b887359944319c8dc6bf0d67d90bc19e81290fb",
+          "bytes": 28,
+          "sha256": "d5891fc1b7e516ea820a1eef1a54d5c4664b41ebe794e07e65ba8966d283d4f4"
+        },
+        {
+          "path": "README.md",
+          "blob": "957a4563c3787c0c83dfbf331608b36faed11fce",
+          "bytes": 5256,
+          "sha256": "0017f47d740b0ca389a87618af200038e736d3743af87928d1333834f5c58cfb"
+        },
+        {
+          "path": "configure.ac",
+          "blob": "6d8ce664d4d294c344b9e94312b3753d866d175c",
+          "bytes": 1490,
+          "sha256": "ed97f15c620d47a891c10b7b6e921f097d80a2d6111e071aff293965885d5a87"
+        },
+        {
+          "path": "src/Makefile.am",
+          "blob": "cf58a70b4d90a7ff473ef99140f4a0eb52768c32",
+          "bytes": 243,
+          "sha256": "b93a497437851f71b4f1db4390fb9f65128fc321daf9fd51f15db58c8958a0ff"
+        },
+        {
+          "path": "src/collabtm.cc",
+          "blob": "338690354fe50fbd6de3ae47bcfafdb181a97e2b",
+          "bytes": 64791,
+          "sha256": "834831896429de470d3d83a26686a9feeb2dad1917c4be11be7fbf17e9c1ce49"
+        },
+        {
+          "path": "src/collabtm.hh",
+          "blob": "4b37e8b2d117f0cf6e4f18936c2edfe23288aaf4",
+          "bytes": 3775,
+          "sha256": "716c96034dff13b577f70ee3cbc131d69532c4bcb3edf376820c69d3d2ee4717"
+        },
+        {
+          "path": "src/env.hh",
+          "blob": "61b632d8199facd9f19dd307a6d5336a5863f267",
+          "bytes": 10192,
+          "sha256": "1ecefff3c69717c74553f45e2d0c56b345b4ca60cd361203a24937f1af253ef2"
+        },
+        {
+          "path": "src/gpbase.hh",
+          "blob": "63914f96ffef19842baa7808b82d9557d51ca7bf",
+          "bytes": 22709,
+          "sha256": "314828aca29e9915529b8157ff486c425b63a07fcb0932dc1b5d589df40af722"
+        },
+        {
+          "path": "src/log.cc",
+          "blob": "26dcf00cd6cbd9a302c34e611749384b3c736729",
+          "bytes": 2473,
+          "sha256": "191f04c198369b71a5933beb8f5396bc6d68bdf5292b5c7b28679b50dc9274b2"
+        },
+        {
+          "path": "src/log.hh",
+          "blob": "0e5a248026463ab006e32c1ad36f9ce03a79ca1d",
+          "bytes": 1486,
+          "sha256": "d418d4d583bd6a23c318288712003c0156ac05e38361e12f40fd5a6dde30615f"
+        },
+        {
+          "path": "src/main.cc",
+          "blob": "ffc1b13cf5682a2f847a1afb4d108b100de63de7",
+          "bytes": 7736,
+          "sha256": "f7be1cf56aaffbfec5f6b7bb37d71c4f4a463bedf95729166c97fbe8ebec28ca"
+        },
+        {
+          "path": "src/matrix.hh",
+          "blob": "1df7595642438bffd57bc31d5304d98f00e40d00",
+          "bytes": 31134,
+          "sha256": "2d566d3a35cd7f1435bf29286d11b13da226160aee3f84c02ad9406f6b361e5f"
+        },
+        {
+          "path": "src/ratings.cc",
+          "blob": "01ccdde5ad09caeeb8cd758f5c598958c0dad0ac",
+          "bytes": 17712,
+          "sha256": "8e5113e5f8827f4dab83cbb19c89e567084323f788d38f0e367ee7210812c467"
+        },
+        {
+          "path": "src/ratings.hh",
+          "blob": "fbd224e17c220b78f028797aec31b47427e30ecf",
+          "bytes": 5408,
+          "sha256": "763ce009a59f1edd6d8c100a098c578df58befa53f2ec64a9566513965f469c4"
+        },
+        {
+          "path": "src/roceasy.c",
+          "blob": "ff3911678a23dc4c96859c05803ffb042002821a",
+          "bytes": 10203,
+          "sha256": "6d1aeaab1e6c138f7f8df54f9319ee82a5aeefbb88844a0e8c4cceb31abef753"
+        },
+        {
+          "path": "src/scratch.cc",
+          "blob": "8ac521e0740e871b7abcf7d0e378e58ed70beb3e",
+          "bytes": 1555,
+          "sha256": "f5e69c336d6e821d1227f93e03cb190b429517ea1d931ef1017e8ff9d7a58295"
+        }
+      ],
+      "lda_archive": {
+        "path": "lda/lda-code.zip",
+        "blob": "48c3dde404e5bf713eee661410319e4019f3a8d7",
+        "bytes": 11203,
+        "sha256": "992e7f58bb5ca31220ec2fb745c4b38c29acc3f206fb0c154562d59e29367a77"
+      },
+      "lda_members_full_read": [
+        {
+          "member": "lda-code/Makefile",
+          "bytes": 866,
+          "sha256": "e136f22c56a203136e5a49ad5cd759a50a312f2d6c6852fa5a91fe14ffa4544f"
+        },
+        {
+          "member": "lda-code/utils.h",
+          "bytes": 3395,
+          "sha256": "44f14574fad540c236ff4dc711ee28ca56be54c501ecf7443083b5af6c21df33"
+        },
+        {
+          "member": "lda-code/main.cpp",
+          "bytes": 8795,
+          "sha256": "c66946216cdccc9216e649ec2bc6d2d5cc4df83303c3ec7295307c9897996ea1"
+        },
+        {
+          "member": "lda-code/state.cpp",
+          "bytes": 11683,
+          "sha256": "29db94fd83f8f74126aedb8c31009191020c8fe21eea0f45b81b1f5893dc2cff"
+        },
+        {
+          "member": "lda-code/utils.cpp",
+          "bytes": 4193,
+          "sha256": "f71b86c0a1baf323f5eaa5bb969b577db786caefba33d1d9eee2d641d16782f2"
+        },
+        {
+          "member": "lda-code/state.h",
+          "bytes": 1959,
+          "sha256": "8d397e7bbff7194a077c7ad984a83e3e55475ce4b0b52220ff8e97689fda42cc"
+        },
+        {
+          "member": "lda-code/corpus.cpp",
+          "bytes": 3232,
+          "sha256": "c9041a67de81816b63b12a1869d236ef46b6e62729f9726f5f59dc7e4857a95d"
+        },
+        {
+          "member": "lda-code/corpus.h",
+          "bytes": 1152,
+          "sha256": "db87420d5d5279a86ad9aab27a60a3fd4c0ac21298ef9de4e8e9377f5ff7da9f"
+        }
+      ],
+      "license": {
+        "path": "COPYING",
+        "reading": "GPLv3 title/preamble first18lines inspected; full text retained, not full-read claimed"
+      },
+      "observations": [
+        "Current commit retains exact collabtm338690354fe50fbd6de3ae47bcfafdb181a97e2b and gpbase63914f96ffef19842baa7808b82d9557d51ca7bf blobs previously partially read; no historical execution identity inferred.",
+        "Poisson superposition allocates content counts overK and ratings over2K shared/private components via exp of expected-log factors, then Gamma shape and exposure-rate updates. Batch synchronous and sequential variants differ in which updated expectations feed later rates. Predictions multiply independent variational means; this is the declared factorized approximation, not a general exact posterior identity.",
+        "Cold-start document positives are excluded from batch allocation loops, while update_all_rates/update_all_rates_in_seq and GPMatrix rate helpers act over all rows. Offset shape can remain prior while exposure rate changes. MissingRNA requires masks on both count and exposure, not positive-entry exclusion alone.",
+        "Read_generic retains only positive ratings; yval_t is uint8_t and WordCount count uint16_t. Native observed zeros, missing masks and original count range require an explicit target-task input contract.",
+        "Coldstart_local_inference fixes beta and infers cstheta from content for10iterations; loads LDA expectations into theta, and default coupled coldstart prediction adds stored epsilon without the standard a multiplier. This exact deployed path must be distinguished from general paper prose.",
+        "approx_log_likelihood returns immediately; batch termination relies on validation likelihood or external stop, while online includes max_iterations logic. Per_rating_likelihood is Poisson evaluated at the plug-in mean; it is not the integrated posterior predictive density. Ranking/DCG and positive-only held lists differ from native-count MSE.",
+        "Bundled LDA expands word counts to token assignments and uses the sparse decomposition of (n_kw+eta)(n_dk+alpha)/(n_k+V eta). doc_prob_[k][d] caches n_dk/(n_k+V eta), but a global count update refreshes only the current document cache; other document caches are reused without refresh at document entry in the inspected code. This is a static stale-denominator path, not a reproduced campaign effect.",
+        "LDA load_from_lda sets normalized expectations and expected logs rather than matching current Gamma shape/rate. The initialization state and model prior therefore need separate identification. Preserve algebraic sparse allocation while deriving consistent sufficient-statistic updates for our observation law."
+      ],
+      "remaining": "Generated autotools files and external GSL/runtime internals not read; GPL full legal text retained but only header inspected; no campaign reproduction. Original main paper full-read is inherited V048 evidence. Continue HPF/archetypal/set and remaining indexed theory/company originals.",
+      "transfer": "Keep count superposition and expected-log coordinate updates as direct-transfer foundations. Define missing/zero exposure, joint response averaging, fitting-only initialization and actual objective/stopping for the H-only native task; cold-start recommendation is not automatically the same information contract."
+    },
+    {
+      "id": "hpf2015_full_original",
+      "reader": "V052",
+      "title": "Scalable Recommendation with Hierarchical Poisson Factorization",
+      "author_hosted": {
+        "url": "https://www.cs.columbia.edu/~blei/papers/GopalanHofmanBlei2015.pdf",
+        "bytes": 431400,
+        "sha256": "ed1a3f9077ba0cc48e216e2009a7e9dbe774f4ee3c6df6567517aeb4b051901e",
+        "pages": 12
+      },
+      "proceedings": {
+        "url": "https://www.auai.org/~w-auai/uai2015/proceedings/papers/208.pdf",
+        "bytes": 1057586,
+        "sha256": "465ba12bc83243f5b415a891debdb98cc005626350d1d2e9165d5294e767ceb9",
+        "pages": 10
+      },
+      "status": "AUTHOR12_ALL_TEXT_REFERENCES_APPENDIX_READ_MAIN_UAI10_COMPARED_ALL94_DIFF_BLOCKS_REVIEWED",
+      "visual_pages": {
+        "author": [
+          2,
+          3,
+          5,
+          7,
+          8,
+          11,
+          12
+        ],
+        "proceedings": [
+          5
+        ]
+      },
+      "version_differences": "Author-hosted12page PDF has annotations and two appendix pages; proceedings10page version omits appendices and changes one Gaussian-MF/zeros explanation paragraph. Text comparison94blocks mostly font glyph/hyphen changes; comparison is not22independent pages/studies.",
+      "observations": [
+        "Main generative law and Figure3 use Gamma hyper-rate a_prime/b_prime and c_prime/d_prime. Author appendix prints b_prime/d_prime in complete conditionals and b/d in factor rate updates, plus shape/index slips in Eq4; derive from the main law and inspect operative code before implementation.",
+        "All four empirical recommendation datasets are converted to implicit binary preferences; observed positive ratings randomly split20percent test and1percent validation. This is not held-patient native-count evaluation. Strong implicit-weighted ALS comparator was not successfully established in this paper; authors describe continued comparison work.",
+        "Sparse positive allocations coexist with a full exposure term (sum theta)^T(sum beta). Calling the likelihood nonzero-only does not authorize dropping observed-zero exposure or treating missing entries as zero.",
+        "Our derivation: xi~Gamma(a_prime,lambda) and theta|xi~Gamma(a,xi) gives beta-prime-type marginal with finite positive p-moment iff p<a_prime. The paper setting a_prime=.3 has infinite unconditional preference mean; this alone makes no claim about a fitted posterior. Mean-field finite Gamma moments do not prove exact posterior moments."
+      ],
+      "remaining": "Pinned author hgaprec operative code reading underway; no reproduction. All wider theoretical and company source gaps remain open.",
+      "transfer": "Retain sparse superposition and hierarchical sharing, while specifying a prior with the native prediction moments required and preserving masks/exposure. Decide rate-mixture versus positive-mean hierarchy as part of full reconstruction."
+    },
+    {
+      "id": "hpf2015_author_code",
+      "reader": "V052",
+      "repo": "premgopalan/hgaprec",
+      "commit": "9a1812fa0c557da035122c0a82d91b23d7b6ec37",
+      "intake": "work/research_hub_20261016/nov08_deep/theory/hpf/intake.json",
+      "status": "PARTIAL_FULL_FILES_AND_EXACT_CODE_CURSOR_NO_EXECUTION",
+      "files_full_read": [
+        {
+          "path": "README",
+          "blob": "c369c69301ca75ef463e162a3275544cbcdb20df",
+          "bytes": 3704,
+          "sha256": "0449867835dfdaccec922e657029723b365ad247e352794312f303969e6fa9dc"
+        },
+        {
+          "path": "AUTHORS",
+          "blob": "ec07196cb28597062a67c6d9b5c96a9439106550",
+          "bytes": 104,
+          "sha256": "1f4b52831f0fb55cac48ab31694affa1620575e0df0943ddba5cb13461ce9396"
+        },
+        {
+          "path": "configure.ac",
+          "blob": "bfdeb99d17a5bdf1d79695c039031ca8a506921b",
+          "bytes": 1845,
+          "sha256": "ac4abd21c1dfcebc707b4f2376c26b63f5122175c1982e86154bcca6916eae11"
+        },
+        {
+          "path": "src/Makefile.am",
+          "blob": "a5a7316aec683f2e2279fe8ad1c183ec09b28484",
+          "bytes": 375,
+          "sha256": "218e67e0b1e2e88508ba5475b30a033c92fc0644c88afbcf0f10f2b5b49fe6e0"
+        },
+        {
+          "path": "src/hgaprec.hh",
+          "blob": "a8cd3b8117790646e5a0879d2a63194f448338c7",
+          "bytes": 3953,
+          "sha256": "ea9de0d086bcc94a3b9d85d8a1343d76a367434a988b968bf53a4be247f03681"
+        }
+      ],
+      "partial_files": [
+        {
+          "path": "src/hgaprec.cc",
+          "blob": "d184d1544db855b937840e999b98602c6c12775d",
+          "bytes": 60694,
+          "sha256": "cf2827e3dd6ba924e88ab916a94a94ea910e05b7ae74919ab5d3760974a85c26",
+          "read_characters": [
+            0,
+            16000
+          ],
+          "total_characters": 60694,
+          "next_characters": [
+            16000,
+            32000
+          ]
+        }
+      ],
+      "observations": [
+        "Constructor uses .3 Gamma shapes/rates including hierarchical rate objects; expected-log allocations and export/external baseline paths inspected through first16000characters only. Remaining update/prediction law must be read before conclusions."
+      ],
+      "remaining": "Finish hgaprec.cc16000:32000,32000:48000,48000:60694; read remaining intake files and acquire/read README-referenced scripts/run.pl from exact tree. Do not execute external baseline commands."
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Read formal_math zeta23/Zeta23/Chebyshev.lean from character0, then remaining exact unread_direct_internal_imports and external comparator. Continue remaining theoretical/company originals and whole-operation reconstruction; no new model experiments.",
+  "next": "Resume pinned HPF hgaprec.cc characters16000:32000,32000:48000,48000:60694, then remaining operative helpers/README-referenced scripts/run.pl; continue archetypal/NMF, DeepSets/set limits and exact indexed theory/company gaps. Integrate into substantial H-only whole-operation reconstruction; new model experiments deferred.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "01a1bb3b-4dd3-78d3-86d6-8da4bdd96a64",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

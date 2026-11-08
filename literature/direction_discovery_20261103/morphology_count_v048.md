@@ -231,3 +231,43 @@ control alongside any factorized control. Improved performance over a product-of
 means control alone could reflect this averaging capacity. The deployed function
 remains s(H) times a saved response matrix; this observation does not by itself
 extend its dependence on H beyond the current dictionary representation.
+
+
+## HPF transfer: choose hierarchy by the required prediction moments / V052
+
+Primary source: Gopalan, Hofman and Blei2015, main generative law and Figure3;
+full author-hosted12page version read, UAI10page version compared with every
+text-difference block inspected. Exact source versions/depth are in the canonical
+learning ledger. The marginal calculation below is our derivation.
+
+Let xi~Gamma(a_prime,lambda) in shape-rate convention and theta|xi~Gamma(a,xi).
+Integrating xi gives
+
+    p(theta)=lambda^a_prime Gamma(a+a_prime)/(Gamma(a)Gamma(a_prime))
+             * theta^(a-1)/(lambda+theta)^(a+a_prime), theta>0.
+
+For p>0, conditional Gamma moments and Tonelli give
+
+    E[theta^p]=lambda^p Gamma(a+p)/Gamma(a)
+              * Gamma(a_prime-p)/Gamma(a_prime), only if p<a_prime.
+
+The integral diverges for p>=a_prime. With the paper's a_prime=.3, the
+unconditional preference mean is infinite even though E[xi] is finite.
+This concerns the prior law; a fitted posterior can have different integrability
+and must be analyzed with its actual likelihood. Finite means of factorized
+variational Gammas do not establish moments of the exact hierarchical posterior.
+
+For our wholly unobserved gene with an independent gene-specific such hierarchy,
+its prior column remains unupdated. Since W is simplex and independent of that
+column, infinite positive profile means give an infinite H-only mean for that
+gene. Thus the existing finite-moment proof cannot simply be carried over when
+replacing fixed Gamma rates by this hierarchy.
+
+Two constructive options remain open for the complete model: retain small
+conditional shape a for near-zero sparsity but require a_prime>2 if the task
+needs first/second prior response moments; or use the earlier positive-mean
+hierarchy theta_rg=m_g xi_rg with proper Gamma m_g and xi_rg, whose positive
+integer moments are finite. A rate-mixture with fixed a_prime>2 supplies moments
+below a_prime, not all integer moments. Select and calibrate the hierarchy from
+fitting information within the full model; no new numeric floor, held-out choice
+or experiment is introduced by this source-learning derivation.

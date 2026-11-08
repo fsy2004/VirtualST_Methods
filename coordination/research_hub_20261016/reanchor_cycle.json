@@ -1,6 +1,6 @@
 {
   "schema": "virtualst.reanchor_cycle.v2",
-  "observed_event_count": 49,
+  "observed_event_count": 50,
   "last_completed_project_review_count": 45,
   "next_due_after_this_review": 50,
   "conversation_creation_review": {
@@ -18,11 +18,10 @@
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/reanchor_cycle.json",
   "each_actual_compaction_recovery_retained": true,
   "last_event": {
-    "id": "HUB_V049_20261108_OBSERVED_AUTOMATIC_COMPACTION",
-    "receipt": "manifests/continuation_20261108_hub_v049.json",
-    "child_create_calls": 1,
-    "status": "TRANSFERRED_FINAL_ACK_ORIGINAL_JOURNAL504_VERIFIED",
-    "unique_child_thread_id": "01a1ba42-d5d1-7ea3-96c7-0c76e518319d"
+    "id": "HUB_V050_20261108_OBSERVED_AUTOMATIC_COMPACTION",
+    "receipt": "manifests/continuation_20261108_hub_v050.json",
+    "child_create_calls": 0,
+    "status": "CHECKPOINT_PREPARATION_NO_CHILD_YET"
   },
   "previous_manual_review": {
     "decision": "D369",
@@ -31,12 +30,11 @@
     "compaction_or_creation_event": false
   },
   "due_review": {
-    "root_count": 45,
-    "app_count_after_one_successor": 35,
-    "status": "COMPLETE_BOUNDED_INTEGRATED45_35",
-    "prior_complete": "40/30",
-    "scope": "integrated code/math/literature/data/resources/evidence/ownership/Git/navigation with honest reused/fresh coverage",
-    "record": "work/research_hub_20261016/hub046_integrated_review.json"
+    "root_count": 50,
+    "app_count_after_one_successor": 40,
+    "status": "DUE_AFTER_V051_TRANSFER",
+    "prior_complete": "45/35",
+    "scope": "Integrated project review with honest reused/fresh coverage; retain prior review as historical."
   },
   "latest_completed_review": {
     "root": 45,

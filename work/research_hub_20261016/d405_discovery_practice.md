@@ -180,3 +180,21 @@ Read the complete42page v2 report, including published input prompts and evaluat
 Transfer construction input: represent a state-dependent response as a continuous operation rather than a coarse early/late label. The observed parent is y=a+b*t+c*(t-tau)_+. Its finite implementation searches50breakpoint starts, but its bootstrap uses one start and individual rows. Our future H-only operation must learn t from fitting-legal information, carry patient/source hierarchy and retain an identical estimator in uncertainty calculations. A hinge added to an old head alone would not complete this reconstruction.
 
 The public RNA-score notebook removes observed zeros before its final comparison; that changes the estimand to a positive-score conditional distribution. Preserve our original counts/masks/zeros and patient units. MRS code puts ReMap evidence into ranking and then measures ReMap agreement; preserve independent information in mechanism tests. These are concrete source-derived repair obligations and useful operation ingredients, not empirical VirtualST results.
+
+
+### V050 / finite spectral proof construction
+
+Nine additional pinned formal-math files were fully read: six LinAlg dependencies, ChallengeDeps, Unconditional and FinalMult. Exact file pins are in the existing learning ledger; no Lean execution. The mathematical construction separates an explicit statement layer, finite inequalities, asymptotic analytic inputs and final assembly. Positive-subspace injection handles pullbacks; squared unitary entries yield a doubly-stochastic coupling, enabling Birkhoff/rearrangement; thresholded spectral ranges absorb bounded perturbations.
+
+A concrete notation repair matters for transfer: the Weyl comment conflates infinity-induced and Euclidean operator norms. For E=[[1,1],[1,-1]], the former is2 and the latter sqrt(2). Its theorem itself uses an explicit eigenvalue bound, so the comment error does not refute the proved statement. In our prospective learner, any spectral stability claim must specify its inner product/whitening, approximation error and finite bound. This supplies constructive tools for a complete operation, not scientific efficacy or a novelty veto.
+
+
+### V050 / public research conversation as a failure-and-repair source
+
+All111pages of the public Spears transcript were read, with figure/code pixels inspected on44/81/84/105. This adds one document, not independently verified science. The dialogue explicitly records flat/saturated objectives, repeated claimed trends, lost earlier numerical state, synthetic-map substitution and unsuccessful reproduction. Exported code is clipped and not a verified replay package. We neither executed nor extended that physical simulation.
+
+Useful transfer: bind the evolving mathematical object to executable operations and saved evidence before interpretation. An optimizer's selected point on a flat field supplies no identified gain mechanism. Visualization interpolation cannot replace the original numerical field. Exact failures remain available for reformulation rather than being replaced by a newly plausible story. Continue full-source learning and substantial H-only reconstruction under the original two equal goals.
+
+## V050 Robin operative source learning
+
+Pinned current main4a5cce310f3bc7663a67117db88af43b84733ffe:14core files fully read, including notebook code/markdown. Saved full-notebook outputs6/8/13 read;15 remains. The complete operational loop is assay selection -> literature-grounded candidates -> experimental feedback -> updated candidates. The experimental-output directory and subsequent ranking input are disconnected in this source; reconstruct our loop around the actual saved current state. Current single-client ranking and repeated same-data analyses have different evidentiary roles from measured outcomes/independent patients. Cell13 saved logs separate successful API status from missing required result files. Initial preprint-era tree has no implementation, so current-source reading does not certify original campaign execution. Source observations and version pins are in learning_progress_v048.json.

@@ -885,13 +885,144 @@
           "path": "v1/README.md",
           "sha256": "dce6f03319eba886587052e9ebde45424f2a85c0cd7dbc560d35de1892753117",
           "bytes": 13906
+        },
+        {
+          "path": "zeta23/ChallengeDeps.lean",
+          "blob": "48f822a3c82e9fe337839907151b91d786b2f650",
+          "bytes": 6227,
+          "sha256": "8f9a7e7bb313bbada77d0dd1b71a80bda1c0580b71ba1dd0020b438d63a318e0",
+          "reader": "V050",
+          "reading_basis": "Entire Lean source read; no local Lean compilation/kernel replay"
+        },
+        {
+          "path": "zeta23/Zeta23/FinalMult.lean",
+          "blob": "c2034d2311be8eb2687b5f7c7cd2d7a1f9ada422",
+          "bytes": 20357,
+          "sha256": "ce5f72526219ba85ade4aa870c71ca3f72e7e39f32e5b595a07798bd4fbf568c",
+          "reader": "V050",
+          "reading_basis": "Entire Lean source read; no local Lean compilation/kernel replay"
+        },
+        {
+          "path": "zeta23/Zeta23/LinAlg/HermitianPosPart.lean",
+          "blob": "c900970be167f7a4cc091518a508d02c0649ef7e",
+          "bytes": 8748,
+          "sha256": "f3d73476b80f31a8c2b680ef25b7471d20f2df86ed27b7f74045e56086a6a6b3",
+          "reader": "V050",
+          "reading_basis": "Entire Lean source read; no local Lean compilation/kernel replay"
+        },
+        {
+          "path": "zeta23/Zeta23/LinAlg/Inertia.lean",
+          "blob": "0d1de40376288d80e4938f69d81479c62835bf16",
+          "bytes": 6762,
+          "sha256": "afb853a1772319779d614c3c82304880e2cb8f6272004cb49fa4662340fc458f",
+          "reader": "V050",
+          "reading_basis": "Entire Lean source read; no local Lean compilation/kernel replay"
+        },
+        {
+          "path": "zeta23/Zeta23/LinAlg/PosIndex.lean",
+          "blob": "7c04c5ff371bf6b1ef722a0188a1740aeedd7ac2",
+          "bytes": 5332,
+          "sha256": "e07fdb5ba552308fd859248133464a2a3610d55521ff56716515a050ddd6e167",
+          "reader": "V050",
+          "reading_basis": "Entire Lean source read; no local Lean compilation/kernel replay"
+        },
+        {
+          "path": "zeta23/Zeta23/LinAlg/Sylvester.lean",
+          "blob": "f7ecf0e44a0da217c6168ba13eb381cd20b74dba",
+          "bytes": 14878,
+          "sha256": "2aa520bf586d06265e74b3e86967cf36f7e68e87457c1777fdb58da3d324c510",
+          "reader": "V050",
+          "reading_basis": "Entire Lean source read; no local Lean compilation/kernel replay"
+        },
+        {
+          "path": "zeta23/Zeta23/LinAlg/VonNeumann.lean",
+          "blob": "193d1bb8afafe0e94b4372d9d941df70e7561d31",
+          "bytes": 10249,
+          "sha256": "854d6b95c53a25476fa352f138a46b9d83937e3df28b87739309e03f1fcdc89a",
+          "reader": "V050",
+          "reading_basis": "Entire Lean source read; no local Lean compilation/kernel replay"
+        },
+        {
+          "path": "zeta23/Zeta23/LinAlg/Weyl.lean",
+          "blob": "4ba23d82fbd9c1d512145361a109ee57a293bfcd",
+          "bytes": 6658,
+          "sha256": "961387b3f2b8a6dc62d72dfd6a6e8ad5800b638b8b341ffdde4d7f5afc41d900",
+          "reader": "V050",
+          "reading_basis": "Entire Lean source read; no local Lean compilation/kernel replay"
+        },
+        {
+          "path": "zeta23/Zeta23/Unconditional.lean",
+          "blob": "660f47f8cf9b49f151444f2695584b771ea239f3",
+          "bytes": 2545,
+          "sha256": "fb4cd9af8e3ed2409cfbbcb69d9a802054fd826699e1d55fdbf7054196fd3ceb",
+          "reader": "V050",
+          "reading_basis": "Entire Lean source read; no local Lean compilation/kernel replay"
+        },
+        {
+          "path": "zeta23/Zeta23/Assembly/Certificate.lean",
+          "blob": "9264619347e998173efe785f60f559088636afc1",
+          "bytes": 5661,
+          "sha256": "b8307fb1e879d8bf50c9afcc14ae9ed17ac7ea39a10d650704c0c64f5c5bb081",
+          "reader": "V050",
+          "reading_basis": "Entire source read; no Lean execution"
+        },
+        {
+          "path": "zeta23/Zeta23/Assembly/CertificateC3.lean",
+          "blob": "ae9d1d3ae43d01b3cd8daab6271ffae92e292f10",
+          "bytes": 5385,
+          "sha256": "5e8e1482fa729d6b4843feb46e881e82aa2508bedd0e2f5ad85917934f19b7de",
+          "reader": "V050",
+          "reading_basis": "Entire source read; no Lean execution"
+        },
+        {
+          "path": "zeta23/Zeta23/Assembly/Inputs.lean",
+          "blob": "f07e04a2a9f636874853c5b4769662d6882d3ca5",
+          "bytes": 3558,
+          "sha256": "4774543e7049159ac2bfd6de313a77edbc7222a5ea9cd1d98b3accc8568da273",
+          "reader": "V050",
+          "reading_basis": "Entire source read; no Lean execution"
+        },
+        {
+          "path": "zeta23/Zeta23/Defs/Profile.lean",
+          "blob": "5a1345a9f27d89461ff8e768585f9f93789e5fae",
+          "bytes": 1330,
+          "sha256": "fd0f4e10c04f6941ca400eaf3856e3ca4f9c8e8bc8577c996651bac33b763d69",
+          "reader": "V050",
+          "reading_basis": "Entire source read; no Lean execution"
+        },
+        {
+          "path": "zeta23/Zeta23/Final.lean",
+          "blob": "7d1309e6d3bbc3e3f3c6b093f07af257dbe40b82",
+          "bytes": 18845,
+          "sha256": "46ffcd80ca80b3d5021c08b9829ac1c03a371fee7cecbbc9eeb76fcc1fb1cae6",
+          "reader": "V050",
+          "reading_basis": "Entire source read; no Lean execution"
+        },
+        {
+          "path": "zeta23/Zeta23/Defs.lean",
+          "blob": "8024700cbfefb54d763b487afa84c03fef58a550",
+          "bytes": 16255,
+          "sha256": "216b34de76394522aea610c57d342f3dfe8aa1c3d9d6b2ec11509de92f1c6bb0",
+          "reader": "V050",
+          "reading_basis": "Entire source read; no Lean execution"
+        },
+        {
+          "path": "zeta23/Zeta23/Hypotheses.lean",
+          "blob": "9f5b868e26ecc1e9d33afd56b11b123c931c3638",
+          "bytes": 10275,
+          "sha256": "b64911caaf69328e0ca4fced1fd1f80fdca02d57bce390db34843b9849ccb4e2",
+          "reader": "V050",
+          "reading_basis": "Entire source read; no Lean execution"
         }
       ],
       "partial_files": [],
-      "remaining": "Full analytic proof dependency closure, other LinAlg files, remainder of audit/version README, comparator runner and formalization metadata; no claim of full code completion",
+      "remaining": "Analytic dependencies and comparator runner;29listed files read including historical v1/audit inputs. Continue exact missing sources and bridge proof; upstream Mathlib not independently audited.",
       "version_correction": "v1 base comparator has weaker Cauchy-Schwarz forms, but its separate multiplicity comparator already covers stronger forms; current main combines17 statements. Do not infer stronger mathematics was absent at v1.",
-      "mathematics_read": "Rank-trace via positive/negative decomposition and von Neumann; convex gc and Schur-Jensen/WW* to W*W spectral transfer; monotone kc norm bound and integer multiplicity accounting; tail-error propagation seam",
-      "audit_limit": "Read author historical logs including real and stub-sandbox/nanoda-off runs and later full runs; no independent local reproduction"
+      "mathematics_read": "Rank-trace via positive/negative decomposition and von Neumann; convex gc and Schur-Jensen/WW* to W*W spectral transfer; monotone kc norm bound and integer multiplicity accounting; tail-error propagation seam; V050 completed six remaining LinAlg bodies, trusted ChallengeDeps, Unconditional and FinalMult. Positive-subspace injection proves inertia; doubly-stochastic eigenbasis overlap plus Birkhoff/rearrangement proves trace bound; thresholded spectral range proves Weyl count; asymptotic moment/tail certificates propagate finite bounds.",
+      "audit_limit": "Read author historical logs including real and stub-sandbox/nanoda-off runs and later full runs; no independent local reproduction",
+      "V050_counterexample_and_repair": "Weyl file comment equates linfty operator norm of Hermitian matrix to max absolute eigenvalue. This equality is false: [[1,1],[1,-1]] has maximum absolute row sum2 and Euclidean spectral norm sqrt2. The actual theorem assumes an eigenvalue bound directly and is unaffected by that comment. Transfer uses explicit Euclidean operator norm or a valid upper bound, never interchangeable norm notation.",
+      "internal_source_intake": "work/research_hub_20261016/nov08_deep/discovery/formal_math/internal_lean_intake.json",
+      "internal_source_intake_status": "55of326Lean files downloaded and blob-verified;271missing afterTLSfailure; onlyfiles_full_read counts reading"
     },
     {
       "id": "alphaevolve_mathematical_results_notebook",
@@ -2057,7 +2188,7 @@
       "id": "kosmos_figure_code",
       "reader": "V050",
       "commit": "819447258cb53782fb3b7ddd63be8d65acf8f078",
-      "status": "7_OF34_PUBLIC_FILES_FULL_SOURCE_READ",
+      "status": "ALL34_PUBLIC_FIGURE_CODE_FILES_SOURCE_READ_NOT_REPRODUCED",
       "files_full_read": [
         {
           "path": "Figure_3_perovskite_solar_cell/solvent_pressure_jsc_analysis.py",
@@ -2113,20 +2244,325 @@
           "sha256": "ebab87cfc496ce3626a9869764137cbeabe4cb54a7e3ccc73a13b1c5f3da6651",
           "source_chars": 19600,
           "reading_basis": "All code and markdown cells; stored outputs/images not exhaustively audited; source not executed"
+        },
+        {
+          "path": "Figure_4_neural_network/Panel_B_r1.ipynb",
+          "blob": "2d7cc5ab7c5353406872d39115b285c6cc989f98",
+          "bytes": 197114,
+          "sha256": "894aa696e224ef09c55caf9808e6ea48448824e24fc8313840c143e68bd73e5d",
+          "source_chars": 5591,
+          "reading_basis": "All code/Markdown cells read; source not executed; embedded outputs not exhaustive audit"
+        },
+        {
+          "path": "Figure_4_neural_network/Panel_B_r5.ipynb",
+          "blob": "1ad2c61c4f9e2265a98478ec95f499f46ba8f997",
+          "bytes": 134079,
+          "sha256": "d6e6e9eb88b5f51877e433ae1ff36e283247b476056e63267cb45b2a36278acf",
+          "source_chars": 10549,
+          "reading_basis": "All code/Markdown cells read; source not executed; embedded outputs not exhaustive audit"
+        },
+        {
+          "path": "Figure_4_neural_network/Panel_D_r3.ipynb",
+          "blob": "34c62a078b564a78cecac19595dec714a46bd98f",
+          "bytes": 73028,
+          "sha256": "2ff0f34652a170c9dab300d34283222e13427647296cb96615f22ee9f08ecf12",
+          "source_chars": 5201,
+          "reading_basis": "All code/Markdown cells read; source not executed; embedded outputs not exhaustive audit"
+        },
+        {
+          "path": "Figure_4_neural_network/Panel_E_r9.ipynb",
+          "blob": "6f6fa5bb6df5c8679466ce7a09391a24c2f07cec",
+          "bytes": 112666,
+          "sha256": "7c1a60f2bed865c2de812ddcd062ca2b28d7fab026832d653b3986590cb05d08",
+          "source_chars": 12469,
+          "reading_basis": "All code/Markdown cells read; source not executed; embedded outputs not exhaustive audit"
+        },
+        {
+          "path": "Figure_4_neural_network/panel_B_r3.ipynb",
+          "blob": "a513bef613349ad96535ffc4a4e845f40fb642d8",
+          "bytes": 71458,
+          "sha256": "33cdafa18b79de5c52b4014c1c92ce75ab2499f2d81bcd46929a785db5891abc",
+          "source_chars": 10732,
+          "reading_basis": "All code/Markdown cells read; source not executed; embedded outputs not exhaustive audit"
+        },
+        {
+          "path": "Figure_4_neural_network/r1_scalings/notebook.ipynb",
+          "blob": "bb2aa2d40bf6373decfe4044b21ae16347fcc6db",
+          "bytes": 1447598,
+          "sha256": "f31cb85c6d11535d2c17041b10c02aecbf6fb84a603ecfd9a0a29e54796c1488",
+          "source_chars": 16055,
+          "reading_basis": "All code/Markdown cells read; source not executed; embedded outputs not exhaustive audit"
+        },
+        {
+          "path": "Figure_4_neural_network/r3_lognormals/notebook.ipynb",
+          "blob": "bd0b871eac1dcd6e2949f0dd328bfe0a4cf1f328",
+          "bytes": 824315,
+          "sha256": "4675c4e4d54562708317668db941ef7501bc5413aa4cf3d782d36ed8d940abc9",
+          "source_chars": 12983,
+          "reading_basis": "All code/Markdown cells read; source not executed; embedded outputs not exhaustive audit"
+        },
+        {
+          "path": "Figure_4_neural_network/r5_normalization/notebook.ipynb",
+          "blob": "f81dd6c9629a3dc63140edbdef55c5f37208c57a",
+          "bytes": 469803,
+          "sha256": "128b76904b04a2503b086eb2db40d81e8271efd19e80ffea9cb991278200af2a",
+          "source_chars": 12693,
+          "reading_basis": "All code/Markdown cells read; source not executed; embedded outputs not exhaustive audit"
+        },
+        {
+          "path": "Figure_4_neural_network/r9_PowerLaw/notebook.ipynb",
+          "blob": "47938ec0d52471e0680a93954cd79ef687c3ad22",
+          "bytes": 193201,
+          "sha256": "389a1044f6051d0287d40fccccaf7e775277ec05d3c28f036b8994d47004cf30",
+          "source_chars": 13682,
+          "reading_basis": "All code/Markdown cells read; source not executed; embedded outputs not exhaustive audit"
+        },
+        {
+          "path": "Figure_5_SSR1_T2D/science10-rep2-r35/notebook.ipynb",
+          "blob": "cb8fc0b9d52119a68497cd4cf82e390e4efde786",
+          "bytes": 176274,
+          "sha256": "d6f60d3566893eef8f7e8c277d856e0030e4d4d56e62f8d9558118647f7c3afe",
+          "source_chars": 14514,
+          "reading_basis": "All code/Markdown cells read; source not executed; embedded outputs not exhaustive audit"
+        },
+        {
+          "path": "Figure_5_SSR1_T2D/science10-rep2-r53/notebook.ipynb",
+          "blob": "f2dc2bcf93af0c5c08fa7951f41bdf71e4267845",
+          "bytes": 218924,
+          "sha256": "3a1f276798e63ba24aa02a21bcb0e2da5a98b5f7c4230ca16e3fa1325ec2f097",
+          "source_chars": 23377,
+          "reading_basis": "All code/Markdown cells read; source not executed; embedded outputs not exhaustive audit"
+        },
+        {
+          "path": "Figure_6_SOD2_myocardial_fibrosis/KOSMOS_Fibrosis_Figures.ipynb",
+          "blob": "889125f6d02be4af918474b89687674fceb37f37",
+          "bytes": 284122,
+          "sha256": "652c6ad5b56b3ad70d719b9cd0e2af2b1154ba53d2e6894dbdb1244fea4a59b9",
+          "source_chars": 12627,
+          "reading_basis": "All code/Markdown cells read; source not executed; embedded outputs not exhaustive audit"
+        },
+        {
+          "path": "Figure_8_aging_neuron_vulnerability/Figure8g/make_validation_plot.R",
+          "blob": "a897a2fa86b10370943b7ce4e7f0b4afb5bef8e3",
+          "bytes": 2234,
+          "sha256": "58c58fd1b560e6e9c89490f9dc508602e169e8ba123856fa263a85c9fb6860bd",
+          "reading_basis": "All code/Markdown cells read; source not executed; embedded outputs not exhaustive audit"
+        },
+        {
+          "path": "Figure_8_aging_neuron_vulnerability/Figure8h/human_ad_val_plot.R",
+          "blob": "3766c84b44d33546a48c2f009f5da019c2b8309e",
+          "bytes": 1665,
+          "sha256": "c3531aa62a241a8c87f357435f0470a39be790f396e2b88d119916891562aefe",
+          "reading_basis": "All code/Markdown cells read; source not executed; embedded outputs not exhaustive audit"
+        },
+        {
+          "path": "Figure_8_aging_neuron_vulnerability/atp10a_plot.R",
+          "blob": "2f1ea58b81fafb4d4c57123669b9b11ed59f0b06",
+          "bytes": 1069,
+          "sha256": "b6889acf88fdc531e1ea1bf2e94456615e01f3fe5ef4dcf862058029b4eb5e6f",
+          "reading_basis": "All code/Markdown cells read; source not executed; embedded outputs not exhaustive audit"
+        },
+        {
+          "path": "README.md",
+          "blob": "b3f2f405f954e4cce6efee335f52aa003dfa691e",
+          "bytes": 109,
+          "sha256": "c4779d54db3e13dea9b212ad91d4be0abb89fb1e6c62dedc29962f3d0881509f",
+          "reading_basis": "All code/Markdown cells read; source not executed; embedded outputs not exhaustive audit"
+        },
+        {
+          "path": "Figure_8_aging_neuron_vulnerability/Figure8g/kosmos_notebook.ipynb",
+          "blob": "c75bb88cf1f51eb02c8b069e4ab67c2f37125022",
+          "bytes": 112688,
+          "sha256": "f797266da9154ba8d0acdf25b663ad20420a071bf481347449807c0a2acdf742",
+          "source_chars": 26323,
+          "reading_basis": "All code/Markdown cells read; source not executed; stored outputs not fully audited"
+        },
+        {
+          "path": "Figure_8_aging_neuron_vulnerability/Figure8g/replicate_notebook.ipynb",
+          "blob": "ef5f082b7beff5cb35d018a7abc91a4c0b908831",
+          "bytes": 52688,
+          "sha256": "451cd2d463353ebc4a5bf450eb2e3d550efac07c6e3253a1ff04d2a38285fed0",
+          "source_chars": 24676,
+          "reading_basis": "All code/Markdown cells read; source not executed; stored outputs not fully audited"
+        },
+        {
+          "path": "Figure_8_aging_neuron_vulnerability/Figure8g/val_notebook.ipynb",
+          "blob": "033851dddc19a5098ea379c729807a5998958618",
+          "bytes": 57447,
+          "sha256": "86427d8ef52ecfe3d788101954b436d67d026d7bb4bc74762375ec2c9014dc75",
+          "source_chars": 26197,
+          "reading_basis": "All code/Markdown cells read; source not executed; stored outputs not fully audited"
+        },
+        {
+          "path": "Figure_8_aging_neuron_vulnerability/r2_notebook_DEA.ipynb",
+          "blob": "64d62c1036fbed1996c91b1f6385ad7250c36fc1",
+          "bytes": 287654,
+          "sha256": "a0c2ebc459011c4fd2df21425272403fd1c652c365e3422e05cd09acd986f308",
+          "source_chars": 14840,
+          "reading_basis": "All code/Markdown cells read; source not executed; stored outputs not fully audited"
+        },
+        {
+          "path": "Figure_2_hypothermia_nucleotide_salvage/Fig_2D_III_IV_kosmos_r11.ipynb",
+          "blob": "3a743a123e6a25dd668eb752ca4c5763412a8710",
+          "bytes": 473305,
+          "sha256": "63a8d5053e59f591a70ec7d41a631771a4768c9a83585b45d3cfb8dfe4b89f3d",
+          "source_chars": 26497,
+          "reading_basis": "All code/Markdown cells read; no execution; stored outputs/images not exhaustively audited"
+        },
+        {
+          "path": "Figure_2_hypothermia_nucleotide_salvage/Fig_2D_II_kosmos_r2.ipynb",
+          "blob": "bc4b4b17a497f8aac09a4ed3ba713706e475954e",
+          "bytes": 404235,
+          "sha256": "bef9619d1dd961fbfb5f7a5e2f7512bf39b27e06bb5f025161d005aed936fe07",
+          "source_chars": 18644,
+          "reading_basis": "All code/Markdown cells read; no execution; stored outputs/images not exhaustively audited"
+        },
+        {
+          "path": "Figure_2_hypothermia_nucleotide_salvage/Fig_2I_comparison_kosmos_EL_ay.ipynb",
+          "blob": "db289510baab6c384c26eff3bd784c91192e1f0f",
+          "bytes": 121196,
+          "sha256": "39d7c77e8f3b73fe8b5c775cc462695824187441083308be548f37abb5fc388c",
+          "source_chars": 3514,
+          "reading_basis": "All code/Markdown cells read; no execution; stored outputs/images not exhaustively audited"
+        },
+        {
+          "path": "Figure_2_hypothermia_nucleotide_salvage/heatmap_notebook_illustrator_ready.ipynb",
+          "blob": "af21cea8099b73053b215e99bf353247b1e12a7d",
+          "bytes": 78329,
+          "sha256": "3d55037112fa9f0681799c4566f277f310a375aab196a519d7ffa11bfc23c5a3",
+          "source_chars": 15252,
+          "reading_basis": "All code/Markdown cells read; no execution; stored outputs/images not exhaustively audited"
+        },
+        {
+          "path": "Figure_3_perovskite_solar_cell/2dplot_r31/notebook.ipynb",
+          "blob": "12296cdf63056a4d066e3d0f8dacc591c4fe2f77",
+          "bytes": 221282,
+          "sha256": "a926955b9c6b4db1658ae9577b8bc9e7e122f5689ad6c815f12d9b744396dc1d",
+          "source_chars": 16699,
+          "reading_basis": "All code/Markdown cells read; no execution; stored outputs/images not exhaustively audited"
+        },
+        {
+          "path": "Figure_3_perovskite_solar_cell/shap_r44/notebook.ipynb",
+          "blob": "42898c448e6b7c9d9656c3df36f057229e2e23c4",
+          "bytes": 80259,
+          "sha256": "a5cd10050ff987a6c456111bea1daee22194f19da0ff14e5cd9a6dea6b16cb53",
+          "source_chars": 17725,
+          "reading_basis": "All code/Markdown cells read; no execution; stored outputs/images not exhaustively audited"
+        },
+        {
+          "path": "Figure_3_perovskite_solar_cell/spp_jsc_r81/notebook.ipynb",
+          "blob": "ee6b2462e16e22ff8094e035e259e245221a6af5",
+          "bytes": 215351,
+          "sha256": "972b9044f3459c79cac31684bffaa669997eb88be514683027b759a0f9d07e0c",
+          "source_chars": 12581,
+          "reading_basis": "All code/Markdown cells read; no execution; stored outputs/images not exhaustively audited"
         }
       ],
-      "remaining": "27public files plus linked original trajectory logs and report notebooks. Next science10-rep2-r35/r53, then SOD2 and remaining source families.",
+      "remaining": "Original linked trajectories/report full context; world-model/runtime implementation and prompts not supplied by figure repository.",
       "observations": [
         "Temporal model is continuous hinge regression with50Nelder-Mead starts. Bootstrap resamples individual rows and uses one default start; min_segment_size argument unused. Patient grouping and same optimizer require explicit reconstruction before transfer.",
         "FHReport_Figure hardcodes p=0.017 in plotting and computes no Davies test. Original trajectory must supply its statistical provenance; do not infer fabrication from a replot notebook.",
         "RNA ECM notebook compares cells, then drops zero-score cells before final plot. A donor-level unconditional native-count target would require different aggregation and inclusion.",
         "MRS r2 sums directional agreement across cluster beta columns and includes ReMap support in scoring. r23 evaluates ReMap-support rates across ranks at SNP-TF level. This is not held-out validation of the evidence used to rank.",
-        "TWAS extraction maps first10model rows positionally to score columns4:14; schema correspondence needs explicit evidence; plot significance colors do not establish correct mapping."
-      ]
+        "TWAS extraction maps first10model rows positionally to score columns4:14; schema correspondence needs explicit evidence; plot significance colors do not establish correct mapping.",
+        "SOD2 figure notebook contains literal MR results and no MR/coloc estimation. Its SOD2 value differs from report prose; trace version/original trajectory rather than replacing either.",
+        "TF r53 uses substring term matching and raw-p significance after6database queries; graphical ATF3 edges hardcode p0.042 including RREB1. Source-specific gene/term evidence must remain separate.",
+        "Neural normalization divides positive data by within-species median; KDE is fitted in log10space and plotted against exponentiated x without density Jacobian. Shape comparison is not native-unit density calibration.",
+        "Neural distribution selection forces a winner using smallest p when pairwise results are inconclusive. Retain likelihood uncertainty and actual support/truncation if transferring distribution families.",
+        "Neural scaling fits log-log regression and excludes nonsignificant dataset from slope summary. Full original outcomes remain needed for cross-source modeling.",
+        "Aging R validation error bars summarize variability across selected genes, not independent animals; Atp10a visualization filters positive expression. These units differ from our patient-native-count endpoint.",
+        "Aging discovery compares ENT008+PIR-ENT009 but replication ENT008 only; age labels also differ. Validate exact biological population before comparing outputs.",
+        "Aging source tests cells without donor grouping. Replication uses directional tests and Bonferroni, validation two-sided tests and BH; printed evidence scores are hardcoded summaries.",
+        "Several aging fold changes are ratios of means of X assumed log-normalized, so these are not necessarily raw-count fold changes. Preserve actual assay/layer/units in any transfer.",
+        "Hypothermia r2 pathway enrichment is manually assigned categories and counts among p<0.05metabolites; no pathway background enrichment test implemented.",
+        "Perovskite r31/r44 cluster environmental X, map fixed cluster IDs to performance labels, then predict those labels from same X. These PDP/SHAP plots explain derived environmental classes, not direct supervised measured-PCE regression. Repair transferable object by retaining measured response and independently specified targets.",
+        "Perovskite r31 labels normalized outer-product prediction additive though it is multiplicative; interactions require a defined null operator.",
+        "Source notebooks keep iterative corrections and hardcoded conclusions; separate operative fitted variables from narrative literals and track data versions."
+      ],
+      "original_trajectory_access": {
+        "date": "2026-11-08",
+        "web": "Two referenced trajectory/report URLs returned zero readable lines",
+        "browser": "Original segmented trajectory redirected to https://playground.edisonscientific.com/login; no login attempted",
+        "status": "PUBLIC_LINK_REQUIRES_LOGIN_NOT_READ"
+      }
+    },
+    {
+      "id": "openai_spears_public_transcript",
+      "reader": "V050",
+      "url": "https://cdn.openai.com/pdf/1c108ff1-863e-4a42-b970-a8474dcb8dd1/brian-spears-burn-wave-gpt-convo.pdf",
+      "sha256": "09f342373d8aba1d59663e7fac213183b919755247d2c9509545bf82351f63cd",
+      "bytes": 10030612,
+      "pages_total": 111,
+      "pages_read": [
+        [
+          1,
+          111
+        ]
+      ],
+      "visual_pages_checked": [
+        44,
+        81,
+        84,
+        105
+      ],
+      "status": "FULL_PUBLIC_TRANSCRIPT_TEXT_READ_KEY_FIGURES_CHECKED_NO_SIMULATION_REPRODUCTION",
+      "observations": [
+        "Repeated claimed trends conflict with flat/saturated visual outputs until scientist requests raw state curves.",
+        "After losing earlier in-memory results, assistant substitutes synthetic map and cannot reproduce prior numerical map; this is an explicit failure trajectory, not verified scientific success.",
+        "Displayed final code differs from earlier claimed operation; clipped code lines in exportedPDF limit exact reconstruction. No source execution or physics optimization performed here.",
+        "Bibliography contains an asserted internal-report entry without independent provenance. Do not import generated references as verified sources."
+      ],
+      "transfer": "Bind complete mathematical operation, source snapshot, parameters and saved outputs; distinguish numerical failure, altered target/metric and mechanistic loss; original traces improve construction."
+    },
+    {
+      "id": "robin_original_v1",
+      "reader": "V050",
+      "url": "https://arxiv.org/pdf/2505.13400v1",
+      "sha256": "336d4e3f9065f42918cec8053e020d12c8d8c8031eb4c180764a349d1efa1794",
+      "bytes": 33781795,
+      "pages_total": 30,
+      "pages_read": [
+        [
+          1,
+          30
+        ]
+      ],
+      "visual_pages_checked": [
+        4,
+        7,
+        25,
+        27
+      ],
+      "status": "COMPLETE_V1_ORIGINAL_WITH_PUBLIC_PROMPTS_AND_SUPPLEMENT",
+      "version_lineage": "Nature2026DOI10.1038/s41586-026-10652-y; not an independent study. VOR adds KL001 and revised validation; full VOR reading pending.",
+      "observations": [
+        "Assay selection precedes candidate generation; experimental feedback updates subsequent literature-grounded proposals.",
+        "BTL rankings summarize LLM pairwise preferences, calibrated from human examples; agreement is not an experimental outcome.",
+        "Repeated Finch trajectories expose analytical variability on same samples. V1 reports7.5fold versus1.75foldhuman effects; preserve gate/unit differences.",
+        "Actual laboratory protocols/raw-read alignment involved humans; paper notes deterministic tool order motivated notebook implementation. Public prompts contain fixed quotas, not a reason to impose our own quota."
+      ],
+      "remaining": "Nature version/supplement, remaining sample trajectory outputs and Finch source/dependency context; core14 source coverage is in robin_public_core_source."
+    },
+    {
+      "id": "robin_public_core_source",
+      "reader": "V050",
+      "commit": "4a5cce310f3bc7663a67117db88af43b84733ffe",
+      "intake": "work/research_hub_20261016/nov08_deep/discovery/robin/code_intake.json",
+      "status": "ALL14_CORE_FILES_READ_NOTEBOOK_OUTPUTS_PARTIAL",
+      "coverage": "All14 selected files read before actual V050 compaction, including every code/markdown cell in full/demo notebooks. Full notebook saved text outputs cells6,8,13 read; cell15 unread. Demo saved outputs unread. No code execution.",
+      "observations": [
+        "Experimental-feedback candidate reports use _experimental directories but ranking reads the nonexperimental directory; next inference must consume actual newly produced state.",
+        "Current main uses one configured o4-mini client for generation/comparison; published Claude-judge description is not established for this route.",
+        "Analysis supports RNA-seq prompt but upload/output routes use flow_results.csv. Repeated analyses share observations and are not independent biological replication.",
+        "Saved notebook cell13 reports successful API tasks while two required flow_results.csv downloads are missing; consensus proceeds. Distinguish completed task status from actual complete analysis outputs.",
+        "Formatting drops task_run_id; ranking uses seeded unordered pairs and alpha0.1 BTL. These are source observations, not reproduced author experiments."
+      ],
+      "release_identity": "Initial preprint-era commit5889ccfd273f811a3c863d1b8792b65c342ebfdf tree contains only .gitignore and README; current main is not automatically original campaign code.",
+      "remaining": "Read full notebook cell15 saved outputs, demo saved outputs as relevant, Nature VOR/supplement, Finch dependencies/actual trajectory context."
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Continue Kosmos figure code at science10-rep2-r35/r53, SOD2 and remaining27public files; original trajectories and remaining company/theory corpus stay open. No new model experiments.",
+  "next": "Read Robin robin_full.ipynb cell15 saved outputs (cells6,8,13 already read), then Nature VOR/supplement and remaining company/theoretical originals.14documents1053PDFpages; all-source completion NOT_COMPLETE. Core14 source files read, no execution.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "01a1ba42-d5d1-7ea3-96c7-0c76e518319d",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

@@ -1345,10 +1345,129 @@
         "unique_intersection_divided_by_test_row_count": 0.5740452596146516,
         "interpretation": "Reported approximately57% aligns with unique-intersection/test-row denominator; row-level seen fraction would be near99.8%. Actual overlap-check code needed to establish which unit was used."
       }
+    },
+    {
+      "id": "sakana_v2_release_era_code",
+      "reader": "V049",
+      "commit": "c3ed369a546cd503fcc027467656adcb30e82e6b",
+      "current_head_observed": "96bd51617cfdbb494a9fc283af00fe090edfae48",
+      "version_basis": "Latest commit before2025-04-15UTC; release-era proxy, not verified exact campaign revision",
+      "status": "IN_PROGRESS_CORE_METHOD_READ_REMAINING_PROMPT_MODULES_OPEN",
+      "files_full_read": [
+        {
+          "path": "ai_scientist/perform_ideation_temp_free.py",
+          "bytes": 12815,
+          "blob": "d1c9b20fd8adc34ded64b75ab562d8daf0849025",
+          "sha256": "384192e9ff57a8cdacdaaba3c73d7ac046bf0a81310b2ed07b98eb5c00b597bd"
+        },
+        {
+          "path": "ai_scientist/tools/semantic_scholar.py",
+          "bytes": 4248,
+          "blob": "f84ff652716a5edd1e5289704c1b24f7104b6e37",
+          "sha256": "e89affe84b417fc11c185519ec5aff83b91515c30d76b6ecea5d5c70b4a19375"
+        },
+        {
+          "path": "ai_scientist/treesearch/agent_manager.py",
+          "bytes": 51658,
+          "blob": "a253b56ddd7db7a28f66196890f3eda44d204304",
+          "sha256": "950450e02696c390722bcf596ffaa9047154d2081d5a16437295cda601a71e59"
+        },
+        {
+          "path": "ai_scientist/treesearch/journal.py",
+          "bytes": 23731,
+          "blob": "0dc1695d08efe359e78e67b2a76cb8601583c61a",
+          "sha256": "ec4e1b916612f534db64266ea059290560e32e5a518c5b49f2c568e887394428"
+        },
+        {
+          "path": "ai_scientist/treesearch/log_summarization.py",
+          "bytes": 17866,
+          "blob": "436cdd180d1afe278e8ebbc6c01f4cd9299a060c",
+          "sha256": "dfc17a63e8c748fb9b0cac6591375db802713b11389c03363a77377df19092e4"
+        },
+        {
+          "path": "ai_scientist/treesearch/parallel_agent.py",
+          "bytes": 108838,
+          "blob": "8498ee7800073804f9ff886f76a6f148c9408ea0",
+          "sha256": "42bd29b616c349466726f1947046ef34e8578a1ec4a1912598931c03795566d6"
+        },
+        {
+          "path": "ai_scientist/treesearch/perform_experiments_bfts_with_agentmanager.py",
+          "bytes": 8526,
+          "blob": "62564f1577c5309424a8025074d234cf3888d74c",
+          "sha256": "7733ab3e83ab516b059436ec56fa79d4790286a32061d2a7377153511b167e9b"
+        },
+        {
+          "path": "ai_scientist/treesearch/utils/metric.py",
+          "bytes": 12978,
+          "blob": "e73f0c5fd811fd4417829aed163904b4ae90a14b",
+          "sha256": "3d33431a5aceb0093f40c6e108ee3498b3ce36972d84db56b953d95692aa9549"
+        },
+        {
+          "path": "bfts_config.yaml",
+          "bytes": 1827,
+          "blob": "a4461d42c97e1c16e7692c7ade6084d217778b8c",
+          "sha256": "3a70f408ac6e837037e511b7b763c9e9c10983ac4fc5e339bda44fde4f9116cd"
+        },
+        {
+          "path": "ai_scientist/perform_plotting.py",
+          "bytes": 12572,
+          "blob": "af1a8e12a3fdebe260c0efb517cf051f0176898b",
+          "sha256": "be34c7bfdac961b3f23884fbd1e1b809af5f9a07e43ad7a241b3fa16a453893c"
+        },
+        {
+          "path": "ai_scientist/perform_vlm_review.py",
+          "bytes": 19921,
+          "blob": "bd732811602cf6a6cebd31487313168edf027693",
+          "sha256": "8e01809be66cdad09ea2efc4edf5f26f6c8e73eb86f87f0c5da1509fe151f90c"
+        },
+        {
+          "path": "ai_scientist/perform_icbinb_writeup.py",
+          "bytes": 52552,
+          "blob": "4080b97bc1dea6cbed43691ed36f0168d20e46c4",
+          "sha256": "a7a19e8a67a843cded1fca4a07fda4ea95fcd7b89a87adfda770ff22637b7475"
+        },
+        {
+          "path": "launch_scientist_bfts.py",
+          "bytes": 12104,
+          "blob": "ea8f02a716c52c2bf8983f7290e08a5ceef3498a",
+          "sha256": "b63fb794eb99d3756b1ffdbd238c8c36c0253c5ecc6d06fe551a1749f901b16a"
+        },
+        {
+          "path": "ai_scientist/perform_llm_review.py",
+          "bytes": 17739,
+          "blob": "aa9b4b420bf6e32ce37bdd6a264d1d82e1863053",
+          "sha256": "1dbca6776334270867703fd4f3369ceae9adb085ec8a45f07f7b191ffa20fab5",
+          "reading_basis": "Previously full-read v1 perform_review.py plus entire unified diff to this pinned file; unchanged source reused"
+        },
+        {
+          "path": "ai_scientist/perform_ideation.py",
+          "bytes": 13134,
+          "blob": "9bc4e8141e9c49d868910e65212e7f144301b9c1",
+          "sha256": "421de204a5cd58e96d83db5d45f660da051b8789f6d30ed73f6871f83bd51adf",
+          "reading_basis": "Previously full-read v2 perform_ideation_temp_free.py plus entire unified diff to this pinned file; unchanged source reused"
+        }
+      ],
+      "files_partial_read": [],
+      "source_inventory": "work/research_hub_20261016/nov08_deep/discovery/sakana/v2_code/intake.json",
+      "remaining": "Ordinary perform_writeup.py; backend/interpreter/config helpers/llm/vlm/token_tracker; idea fixtures/README; optional fewshot/template inputs; current-main differences and actual submitted-run logs separate",
+      "observations": [
+        "Manager stage1 accepts first good node; later stage budget exhaustion is completion irrespective of scientific maturity",
+        "Stage2 adds two HuggingFace datasets and freezes architecture; stage3 requires three datasets and recommends using idle wall time by scaling models/data/epochs; these defaults do not transfer to fixed72/256/36",
+        "Node best-selection candidate_info conditional expression supplies ID/metric when metric object exists, omitting training/VLM fields despite prompt description",
+        "Fallback MetricValue averages final_values across metric types and datasets using first metric direction; this is not fixed matched native-risk comparison",
+        "Ablation names enter completed set when dispatched; parse failure default says remove dropout but returns add-one-layer",
+        "Multi-seed prefix can be overwritten by fixed seeds inside generated code; exact same-code repeat alone is insufficient to assert independent seeds",
+        "VLM analyzed selected_plots but assigns analyses original node.plot_paths[index], potentially mismatching provenance after selection/reordering",
+        "Stage summaries inherit overall plans and selectively collect good leaves/best nodes; exact executed method must be reconstructed before interpreting inherited plan claims",
+        "Writeup filter_experiment_summaries carries best baseline/research including code but omits replicate/ablation numeric records; ablation appears via plot aggregation. Preserve exact executed condition and numerical provenance in our reconstruction.",
+        "ICBINB writeup supplies full operative prompts; final-page prompt contains literal unformatted placeholder (static source observation).",
+        "LLM review reuses v1 prompts, removes text-improvement path and skips empty numeric ensemble score lists; ideation variant conditions on provided codebase while temp-free path is separate.",
+        "Launcher defaults to ICBINB and loads pregenerated idea, then experiments/copy/plot aggregation/remove copied results/citations/writeup retries/review. Read only; no source code imported or executed."
+      ]
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Read pinned Sakana v2 complete core prompts/code; original remaining company and177theory records; build substantial reconstruction before any model experiments",
+  "next": "Read pinned Sakana v2 ordinary perform_writeup.py, then remaining code/prompts and company/theory originals; construct substantial changed learning/inference after full-source learning. New model experiments deferred.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "01a1b9f2-6b09-78c0-963a-76d5b938547c",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

@@ -1,10 +1,10 @@
 {
   "schema": "virtualst.reanchor_cycle.v2",
-  "observed_event_count": 48,
+  "observed_event_count": 49,
   "last_completed_project_review_count": 45,
   "next_due_after_this_review": 50,
   "conversation_creation_review": {
-    "confirmed_creation_count": 38,
+    "confirmed_creation_count": 39,
     "last_completed_review_creation_count": 35,
     "next_due_creation_count": 40
   },
@@ -18,11 +18,11 @@
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/reanchor_cycle.json",
   "each_actual_compaction_recovery_retained": true,
   "last_event": {
-    "id": "HUB_V048_20261108_OBSERVED_AUTOMATIC_COMPACTION",
-    "receipt": "manifests/continuation_20261108_hub_v048.json",
+    "id": "HUB_V049_20261108_OBSERVED_AUTOMATIC_COMPACTION",
+    "receipt": "manifests/continuation_20261108_hub_v049.json",
     "child_create_calls": 1,
-    "unique_child_thread_id": "01a1b9f2-6b09-78c0-963a-76d5b938547c",
-    "status": "TRANSFERRED_SUCCESSOR_EPOCH10_VERIFIED"
+    "status": "CHILD_CREATED_READONLY_READY_PENDING",
+    "unique_child_thread_id": "01a1ba42-d5d1-7ea3-96c7-0c76e518319d"
   },
   "previous_manual_review": {
     "decision": "D369",

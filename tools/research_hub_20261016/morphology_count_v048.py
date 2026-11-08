@@ -107,7 +107,7 @@ def predict_saved(path, tokens, weights):
 
 def sample_joint(distributions, counts, masks, prior_mean, *, programs=2,
                  profile_shape=1., mapping_concentration=1., burn=500, draws=2000,
-                 seed=405, models=None):
+                 seed=405, models=None, allocator=allocate_counts):
     models=model_prior() if models is None else models
     sizes=[len(s) for s in distributions]
     s=np.concatenate(distributions).astype(float)
@@ -125,7 +125,7 @@ def sample_joint(distributions, counts, masks, prior_mean, *, programs=2,
     total=np.stack([y[group==d].sum(0) for d in range(D)])
     response=[];theta_sum=np.zeros_like(theta);W_sum=np.zeros_like(W);prob_sum=np.zeros(len(models))
     for iteration in range(burn+draws):
-        n_rg,n_vr=allocate_counts(s,W,theta,y,mask,rng)
+        n_rg,n_vr=allocator(s,W,theta,y,mask,rng)
         q=s@W;mu=q@theta
         intensity=np.stack([(mask[group==d]*mu[group==d]).sum(0) for d in range(D)])
         logp=np.array([np.log(m['prior'])+activity_log_factor(total,intensity,m) for m in models])

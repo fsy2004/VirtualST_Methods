@@ -165,3 +165,15 @@ Direct user states that many failed attempts may reflect inadequate construction
 ## D396 / 2026-10-29 / Current role and two-outcome authority
 
 Latest direct user supersedes earlier routing: Sol/high organizes, implements and verifies; Astra/low develops deep innovation; Terra/high is optional for evidenced visual/computer-use/writing tasks. PLAN19.0 and WORK_PACKAGES_D396.md organize molecular-mechanism construction and substantive paradigm improvement with minimal real >=20% matched-control evidence. Learn original OpenAI/Claude discovery practice, recover historical failures with explicit read depth, and use independent complete subproblems and constructive repairs before concentrated real validation. Existing information, resource, provenance and single-owner boundaries persist.
+
+
+## Current source-learning application / V053 / 2026-11-08
+The innovation-first/equal-goal rule now informs a measure-equivariant contextual
+image operation with explicit response integration and stability. Distinguish
+permutation invariance, duplication with split statistical weight, and physical
+capture units when constructing that operation. Preserve the useful source
+mechanism while repairing concrete algebra/curvature/implementation discrepancies.
+Universal representation, worst-case approximation and patient native prediction
+are different evidence targets. Exact derivations and source coverage live in
+morphology_count_v048.md and learning_progress_v048.json; full-source learning
+and substantial integrated reconstruction still precede new model experiments.

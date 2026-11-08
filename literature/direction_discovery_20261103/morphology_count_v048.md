@@ -375,3 +375,86 @@ selected. It needs per-step score evaluation; squared-norm downdates alone no
 longer implement it. Source-balanced scaling and parameters must be learned or
 fixed inside fitting information. This is an open dictionary option for the
 whole reconstruction, not a claim of better tissue representation or count MSE.
+
+
+## Measure-equivariant contextual image operation / V053
+
+Deep Sets1703.06114v3, all29pages and rendered figures/tables, provides explicit
+invariant pooling, equivariant layers and conditional set processing. Its
+fixed-cardinality representation results do not themselves prove correctness
+for a weighted empirical image distribution. Define that object directly:
+nu=sum_t w_t delta_(x_t), w_t>=0, sum_t w_t=1. Starting with a fixed saved
+feature map z_0(x), form
+
+    m_l(nu)=integral z_l(x;nu) dnu(x),
+    z_(l+1)(x;nu)=sigma_l(A_l z_l(x;nu)+C_l m_l(nu)+b_l),
+    s_v(nu)=integral softmax_v(D z_L(x;nu)+a) dnu(x).
+
+Induction shows that every m_l, z_l and final simplex s depends only on nu:
+reordering points or splitting any weight among identical copies changes none
+of them. Unlike the independent-token dictionary, a token's molecular-program
+assignment can now depend on the rest of the image distribution through m_l.
+This supplies a complete deterministic contextual representation option; source
+or query RNA is absent. Mean-only/max-only and noncontextual alternatives serve
+as distinct controls because they preserve different distributional information.
+
+There are two coherent deployment constructions to resolve after full learning.
+If this image operation is learned using fitting H alone and then fixed, the
+current joint molecular learner retains deployment s(nu) E[W theta]. If its
+parameters psi are jointly uncertain with molecular parameters, the response is
+E[s_psi(nu) W theta], which generally cannot be saved as a single mean response
+matrix. A finite retained ensemble of (psi,W theta) defines saved-only H inference;
+its averaging error/cost must be included. Replacing it by E[s_psi] E[W theta]
+would discard the dependence we already demonstrated matters. This is a concrete
+whole-operation choice, not a release for model experiments.
+
+For the fixed-size scalar source theorem, retain Newton's exact recurrence
+k e_k=sum_(j=1..k)(-1)^(j-1)e_(k-j) p_j, e_0=1; it repairs the printed determinant
+formula for orders>=3. Equality of power sums then identifies the root multiset.
+On the sorted compact domain, a continuous injective map into Euclidean space
+has a continuous inverse on its image. This establishes the intended embedding
+argument without importing an incorrect displayed coefficient formula. It gives
+no finite-dictionary identifiability claim for the current weighted image law.
+
+
+## Contextual distribution stability / V053
+
+Wagstaff2019 main8/supplement6pages and2022JMLR56pages, including full proofs,
+were read as one extended lineage. The2022 result distinguishes exact max
+representation from its one-dimensional log-sum-exp approximation, and constructs
+an alternating sorted-coordinate target whose low-dimensional sum-decomposition
+has worst-case error at least half its range. This is a statement about universal
+function classes, not a lower bound on this task's patient MSE. It supports making
+our restricted target and information-preserving interactions explicit rather
+than increasing width solely to meet an unrelated universality condition.
+
+For the contextual measure map above, a task-specific stability result follows
+without a universal approximation claim. Fix its saved parameters and let z_0 be
+L_0-Lipschitz on the image feature domain. Suppose sigma_l is c_l-Lipschitz. Let
+W1(nu,nu_prime) be the Wasserstein-1 distance for Euclidean feature cost, with
+finite first moments. Define L_l as a uniform Lipschitz constant in x and T_l
+as the constant for changing the measure at fixed x. Initially T_0=0. Coupling
+the two measures and adding/subtracting z_l(x_prime;nu) gives
+
+    ||m_l(nu)-m_l(nu_prime)|| <= (L_l+T_l) W1(nu,nu_prime).
+
+The contextual layer therefore admits the recursion
+
+    L_(l+1) = c_l ||A_l|| L_l,
+    T_(l+1) = c_l [||A_l|| T_l + ||C_l|| (L_l+T_l)].
+
+All matrix norms are spectral and vector norms Euclidean. The softmax Jacobian
+has spectral norm at most1/2, so its integrated simplex response satisfies
+
+    ||s(nu)-s(nu_prime)|| <= 0.5 ||D|| (L_L+T_L) W1(nu,nu_prime).
+
+For a fixed saved molecular response column B_:g, subtract any constant a_g
+because both simplex vectors sum to1. Multiplying the preceding bound by
+||B_:g-a_g*1|| yields a bound on native mean prediction change. The mean of
+B_:g minimizes this Euclidean factor. For a finite joint posterior ensemble,
+apply this bound state by state and average the bounds; no factorization of
+representation and molecular uncertainty is needed. Exact duplicate-weight
+splitting gives the same measure and hence zero change. This provides explicit
+representation/context/response sensitivity, not an estimate of actual patient
+shift or a performance gain. Learning the contextual map and selecting its
+finite fitting operation remain part of the substantial reconstruction.

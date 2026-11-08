@@ -1772,6 +1772,55 @@
           "sha256": "daa9a056ca00730d6318fc12f6587cb420c31b8c0426b3b851c993731e47c270",
           "reader": "V052",
           "reading_basis": "Entire normalized text0:59281 read in four contiguous segments; no execution"
+        },
+        {
+          "path": "zeta23/Zeta23/FromPNTPlus/Mertens.lean",
+          "blob": "fa1774ae9ecb334b91d963bbfdadd6ead018e022",
+          "bytes": 8726,
+          "sha256": "8df79fab65cdc6b9f28c4f2e5f39e0d8d284ac17ac4e06b3cb1f5d4cb8ae3be4",
+          "reader": "V053"
+        },
+        {
+          "path": "zeta23/Zeta23/MV/EigenIdentity.lean",
+          "blob": "416af410b7c55fb0e5208ea1a66c9e531ab4f651",
+          "bytes": 10053,
+          "sha256": "e5fa5981760e91aaf277d9122bd63b71cd42004cb1a062cdfe3f82c0bebe3e36",
+          "reader": "V053"
+        },
+        {
+          "path": "zeta23/Zeta23/MV/Quadratic.lean",
+          "blob": "413ebcc32145e53d933c64c1a39b51396b46a0c3",
+          "bytes": 10823,
+          "sha256": "ac0f2fbdde09b867649f3140703085b74041b06cca20ef736aedf5d310858f88",
+          "reader": "V053"
+        },
+        {
+          "path": "zeta23/Zeta23/MV/Spacing.lean",
+          "blob": "d1dc640c83577c69f29c1e55e9581e5e13a2c40a",
+          "bytes": 27911,
+          "sha256": "2a5ef294bdf97c606bdb01d60d90425b0580dbca8d0a7b6cf4f5c5bfb9858626",
+          "reader": "V053"
+        },
+        {
+          "path": "zeta23/Zeta23/PiFacts.lean",
+          "blob": "cfc6ff9dc2649b5928f3bbed3e2fbcc702bc3b71",
+          "bytes": 20425,
+          "sha256": "aa9fba24f9eb8583266fad5442de94fcdce2767be65d5cbe11a4960b744039f8",
+          "reader": "V053"
+        },
+        {
+          "path": "zeta23/Zeta23/PrimeSideB/Concrete.lean",
+          "blob": "3a3642f991c3ec1a1c56344e77fd7e7689e5dc4b",
+          "bytes": 4708,
+          "sha256": "5e10180dd43ce19821d3522f9090478566c8369d0b54cb5f9804957d95b3565e",
+          "reader": "V053"
+        },
+        {
+          "path": "zeta23/Zeta23/PrimeSideA.lean",
+          "blob": "86845fc27b863a2b3c433d644666cb46aa375705",
+          "bytes": 27296,
+          "sha256": "2a9034d661f2133429bd51081e30ff93ff29539bc62fae560d95b210dd38cfe3",
+          "reader": "V053"
         }
       ],
       "partial_files": [],
@@ -1781,18 +1830,11 @@
       "audit_limit": "Read author historical logs including real and stub-sandbox/nanoda-off runs and later full runs; no independent local reproduction",
       "V050_counterexample_and_repair": "Weyl file comment equates linfty operator norm of Hermitian matrix to max absolute eigenvalue. This equality is false: [[1,1],[1,-1]] has maximum absolute row sum2 and Euclidean spectral norm sqrt2. The actual theorem assumes an eigenvalue bound directly and is unaffected by that comment. Transfer uses explicit Euclidean operator norm or a valid upper bound, never interchangeable norm notation.",
       "internal_source_intake": "work/research_hub_20261016/nov08_deep/discovery/formal_math/internal_lean_intake.json",
-      "internal_source_intake_status": "130of326Lean files acquired/blob verified;196missing; no live downloader",
+      "internal_source_intake_status": "162of326Lean files acquired/blob verified; no live downloader",
       "V051_transfer": "ExplicitFormula proves normalization/sign dictionary and uses separate absolute integrability bridge. Fourier twice integration by parts supplies inverse-square decay; Gamma series via locally uniform product convergence justifies log differentiation. Monotonicity/tail bounds are derived from summable terms, not assumed from numeric convergence. For our Bayesian count inference, establish proper posterior and deployed-response moments before exchanging expectations/marginalization; precision of computation remains separate from patient uncertainty.",
       "V052_transfer": "Effective replaces existential links with named rational constants and separate small/large-domain arguments. StrongPNTPrefix constructs zero-free Blaschke quotient and logarithm before a derivative bound. Residue calculus explicitly restricts its limUnder residue to simple poles, proves normal-form and boundary-integral equivalence, then sums finite principal parts. GammaChi tracks conductor cancellation and uniform constants across allowed parities/moduli. Transfer: preserve mathematical object and domain when normalizing posterior moments; bound denominator and response numerators separately before reporting finite prediction precision. ZetaBounds establishes Euler-Maclaurin integral derivatives through a local integrable log-weighted envelope before analytic continuation and upper/lower bounds. Its totalized inverse bound alone does not prove nonvanishing; the separate positive lower bound does. Posterior response sensitivities likewise need a nonzero normalizer and dominated derivatives. ThmE separates abstract PaperInputsChi from proofs realizing those hypotheses; IntMuChi cancels log q analytically and controls shifted second moments by the actual main scale. Imported rectangle geometry, additive tactic, first-order Euler-Maclaurin and Fourier decay files fully read. MV derives a bilinear bound by polarization and balancing scale with factor2 relative to a diagonal bound; Sobolev proves cutoff approximation with derivative integrability and an explicit dominating function. Final wrappers distinguish hypotheses carried by an abstract theorem from downstream proofs that discharge them. Assembly tracks tilde versus hat matrix units and finite perturbation losses before asymptotic wrappers; ZeroSide separates distinct indices, multiplicities and conjugate-pair blocks. Our exact positive/simplex two-state witness shows E[W theta] can exceed each state rank, motivating a full direct-response comparator rather than a rank-limited product-of-means control. Theorem D/E multiplicity wrappers retain the c=2/c=3 rank-trace inequalities and changed error coefficients; weaker Cauchy-Schwarz exports remain separate from multiplicity-aware constants. The concrete bridges instantiate every LocalHyps/Facts field for actual taper data before reusing abstract assembly, with constants and normalization identities retained. Eigen/Duality use a Hermitian transform of a skew kernel and Euclidean norm identities; their weighted Hilbert constants are sufficient rather than sharp. Poisson summation proof constructs a compactly supported convolution whose Fourier transform is the sampled-product kernel, proves product integrability before Fubini, and establishes summability by inverse-square decay. D/DE endgames require the actual window realization and a strictly positive ratio limit; MainChi separates common archimedean terms and conjugated-character prime legs before reassembly. Chebyshev uses Abel summation plus a nonnegative proper-prime-power defect controlled by a summable/telescoping majorant; explicit constants are retained before asymptotics. This is full source reading, not independent theorem compilation.",
       "unread_direct_internal_imports": [
-        "zeta23/Zeta23/FromPNTPlus/Mertens.lean",
-        "zeta23/Zeta23/MV/EigenIdentity.lean",
-        "zeta23/Zeta23/MV/Quadratic.lean",
-        "zeta23/Zeta23/MV/Spacing.lean",
-        "zeta23/Zeta23/PiFacts.lean",
-        "zeta23/Zeta23/PrimeSideA.lean",
         "zeta23/Zeta23/PrimeSideB.lean",
-        "zeta23/Zeta23/PrimeSideB/Concrete.lean",
         "zeta23/Zeta23/PrimeSideB/PP.lean",
         "zeta23/Zeta23/Taper/Basic.lean",
         "zeta23/Zeta23/Taper/Decay.lean",
@@ -1818,7 +1860,8 @@
         "zeta23/Zeta23/ThmE/SeamL.lean",
         "zeta23/Zeta23/ThmE/Statement.lean",
         "zeta23/Zeta23/ThmE/TracesChi.lean"
-      ]
+      ],
+      "V053_transfer": "Mertens port separates exact floor/divisor identities from explicit remainder bounds and imports only the proved finite region; local Euler-Maclaurin dependency already read. Concrete normalization and finite approximation errors remain explicit in our distribution-response construction. EigenIdentity derives exact off-diagonal cancellation from conjugate eigen-relations before bounding. Spacing integrates over disjoint intervals away from poles to obtain explicit9/27/36constants; Quadratic combines them by Cauchy-Schwarz and a scalar quadratic inequality to get73. Constants are sufficient, not empirical optimum; no Lean replay. PiFacts constructs explicit pole-density bounds and thresholds, while PrimeSideA separates uniform local hypotheses from fixed-lambda error constants and records that weaker uniformity relative to the paper. Concrete bridges explicitly discharge parameter/data identities; an abstract conditional theorem is not a completed concrete application."
     },
     {
       "id": "alphaevolve_mathematical_results_notebook",
@@ -4532,7 +4575,7 @@
         "Sparse positive allocations coexist with a full exposure term (sum theta)^T(sum beta). Calling the likelihood nonzero-only does not authorize dropping observed-zero exposure or treating missing entries as zero.",
         "Our derivation: xi~Gamma(a_prime,lambda) and theta|xi~Gamma(a,xi) gives beta-prime-type marginal with finite positive p-moment iff p<a_prime. The paper setting a_prime=.3 has infinite unconditional preference mean; this alone makes no claim about a fitted posterior. Mean-field finite Gamma moments do not prove exact posterior moments."
       ],
-      "remaining": "Pinned author hgaprec operative code reading underway; no reproduction. All wider theoretical and company source gaps remain open.",
+      "remaining": "Pinned author operative source/runner completed in hpf2015_author_code; no reproduction. Wider theoretical/company source gaps remain.",
       "transfer": "Retain sparse superposition and hierarchical sharing, while specifying a prior with the native prediction moments required and preserving masks/exposure. Decide rate-mixture versus positive-mean hierarchy as part of full reconstruction."
     },
     {
@@ -4752,10 +4795,280 @@
         "Published Lemma7 bounds projected discarded block by sqrt(k)*epsilon_bar; Theorem3 sufficient noise scales1/sqrt(r-1) rather than1/(r-1).",
         "Published comparison updates Hottopixx duplicate assumptions/error bounds; preprint reconstruction Theorem4 removed and outlier theorem renumbered4. Tables3/5 revised; study is one lineage."
       ]
+    },
+    {
+      "id": "deepsets2017_full_original",
+      "reader": "V053",
+      "status": "V3_ALL29PAGES_ALL34PINNED_SOURCE_NOTEBOOK_LICENSE_READ",
+      "source": {
+        "url": "https://arxiv.org/pdf/1703.06114v3",
+        "bytes": 5354924,
+        "sha256": "b72a01cc43b222ea9e5808e10135c55c63444546b4c9f29cbe8e9abed9f7ea70",
+        "pages": 29
+      },
+      "coverage": "All29pages text including AppendicesA-I; all15figures and6tables visually inspected, equations12/17/27-32 and equivariance proof inspected in pixels.",
+      "code_commit": "8b90fe08af08a5e3bb03b18e0ca162faa48ec4fd",
+      "files_full_read": [
+        {
+          "path": "DigitSum/README.md",
+          "blob": "9b0ea1b45944933a239afa86e8ddf1d56271f99d",
+          "bytes": 1471,
+          "sha256": "872e8743850c8486d10a41ecdd72068919af449b60fd8ddd86b91cca1099e1dc"
+        },
+        {
+          "path": "DigitSum/generate.sh",
+          "blob": "ad96fa47bc1e55fae4920b38bd235f0574391500",
+          "bytes": 335,
+          "sha256": "d9eda14f30dd7cc3fdb134717abe153c24fc989836e5ae940860c1ef5e9895eb"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "PointClouds/README.md",
+          "blob": "1697eb32343886fadee89266a1a66ffbec8f6fab",
+          "bytes": 1538,
+          "sha256": "76aa4dec6cbc6070bd1552252eefd80a7b0e4f90fc336711cdc8c363e73046e0"
+        },
+        {
+          "path": "PointClouds/classifier.py",
+          "blob": "9f2ef9cdc368600d3c89be37c04b73110d71e131",
+          "bytes": 5178,
+          "sha256": "7f9ca297ec96b45978428ffbbb14aa3e5d87c51c3498a1b2ee275a90abf82736"
+        },
+        {
+          "path": "PointClouds/modelnet.py",
+          "blob": "e8a75031032ec436f3a51fe773eafa5b1fdf7fc5",
+          "bytes": 3571,
+          "sha256": "bb9544977404a639ecb773336cf6ea949431d62bacdb0255d7bd0388004861b2"
+        },
+        {
+          "path": "PointClouds/run.py",
+          "blob": "a10cf0be91fcf78bfb452109d2473a88d7f4bb6f",
+          "bytes": 3663,
+          "sha256": "b69d1af53b9fd3a3112075bdcc81dd7cf6c339a57baa76974a7d0c350ab1fd83"
+        },
+        {
+          "path": "PopStats/README.md",
+          "blob": "19d978dfac69096d8bd27c28ce1a8402977a0f67",
+          "bytes": 1061,
+          "sha256": "f6eceeb2fa9ec6fdec1faf5f0788f742a944f2a61b9408787127de7dcd2debbf"
+        },
+        {
+          "path": "PopStats/generator/generate.sh",
+          "blob": "d76088441e15bbd30751e1f6ee001a65534a4d0b",
+          "bytes": 138,
+          "sha256": "ed7b1c01a51accd40d424d525f7ada02c30de9e383d4aff5a7c548b1cb3c796d"
+        },
+        {
+          "path": "PopStats/generator/generate_dataset.m",
+          "blob": "27c1c7fd1c0c8fa23de52015520278056aa8c732",
+          "bytes": 1193,
+          "sha256": "823373a565f65f7cd7b57132cbb714450cfaa777818609ef8fe83d53433d428f"
+        },
+        {
+          "path": "PopStats/generator/generate_task1_dataset.m",
+          "blob": "192e39adfed3b8af8ee1af6f95bb647277aff8c4",
+          "bytes": 1268,
+          "sha256": "3ead3ef19414ad4d0060cb886aee6c00bef8d78b05243ac981e9409d7c7704dd"
+        },
+        {
+          "path": "PopStats/generator/generate_task2_dataset.m",
+          "blob": "b71ef0788163574029788cdd30568a9b3bf5a06a",
+          "bytes": 1545,
+          "sha256": "7ca29478b90403c37ed0b05847463e8cab2f1fec00095b74698f95114781eb16"
+        },
+        {
+          "path": "PopStats/generator/generate_task3_dataset.m",
+          "blob": "882afbde26634bb3a0a60abd82006ff95dd47981",
+          "bytes": 1521,
+          "sha256": "9e411684f373367d0e297c1abd7e3a8a177a2b43a270851c4652b3dea424613c"
+        },
+        {
+          "path": "PopStats/generator/generate_task4_dataset.m",
+          "blob": "167cd6cd9c988308437996e0d7003edebcb61ce0",
+          "bytes": 1129,
+          "sha256": "09141bf3865dfdc46527003c76901712a46fb3b0eb532e158232c35e0cb655da"
+        },
+        {
+          "path": "PopStats/loader.py",
+          "blob": "f88e57f5c4de49bc0cfc732a638ce931b9ee319b",
+          "bytes": 1713,
+          "sha256": "05eb3fe8fdfc9f38f27542ad9c75e5f4b24fb208c5e3bba1b217f8f06d9a40c9"
+        },
+        {
+          "path": "PopStats/model.py",
+          "blob": "3cab6edbdf96d3defe19f4b9af80084781516a8f",
+          "bytes": 6881,
+          "sha256": "bfba069e93abbe9655c8d9da30999b2075e657bf35c8ee2f35eaf78c6458e6ef"
+        },
+        {
+          "path": "PopStats/trainer.py",
+          "blob": "6f2e9cffc2af41fefd16f048747d8964c73603e9",
+          "bytes": 7211,
+          "sha256": "107febd75add4faab1c9e0fa7a63ac81dcd85aae144099f4ee6dd3276b9e658d"
+        },
+        {
+          "path": "README.md",
+          "blob": "eef1d08e3db3410fd2350701f34bab2c2e904c56",
+          "bytes": 2107,
+          "sha256": "f5203ae8a1e128e7cadb885d49c637a575e1d769e4d417de18c4e0eafab37822"
+        },
+        {
+          "path": "SetExpansion/README.md",
+          "blob": "7ae9095d422e1130dc465be32ccd99ab2de748c0",
+          "bytes": 1102,
+          "sha256": "4fe67f23d86ed0593899224af0828e88f61cb2e423b378ddb329768e8049c332"
+        },
+        {
+          "path": "SetExpansion/eval_trained_model.sh",
+          "blob": "d7d81cdfc3651b42e34a3ac68eec5b361369d2c9",
+          "bytes": 727,
+          "sha256": "f40d427206a0147753764f66affe36dfbfafa480c16c101bc3179766fc742aee"
+        },
+        {
+          "path": "SetExpansion/loader/__init__.py",
+          "blob": "0bead991e147a12ff9960b4f78269ac48f6ed5c1",
+          "bytes": 32,
+          "sha256": "480573bd72755af6f8076b3a988897a9bc5366dcec198b1027f108ec792367ad"
+        },
+        {
+          "path": "SetExpansion/loader/coco.py",
+          "blob": "d524431dbb49ffb11eb52250e3acf7e403432de6",
+          "bytes": 6377,
+          "sha256": "e97a7476a28fc8529bcc377ae39882d60f280d5c8be8cec3d961f6b24b125eac"
+        },
+        {
+          "path": "SetExpansion/loader/dataloader.py",
+          "blob": "759933e548df4cf7b69d398f0458bcb6df121030",
+          "bytes": 484,
+          "sha256": "377d1328b1d39b0db486073a9e42e984388c09fde764547a9e24266a4faaf6bb"
+        },
+        {
+          "path": "SetExpansion/loader/lda.py",
+          "blob": "71d667ae9eb4e59b793c453d1de5395157b340d8",
+          "bytes": 2798,
+          "sha256": "b79e070f96d22cd2512820ad44935287d804b59d5f57050be2b4dbe6a692358e"
+        },
+        {
+          "path": "SetExpansion/miscModules.py",
+          "blob": "3a975b28862b7fce57f421b4fc7537c2e397169c",
+          "bytes": 3785,
+          "sha256": "290ad8de24d2dba49dffcf5ed952d2cb89b5c0665449ac94c16308b7277510ea"
+        },
+        {
+          "path": "SetExpansion/model.py",
+          "blob": "03bba2997ed88885108ec42fd013d4bcbe60d2c9",
+          "bytes": 8158,
+          "sha256": "1f7b7b3792e0f14a1f9404b386d96e555e32909145b1bed9366c4bfea1892408"
+        },
+        {
+          "path": "SetExpansion/options.py",
+          "blob": "99ba39066c2a99f36fb0b256fddad397d766e69f",
+          "bytes": 3306,
+          "sha256": "b870f78be2f3e2315a97caacaa28b98f1f04bd5e463dea78fec78c4846bea569"
+        },
+        {
+          "path": "SetExpansion/test.py",
+          "blob": "cd86d114dd81f187514b2a4af6ca5fa4e656f999",
+          "bytes": 2571,
+          "sha256": "6da1218d50d65cc973ac5f603b7d82c1fa84bf96f1f4d6571d69313efb6cdd40"
+        },
+        {
+          "path": "SetExpansion/train.py",
+          "blob": "cdd9b582beeec1b8b04c8709f67d3842d6528121",
+          "bytes": 3848,
+          "sha256": "847895cb92d0b1a2ba7cb267334a5fb06be443d80a5e4fa612bab7ef0f98367d"
+        },
+        {
+          "path": "SetExpansion/train_text.sh",
+          "blob": "c497bd824a9bfb4b70b573ea5564ec6a699619a4",
+          "bytes": 637,
+          "sha256": "f85c500cce1d92f0e828ddeb2b832b343fba1080cf86321e403342340d0b7269"
+        },
+        {
+          "path": "SetExpansion/utilities.py",
+          "blob": "29d900df6a9d4889cdb781a8e721018661444042",
+          "bytes": 9464,
+          "sha256": "d7a0803de2b5db3b06e4ddd2b2acdea484cda242a962b2a73b6f5fd82986f870"
+        },
+        {
+          "path": "SetExpansion/zoo.py",
+          "blob": "9bafc2b1933e73da70e166c0fb876670cf7e754e",
+          "bytes": 15458,
+          "sha256": "c6143653986b771a946efae4b6e665e3d1094b2ccf44e394ce6fd5f003e5e296"
+        }
+      ],
+      "observations": [
+        "Countable-set encoding, fixed-size scalar power-sum homeomorphism, compact fixed-size vector approximation are distinct results; variable-cardinality continuous case remains conjectural in source. Equivariance proof uses injective sigmoid cancellation.",
+        "v3 printed Newton-Girard determinant uses unit superdiagonal and1/m and is incorrect for m>=3; retain correct recurrence m e_m=sum_(k=1..m)(-1)^(k-1)e_(m-k)p_k. Compact-to-Hausdorff inverse yields the intended fixed-cardinality embedding result.",
+        "AppendixD log-normalizer/increment equations have notation omissions; derive log normalizer and M0+1 single-object terms before reusing Bayesian set score.",
+        "PopStats active DeepSet uses sum pooling and ELU; training receives separate val.mat despite test-labeled logging; test evaluated after best validation MSE reload. Generator uses512 points, not paper300-500; task1 computes variance squared inside entropy formula. Static source observations, not published-run reproduction.",
+        "PointCloud active DTanh uses max-normalized equivariant blocks and max pooling; D uses mean pooling. Per-set global centering/scaling removes information not automatically disposable in H-only native prediction.",
+        "LDA loader performs in-place shuffled assignment and can repeat/lose values (e.g. swap2 entries sequentially); retain exact immutable source, do not import this sampler.",
+        "DigitSum text training uses1..9 nonzero digits,1..9 active positions in length10 arrays; text tests5..95. Image notebook uses150k examples, excludes zero digits,500epochs vs100 recurrent epochs, tests5..50; image MAE plot label says/1e4 while code divides1e2. Existing stored outputs read, no reproduction.",
+        "Complete measure-equivariant contextual operation and fixed-versus-joint representation deployment alternatives added to morphology_count_v048.md."
+      ],
+      "remaining": "Official2017 paper/supplement still pending; no models/data/author execution. Raw SVG pixels not rendered; all node/edge labels and dimensions were read. Published campaign identity is not independently established.",
+      "notebooks": [
+        {
+          "path": "DigitSum/text_sum.ipynb",
+          "code_markdown": "ALL29CELLS_READ",
+          "output_text": "ALL_TEXT_STREAMS_READ",
+          "plots": "ALL3PNG_INSPECTED; ALL3SVG_NODE_EDGE_TEXT_AND_DIMENSIONS_READ"
+        },
+        {
+          "path": "DigitSum/image_sum.ipynb",
+          "code_markdown": "ALL29CELLS_READ",
+          "output_text": "ALL_TEXT_STREAMS_READ",
+          "plots": "ALL3PNG_INSPECTED; ALL3SVG_NODE_EDGE_TEXT_AND_DIMENSIONS_READ"
+        }
+      ]
+    },
+    {
+      "id": "wagstaff_set_limits2019_2022",
+      "reader": "V053",
+      "status": "FULL_8MAIN_6SUPP_56EXTENDED_TEXT_PROOFS_FIGURES",
+      "sources": [
+        {
+          "id": "icml2019",
+          "url": "https://proceedings.mlr.press/v97/wagstaff19a/wagstaff19a.pdf",
+          "bytes": 1262614,
+          "sha256": "138fead87bbcb00c8093d6b0948db8d60041919aa87c43401b30bcb5e1d386f9",
+          "pages": 8,
+          "text_characters": 36014
+        },
+        {
+          "id": "icml2019_supp",
+          "url": "https://proceedings.mlr.press/v97/wagstaff19a/wagstaff19a-supp.pdf",
+          "bytes": 282475,
+          "sha256": "97030d6d8cf48f11cf90bfa42d0d668f5af32e78266f1255ba925e5e99bcc274",
+          "pages": 6,
+          "text_characters": 20056
+        },
+        {
+          "id": "jmlr2022",
+          "url": "https://jmlr.org/papers/volume23/21-0730/21-0730.pdf",
+          "bytes": 1093458,
+          "sha256": "b2bb67aca1b3a8b3e651a5f17078fb6748149e53b08dfd3985bbd5aeb32188c3",
+          "pages": 56,
+          "text_characters": 137701
+        }
+      ],
+      "coverage": "2019 Sections1-6, AppendicesA-D all proofs/experiments and4figures;2022 Sections1-7 AppendicesA-C including all4inductive conclusions for Lemma24, all13figures, references. Rendered2019main1/3/6,supp5/6;2022pages4/5/12/16/17/22/25/26/27/29/31/35/37/47/50/51/52.",
+      "observations": [
+        "2022 extends2019 with worst-case approximation obstruction via opposite simplex faces, alternating coordinates and Borsuk-Ulam; exact max representation lower bound does not preclude1D arbitrary approximation.",
+        "2022 Lemma17 explicitly fixes cardinality and pads by-1 for induction; retain this refined proof rather than an unstated variable-cardinality assumption.",
+        "No theorem about native patient MSE or automatic width recommendation. Higher-dimensional/set interaction generalizations are separately scoped. Our contextual measure stability recursion and joint-ensemble bound derived in construction record."
+      ],
+      "remaining": "Author code for illustrative2019 median experiment not yet located; author project page lists paper/blog only. No reproduction; wider original source ledger remains open."
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Recover full DeepSets2018v3 original, official2017 version/supplement and code, then set-representation limits and remaining indexed theory/company sources; integrate all into substantial whole reconstruction before new model experiments.",
+  "next": "Continue pinned Claude formal zeta23/Zeta23/PrimeSideB.lean characters0:20000 then20000:39939, followed by remaining direct imports; then remaining company/theory originals. No new model experiments.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "01a1bb6f-0cfc-7752-8d9d-d6f3780a5cc8",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

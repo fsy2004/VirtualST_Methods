@@ -1,6 +1,6 @@
 # Native morphology-distribution learning with joint molecular uncertainty
 
-2026-11-08. OPEN_CONSTRUCTION; V048, original journal epoch9. Astra/high under latest direct user request. The full H-only native prediction/mechanism mandate, fixed72 fitting ROIs/fold,256 genes and36 evaluation ROIs remain unchanged. No new real study is released.
+2026-11-08. OPEN_CONSTRUCTION; originated V048. Current ownership follows AGENTS.md and the original journal. Astra/high under latest direct user request. The full H-only native prediction/mechanism mandate, fixed72 fitting ROIs/fold,256 genes and36 evaluation ROIs remain unchanged. No new real study is released.
 
 ## Consequential repair and ancestry
 
@@ -200,3 +200,34 @@ joint moments and the correct covariance. The identities do not choose a prior
 or identify a biological program; reliable finite covariance estimation remains
 an inference task. For empirical/hierarchical priors that change the likelihood
 parameterization, derive the additional score/path terms before reusing them.
+
+
+## Averaging the response changes its rank constraint / V052
+
+The rank/inertia source chain motivates distinguishing properties of each latent
+state from properties of the deployed average. Every B=W theta has rank<=R,
+but E[B] need not. Exactly,
+
+    E[B_vg] = sum_r E[W_vr] E[theta_rg] + sum_r Cov(W_vr,theta_rg).
+
+The covariance correction is generally outside the rank-R product of means.
+An exact rational witness with V=G=3,R=2 uses equal mass on two states:
+
+    W1 = [[4/5,1/5],[1/5,4/5],[1/2,1/2]],
+    theta1 = [[3,1,1],[1,3,1]],
+    W2 = [[1/5,4/5],[1/2,1/2],[4/5,1/5]],
+    theta2 = [[1,1,3],[1,3,1]].
+
+Both W matrices are strictly interior row-simplex and all profiles are positive.
+The determinants of B1 and B2 are zero, while det((B1+B2)/2)=27/20; the determinant
+of ((W1+W2)/2)((theta1+theta2)/2) is zero. Verified with Python standard-library
+Fraction arithmetic, receipt work/research_hub_20261016/hub052_response_rank_witness.json.
+This is a two-state algebraic witness, not a fitted posterior or a real-data gain.
+
+Consequences for full reconstruction: R controls each latent state's structure,
+not an automatic rank cap on the saved posterior response. Inspect the joint
+response and its predictive function, and retain the full positive direct-response
+control alongside any factorized control. Improved performance over a product-of-
+means control alone could reflect this averaging capacity. The deployed function
+remains s(H) times a saved response matrix; this observation does not by itself
+extend its dependence on H beyond the current dictionary representation.

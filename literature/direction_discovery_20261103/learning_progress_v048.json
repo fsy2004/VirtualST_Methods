@@ -875,31 +875,305 @@
           "path": "v1/comparator/config.json",
           "sha256": "2d39de1fcb20f7978d019976fac2a48ac6344c0d3f77ed8074ca376c7c0b9033",
           "bytes": 855
-        }
-      ],
-      "partial_files": [
+        },
         {
           "path": "zeta23/AUDIT.md",
-          "lines": [
-            1,
-            150
-          ]
+          "sha256": "296bce6abcc2c860a5fdeda6f7b47f0f6da2b9284fa2509e1931f160255e3860",
+          "bytes": 25053
         },
         {
           "path": "v1/README.md",
-          "lines": [
-            1,
-            110
-          ]
+          "sha256": "dce6f03319eba886587052e9ebde45424f2a85c0cd7dbc560d35de1892753117",
+          "bytes": 13906
         }
       ],
+      "partial_files": [],
       "remaining": "Full analytic proof dependency closure, other LinAlg files, remainder of audit/version README, comparator runner and formalization metadata; no claim of full code completion",
       "version_correction": "v1 base comparator has weaker Cauchy-Schwarz forms, but its separate multiplicity comparator already covers stronger forms; current main combines17 statements. Do not infer stronger mathematics was absent at v1.",
-      "mathematics_read": "Rank-trace via positive/negative decomposition and von Neumann; convex gc and Schur-Jensen/WW* to W*W spectral transfer; monotone kc norm bound and integer multiplicity accounting; tail-error propagation seam"
+      "mathematics_read": "Rank-trace via positive/negative decomposition and von Neumann; convex gc and Schur-Jensen/WW* to W*W spectral transfer; monotone kc norm bound and integer multiplicity accounting; tail-error propagation seam",
+      "audit_limit": "Read author historical logs including real and stub-sandbox/nanoda-off runs and later full runs; no independent local reproduction"
+    },
+    {
+      "id": "alphaevolve_mathematical_results_notebook",
+      "reader": "V049",
+      "url": "https://github.com/google-deepmind/alphaevolve_results/blob/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb",
+      "commit": "4226acbf237ff9ad10ba7673a2af127a2d8a5971",
+      "blob": "1a33a2510b43f87366d564c72b89b02ea989b276",
+      "bytes": 1311048,
+      "sha256": "2cce2543e48c89aa3e91614272a698a0147dd2548ea11cf92f1292b7435d38ff",
+      "cells": 128,
+      "execution": "NOT_EXECUTED_SOURCE_READING",
+      "access_recovery": [
+        "Paper master link returned422; live default main resolved",
+        "Contents API omitted >1MiB payload; Git blob API returned exact bytes"
+      ],
+      "status": "ALL_NARRATIVE_AND_OPERATIVE_CODE_READ_LARGE_NUMERIC_LITERALS_NOT_MANUALLY_READ_OR_REPLAYED",
+      "cell_indexing": "zero-based0..127",
+      "cells_full_text_read": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14,
+        16,
+        17,
+        19,
+        20,
+        22,
+        23,
+        25,
+        26,
+        28,
+        29,
+        31,
+        32,
+        34,
+        35,
+        37,
+        38,
+        39,
+        40,
+        42,
+        43,
+        45,
+        46,
+        48,
+        49,
+        51,
+        52,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "cells_AST_logic_read_with_numeric_lists_elided": [
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33,
+        36,
+        41,
+        44,
+        47,
+        50,
+        53,
+        61,
+        81,
+        113
+      ],
+      "unread_scope": "Large numeric literals in listed cells retained exactly by notebook SHA; stored output images not visually reviewed; no notebook execution or independent result reproduction",
+      "notes": [
+        "README states result-only notebook, excludes ties and does not release AlphaEvolve runner",
+        "Matrix tensor verifier compares full contraction with exact array equality, using float32 or complex64 factors in supplied cells; this is not a generic arbitrary-precision proof",
+        "B4 constructor appends a constrained Hermite coefficient (three supplied coefficients yield H0,H4,H8,H12), beyond shortened prose",
+        "Laguerre constructor imposes zero and derivative constraints via rational linear solve; root check uses symbolic real_roots plus rational sign probes",
+        "Kissing construction rounds integer coordinates and compares squared distances; validity refers to rounded object",
+        "Different evaluators are exact finite combinatorics, symbolic constructions or floating geometry; preserve each guarantee scope"
+      ],
+      "learning_transfer": "Encode structural constraints through a constructor; search valid operations; preserve target functionals and direction of bound; verify returned object under its actual arithmetic"
+    },
+    {
+      "id": "funsearch_author_with_supplement",
+      "reader": "V049",
+      "source_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/Mathematical-discoveries-from-program-search-with-large-language-models.pdf",
+      "source_sha256": "bfb903bf99a6ad6633e2f12869ddd9fb2abcb8babfa83783b6aaa41f62b91fd0",
+      "pdf_pages_text_read": [
+        [
+          1,
+          64
+        ]
+      ],
+      "visual_pages_checked": [
+        9,
+        31,
+        48,
+        53,
+        61
+      ],
+      "status": "COMPLETE_AUTHOR_DOCUMENT_WITH_ALL_SUPPLEMENTS_CORE_PUBLIC_IMPLEMENTATION_READ_NOT_REPRODUCED",
+      "coverage": "Main narrative, Methods, ExtendedData, SupplementA-F including D.1 proof and all displayed programs/pseudocode/references",
+      "code_commit": "cc53f274237d7ab05c19df939edbc1f9616a7c19",
+      "code_full_read": [
+        {
+          "path": "README.md",
+          "blob": "6491a8c392293f4f13769115ec201828566ffbd9",
+          "bytes": 4368,
+          "sha256": "8dd2284a81d1d32ae44c74b75a7050856d06e9cc2b786a8705ce5dbd8dfca7e6"
+        },
+        {
+          "path": "implementation/code_manipulation.py",
+          "blob": "16a9f6142fa13552e06c4f87983e429e413a4c51",
+          "bytes": 8887,
+          "sha256": "8538521e64b0f92a95ee88d0617dd499129a1de19d9502aacba3f109b77f7b3b"
+        },
+        {
+          "path": "implementation/code_manipulation_test.py",
+          "blob": "c07b61db5e35c674719a6166ae5507078a99b925",
+          "bytes": 6629,
+          "sha256": "48bebfffdff47f439ae19e5f6bca68f5781dd8297af56d1a644112fa225619fc"
+        },
+        {
+          "path": "implementation/config.py",
+          "blob": "6a314f822611b9e2a191a0e600fb14595226ec02",
+          "bytes": 2464,
+          "sha256": "bd118e9579e7230d8b1c969a0fc4e10fadcbfa116993c7aadfb988ac4fb500a6"
+        },
+        {
+          "path": "implementation/evaluator.py",
+          "blob": "121906adc057f9fbe7f1237e862a6824c8ec21f2",
+          "bytes": 5603,
+          "sha256": "81647818f5f12d9af535959d9042c62ffcb687385ac7d5b2ffbf01a6401542c1"
+        },
+        {
+          "path": "implementation/evaluator_test.py",
+          "blob": "632115a7d59f8c70cb87018c3f1646df01f29298",
+          "bytes": 2393,
+          "sha256": "476f36094286ee82f033a1575e9945ab383e09bdfce53684762f789143e26eef"
+        },
+        {
+          "path": "implementation/funsearch.py",
+          "blob": "690c6654fb7f60e4e5c17b5c86537a8f124c2202",
+          "bytes": 2838,
+          "sha256": "a5b9aa2e562e98d1843dd51de28758df3b51432e3244aadf99686db995d4c922"
+        },
+        {
+          "path": "implementation/funsearch_test.py",
+          "blob": "6cf9f03c1d1af909131c77e8668ebba85352cae7",
+          "bytes": 2951,
+          "sha256": "297b607deaaaca3cce920fe365a7ce540acbdbf5f77600a75a3fb8ed81eb3583"
+        },
+        {
+          "path": "implementation/programs_database.py",
+          "blob": "c1626aa5e32b910992612222edb5518c82480e6f",
+          "bytes": 12160,
+          "sha256": "b2bef312d04861f467f304f65788efe959f0493818976b052c46b4703151affc"
+        },
+        {
+          "path": "implementation/programs_database_test.py",
+          "blob": "a23bacfef96d34c9c6094846fea87cd4a382236c",
+          "bytes": 7120,
+          "sha256": "da5f3100db5a63c9a4192e64df343213738584f2d5327f7578c6b7af3e05dd0b"
+        },
+        {
+          "path": "implementation/sampler.py",
+          "blob": "9970f7ab5299d3db0b1e5a9336667bcedb491809",
+          "bytes": 2298,
+          "sha256": "7139b27a312065d53e7f17e5feada17b98107fdb39d71b0b47acd42f9f8a38ac"
+        },
+        {
+          "path": "implementation/specification_nonsymmetric_admissible_set.txt",
+          "blob": "5ffe5ef76e34bf732a29c0676877032ea2a7869a",
+          "bytes": 3323,
+          "sha256": "8d5b3db525032b082f7f4e3bc8d36671a26452fd227f2a008d5d06ce7601390e"
+        }
+      ],
+      "remaining": "Result-specific full notebooks and stored numerical construction payloads outside implementation remain unaudited; LLM/sandbox/distributed service are explicitly not released",
+      "source_observations": [
+        "ProgramDB version_generated=len+1 differs from generated header len; recursive calls to header version are not renamed by evaluator then can be rejected as ancestor calls. Static path only; not a reproduction finding.",
+        "Evaluator admits any nonempty subset of successful cases; score reduction uses last inserted test while clustering sorts available scores without test identifiers. Not equivalent to matched complete evaluation across cases.",
+        "Printed program-length normalization uses negative lengths with negative denominator; executable source uses positive normalized lengths and negative logits to favor shorter programs. Use executable equation for transfer.",
+        "TheoremD.1 printed x_k subscripts in products/coordinate condition conflict with i-indexed surrounding explanation; source skeleton uses coordinatewise expansion.",
+        "SupplementE.3 changes auxiliary score to favor fewer high-priority rejected elements while keeping set size primary, then verifies the constructed set symmetry before restricting later search."
+      ]
+    },
+    {
+      "id": "sakana_ai_scientist_v1",
+      "reader": "V049",
+      "source_url": "https://arxiv.org/pdf/2408.06292v1",
+      "source_sha256": "670300c77b3a043b90c24223e96bcb664f2019073364eb6e7e7b633635ad0765",
+      "total_pages": 185,
+      "pdf_pages_text_read": [
+        [
+          1,
+          5
+        ]
+      ],
+      "status": "IN_PROGRESS_FULL_ORIGINAL_READING",
+      "next_page": 6
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Claude formal-math pinned code and AlphaEvolve linked verification notebook; remaining company artifacts and177 theory-domain records",
+  "next": "Continue Sakana v1 PDFpage6 through185 including public prompts and full generated-paper examples; v2 69pages downloaded/unread; all theory and other-company work remains",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "01a1b9f2-6b09-78c0-963a-76d5b938547c",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

@@ -9,6 +9,8 @@ Direct user instruction: defensive programming, defensive output and defensive t
 - Verification answers a concrete scientific or implementation question and immediately feeds the next operation. Use actual results and accurate source attribution; protect original data and respect explicit resource authorization.
 - After EVERY actual context compaction, reread this D408 section alongside the full mandate/current PLAN, explicitly reconfirm its application in the continuation record, and state the next substantive construction action. This is the agent's confirmation, not a request for the user to repeat approval. Never invent a compaction event.
 
+Direct user reinforcement / 2026-11-08, V052: continue along the full mainline after each small milestone. Keep the sole PLAN, scientific construction, project navigation and applicable principles current as evidence and decisions change. A completed reading item, local repair or commit leads directly to the next authorized action; it is not a stopping condition for the research mandate. Preserve the existing full-source-learning priority and resource boundaries.
+
 # Research principles and continuation contract
 
 2026-10-14, D160. Direct user steering supersedes routine presentation workflows. This supplements USER_RESEARCH_PROMPT.md without rewriting its historical authority.

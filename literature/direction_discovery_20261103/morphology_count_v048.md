@@ -113,3 +113,90 @@ For random token features phi_t with a common conditional mean mu and normalized
 
 
 ITE source learning at8834f4ef1228e72d4f415568c69625de0d061a60: exact empirical embedding distances must be built from the same normalized expected-kernel Gram entries, d_ij^2=G_ii+G_jj-2G_ij. The nonlinear example instead uses sqrt(abs(Ustat)), which has nonzero self-distance for an identical two-point bag with off-diagonal kernel r<1: U=r-1, D=sqrt(1-r). Keep the exact empirical object as the direct-transfer control; source nuisance and molecular structure must provide our useful difference. Current ensemble scripts select with Y_test, so their selection operation is not inherited. Native count masks/units and patient-group fitting remain authoritative.
+
+## Effective normalization and response-error propagation / V052
+
+Source-learning consequence of the fully read pinned Effective, StrongPNTPrefix,
+GammaFactsChiProof and ResidueCalcOnRectangles files; the following is our own
+finite-count derivation, not a theorem claimed by those authors. It supplies a
+missing inference contract for eventual whole-operation reconstruction.
+
+Write Z=E_prior[L], A_vg=E_prior[L B_vg], and m_vg=A_vg/Z using the full native
+Poisson pmf. For any finite approximate integrals Zhat>0 and Ahat_vg, suppose
+actual integration/tail bounds give |Z-Zhat|<=epsilon_Z and
+|A_vg-Ahat_vg|<=epsilon_A_vg, with Zhat>epsilon_Z. Set mhat=Ahat/Zhat. The identity
+
+    m_vg-mhat_vg = ((A_vg-Ahat_vg)-mhat_vg*(Z-Zhat))/Z
+
+implies
+
+    |m_vg-mhat_vg| <= (epsilon_A_vg+|mhat_vg| epsilon_Z)/(Zhat-epsilon_Z).
+
+For a fixed saved simplex query s, the response bound is the s-weighted sum of
+these entrywise bounds. If the representation is approximated by shat, decompose
+s m-shat mhat=(s-shat)mhat+s(m-mhat): add
+0.5*range_v(mhat_vg)*||s-shat||_1 to that integration bound. This separates
+representation approximation, normalization and response integration explicitly.
+
+A strictly positive analytic lower bound for Z can be constructed without a
+likelihood optimum. Select any positive-prior-mass source-scope component.
+Restrict every profile theta_rg to a finite interval [a,b] with 0<a<b, and every
+activity to [c,d] with 0<c<d (scope none has activity1). Because q_i is simplex,
+all observed rates lie in [ca,db], independently of the simplex W. On this box,
+each observed Poisson probability is at least the smaller endpoint value:
+log p_y(lambda)=y log(lambda)-lambda-log(y!) is concave, including y=0.
+Therefore Z is at least the prior probability of this box and selected scope
+times the product of those endpoint minima over observed entries. This lower
+bound is positive and finite, though potentially too small to be useful numerically.
+For fixed independent proper priors, the box probability is available from the
+Gamma CDF differences; hierarchical priors require their joint box probability.
+
+For a truncation region K, omitted denominator mass is at most P_prior(K^c)
+since 0<=L<=1. The omitted response numerator is at most
+E_prior[B_vg 1_(K^c)], which can be bounded by
+sqrt(E_prior[B_vg^2] P_prior(K^c)) using Cauchy-Schwarz. Finite response moments
+were established above. This is why probability-mass truncation alone does not
+bound an unbounded native response. Add within-K integration error to these tail
+bounds before using the ratio bound. A bound specialized to actual priors and
+integration is required to claim useful numerical precision; observed MCMC
+batch variation does not supply epsilon_Z or epsilon_A automatically.
+
+The derivation exposes a constructive target: choose inference and coordinates
+that control the saved response directly, preserve positive normalization, and
+avoid estimating unidentifiable factor labels. It does not claim an efficient
+high-dimensional quadrature algorithm or a measured prediction improvement.
+
+
+## Response sensitivity to positive Gamma prior rates / V052
+
+For the current fixed-prior model, hold shapes a_rg and the likelihood fixed and
+write theta_rg ~ Gamma(a_rg,b_rg), eta_rg=log b_rg. Work on a compact interval
+0<b_min<=b_rg<=b_max. The prior density and its eta derivative are dominated by
+a constant times theta_rg^(a_rg-1) exp(-b_min theta_rg) times a polynomial.
+Other priors remain proper; L<=1, B_vg<=sum_r theta_rg and Gamma moments provide
+an integrable envelope for the normalizer, response numerator and derivatives.
+This proves the needed local dominated differentiation. It is stronger than
+merely asserting that each posterior moment separately exists.
+
+The prior score is S_rg=a_rg-b_rg theta_rg. Direct differentiation of A/Z gives
+
+    d log Z / d eta_rg = a_rg-b_rg E_post[theta_rg],
+    d E_post[B_vh] / d eta_rg = Cov_post(B_vh,S_rg)
+                              = -b_rg Cov_post(B_vh,theta_rg).
+
+The gene h may differ from g because W/source structure couples the joint
+posterior. If a common rate b_g is tied over all programs of gene g, replace
+S_rg by sum_r a_rg-b_g sum_r theta_rg. The same formula, weighted by saved query
+s, gives the H-only response sensitivity. For independent new-source activity
+of mean1, this already is the predictive mean sensitivity; no query RNA enters.
+For one isolated directly observed Gamma-Poisson rate with count total n and
+exposure E, posterior mean is (a+n)/(b+E), and the derivative is
+-b(a+n)/(b+E)^2, exactly -b times its posterior variance. This analytic special
+case checks the sign and rate-versus-scale convention without a new model fit.
+
+This yields a concrete consumer for whole-operation reconstruction: report or
+control how fitting-only prior calibration changes the deployed response, using
+joint moments and the correct covariance. The identities do not choose a prior
+or identify a biological program; reliable finite covariance estimation remains
+an inference task. For empirical/hierarchical priors that change the likelihood
+parameterization, derive the additional score/path terms before reusing them.

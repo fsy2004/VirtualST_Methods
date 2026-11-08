@@ -1,0 +1,58 @@
+{
+  "id": "claude_zeta_paper",
+  "lineage": "CLAUDE_ZETA_2026",
+  "source_url": "https://www-cdn.anthropic.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf",
+  "source_sha256": "19f827bee5834d61aa6dd756cdaea582492703ddbfd6bdc2058de10b93f7e814",
+  "pdf_pages_text_read": [
+    [
+      1,
+      17
+    ]
+  ],
+  "visual_pages_checked": [
+    4,
+    6,
+    14,
+    15
+  ],
+  "status": "COMPLETE_PAPER_READING_FORMAL_CODE_NOT_YET_AUDITED",
+  "reader": "V048 while V049 approval pending",
+  "notes": [
+    "Published stage strengthens transcript distinct-zero statement by regrouping simple on-line terms into positive rank part and multiple/on-line/off-line terms into index part. Same core rank-trace inequality, changed decomposition and accounting.",
+    "Lemma3.2 proof uses Jordan parts, von Neumann trace inequality and scalar quadratic lower bounds; no eigenvalue-integrality assumption. Equality configuration gives the sharpness construction.",
+    "AppendixA claims main statements against Mathlib riemannZeta have only standard axioms and no sorry; code and Lean replay have not been independently checked here.",
+    "Bandwidth-one ceiling is explicitly different: external EnclOK interval certificate not kernel checked at cited v1.0, plus an expectation argument performed in prose. Do not collapse its assurance into TheoremsA/B.",
+    "Observed printed dimension inconsistency onp4: d=floor(LT/(2pi)), L=log(T/(2pi)), but d=N(T,2T)+O(L) conflicts with stated N expansion; difference is orderT. Asymptotic d/N->1 remains compatible. Scope and formal implementation need checking; this observation does not certify or refute whole theorem."
+  ],
+  "transfer": [
+    "Replace a failed componentwise positivity demand by a globally verifiable matrix relation while preserving valid analytical inputs.",
+    "Change decomposition to match desired observable (simple versus distinct), not just optimize same certificate.",
+    "For VirtualST, derive the measured object and what can be bounded/identified under actual H-only deployment; every prompt should allow useful problem decomposition changes and retain valid intermediate statements. This is a methodological transfer, not a claim the zeta inequality directly solves expression prediction."
+  ],
+  "additional_artifacts": [
+    {
+      "id": "claude_zeta_process",
+      "lineage": "CLAUDE_ZETA_2026",
+      "source_url": "https://www-cdn.anthropic.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf",
+      "source_sha256": "271aba2d2083ffa778a53c2994f2061fad7fdda450bc296ec49c7cc41e91dd2d",
+      "pdf_pages_text_read": [
+        [
+          1,
+          95
+        ]
+      ],
+      "status": "COMPLETE_RETROSPECTIVE_READING_NOT_RAW_TRANSCRIPT_OR_MATH_CERTIFICATION",
+      "notes": [
+        "All coordinator overview, both run narratives, complete briefs, derivations, numerical tables and literature-provenance appendix read in sequential bounded chunks.",
+        "Retrospective is explicitly Claude-rewritten and intermediate mathematics unverified; not evidence of hidden runtime or actual thinking.",
+        "Read-chain provenance separates recalled foundations, source verification, framing and construction; two coordinator attribution errors corrected in source.",
+        "Preserve useful mathematical inputs, permit a fourth outcome outside a brief trichotomy, replace a wrong object or bound direction, use failed quadratic pricing to construct global linear rank/inertia inequality, avoid unnecessary per-component obligations through total accounting.",
+        "Formal paper later uses a different decomposition to reach simple-zero claim; original run only distinct. Study lineage/version is retained."
+      ]
+    }
+  ],
+  "total_full_public_documents_v048": 6,
+  "total_pdf_pages_text_read_across_documents": 427,
+  "all_requested_sources_complete": false,
+  "prompt_update": "literature/direction_discovery_20261103/project_prompts.md"
+}

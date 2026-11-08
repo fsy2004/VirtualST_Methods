@@ -2,9 +2,20 @@
   "event": "HUB_V048_20261108_OBSERVED_AUTOMATIC_COMPACTION",
   "basis": "Actual automatic-compaction summary received after full Claude116-page reading",
   "parent": "01a1b986-1f9f-7c41-a029-55636cc19a89",
-  "status": "CHECKPOINT_VERIFIED_NO_CHILD_CREATED",
-  "child_create_calls": 0,
+  "status": "CHILD_READONLY_RECOVERY_WAITING_ON_APP_APPROVAL_PARENT_RETAINS_OWNER",
+  "child_create_calls": 1,
   "checkpoint": "work/research_hub_20261016/hub048_compaction_checkpoint.json",
   "root_count_after_event": 48,
-  "app_count_before_creation": 37
+  "app_count_before_creation": 37,
+  "unique_child_thread_id": "01a1b9f2-6b09-78c0-963a-76d5b938547c",
+  "child_host": "local",
+  "model": "gpt-6-astra",
+  "thinking": "high",
+  "private_sync": {
+    "local_commit": "5a83d24",
+    "remote_last_verified": "48e184a53e1a67678ef64749f84f2c567e6fb459",
+    "status": "PUSH_FAILED_CONNECTION_RESET_OR_CONNECT_TIMEOUT",
+    "attempts": 3
+  },
+  "postcheckpoint_reading": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"
 }

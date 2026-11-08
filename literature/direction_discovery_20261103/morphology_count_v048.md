@@ -271,3 +271,107 @@ integer moments are finite. A rate-mixture with fixed a_prime>2 supplies moments
 below a_prime, not all integer moments. Select and calibrate the hierarchy from
 fitting information within the full model; no new numeric floor, held-out choice
 or experiment is introduced by this source-learning derivation.
+
+
+## HPF source consequence: integrate the deployed response / V053
+
+Pinned HPF operative source and runner have now been read fully (exact files and
+blobs in learning_progress_v048.json). Its expected-log allocation and Gamma
+shape/rate updates motivate the following estimator within our existing exact
+augmentation, without adopting its unmasked recommender data law or plug-in
+predictive likelihood.
+
+At a stationary augmented state (W,n,e), define A_rg=a0_rg+n_rg and
+D_rg=b0_rg+sum_i M_ig e_dg q_ir. Integrating the conditional independent Gamma
+profiles gives
+
+    Btilde_vg(W,n,e) = sum_r W_vr A_rg/D_rg.
+
+By the tower property E[Btilde|Y]=E[W theta|Y]. This preserves W/profile
+posterior dependence through the state-specific conditional rate and allocation;
+it is not the product of separately averaged W and theta. For any fixed query s,
+Var(E[s W theta|W,n,e,Y]|Y) <= Var(s W theta|Y) by total variance. The inequality
+is for one stationary draw; it does not assert smaller Markov-chain asymptotic
+variance or faster mixing. Accumulate at a consistent sampler boundary before
+the conditional profile draw, or recompute the conditional parameters from the
+same retained W,n,e. Pairing an old conditional mean with a subsequently updated
+W generally loses this identity. Saved response batch precision must therefore
+be assessed for this actual estimator if it is implemented later.
+
+For a new source, the native count mean stays s E[W theta]. Presence probability
+instead equals 1-E[exp(-lambda)], and a posterior predictive count probability is
+E[exp(-lambda) lambda^y/y!]. Neither is obtained by inserting the mean into the
+nonlinear probability formula. H-only mean deployment can save B alone; full
+predictive probabilities require an additional retained distributional state.
+This defines a concrete estimator/inference seam for full reconstruction; no
+new model experiment or empirical improvement is asserted.
+
+## Archetypal source consequence: weighted finite support / V053
+
+Cutler and Breiman (1994), all10pages, equations/proofs, Figures1-14 and Tables1-2
+read including rendered pages. Archetypes are convex combinations of observed
+vectors, while observations are approximated by simplex mixtures of archetypes.
+The paper proves a convex inner problem and conditional uniqueness of archetype
+vectors when the coefficient matrix has full column rank; its outer alternation
+has no general global-optimum guarantee. Repeated starts reported by the authors
+are empirical evidence about their examples. Original FORTRAN/S-Plus source is
+mentioned as available from the author; it has not yet been acquired.
+
+Our transfer is a weighted extension retaining the existing normalized image
+integration measure. For source-balanced weights omega_i, minimize
+sum_i omega_i ||x_i-sum_r a_ir z_r||^2 with simplex a_i and z_r=sum_j beta_rj x_j,
+beta_r simplex. With a fixed, the exact coordinate target for z_r is
+
+    c_r = sum_i omega_i a_ir^2,
+    u_r = [sum_i omega_i a_ir (x_i-sum_(l!=r) a_il z_l)] / c_r.
+
+When c_r>0, replace z_r by its Euclidean projection of u_r onto conv{x_j}; the
+coordinate objective is c_r ||z_r-u_r||^2 plus a constant. This formula avoids
+dividing individual residuals by a_ir when those coefficients are zero. When
+c_r=0 the coordinate is unused in this fixed-a objective; any feasible z_r has
+the same value, and a subsequent reconstruction-residual initialization can be
+considered within the later finite optimizer contract. Splitting a duplicated
+image token's weight preserves the objective, convex hull and coordinate target.
+Unweighted token multiplicity would change the fitting measure. This is a
+candidate deterministic dictionary operation, not a learned molecular cell-type
+interpretation; source nuisance and native response learning still need the
+whole-operation reconstruction and a matched direct predictor.
+
+
+## Curvature-controlled recursive dictionary selection / V053
+
+Gillis-Vavasis separable NMF was read in the31page author manuscript and17page
+published version, with all figures/tables and key equations checked visually;
+linked FastSepNMF.m was read in full. The published proof improves accumulated
+projection error from k*epsilon_bar to sqrt(k)*epsilon_bar, changing the rank
+factor in the sufficient noise condition. Use the published condition when its
+assumptions hold. The author code uses squared-residual norm downdates, explicit
+orthogonalization of each selected vector, relative squared residual stopping
+at1e-9 and1e-6 relative near-tie handling. Its optional column-sum normalization
+requires the relevant nonnegative/nonzero-column contract; do not apply it to
+arbitrary signed image features. These are source mechanisms, not H validation.
+
+Two local source corrections inform a constructive smooth score. Lemma8 states
+h(y)=y^2/(alpha+|y|), mu=2alpha^2/(alpha+K)^3 and L=2/alpha. Therefore L/mu is
+(1+K/alpha)^3, giving8 for alpha=K; both versions' following prose says2.
+For f_p(x)=||x||_p^2, restrict to x=(1,t). Its transverse derivative is
+2 sign(t)|t|^(p-1)(1+|t|^p)^(2/p-1). For1<p<2 its gradient difference divided
+by |t| diverges near0; for p>2 its symmetric second difference divided by t^2
+tends to0. Thus the stated simultaneous Lipschitz-gradient/strong-convexity
+condition on every bounded set containing this axis is not inherited for p!=2.
+The p=2 algorithm and the main theorem under its stated assumptions remain useful.
+
+A smooth alternative retaining reduced emphasis on large coordinates is
+
+    f_(delta,eta)(x) = sum_j [sqrt(x_j^2+delta^2)-delta] + eta/2 ||x||_2^2,
+    delta>0, eta>0.
+
+Its diagonal Hessian entries are delta^2/(x_j^2+delta^2)^(3/2)+eta. Globally it
+has strong convexity at least eta and Lipschitz gradient at most1/delta+eta,
+with unique minimum0 and f(0)=0. On a ball of radiusK the lower bound improves
+to delta^2/(K^2+delta^2)^(3/2)+eta. This supplies an explicit admissible score
+for the original recursive proof, while changing which image extremes are
+selected. It needs per-step score evaluation; squared-norm downdates alone no
+longer implement it. Source-balanced scaling and parameters must be learned or
+fixed inside fitting information. This is an open dictionary option for the
+whole reconstruction, not a claim of better tissue representation or count MSE.

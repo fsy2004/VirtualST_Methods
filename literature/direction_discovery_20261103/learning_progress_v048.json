@@ -4537,11 +4537,11 @@
     },
     {
       "id": "hpf2015_author_code",
-      "reader": "V052",
+      "reader": "V052/V053",
       "repo": "premgopalan/hgaprec",
       "commit": "9a1812fa0c557da035122c0a82d91b23d7b6ec37",
       "intake": "work/research_hub_20261016/nov08_deep/theory/hpf/intake.json",
-      "status": "PARTIAL_FULL_FILES_AND_EXACT_CODE_CURSOR_NO_EXECUTION",
+      "status": "ALL_BUILD_LIST_SOURCE_AND_RUNNER_FULL_READ_NO_EXECUTION",
       "files_full_read": [
         {
           "path": "README",
@@ -4572,34 +4572,191 @@
           "blob": "a8cd3b8117790646e5a0879d2a63194f448338c7",
           "bytes": 3953,
           "sha256": "ea9de0d086bcc94a3b9d85d8a1343d76a367434a988b968bf53a4be247f03681"
-        }
-      ],
-      "partial_files": [
+        },
         {
           "path": "src/hgaprec.cc",
           "blob": "d184d1544db855b937840e999b98602c6c12775d",
           "bytes": 60694,
           "sha256": "cf2827e3dd6ba924e88ab916a94a94ea910e05b7ae74919ab5d3760974a85c26",
-          "read_characters": [
-            0,
-            16000
-          ],
-          "total_characters": 60694,
-          "next_characters": [
-            16000,
-            32000
-          ]
+          "reader": "V053"
+        },
+        {
+          "path": "src/gpbase.hh",
+          "blob": "0302f0ebdbf1a9fb34868adf651a01e49355717f",
+          "bytes": 24532,
+          "sha256": "d8094ced5152c2f880514bec895e0aa87cc3b98387d9fe0e02bfc718144d11e5",
+          "reader": "V053"
+        },
+        {
+          "path": "Makefile.am",
+          "blob": "0b887359944319c8dc6bf0d67d90bc19e81290fb",
+          "bytes": 28,
+          "sha256": "d5891fc1b7e516ea820a1eef1a54d5c4664b41ebe794e07e65ba8966d283d4f4",
+          "reader": "V053"
+        },
+        {
+          "path": "src/main.cc",
+          "blob": "7fa957d3c5a0dff0f1f2d034254470ea3e4d4aac",
+          "bytes": 9993,
+          "sha256": "236c12bdb8f40d76395d67aacc883c60841790ff9f3962fedcca2c7347f7466b",
+          "reader": "V053"
+        },
+        {
+          "path": "src/env.hh",
+          "blob": "12860ec98293511f0d2f95dcd9039682d5463a47",
+          "bytes": 10033,
+          "sha256": "6240872f25790c552b5551a3519a86c8ea9c8ca8f352dffc84ab0000647c8a6b",
+          "reader": "V053"
+        },
+        {
+          "path": "src/ratings.hh",
+          "blob": "b041fe8aee24cd69916c1e6fdb0de4bd732d7c4b",
+          "bytes": 4956,
+          "sha256": "892123caf7a74e8069ffb9ce414946689c2fc73ea4143d34a0826c6a475c33fb",
+          "reader": "V053"
+        },
+        {
+          "path": "src/ratings.cc",
+          "blob": "e88fd169e58e2f4129a4bb5649d3df6808d2355a",
+          "bytes": 18727,
+          "sha256": "00f93d6111102e8a3cc3786f19557150425d7c629cf9c005202b6b9e19c9132b",
+          "reader": "V053"
+        },
+        {
+          "path": "src/matrix.hh",
+          "blob": "b85bb825712ed39bf29fc52623841363d0cd90f2",
+          "bytes": 35629,
+          "sha256": "e9d19a1b0665f24fdbd060aa781b00c07743d9d393a9af37f1bd9f5390aba113",
+          "reader": "V053"
+        },
+        {
+          "path": "src/burstygap.hh",
+          "blob": "9b0c72d41c88612cb3244799f15c46c436c0a6f9",
+          "bytes": 1824,
+          "sha256": "166f5be053665afa50c055cc91c7a62ee14aa7bb8e7828b2437bcd101cd71811",
+          "reader": "V053"
+        },
+        {
+          "path": "src/burstygap.cc",
+          "blob": "5ab534e0b11db18499b179ecb8d97f1b067629d4",
+          "bytes": 10223,
+          "sha256": "fde6e5f073b30cc3f02d9178fd9f46f770dfa2322569874b6bd6a3e13aabb6eb",
+          "reader": "V053"
+        },
+        {
+          "path": "src/spawn.pl",
+          "blob": "9a8f607bf7194b14ef337470c5040673d0800cc8",
+          "bytes": 1382,
+          "sha256": "371f26b228047119f847953a74dfc6badfb1f79b4b95b091b9f7e3dfb02af7c8",
+          "reader": "V053"
+        },
+        {
+          "path": "src/scratch.cc",
+          "blob": "015b99ac4350f075bd179c19278d6f1c0add0235",
+          "bytes": 5414,
+          "sha256": "58adae2f6be8e05175b5d0f38c801fe57da4cede121de86b3a25c3dd0185d29c",
+          "reader": "V053"
+        },
+        {
+          "path": "scripts/run.pl",
+          "blob": "1af667921ad0b150d0196c71bca1e2414927be34",
+          "bytes": 13596,
+          "sha256": "474e615aef2f3d77b9fc2661546a9292ba252eddd5a9bcf8c1238c57a0b487fe",
+          "reader": "V053"
+        },
+        {
+          "path": "src/log.hh",
+          "blob": "0e5a248026463ab006e32c1ad36f9ce03a79ca1d",
+          "bytes": 1486,
+          "sha256": "d418d4d583bd6a23c318288712003c0156ac05e38361e12f40fd5a6dde30615f",
+          "reader": "V053"
+        },
+        {
+          "path": "src/log.cc",
+          "blob": "26dcf00cd6cbd9a302c34e611749384b3c736729",
+          "bytes": 2473,
+          "sha256": "191f04c198369b71a5933beb8f5396bc6d68bdf5292b5c7b28679b50dc9274b2",
+          "reader": "V053"
+        },
+        {
+          "path": "src/roceasy.c",
+          "blob": "ff3911678a23dc4c96859c05803ffb042002821a",
+          "bytes": 10203,
+          "sha256": "6d1aeaab1e6c138f7f8df54f9319ee82a5aeefbb88844a0e8c4cceb31abef753",
+          "reader": "V053"
         }
       ],
+      "partial_files": [],
       "observations": [
-        "Constructor uses .3 Gamma shapes/rates including hierarchical rate objects; expected-log allocations and export/external baseline paths inspected through first16000characters only. Remaining update/prediction law must be read before conclusions."
+        "Constructor uses .3 Gamma shapes/rates including hierarchical rate objects; expected-log allocations and export/external baseline paths inspected through first16000characters only. Remaining update/prediction law must be read before conclusions.",
+        "V053 completed hgaprec.cc characters16000:60694 and all build-listed helper source. Nonzero allocations use expected logs, multiplied by count once; rate sums include the full Cartesian matrix, with no observation-mask contraction. For our observed count law retain masks on both count and exposure.",
+        "prediction_score_hier uses product variational means and defaults to rate score; its alternate 1-exp(-rate) is binary presence, not native count mean. rating_likelihood_hier is Poisson evaluated at a plug-in rate, not integrated posterior predictive likelihood.",
+        "env.hh yval_t is uint8_t. ratings.read_generic skips zeros and assigns unsigned counts into this storage; observed zeros/all-zero rows and counts above255 require our own native data contract. No author data reproduction was run.",
+        "GPMatrix.load restores expected values only; GPMatrixGR/GPArray load shape/rate and recompute moments. Matrix loaders skip sequence/external ID columns and depend on row order; decimal output has8digits. Our saved response must retain explicit dictionary/gene order and adequate precision.",
+        "Optional logl scales phi by y then multiplies the contribution by y again; negative-rate terms run only over stored positives. It is not adopted as a full masked Poisson ELBO. Validation likelihood controls stopping, not this optional logl path.",
+        "BurstyGAP and scratch are excluded from src/Makefile.am and contain incomplete code; do not attribute them to compiled HPF. spawn.pl points to collabtm. Pinned scripts/run.pl full-read; exact runner commands/static configuration are not proof of published execution.",
+        "roceasy.c is an unbuilt binary ROC/precision utility; thresholds and true-label binarization use the same input outcomes. It does not supply our patient-grouped native-count evaluation."
       ],
-      "remaining": "Finish hgaprec.cc16000:32000,32000:48000,48000:60694; read remaining intake files and acquire/read README-referenced scripts/run.pl from exact tree. Do not execute external baseline commands."
+      "remaining": "COPYING full legal text, generated autotools/external baseline/GSL internals and published execution not read/reproduced. All compiled source and selected auxiliary source/runner read."
+    },
+    {
+      "id": "archetypal1994_full_original",
+      "reader": "V053",
+      "status": "FULL10PAGE_TEXT_AND_RENDERED_FIGURES_PROOFS",
+      "source": {
+        "url": "https://www.stat.cmu.edu/technometrics/90-00/vol-36-04/v3604338.pdf",
+        "bytes": 938017,
+        "sha256": "98328cfe17e771e5a68b223f706bb3c316d2900ecd4f59e8d4e8389ca6e5260d",
+        "pages": 10
+      },
+      "coverage": "Sections1-6, Propositions1-3/proofs, algorithm/implementation, all14figures/2tables/references",
+      "observations": [
+        "Two simplex layers and convex-hull boundary existence; fixed-coefficient inner convexity and rank-conditional unique archetype vectors; outer nonconvexity and reported random-start local-minimum frequencies.",
+        "Own weighted coordinate projection and exact duplicate-weight invariance derived in morphology_count_v048.md."
+      ],
+      "remaining": "Original FORTRAN/S-Plus code not acquired; source is offered through author contact, which was not initiated. Need search for lawful public archived source."
+    },
+    {
+      "id": "separable_nmf2014_original",
+      "reader": "V053",
+      "status": "PREPRINT31_PUBLISHED17_FULLTEXT_FIGURES_TABLES_AUTHOR_CODE_READ",
+      "source": {
+        "url": "https://optimization-online.org/wp-content/uploads/2012/08/3557.pdf",
+        "bytes": 518807,
+        "sha256": "836164d0201720e9f53488b920839676ff24ebae20feec56c707e64c4a85908c",
+        "pages": 31,
+        "acquisition": "urllib TLS EOF; curl successful"
+      },
+      "coverage": "All31pages text, Sections1-6, Lemmas1-8, Theorems1-5/proofs; rendered pages12,17,20,21,25,26,27,30,31 including all figures and Tables2-7. Table1 text read.",
+      "published_source": {
+        "url": "https://orbi.umons.ac.be/bitstream/20.500.12907/41574/1/12%20Fast%20and%20Robust%20Recursive%20Algorithms%20for%20Separable%20NMF.pdf",
+        "bytes": 1425373,
+        "sha256": "f00c7f86006f819d04465153935daa7bd6521550c859a845865fa8b04c6cf67b",
+        "pages": 17
+      },
+      "remaining": "No published experiment reproduction; current author-linked file has retrieval hash but no historical campaign identity. Broader referenced NMF studies remain indexed gaps.",
+      "observations": [
+        "Full-rank separability and H column sums<=1 enable recursively projected strongly convex extreme selection; input W need not be nonnegative under Remark1. Guarantees depend on minimum singular value, bounded column noise and curvature.",
+        "Preprint Lemma8 gives L/mu=(1+K/alpha)^3, hence alpha=K gives8 despite prose2; page20 pixels verified. Section4.3 assertion for every p on any bounded set requires correction near coordinate axes: pending source-version reconciliation and own analytic repair. No reproduced author result or global theorem rejection.",
+        "Both versions retain alpha=K ratio2 prose although lemma gives8, and p-norm blanket curvature assertion; own axis counterexample and smooth strongly convex score repair in construction record.",
+        "FastSepNMF.m entire code read: norm downdate/orthogonalized vectors,1e-9 relative stopping and1e-6 near ties; no execution."
+      ],
+      "published_coverage": "All17pages text incl proofs/results/references; rendered7,9,11,14,15,16 verify theorem changes, all7tables/all2figures and curvature assertions.",
+      "code": {
+        "url": "https://www.dropbox.com/scl/fi/fu8hhcncdwjf4oinqy89z/FastSepNMF.m?dl=1&rlkey=2vck819993syincbep7bee47r",
+        "linked_from": "https://sites.google.com/site/nicolasgillis/code",
+        "bytes": 3206,
+        "sha256": "082acb7960d1fa087761d2a77f7a1f7aa363ac1cf7732f17d114250ceeb45988"
+      },
+      "version_changes": [
+        "Published Lemma7 bounds projected discarded block by sqrt(k)*epsilon_bar; Theorem3 sufficient noise scales1/sqrt(r-1) rather than1/(r-1).",
+        "Published comparison updates Hottopixx duplicate assumptions/error bounds; preprint reconstruction Theorem4 removed and outlier theorem renumbered4. Tables3/5 revised; study is one lineage."
+      ]
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Resume pinned HPF hgaprec.cc characters16000:32000,32000:48000,48000:60694, then remaining operative helpers/README-referenced scripts/run.pl; continue archetypal/NMF, DeepSets/set limits and exact indexed theory/company gaps. Integrate into substantial H-only whole-operation reconstruction; new model experiments deferred.",
+  "next": "Recover full DeepSets2018v3 original, official2017 version/supplement and code, then set-representation limits and remaining indexed theory/company sources; integrate all into substantial whole reconstruction before new model experiments.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
-  "continuation_owner": "01a1bb3b-4dd3-78d3-86d6-8da4bdd96a64",
+  "continuation_owner": "01a1bb6f-0cfc-7752-8d9d-d6f3780a5cc8",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"
 }

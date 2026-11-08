@@ -97,3 +97,19 @@ The production prior cannot use a zero empirical gene mean as the Gamma mean. On
 If a gene is entirely unobserved and its prior is independent across genes and exchangeable over programs, its theta column retains the prior independently of W. Since each W row sums to1, E[B_vg|other genes]=E[m_g]=m_star for every v. No image-specific gene effect is learned without a cross-gene prior. If a gene is observed with all zeros, its likelihood includes exp(-sum_{i,r} M_ig e_dg q_ir theta_rg), so it does update the positive expression distribution; treating zeros as missing changes that law. Exact biological absence would require an explicit zero-mass component and its evidence, not replacing a numerical failure by zero.
 
 Next consumer: substantial joint representation/learning/inference reconstruction after the remaining original learning. Resolve fitting-only hierarchical-prior estimation, source activity and response precision jointly; retain direct same-information prediction controls. This prerequisite establishes existence and the all-missing/all-zero distinction, not biological identifiability or native-risk improvement.
+
+
+## Distribution-regression transfer: separate discretization from patient information
+
+Source: Szabo et al., JMLR2016 pp1-40 plus arXiv1411.2066v4 pp41-45 read in full. Its IID bag/bag-member and bounded-response assumptions do not describe overlapping histology tokens and native Poisson counts. Keep the two error levels but establish the task-specific law rather than importing a minimax rate.
+
+For fixed saved response B and simplex representations s,s_prime, delta=s-s_prime has zero sum. Subtracting the midpoint of the minimum/maximum B_:g gives the exact deterministic bound
+
+    |delta B_:g| <= 0.5 (max_v B_vg - min_v B_vg) ||delta||_1.
+
+It applies to the saved posterior response mean as well. Thus representation-integration error and response contrast jointly determine query sensitivity. More token copies leave s unchanged and give zero approximation improvement; reducing actual integration error is a different operation. This bound neither estimates gene relevance nor supplies an accuracy gain.
+
+For random token features phi_t with a common conditional mean mu and normalized deterministic weights, the exact conditional mean-embedding MSE is sum_{t,u} w_t w_u E[<phi_t-mu,phi_u-mu> | source]. IID reduction drops off-diagonal covariances; overlapping/repeated tokens do not justify that step. A duplicated observation with split weight reproduces every covariance contribution. Patient-level variation must therefore stay a separate term in joint learning and evaluation. This derivation supplies a concrete seam for future patient-aware distribution learning, not a new experiment or completed whole reconstruction.
+
+
+ITE source learning at8834f4ef1228e72d4f415568c69625de0d061a60: exact empirical embedding distances must be built from the same normalized expected-kernel Gram entries, d_ij^2=G_ii+G_jj-2G_ij. The nonlinear example instead uses sqrt(abs(Ustat)), which has nonzero self-distance for an identical two-point bag with off-diagonal kernel r<1: U=r-1, D=sqrt(1-r). Keep the exact empirical object as the direct-transfer control; source nuisance and molecular structure must provide our useful difference. Current ensemble scripts select with Y_test, so their selection operation is not inherited. Native count masks/units and patient-group fitting remain authoritative.

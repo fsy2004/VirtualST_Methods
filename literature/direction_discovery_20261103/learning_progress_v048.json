@@ -1328,16 +1328,44 @@
           "sha256": "3b189de1bec9e254e13b821d1596d430d47f115e1206b23f31a58d16656f1815",
           "reader": "V051",
           "reading_basis": "Entire source read in bounded untruncated segments; no execution"
+        },
+        {
+          "path": "zeta23/Zeta23/Tail/Basic.lean",
+          "bytes": 3657,
+          "sha256": "073496f8fa3fe6e7166c4dadbb65c42478bd38bf485c7106b26edc41120b7947",
+          "reader": "V051",
+          "reading_basis": "Entire source read; no execution"
+        },
+        {
+          "path": "zeta23/Zeta23/Tail/Grid.lean",
+          "bytes": 6896,
+          "sha256": "e00fa4129ec4df0b206c4b70f31c34e9998f6cb4745d3a212bb72d2833c538cf",
+          "reader": "V051",
+          "reading_basis": "Entire source read; no execution"
+        },
+        {
+          "path": "zeta23/Zeta23/Tail/RankOne.lean",
+          "bytes": 9443,
+          "sha256": "97e080ce5adcd2fa7715fc6ba5ab32ae153d9b967292650e64084afde5d2faba",
+          "reader": "V051",
+          "reading_basis": "Entire source read; no execution"
+        },
+        {
+          "path": "zeta23/Zeta23/Tail/Count.lean",
+          "bytes": 24909,
+          "sha256": "737b90b4b51a1a68c0c36d924b06672b684cc8b144bd1511a569ebc2228b163d",
+          "reader": "V051",
+          "reading_basis": "Entire source read; no execution"
         }
       ],
       "partial_files": [],
-      "remaining": "Next Tail subfiles Basic/Grid/Count/RankOne (not yet downloaded); PNT StrongPNTPrefix/ResidueCalcOnRectangles/ZetaBounds and actual dependencies. WeilEF Effective still unread. External comparator implementation/kernel replay not completed.",
+      "remaining": "Imported PNT StrongPNTPrefix/ResidueCalcOnRectangles/ZetaBounds and dependencies; WeilEF Effective; external comparator implementation and independent kernel replay. Local GammaFacts, RvM, WeilEF main chain, Tail files and statement seam source read, external Mathlib remains trusted library rather than independently audited.",
       "version_correction": "v1 base comparator has weaker Cauchy-Schwarz forms, but its separate multiplicity comparator already covers stronger forms; current main combines17 statements. Do not infer stronger mathematics was absent at v1.",
       "mathematics_read": "Rank-trace via positive/negative decomposition and von Neumann; convex gc and Schur-Jensen/WW* to W*W spectral transfer; monotone kc norm bound and integer multiplicity accounting; tail-error propagation seam; V050 completed six remaining LinAlg bodies, trusted ChallengeDeps, Unconditional and FinalMult. Positive-subspace injection proves inertia; doubly-stochastic eigenbasis overlap plus Birkhoff/rearrangement proves trace bound; thresholded spectral range proves Weyl count; asymptotic moment/tail certificates propagate finite bounds. V051: Weierstrass product convergence and log derivative yield digamma series; local uniform bounds justify trigamma differentiation; exact unit-interval rational expansion with telescoping remainders yields vertical Stirling bound; FTC and explicit error bounds yield first/second mu integrals. All GammaFacts local files and their Analytic.Stirling dependency read.",
       "audit_limit": "Read author historical logs including real and stub-sandbox/nanoda-off runs and later full runs; no independent local reproduction",
       "V050_counterexample_and_repair": "Weyl file comment equates linfty operator norm of Hermitian matrix to max absolute eigenvalue. This equality is false: [[1,1],[1,-1]] has maximum absolute row sum2 and Euclidean spectral norm sqrt2. The actual theorem assumes an eigenvalue bound directly and is unaffected by that comment. Transfer uses explicit Euclidean operator norm or a valid upper bound, never interchangeable norm notation.",
       "internal_source_intake": "work/research_hub_20261016/nov08_deep/discovery/formal_math/internal_lean_intake.json",
-      "internal_source_intake_status": "89of326Lean files acquired/blob verified;237missing; no live downloader",
+      "internal_source_intake_status": "93of326Lean files acquired/blob verified;233missing; no live downloader",
       "V051_transfer": "ExplicitFormula proves normalization/sign dictionary and uses separate absolute integrability bridge. Fourier twice integration by parts supplies inverse-square decay; Gamma series via locally uniform product convergence justifies log differentiation. Monotonicity/tail bounds are derived from summable terms, not assumed from numeric convergence. For our Bayesian count inference, establish proper posterior and deployed-response moments before exchanging expectations/marginalization; precision of computation remains separate from patient uncertainty."
     },
     {
@@ -3170,10 +3198,359 @@
       ],
       "transfer": "Propagate changed upstream scientific objects through actual dependent computations. For joint W/theta use mean of complete response products and response-level Monte Carlo precision; preserve patient sampling uncertainty separately. Exact source/data/assay identities define each inference consumer.",
       "remaining": "Published task-specific trajectories; render templates and lockfile/dependency closure if needed for an exact reproduction. Original Robin supplementary material and formal/theory source gaps remain."
+    },
+    {
+      "id": "distribution_regression_2016_full",
+      "reader": "V051",
+      "title": "Learning Theory for Distribution Regression",
+      "lineage": "Szabo et al.2015conference/2016JMLR/arxiv1411.2066v4",
+      "sources": [
+        {
+          "url": "https://www.jmlr.org/papers/volume17/14-510/14-510.pdf",
+          "path": "work/research_hub_20261016/nov08_deep/theory/distribution_regression_2016.pdf",
+          "sha256": "7c447f62191c7a240e071b77a4d00416469da6867c681e1abb4cf497b5d43f7b",
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ]
+        },
+        {
+          "url": "https://arxiv.org/pdf/1411.2066v4",
+          "path": "work/research_hub_20261016/nov08_deep/theory/distribution_regression_1411_2066v4.pdf",
+          "sha256": "6f1e223a6fdb496880d380c670d43973647bc8d24b9b37d7a776ed98a1523556",
+          "fresh_supplement_pages": [
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "main_text": "All40pages compared against JMLR normalized extraction; differences inspected: affiliation/header, hyphenation, embedding glyph and supplement URL footnote. No substantive equation change found in this comparison."
+        },
+        {
+          "url": "https://proceedings.mlr.press/v38/szabo15-supp.pdf",
+          "path": "work/research_hub_20261016/nov08_deep/theory/distribution_regression_2015_supp.pdf",
+          "sha256": "4584bb0ba61bbd4f66a68afd8aced08d6fc02e9f0a827581b17a9f5b6d1a0ffd",
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "visual_pages": [
+            4,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "url": "https://proceedings.mlr.press/v38/szabo15.pdf",
+          "path": "work/research_hub_20261016/nov08_deep/theory/distribution_regression_2015_main.pdf",
+          "sha256": "f5b7e21a556e14231b31fdab9ecf5d2de6e089c1c6cb3d44dcbc6519939a03b4",
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "status": "FULL2016MAIN_SUPP_AND2015MAIN_SUPP_READ_SELECTED_ITE_CODE_READ",
+      "visual_pages": {
+        "jmlr": [
+          12,
+          14,
+          18,
+          20,
+          31,
+          33
+        ],
+        "arxiv": [
+          41,
+          43,
+          45
+        ]
+      },
+      "coverage": "JMLR all40pages including proofs/table/figure/references;5supplement pages;one study lineage. Inherited selected reads do not add another study.",
+      "observations": [
+        "Two-stage error terms separate bag embedding estimation from independent distribution sampling; bounded output and IID sampling are explicit assumptions.",
+        "Theorem5 balances regularization, bag size and distribution count; misspecified Theorem9 retains an approximation-class condition.",
+        "Lemma7.3.2 printed statement omits positivity: M=-I and lambda1 makes inverse undefined. Actual covariance operators used by proof are positive; retain PSD assumption in transfer.",
+        "Supplementp43 first-case dominance line simplifies to b>=a; correct algebra is a(bc+1)<=b(c+1), already guaranteed by its case assumption. This local repair does not change stated rate.",
+        "2015suppA.1.6 Cauchy kernel limit printed theta^2; direct algebra v^(2-2h)/(theta^2+v^2) at h1 gives1/theta^2. Finite Holder exponent unchanged. A.2 uses bag-level train/validation/test split and reports aerosol baseline results rather than controlled histology evidence."
+      ],
+      "remaining": "Reference ITE helper/embedded dependencies and historical campaign identity; current selected operative source read separately."
+    },
+    {
+      "id": "distribution_regression_ite_code",
+      "reader": "V051",
+      "commit": "8834f4ef1228e72d4f415568c69625de0d061a60",
+      "repo": "https://bitbucket.org/szzoli/ite",
+      "intake": "work/research_hub_20261016/nov08_deep/theory/ite/intake.json",
+      "status": "ALL38_SELECTED_FILES_READ_NOT_EXECUTED",
+      "files_full_read": [
+        {
+          "path": "code/estimators/utilities/MERR/FN_Gram_matrix_k.m",
+          "bytes": 1217,
+          "sha256": "95b19b5d73b89c6a7e7cfdc387f363ff0199e04c80f0fd21d76548f03578c059"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/FN_Gram_matrix_kK.m",
+          "bytes": 1417,
+          "sha256": "d02cad74daf5411a63c16fe4d1af914f2b42c36c1929c1edeb93b17807a5db44"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/FN_Gram_matrix_v.m",
+          "bytes": 1216,
+          "sha256": "a38affb30e184b5344139247137f2f08df6e266f592caa577f74b1002a0b0c5c"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/FN_surfs_optspars_k.m",
+          "bytes": 1258,
+          "sha256": "cc99ed7ddea9b2c771d7f5b5c16009359108764ce72b9d0b330f6cbbb4e8a14b"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/FN_surfs_optspars_kK.m",
+          "bytes": 1341,
+          "sha256": "0aa23204260318a9ed05097d923fabd08a583f70ece8a1bccad4eb5db82ae1c8"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/RMSE.m",
+          "bytes": 931,
+          "sha256": "7721f5b3b72a3762f19b2b4b4db323fb0b0f52fabfe3a3af8dcb9a7a50adcd0b"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/co_D_initialization.m",
+          "bytes": 1521,
+          "sha256": "82ad972d32150ecf0ea68a4ea0516b275e5623fd97b9673563d00e19c7dce672"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/co_K_initialization.m",
+          "bytes": 1607,
+          "sha256": "85c0e1a26915a1d7517e6a7b1adc978ec0ad09c9d16621596558dea7e9de0d7f"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/compute_Gram_matrix_D.m",
+          "bytes": 1755,
+          "sha256": "06f46db0f846cc969953a0fb38445adcb792b260d0e9847fb2a3f1fc984c3854"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/compute_slices.m",
+          "bytes": 1959,
+          "sha256": "dcf0a1e6b003a9234285e84082d181ad43fa4d9c23590600cc58dd33a84c7eec"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/correct_interval.m",
+          "bytes": 1018,
+          "sha256": "d2e52d9b9301c80e0d0017653018762344b264878804b8847735388c86e1c035"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/create_and_cd_dir.m",
+          "bytes": 1148,
+          "sha256": "2d98017f6921e6317988ab392c6d777ec95f6e55636a5cd52c504903f10dea99"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/create_labels.m",
+          "bytes": 1201,
+          "sha256": "de9edd15ad78d18f26c48d3516470384438d85df11759457aada9f0b4f6874db"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/cross_validation_indices.m",
+          "bytes": 1702,
+          "sha256": "427b96719eb427a3374e1992260d5295642777c524b8b018df32e30232b50226"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/generate_AOD_dataset.m",
+          "bytes": 2728,
+          "sha256": "f5f945155a7c2ec27eab07ff9993ac8c40432f36c32fb49381165a69cff1a9ae"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/generate_supervised_entropy_dataset.m",
+          "bytes": 3093,
+          "sha256": "39beb03595a4bc20bd921172ab8071eb1ff24aecd7eaa74fcaae748026c0631f"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/min_2D.m",
+          "bytes": 958,
+          "sha256": "ee3522cf22e02bb9b0d04e2497ee86e35afdf83533e1eb5a0007ef5bf005717b"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/min_3D.m",
+          "bytes": 937,
+          "sha256": "9242dfed812132cf22e66bc7df20ec9b85fd104a829a7ce760b87e3d37e62894"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/plot_surf.m",
+          "bytes": 1462,
+          "sha256": "f0d1cad555bf5ac0a95728e1ac15b267fdf6f0c963a1e53b3384ed23e9e0c860"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/precomputation_of_Gram_matrices_k.m",
+          "bytes": 1822,
+          "sha256": "2a3c3ead32519c3424bdc755fa97983db9c2b0e4d1f888101e9a27f552dd2b3d"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/precomputation_of_Gram_matrices_kK.m",
+          "bytes": 2741,
+          "sha256": "afe026179b5b71aca11b6de5777bcd206f11238cd346a9b50429688bce1e50be"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/save_Gram_matrix.m",
+          "bytes": 968,
+          "sha256": "c71b11d5e2c2ab2b31e973c12e50537294325dcdbc55d17862a5bfe8f0c2f4dd"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/sort_2D.m",
+          "bytes": 965,
+          "sha256": "517ebf6e90ba8e85274d74b7edf756a5aa45d34d18d77dfcb84e59f7a619e4f1"
+        },
+        {
+          "path": "code/estimators/utilities/MERR/union2.m",
+          "bytes": 935,
+          "sha256": "ea79a1fcb71af9869ecb901011a50b2c4e9776e2317e1da0a87b1dfd1b97c102"
+        },
+        {
+          "path": "code/estimators/quick_tests/tests_distribution_regression/quick_test_AOD_prediction_linearK.m",
+          "bytes": 7660,
+          "sha256": "aa3a22282cd93decff4e06b3ad59e634ee16dd8ca48063b83f91d07333916ae1"
+        },
+        {
+          "path": "code/estimators/quick_tests/tests_distribution_regression/quick_test_AOD_prediction_linearK_analysis_ensemble.m",
+          "bytes": 4082,
+          "sha256": "3f35df798f87332a146dd55deb82155d495676c18f509ad6239061b71780f294"
+        },
+        {
+          "path": "code/estimators/quick_tests/tests_distribution_regression/quick_test_AOD_prediction_linearK_analysis_single.m",
+          "bytes": 2603,
+          "sha256": "0687dc7c60ce2f5ae3ed2baeb47877b5140f7adf7b8c2ef9aa83ec1e3944a28e"
+        },
+        {
+          "path": "code/estimators/quick_tests/tests_distribution_regression/quick_test_AOD_prediction_nonlinearK.m",
+          "bytes": 8218,
+          "sha256": "0a98fdd2bd8e0098ed687d48c5ca173e36c1319baab152a976839154143a4e5f"
+        },
+        {
+          "path": "code/estimators/quick_tests/tests_distribution_regression/quick_test_AOD_prediction_nonlinearK_analysis.m",
+          "bytes": 6762,
+          "sha256": "7461ef91f8c85dfaf8d1d2755203224a6f70afdee5e156974bf339ae97559081"
+        },
+        {
+          "path": "code/estimators/quick_tests/tests_distribution_regression/quick_test_supervised_entropy_learning.m",
+          "bytes": 8083,
+          "sha256": "ac7e771c69965351095cca10d93ce0281723776b31dd0609ce85145502cc6838"
+        },
+        {
+          "path": "README.md",
+          "bytes": 4884,
+          "sha256": "177eeab2beaf5b056200cac9f14bc900d1a5eb90d2070b89748130e54a31eb04"
+        },
+        {
+          "path": "code/estimators/utilities/compute_Gram_matrix.m",
+          "bytes": 1776,
+          "sha256": "addd99e82a1b4123a6e7f3bb727de4e5597804371aa0cce16219aa29bf66dfcd"
+        },
+        {
+          "path": "code/estimators/K_estimation.m",
+          "bytes": 1295,
+          "sha256": "cba7177e38ec56ec4cd241a2a8338464d1a75036c2f6e029edb60404ce9febe7"
+        },
+        {
+          "path": "code/estimators/K_initialization.m",
+          "bytes": 2278,
+          "sha256": "88c2fcaa46c9423a02988f5481413cd586d9e8eee8b2b61c65d14941e2846e1e"
+        },
+        {
+          "path": "code/estimators/base_estimators/DMMD_Ustat_estimation.m",
+          "bytes": 6326,
+          "sha256": "559f2a6a272ae32093a5bbeeacda6aa9408d1a5f473089252dd5dea0f71e6e0e"
+        },
+        {
+          "path": "code/estimators/base_estimators/DMMD_Ustat_initialization.m",
+          "bytes": 3090,
+          "sha256": "14e3c1c43065133b37c0e328a902887fc3fe416654ad007296b65ff4aec98702"
+        },
+        {
+          "path": "code/estimators/base_estimators/Kexpected_estimation.m",
+          "bytes": 4711,
+          "sha256": "fe6a2aa7c369e53efda225c8cc811ae72a9454158121b3b8e37fd4f6e54ccfdc"
+        },
+        {
+          "path": "code/estimators/base_estimators/Kexpected_initialization.m",
+          "bytes": 3027,
+          "sha256": "07fbf5c4b4f9aa82ec296218358c54cc8ffd6be904d4c8afd8ca7fa9e1c55adf"
+        }
+      ],
+      "coverage": "24MERR utilities,6experiment/analysis scripts,README,Kdispatch/init,Gram utility and4expected-kernel/MMD base files. No data or Matlab execution.",
+      "observations": [
+        "Positive transfer: exact sample-average kernel with normalized bag weights; rotating bag train/validation/test partitions and validation-only ridge/kernel choice in single-model path. Current defaults differ from paper grid/repetition counts.",
+        "Entropy generator uses s=M(1,1) then0.5log(2pi e s^2); M is covariance so this squares variance relative to the stated Gaussian entropy. It also uses linspace angles instead of the paper uniform-random description. Exact campaign identity unknown.",
+        "Nonlinear outer kernel consumes sqrt(abs(unbiased MMD estimate)); same sample used on diagonal, not independent draws. For2sample Gram[[1,r],[r,1]], Ustat expression at identical bags=r-1, giving sqrt(1-r)>0. This differs from empirical mean-embedding distance; theoretical PSD guarantee does not follow from this replacement.",
+        "Both ensemble analysis scripts select subset by mean RMSE against stored Y_test; that selected ensemble score is adaptive. This is a static current-source observation, not an allegation about unverified historical execution."
+      ],
+      "remaining": "Underlying sqdistance/post_initialization/rotation/combn and Ddispatch not fully read; historical release/execution version remains unresolved.",
+      "transfer": "Use exact empirical embedding geometry, stable linear solves, fitting-only grouped selection and explicit native measurement. Retain strong matched-information controls; no copied source installed or run."
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Next Tail subfiles Basic/Grid/Count/RankOne (not yet downloaded); PNT StrongPNTPrefix/ResidueCalcOnRectangles/ZetaBounds and actual dependencies. WeilEF Effective still unread. External comparator implementation/kernel replay not completed. Robin Nature supplements pending; whole source scope NOT_COMPLETE.",
+  "next": "Read iVAE original main/supplement in full beyond inherited theorem1/4 andB.2/H.1-H.2 excerpts; continue all theoretical foundations and company sources. Formal importedPNT/Effective/comparator, Robin supplement and ITE exact campaign/dependency gaps retained.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "01a1bb01-725e-7541-acf8-ce0ac2e93d2a",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

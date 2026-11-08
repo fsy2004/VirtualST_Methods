@@ -1,0 +1,84 @@
+# Native morphology-distribution learning with joint molecular uncertainty
+
+2026-11-08. OPEN_CONSTRUCTION; V048, original journal epoch9. Astra/high under latest direct user request. The full H-only native prediction/mechanism mandate, fixed72 fitting ROIs/fold,256 genes and36 evaluation ROIs remain unchanged. No new real study is released.
+
+## Consequential repair and ancestry
+
+The V047 conditional token-state proposal made every image token an independent random molecular state. For identical repeated image information with weights1/T, independent states induce intensity variance Var(theta_z)/T. For equiprobable rates .2 and4, the mean is2.1 for everyT but count variance is2.1+3.61/T. Thus duplicating encoder tokens changes the observation likelihood without changing evidence. This is an analytic counterexample, not a measured tissue property. The Nov8 read-only attempt to run its numerical witness failed to launch Python; it was never counted as an executed check.
+
+Replace token random states by deterministic integration against an image-distribution dictionary. Molecular allocation occurs at the observed native-count level. This is a changed statistical law, not an exact sampler optimization of the earlier token-state model. It retains V047's positive shared molecular profiles, source-activity model averaging and exact scale moves. FormationCapture already distinguishes physical atoms and native image descriptors; encoder tokens are not measured cells or disjoint capture atoms. This remains a learned positive-factor mean class; factorization alone does not establish novelty.
+
+## Full learning and H-only deployment
+
+For source-only H tokens x_it, fit a full-feature standardized image dictionary with positive likelihoods ell_v(x). The current executable recipe uses source-balanced centering, within-source diagonal feature scales, farthest observed anchors and a center-distance bandwidth. It retains raw source mean differences; no query-patient centering is applied. This recipe is explicit but not yet validated on the real input seam. Constant dimensions use unit scale and contribute zero within-source variation; size requires at least two distinct anchors.
+
+Define rho_v(x)=ell_v(x)/sum_j ell_j(x), and s_iv=sum_t w_it rho_v(x_it), where normalized w are statistical image-integration weights, not claimed molecular capture probabilities. Save the dictionary/scales/bandwidth. Exact duplication with split weight leaves s unchanged. The same invariant holds for any later predictor that consumes only s.
+
+Learn W_vr on each row's simplex, theta_rg>0, and source activity e_dg (none/shared/gene scope). W_v ~ Dir(alpha_v); theta_rg ~ Gamma(a0_rg,b0_rg). The native law on observed entries is
+
+    q_ir = sum_v s_iv W_vr
+    mu_ig = sum_r q_ir theta_rg
+    Y_ig | W,theta,e ~ Poisson(e_dg mu_ig).
+
+Masks select both count and exposure terms. Native zeros remain in exposure. Training-only supplied proper priors are required; original empirical-prior calibration and source-unobserved genes remain explicit production choices. Scope/kappa has the earlier finite prior; no held outcomes select it.
+
+The new-source predictor is
+
+    E[Y_query|H_query,Y_fit] = s_query E[W theta | fitting data].
+
+New-source e is independent and has prior mean1. No fitted source effect, query RNA, target depth or query optimization enters prediction. E[W theta] must not be replaced by E[W]E[theta]. Save the image dictionary and posterior mean response matrix; the H-only API needs no training labels, source offsets or sampler. A low-rank factor label permutation leaves the response unchanged.
+
+## Exact two-stage count allocation
+
+The conceptual Poisson components have rates e_dg s_iv W_vr theta_rg. Their full N-by-V-by-R-by-G allocation tensor is unnecessary:
+
+1. For each observed positive Y_ig, draw n_irg ~ Mult(Y_ig, q_ir theta_rg / mu_ig). Accumulate n_rg and n_ir=sum_g n_irg.
+2. For each positive n_ir, draw n_ivr ~ Mult(n_ir, s_iv W_vr / q_ir). Accumulate n_vr.
+
+Conditional v probabilities do not depend on g or e. Summing independent multinomials with these shared probabilities gives exactly the required sufficient statistics. This is an exact compression, not a variational approximation. Core contractions cost O(NRG+NVR), rather than forming NVRG entries; this is algebraic work accounting, not a real runtime benchmark.
+
+Given n and e, theta_rg has Gamma shape a0_rg+n_rg and rate b0_rg+sum_i M_ig e_dg q_ir. W_v has density
+
+    Dir(alpha_v+n_v) exp(-sum_r C_vr W_vr),
+    C = s^T [(M * e) theta^T].
+
+With L_v=max_r C_vr, sample U_vr~Pois((L_v-C_vr)W_vr), then W_v~Dir(alpha_v+n_v+U_v). The augmented exponential becomes exp(-L_v sum_r W_vr)=exp(-L_v); discard U before other blocks. This is an invariant transition, not an independent draw from the tilted Dirichlet. Large tilt can still slow mixing.
+
+Source scope probabilities use the exact integrated activity likelihood at current W/theta; sample activity conditionally, then profiles and scope-correct exact scale moves as in V047. Count allocations conditional on Y,W,theta are independent of e/scope, so they remain valid for this collapsed scope update. The subsequent W update retains its correct exposure. Finite-chain mixing must be assessed at the deployed response matrix, not raw factor labels.
+
+## Actual checks and remaining scientific work
+
+Executed source: tools/research_hub_20261016/morphology_count_v048.py. Independent checker: check_morphology_count_v048.py. Receipt: work/research_hub_20261016/morphology_count_v048/checks.json; graph scoped finish records execution. All inputs invented, zero real data reads/fits.
+
+Independent two-profile integration gives predictive mean3.2571139753; joint sampler gives3.2517292810 (batch SE .0102708859); product of separate posterior means gives3.6870591153. Tilted-Beta exact/sample means .6886277192/.6874378576. Image-duplication error1.11e-16; exposure identity error1.42e-14; saved H-only reload error0. These check the changed operation, not VirtualST efficacy.
+
+Next complete the strong direct same-dictionary native-risk predictor and source-activity joint-learning witnesses, then inspect the actual full-token production seam. Continue the entire indexed multidisciplinary reading mandate concurrently; these positive checks do not release a short new real card. Both research goals remain unachieved.
+
+## Primary reading recovered during V048
+
+- CTPF2014: primary paper generative/variational equations, Table1, initialization, results/controls and evaluation split read; whole code audit incomplete. Official src/collabtm.cc blob338690354fe50fbd6de3ae47bcfafdb181a97e2b, batch and cold-start prediction/inference paths; gpbase.hh blob63914f96ffef19842baa7808b82d9557d51ca7bf rate updates read. Cold-start count increments are skipped while matrix-wide rate updates persist in inspected batch paths. Therefore do not infer an untouched private prior from the paper's cold-start prose or reproduce that path as missing-RNA inference. This is a static path observation, not a reproduced published-result error. Paper: https://proceedings.neurips.cc/paper_files/paper/2014/file/725a9842a78cde3a681babf8e704f191-Paper.pdf ; code: https://github.com/premgopalan/collabtm/blob/master/src/collabtm.cc .
+- iVAE2020: primary Sections3-4, theorem1 rank condition, theorem4 consistency assumptions, Section5 selected simulations; supplement B.2 proof steps and H.1-H.2 read. Auxiliary labels need sufficiently varied natural parameters; two patient identities alone do not supply arbitrary latent identifiability. No claim that this theorem proves the current conditional mean identifiable. Main: https://proceedings.mlr.press/v108/khemakhem20a/khemakhem20a.pdf ; supplement: https://proceedings.mlr.press/v108/khemakhem20a/khemakhem20a-supp.pdf .
+- Distribution regression2016: primary setup/estimator equations7-10, error decomposition15-17, theorem5 and related interpretation read, not all40pages/proofs. Bag number and within-bag sample count address different error terms under its IID assumptions; overlapping histology tokens do not automatically meet those assumptions. https://www.jmlr.org/papers/volume17/14-510/14-510.pdf .
+- NCEM/DestVI primary PMC requests returned CAPTCHA; SpotClean publisher redirect failed. Existing molecular-source ledgers retain earlier depth. These requests added no full-text reading.
+
+
+## Source-learning witness and DestVI primary update
+
+The executed invented source-shift witness used72 fitting rows from two simulated sources and101 new image mixtures. Conditional-mean MSE: joint .2406944664, no-activity4.0248026159, convex same-dictionary native-risk2.5323961063. Direct KKT residual3.47e-16. Maximum response batch SE .1632915; this is a positive constructed mechanism example with finite mixing uncertainty, not real accuracy. Exact receipt/source admission in work/research_hub_20261016/morphology_count_v048/source_witness.json and original journal.
+
+DestVI primary XML SHA2564f4ff76c4f3f50bf449c7717252092f7e4a6881b639c2793bd0c92f70d0f8528 was acquired from https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9756396/fullTextXML . Read main narrative and every Online Methods subsection; truncated hypoxia validation paragraph was separately recovered. Figure pixels, supplementary PDF/tables and full reproduction remain pending. The method transfers a single-cell decoder, models within-type continuous state, and uses target RNA/library size for spatial inference. Empirical state priors constrain technology/state confounding. Our transfer is structured shared/private variation, with a genuinely H-only new-source marginal. No target depth is imported.
+
+Reproducibility requirements pin scvi-tools542d63e4854d08d03dc99611f629088c409c053a. Read full scvi/module/_mrdeconv.py (blob7b66a73d3252df79adda305df877f6004c475463) and scvi/model/_destvi.py (blob29d1cb9c2f652d0290db2fda0a02db1a45955388) at that revision. The inspected decoder is frozen; expression enters gamma inference and library scaling; inference is MAP. This exact revision is the reproducibility repository's dependency, not proof every later paper extension occurs in it. https://github.com/romain-lopez/DestVI-reproducibility/blob/master/requirements.txt
+
+
+## Actual H seam, locality repair, and deployment
+
+The first real H-only dictionary seam ran39.87seconds with159875072 peak private bytes, using only the already admitted bank and72 source supports/fold. Its broad-kernel source distributions had entropy3.4581-3.4612 (maximum log32=3.4657) and average component range .00343-.00459. No RNA or native predictor was read/fitted. For any nonnegative response b, mu_i/mu_j is a convex combination of s_iv/s_jv; a nearly constant positive dictionary bounds achievable expression contrast. This explains a representation restriction, not the biological cause of prior failed methods.
+
+Read van der Maaten/Hinton2008 Section2, conditional probabilities/perplexity search (https://www.jmlr.org/papers/volume9/vandermaaten08a/vandermaaten08a.pdf). Transfer only the high-dimensional entropy calibration, not the t-SNE display map or its empirical accuracy. For each token, solve H(softmax(-beta*d))=log(P), P=sqrt(V), fixed before the new H check. dH/dbeta=-beta*Var(d)<=0. Equidistant nearest ties impose an entropy floor; retain those equal weights when the requested entropy is unattainable. Query bandwidth depends only on that query token and saved training anchors, not other query rows or RNA.
+
+Actual H-only repair ran29.71seconds with192966656 peak private bytes. Source component ranges .08323-.11021; this restores contrast capacity, not gene relevance. Entropy equations, affine distance-scale invariance and token-duplication invariance passed. Exact receipts are h_dictionary_probe.json and locality_probe.json in the existing work directory. Locality code is locality_dictionary_v048.py.
+
+Added saved local prediction (anchors/scales/perplexity/response only), checked in a fresh Python process with exact agreement. Its entropy/integration functions were AST-identical to the actual-H checked revision; reused that evidence. Initial reconstruction of the prior source snapshot suffered Windows LF-to-CRLF translation; the failed hash check was retained, exact original bytes restored, and the unchanged checker passed. Journal records the old source as superseded and the current saved-query reuse separately. No extra H/native fit was run for this storage repair.
+
+Next jointly compare the repaired H representation and native inference against a strong same-information direct response, while resolving proper training-only priors/all-zero genes and posterior precision within the finite resource contract. Complete original-source coverage remains active and cannot be replaced by these witnesses.

@@ -103,11 +103,13 @@ def _premise(node):
 
 LEGACY_MODEL_ROUTING={'implementation':('gpt-6.1-sol','high'),'scientific_thinking':('gpt-6-astra','low')}
 ASTRA_MODEL_POLICY='ASTRA_LOW_ALL_ROLES_20261102'
+ASTRA_HIGH_MODEL_POLICY='ASTRA_HIGH_ALL_ROLES_20261108'
+MODEL_POLICY_ROUTING={ASTRA_MODEL_POLICY:('gpt-6-astra','low'),ASTRA_HIGH_MODEL_POLICY:('gpt-6-astra','high')}
 
 
 def _owner_matches_policy(state,node):
     owner=node['owner'];role=owner.get('role')
-    expected=('gpt-6-astra','low') if state['policy'].get('model_routing_id')==ASTRA_MODEL_POLICY else LEGACY_MODEL_ROUTING.get(role)
+    expected=MODEL_POLICY_ROUTING.get(state['policy'].get('model_routing_id'),LEGACY_MODEL_ROUTING.get(role))
     return role in LEGACY_MODEL_ROUTING and (owner.get('model'),owner.get('effort'))==expected
 
 
@@ -122,7 +124,7 @@ def _node(node):
     owner=node['owner']
     # Parse both historical and new declarations; the event-ordered reducer
     # enforces the policy active at admission without rewriting old node hashes.
-    if owner.get('role') not in LEGACY_MODEL_ROUTING or (owner.get('model'),owner.get('effort')) not in (LEGACY_MODEL_ROUTING.get(owner.get('role')),('gpt-6-astra','low')):raise GraphError('declared project model/role; no fallback')
+    if owner.get('role') not in LEGACY_MODEL_ROUTING or (owner.get('model'),owner.get('effort')) not in (LEGACY_MODEL_ROUTING.get(owner.get('role')),*MODEL_POLICY_ROUTING.values()):raise GraphError('declared project model/role; no fallback')
     if not owner.get('id') or not isinstance(owner.get('write_scope'),list):raise GraphError('actual worker identity/write scope required')
     if node['output_contract'].get('kind') not in EVIDENCE_KINDS or not node['output_contract'].get('scope'):raise GraphError('typed output evidence contract')
     if node['action'] not in ('READ_PRIMARY','DERIVE','REPAIR_SOURCE','CHECK_SOURCE','RESOURCE_PROBE','REAL_FIT','WHOLE_RECONSTRUCTION'):raise GraphError('typed action required')
@@ -286,7 +288,7 @@ def _reduce(state,event):
     elif op=='OWNER_TRANSFER':
         state.update(owner=p['new_owner'],owner_epoch=p['new_epoch'])
     elif op=='MODEL_POLICY':
-        if p.get('policy_id')!=ASTRA_MODEL_POLICY:raise GraphError('unknown versioned model policy')
+        if p.get('policy_id') not in MODEL_POLICY_ROUTING:raise GraphError('unknown versioned model policy')
         if any(a['status']=='RESERVED' for a in state['attempts'].values()):raise GraphError('finish existing attempts before model policy transition')
         state['policy']['model_routing_id']=p['policy_id']
         state['policy']['model_routing_authority']=_copy(p['authority_pin'])
@@ -397,7 +399,8 @@ class ScientificGraph:
             _verify_pin(p['authority_pin'])
             authority=json.loads(Path(p['authority_pin']['path']).read_text(encoding='utf-8-sig'))
             roles=('routine','algorithm_model_paradigm_and_code','scientific_thinking_and_failure_mechanisms','verification','optional_visual_document_work')
-            if authority.get('allowed_models')!=['gpt-6-astra'] or authority.get('automatic_fallback_allowed') is not False or any((authority.get(k,{}).get('model'),authority.get(k,{}).get('reasoning_effort'))!=('gpt-6-astra','low') for k in roles):raise GraphError('explicit all-role Astra/low authority required')
+            expected=MODEL_POLICY_ROUTING.get(p.get('policy_id'))
+            if expected is None or authority.get('allowed_models')!=['gpt-6-astra'] or authority.get('automatic_fallback_allowed') is not False or any((authority.get(k,{}).get('model'),authority.get(k,{}).get('reasoning_effort'))!=expected for k in roles):raise GraphError('explicit versioned all-role Astra authority required')
         elif op=='EDGE':
             edge=p['edge'];state=self.read()
             if edge.get('kind') not in DEPENDENCIES|FEEDBACK or not edge.get('id') or any(edge.get(k) not in state['current'] for k in ('producer','consumer')):raise GraphError('typed existing-node edge')

@@ -4,14 +4,15 @@
 
 | Location | Purpose and boundary | Status |
 |---|---|---|
+| `literature/direction_discovery_20261103/morphology_count_v048.md`, `reading_coverage_v048.json` | Current full mechanism, actual constructed evidence and entire reading-continuation index | OPEN_CONSTRUCTION, full literature/real efficacy pending |
 | `literature/direction_discovery_20261103/synthesis.md`, `synthesis.json` | Current original-method comparisons andconstructivealternatives | OPEN_CONSTRUCTION; no novelty/efficacy/runclaim |
-| `archive/plan_history/PLAN_21_44_before_nov03_reconcile.md` | Exact prior active-plan snapshot | Historical only; PLAN21.45 is soleactiveplan |
+| `archive/plan_history/PLAN_21_44_before_nov03_reconcile.md` | Exact prior active-plan snapshot | Historical only; PLAN21.53 is sole active plan |
 | `work/research_hub_20261016/diagnosis_transfer_gap_summary_v046.md`, `diagnosis_mean_path_summary_v046.md`, `diagnosis_followup_v046.md`, `diagnosis_integrated_v046.md`, `diagnosis_integrated_v046.json` | Current user-requested failure diagnosis from saved errors and source | Retained diagnosis feeds current original-method construction |
 | `USER_RESEARCH_PROMPT.md`, `protocols/RESEARCH_PRINCIPLES_20261014.md` | Full mandate and direct-user principles | Authority |
 | `PLAN.md`, `STATE.md`, `HANDOFF_N3.md` | One plan, actual state and continuation | Active, compact |
 | `work/research_hub_20261016/hub046_integrated_review.json`, `hub041_integrated_review.json` | Current45/35 bounded integrated review and prior40/30; fresh/reused depth and original-paper gaps | Historical40/30 review; successor45/35 complete at hub046_integrated_review.json |
 | `work/research_hub_20261016/d405_countfield_whole_v040.md`, `d405_countfield_context_v040.md` | Historical V040 count-field candidate and contextual native reference | Retained construction; superseded active frontier in PLAN21.42 |
-| `coordination/research_hub_20261016/scientific_loop`, `tools/research_hub_20261016/scientific_loop_graph.md` | Same actual execution/evidence graph, V046 epoch7 | V046 epoch7 original journal427; all attempts finished, no live numerical task |
+| `coordination/research_hub_20261016/scientific_loop`, `tools/research_hub_20261016/scientific_loop_graph.md` | Same actual execution/evidence graph, V048 epoch9 | V048 epoch9 original journal483; all attempts finished, no live numerical task |
 | `work/research_hub_20261016/d407_kernel_sharing_calibration_v045.md`, `d407_rank_response_v045.py`, `d407_rank_minimum_runner_v045.py` | Current mask-group closed RRR/full tissue kernel and nine-arm worker | Invented mockgeometry PASS; reviewed runner/resource; actual run01 OSfloor incomplete, no realcard/replay |
 | `work/research_hub_20261016/d407_whole_learning_v046.md`, `d407_whole_learning_challenge_v046.md` | Internal arrangement-sensitive native-response construction and independent counterexample/repair | Internal theory integrated d407_whole_integration_v046.json; not implemented/selected, utility unproven |
 | `coordination/research_hub_20261016/WORK_PACKAGES_D396.md` | Two connected outcomes; W0-W7 full subproblem owners, dependencies and acceptance | Current decomposition of the sole PLAN |

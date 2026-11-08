@@ -1,0 +1,24 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "89bacd3504ecdc27a18d44dbd4b7c289a5e8d362a2fff9e7e26e329e649b7afd",
+    "admission_event_id": "V048.H_SEAM.BEGIN",
+    "node_id": "V048_ACTUAL_H_DICTIONARY_SEAM",
+    "node_version": "39bff1e4b4cb76df8fce4fec696d3bd1bf535bab4ef5ff181b05ea449301e5be",
+    "semantic_key": "e03beabba05eebb13b4ea8af2011a9be53238503550a777e68b8d84c45a54f6f",
+    "premise_key": "184ae2329c20371bbed7f512cdcbebd38d2884c4d92ca4cd96bb0974a2dfd0e1",
+    "job": {
+      "card_sha": "649721666916c93ab0b952d5acaa460e2f7cb57e812c6423db4386527281d63f",
+      "source_sha": "649721666916c93ab0b952d5acaa460e2f7cb57e812c6423db4386527281d63f",
+      "input_sha": "4e1a2642e9f460d0fe08a13dd3d2f14e5427ed9822374ce59ace3d529709b07f",
+      "config_sha": "c630b0c8edf127563ae542a5b98cbc679411daf82df43590cbd8e4af0a45c2df"
+    },
+    "job_key": "2b99b3d400e1eb45c7e8777dea0ffc4d7e22949d0602df14f7a7b6238a4e0abb",
+    "ordinal": 1,
+    "status": "RESERVED",
+    "real_fit": false,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

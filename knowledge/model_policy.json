@@ -1,26 +1,26 @@
 {
   "schema": "virtualst.explicit_model_policy.v2",
-  "date": "2026-11-02",
-  "authority": "Latest direct user: all work uses gpt-6-astra/low; supersedes D396 role routing",
+  "date": "2026-11-08",
+  "authority": "Latest direct user: fix ALL roles to gpt-6-astra/high; supersedes all low routing",
   "routine": {
     "model": "gpt-6-astra",
-    "reasoning_effort": "low"
+    "reasoning_effort": "high"
   },
   "algorithm_model_paradigm_and_code": {
     "model": "gpt-6-astra",
-    "reasoning_effort": "low"
+    "reasoning_effort": "high"
   },
   "scientific_thinking_and_failure_mechanisms": {
     "model": "gpt-6-astra",
-    "reasoning_effort": "low"
+    "reasoning_effort": "high"
   },
   "verification": {
     "model": "gpt-6-astra",
-    "reasoning_effort": "low"
+    "reasoning_effort": "high"
   },
   "optional_visual_document_work": {
     "model": "gpt-6-astra",
-    "reasoning_effort": "low"
+    "reasoning_effort": "high"
   },
   "allowed_models": [
     "gpt-6-astra"

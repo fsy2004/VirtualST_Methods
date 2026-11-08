@@ -17,9 +17,8 @@ negatives, scoped positive fragments and separate resource/optimization failures
 provide targeted retrieval. [Prior plan](archive/plan_history/PLAN_21_44_before_nov03_reconcile.md)
 is history, not another active queue.
 
-All roles request gpt-6-astra/low under [live policy](knowledge/model_policy.json).
-V046 solely owns epoch7 in the original journal; policy event427 preserves legacy
-history. Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; local/serverOFFLINE.
+All roles request gpt-6-astra/high under [live policy](knowledge/model_policy.json).
+V048 solely owns epoch9 in the original journal after transfer event483; versioned model policy preserves legacy history. Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; local/serverOFFLINE.
 Raw data, model weights, private arrays and primary-source payloads stay outsideGit.
 One adaptive HER2ST cohort, smallROI/hashpanel and pretraining/physical-unit unknowns
 limit evidence. Sealed cases, frozen runs and seven parked files remain protected.

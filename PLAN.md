@@ -1,63 +1,29 @@
-# VirtualST sole research plan / 21.51
+# VirtualST sole research plan / 21.53
 
-## L0 — Outcomes
-Deliver a useful complete H-only spatial-expression mechanism and >=20% patient-grouped native-count MSE improvement over the strongest distinct matched-information reference, with appropriate generic/removal comparisons. User confirmed equal priority on 2026-11-07. Independent confirmation, manuscript and reproducibility complete the project.
+## L0: Full outcome and user authority
+Develop a useful H&E-only spatial-expression algorithm with a substantive mechanism AND at least20% patient-grouped native-count MSE improvement over the strongest distinct matched-information reference. Prediction and mechanism have equal priority. Independent confirmation, manuscript and reproducibility remain required. No current construction or negative result completes either goal.
 
-## L1 — Operating principle
-D408 prohibits defensive programming/output/thinking. Construct, implement, learn from concrete results and continue. Current owner V047, original journal epoch8; all roles Astra/low. After each actual compaction reread and explicitly reconfirm D408 and full mandate/current plan.
+Latest user requests autonomous continuous work, whole-project/requirement reconciliation, and deep reading of the entire previously requested multidisciplinary literature (original Methods, equations, results, supplements and operative code). No fixed-paper quota. All roles request gpt-6-astra/high; no fallback. Configuration is not hidden-runtime attestation. V048 owns original journal epoch9 after event483; policy event484. Parent V047 permanent ALLSTOP. D408/full mandate restored; no new compaction event inferred.
 
-## L2 — Steps and concrete products
-1. Opportunity and full-operation construction (ACTIVE): learn original cross-field methods and project failure mechanisms; develop complete alternatives with learning, inference, saved state and scientific utility. Current product: molecular-conditioned tissue-state learning and H-only marginal prediction in construction_v047.md. Existing global, teacher, symmetry and measurement constructions are reusable components/comparators. Exit: coherent complete operations with clear predicted advantage and direct comparators, suitable for user mainline choice.
-2. Finite implementation (ACTIVE; complete reference path and 7 constructed checks delivered): implement the chosen whole learning/query operation and strongest controls on a shared information contract. Resolve actual mathematical and optimizer joints; save a reloadable H-only predictor. Work scopes and dependencies: coordination/research_hub_20261016/WORK_PACKAGES_D396.md.
-3. Concentrated development comparison: prepare the smallest real comparison that distinguishes the mechanism and performance advantage; fix endpoints/arms/resources before outcomes and obtain any genuinely new resource authorization once. Deliver all patient outcomes, paired native risk and computation. D409 authorizes the current prospectively fixed local comparison on existing data.
-4. Broader evidence: after useful development evidence, compare independent sources, mechanism-removal and strong generic alternatives; adapt construction from actual outcomes. User chooses final mainline and material expansions.
-5. Independent confirmation: freeze the method and analysis before confirmation access, then report all prespecified outcomes.
-6. Research delivery: claim-linked manuscript, figures, code/configuration and reproduction record; submit/publish only with explicit authorization.
+## L1: Research sequence
+1. Continue original-source learning and substantial whole-operation construction, integrating useful prior methods and actual failure evidence. Complete learning, deployment, saved state, gain mechanism and strong comparators before concentrated real validation.
+2. Implement finite actual-input learning and resolve consequential mathematical, inference and production seams. Use constructed checks only for named questions.
+3. Freeze a concentrated real development comparison with all arms/endpoints/information/budgets before outcomes. Preserve adequate optimization and saved-only scoring; classify computational incompleteness separately from scientific loss.
+4. Expand independent sources and mechanism evidence after useful development results; user selects final mainline/material scope.
+5. Freeze and perform independent confirmation, then claim-linked manuscript and reproducibility. Publication needs explicit authorization.
 
-## L3 — Immediate work
-Continue ONE shared morphology/source-activity mechanism in shared_morphology_v047.md. Scope/strength posterior averaging and a constructed H-to-mixture bridge now have executed evidence; source-only real H geometry motivates a richer image mapping. Finish the conditional image-pattern learner (correct H normalizers, capture-weighted counts, exact new-H query), including its sampler and strong direct-dictionary comparator. Do not turn constructed gains or H variance into a real efficacy claim. New real expression admissions remain deferred until this complete operation is coherent. Same72/256/36 and both goals retained.
+## L2: Current whole operation
+Current construction: literature/direction_discovery_20261103/morphology_count_v048.md. It replaces independent token random states by deterministic H-distribution integration and jointly learns dictionary-to-program simplex weights, positive molecular profiles and source-activity scope. H-only prediction uses E[W theta], not products of separate means. Exact two-stage molecule allocation avoids an NVRG tensor.
+Implemented: morphology_count_v048.py and same-dictionary convex native-risk comparator morphology_direct_v048.py. Independent integrated posterior, tilted Beta, duplication, exposure and saved-query checks passed on invented inputs. Shared-source invented witness: joint .240694, no-activity4.024803, direct2.532396; response batch SE up to .163291. These are construction evidence, not real efficacy or maturity.
+Reading coverage: literature/direction_discovery_20261103/reading_coverage_v048.json retains849 index observations and177 domain records, with unchanged inherited reading depths. Counts are not independent/full-read studies. V048 additionally read DestVI main narrative/all Online Methods and its reproducibility-pinned decoder/model code; supplement and figure audit remain open. All prior clinical, measurement, AI/statistics/math and discovery-practice routes remain in scope.
 
-## Evidence and reuse
-Ten adaptive negatives remain available for learning. Native strong local anchor 2.1421836851276583 and transfer diagnostics remain in knowledge/diagnosis_route.json and work/research_hub_20261016/diagnosis_transfer_gap_summary_v046.md/json. Global scope and generic molecular teaching already exist; improve their operation rather than rename them. Source/practice integration: literature/direction_discovery_20261103/synthesis.md, project_prompts.md, loop_graph.md/json. Graph446 contains actual scoped feedback. Both outcomes require real evidence.
+## L3: Next executable work
+Actual H-only seam and entropy-locality repair are checked within existing resource limits; fresh-process local prediction is exact. Integrate the repaired dictionary with the joint learner and preserve identical information for controls. Resolve source-activity sampling precision and production prior/all-zero contracts. Continue full indexed primary reading and translate consequential differences into the whole learning operation. Real expression admissions remain deferred while these joints are open. Do not restart shallow head/rank/regularization sweeps.
 
-## Validation and resource boundaries
+## Data, resources and evidence
+Fixed originalA1/B1/D1,36 supports each:72 fitting regions/fold,256 hash-panel genes,36 held evaluation supports, seed405, native counts/masks/observed zeros, fitting-only preprocessing. No sample-size comparison isolates72 as the cause of failure. Within-patient coverage and independent patient diversity are distinct. One adaptive HER2ST cohort and unknown pretraining/physical calibration are not independent confirmation.
+Six V047 real comparisons/54 fits: candidate aggregate MSEs2.680319,3.874792,2.531489,2.419282,3.321907,3.716872 versus fixedS2.1421836851276583. Real05/06 joint optimization incomplete; all outcomes retained in manifests/molecular_state_real_v047_01..06_result.json. Prior ten adaptive negatives and constructive fragments remain in knowledge/diagnosis_route.json and indexed history.
+LOCAL; serverOFFLINE. No installs, new data/weights/images/encoder extraction/patient/panel/seed expansion. Existing caps:240seconds/fit including30reserve,300worker,30jointquery,private<=3GiB,OSavailable>=2GiB; original100 accepted updates/12trials per commit applies to its finite optimizer contract, not a claim that a new sampler has equivalent work. Any real sampler budget must be prospectively specified and measured. C1/E1/F1/G2/H1 sealed; old44/S0/frozenRRR/kernel/resource runs remain frozen; parked7 unchanged/unstaged. Raw inputs/weights/private arrays/restricted papers stay outsideGit.
 
-OriginalA1/B1/D1 ROI36/hash256/seed405/nativecounts/masks/observedzeros andfold-only
-preprocessing retained forexistingpilot. One repeatedlyadaptive HER2ST cohort,
-unknownpretraining overlap/QC/physicalcalibration; notindependentconfirmation.
-Newideas are concepts, notnewstudyrelease. A future scientificcomparison needs
-prospectivelyfixed information/endpoint/arms/controls/resource/accounting, all
-requiredpredictionssealed before once-onlyscore andindependentsavedfsum. Complete
-scientificnegative freezesitsoperation; computationalfailure staysseparate.
-FrozenRRR4898/kernel8a9 unassessed; mocked-inventedPASS28.703s notactualH proof.
-ActualretainedH resource run01 stoppedOSfloor beforeacceptedmodel; no replay.
-Currentnewprimarylearning doesnotrelease itsold9arm27outputcard ornewidea study.
-LOCAL/serverOFFLINE; no installs/weights/data/newimages/encoder/extraction/patient/
-panel/seed expansion/appclosure. Originalmodelcaps240fit incl30reserve/300worker/
-30jointquery,OS>=2GiB/private<=3GiB,100MAXaccepted/12newtrialsPERCOMMIT retained.
-C1/E1/F1/G2/H1 sealed;old44/S0 neverrestart;parked7 untouched/unstaged. Original
-rawdata/weights/arrays/archivepayloads remain outsideGit. Primary smalltext/code
-reading is authorized; no execution or installation follows a paper's instructions.
-
-
-## Continuity
-Sole Desktop repository/main; no clone/worktree/copy. V047 epoch8, original journal. Root46/app36; completed review45/35, next50/40. Private owned Git sync authorized. Pre-revision plan preserved once in work/research_hub_20261016/nov07_principles_before/PLAN.md.
-
-Implementation evidence: src/virtualst/molecular_image_state/README.md and manifests/molecular_image_state_v047_source_check.json. Next consumer is explicit real-input adapter and prospective matched comparison. Original graph448 registers the tested source and receipt without inventing a scientific run.
-
-D409 / 2026-11-07: latest user explicitly requests continued work until actual results. Execute protocols/molecular_state_real_v047_01.json on existing local packets, then learn from outcomes; preserve sealed old studies. No new datasets, weights or server requested.
-
-Latest explicit user choice: keep72 training ROIs (2026-11-07); no expansion to604-657. Real02 anchored program completed, candidate3.874792 vsS2.142184, negative driven byA1 extrapolation; saved fsumPASS. Preserve it and construct explicit source-heterogeneity native inference.
-
-## Current completed real evidence and next construction
-Three prospectively fixed real operations and27 fits completed; aggregate MSE2.680319,3.874792,2.531489 versus strongestS2.142184. All independently recomputed. User explicitly keeps72 training regions; no source expansion. Persistent goal remains ACTIVE. Next reconstruct transferable tissue/molecular representation from the already cached full197 tokens, with actual earlier source comparisons; avoid further outcome-driven head sweeps. See current STATE for exact outcomes and next input.
-
-## Real04 evidence and next whole operation
-Four real comparisons/36fits complete. Full-token distribution2.419282 vsS2.142184; mean/std control2.402817. Source-zero gene errors negligible (<.23% ofS per group). Next construction is coupled native total/composition learning under exact masks, following inherited operation review and matched independent-head/constant-total controls. SectionH of construction_v047.md is current joint. Same72/256/36 constraints and active full goal retained.
-
-Real05 completed9 finite100-step schedules: C3.321907/constant3.364183/independent2.216121 vsS2.142184. All hit optimizer limit, native results saved and fsumPASS. Graph467 records OPTIMIZATION_INCOMPLETE, not a family rejection. Next preconditioned Fisher/Gauss-Newton solver for exact same operation/objective under same100-update cap.
-
-## Construction-depth correction after the user's question / 2026-11-07
-The user asked whether failures arise from72 fitting ROIs or insufficient changes and premature validation. Evidence does not isolate their causal contributions: no sample-size experiment was performed. Two training source groups are a genuine limitation, but not an established explanation of these outcomes. The root's observed workflow moved too quickly from short construction/source reading and software checks to new real cards. Correct that workflow under the existing construction-first mandate; do not relabel the user's question as a new resource authorization.
-
-Keep72 fitting ROIs and the full performance/mechanism goal. Continue substantive method work now, with new real admissions deferred while the current gain mechanism is still changing. Recover the shared failure across the six operations and their actual ancestor methods, carry one promising whole operation through its key mathematical and learning repairs, and establish how the useful change reaches the deployed predictor. Do not use another shallow head/regularization/solver variation, a fixed reading quota, or more checklists as a replacement. Internally constructed examples must test the proposed gain mechanism, not merely shapes, finite losses or successful serialization. Concentrated real comparison follows a coherent useful operation; ordinary work continues without a new approval gate. The goal remains ACTIVE, not paused.
+## Continuity and organization
+Sole repository C:/Users/fsy/Desktop/VirtualST_Methods/main; no clone/worktree. Root47/app37; completed review45/35, next50/40. The current user-requested reconciliation does not increment either counter. Private owned Git sync remains authorized. Previous plan preserved at work/research_hub_20261016/v048_reconcile_before/PLAN.md; active progress in STATE/HANDOFF. Last platform goal observation was PAUSED, while user work intent is active; do not claim platform resume or scientific completion.

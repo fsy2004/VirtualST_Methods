@@ -1,0 +1,24 @@
+{
+  "kind": "ACTION_ADMITTED",
+  "attempt": {
+    "id": "6cddec07b2cf52a536b1b6dd231418f0236cdf9218c7b7fb8fddd283b521a9c5",
+    "admission_event_id": "V048.LOCALITY.BEGIN",
+    "node_id": "V048_H_LOCALITY_REPAIR",
+    "node_version": "902962ec7344a981b9dc665c41f1365117735f7678de2247ffdd1cb0e70e8577",
+    "semantic_key": "d92902729ea12a1994a7ab47e13be457fc6ac0e0fc3db617dc7c1bd303f61dc3",
+    "premise_key": "945f27c629eec09f491b2753fe06d873a8b1e3c80b82e75704f64a986a27dd94",
+    "job": {
+      "card_sha": "9cee4e737f6f495b65fa9a63f48d2707913b57daa9394c27aa53b245d7493557",
+      "source_sha": "9cee4e737f6f495b65fa9a63f48d2707913b57daa9394c27aa53b245d7493557",
+      "input_sha": "3c0c2f1b602c3b0811405efcf4e2d7a0343d530bf3accd00024daa808036dba3",
+      "config_sha": "2314dec7b8fb25c0c3cbdf233901db357fef949d7f3c3ebfc32086aea01f0e8c"
+    },
+    "job_key": "f88a3503060f44f453bcf91de2f61430d55e57d0b7192cf0fe0eef61a554c548",
+    "ordinal": 1,
+    "status": "RESERVED",
+    "real_fit": false,
+    "parent_versions": {}
+  },
+  "dispatch_allowed": true,
+  "instruction": "Root performs exactly one actual external action; this module dispatched NOTHING"
+}

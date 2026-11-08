@@ -1292,10 +1292,104 @@
           "path": "templates/nanoGPT_lite/seed_ideas.json",
           "bytes": 1033,
           "sha256": "cfe5f93f8a36efe47e2577d87dcd662b489cf3653e45cbfbb97852656fbafd92"
+        },
+        {
+          "path": "templates/2d_diffusion/datasets.py",
+          "blob": "dded9c4f9959aa288e22af61e76c1f95d1ac3fdf",
+          "sha256": "cd0a72d838792241bbc26ca446388ea8b0b4914c0c9f989750f9e122acbd8f81",
+          "bytes": 1935,
+          "reader": "V050",
+          "reading_basis": "Entire source read"
+        },
+        {
+          "path": "templates/2d_diffusion/ema_pytorch.py",
+          "blob": "476f100bea6314562f00255b4c05f62e6a14d5ff",
+          "sha256": "549877980796a7f039af5cb9a2b6600650b1aa69cd0a4ec22a174bfd61ecbec2",
+          "bytes": 10082,
+          "reader": "V050",
+          "reading_basis": "Entire source read"
+        },
+        {
+          "path": "templates/2d_diffusion/experiment.py",
+          "blob": "69ff4191edaee5229698f7c715ecc24794a05fe9",
+          "sha256": "fc1079a7ec744b27dbe4f9bf7acc307333c15567551444b304a97ca47e8e38a9",
+          "bytes": 10606,
+          "reader": "V050",
+          "reading_basis": "Entire source read"
+        },
+        {
+          "path": "templates/2d_diffusion/plot.py",
+          "blob": "3494aaf9b7e53fd33d9e3e7df9b7df00310281fa",
+          "sha256": "ed8dce5b35b9ce0086fac79654fb315252955f175d0cf766ebbb5528d3182877",
+          "bytes": 3044,
+          "reader": "V050",
+          "reading_basis": "Entire source read"
+        },
+        {
+          "path": "templates/grokking/experiment.py",
+          "blob": "69bf03eb53daa5f56f292d5e1828da9872c32ae0",
+          "sha256": "ad5ce95fe5ae88ca51a66f787cb217160f621899b4c3254c8236fe9161d24c13",
+          "bytes": 13025,
+          "reader": "V050",
+          "reading_basis": "Entire source read"
+        },
+        {
+          "path": "templates/grokking/plot.py",
+          "blob": "be69364f05f3f78364ad9ff706c647334a425e0e",
+          "sha256": "eeabd517cc1413d8f85927c197fbeff8350e4285c7061a147273b1606777f2e9",
+          "bytes": 6767,
+          "reader": "V050",
+          "reading_basis": "Entire source read"
+        },
+        {
+          "path": "templates/nanoGPT/experiment.py",
+          "blob": "303aebdeb3e154b68fe3faaef20424c5170c2f58",
+          "sha256": "fb936a151e107a88917e8450b8f05d9051a6c2a2f9158801d1aaf28d9c7e3fe7",
+          "bytes": 28522,
+          "reader": "V050",
+          "reading_basis": "Entire source read"
+        },
+        {
+          "path": "templates/nanoGPT/plot.py",
+          "blob": "ccd1524e6df7b9200df3b4a1172602e433f96419",
+          "sha256": "7c05ac075a1f78fc1bd5765c7eccccb07e85c6e25c64428a5c4970913d266110",
+          "bytes": 3864,
+          "reader": "V050",
+          "reading_basis": "Entire source read"
+        },
+        {
+          "path": "templates/nanoGPT_lite/experiment.py",
+          "blob": "892ba72a79d0994add0f24f7b2fd3b49748f3b5a",
+          "sha256": "a399648c8be6ec0c4b99a7b03ac4b396de18cf6375036f2acfb094fcd6472c35",
+          "bytes": 28415,
+          "reader": "V050",
+          "reading_basis": "Full nanoGPT source plus complete unified diff"
+        },
+        {
+          "path": "templates/nanoGPT_lite/plot.py",
+          "blob": "c0bbdc6107256d7bd1bdf027d1b5c7b62376a75a",
+          "sha256": "17f6330e0f1468a81e99bcd8f1a16636d2341be21a9d4487e8687a9907695d93",
+          "bytes": 3845,
+          "reader": "V050",
+          "reading_basis": "Full nanoGPT source plus complete unified diff"
+        },
+        {
+          "path": "ai_scientist/fewshot_examples/2_carpe_diem.txt",
+          "bytes": 38751,
+          "sha256": "2c2c8a9be27fff3fb68ad6c3df414f03f5b55d65bc5ec39b8ac5b0d6f2d5cba4",
+          "reader": "V050",
+          "reading_basis": "Entire cached prompt-input text including Methods/results/references/available appendix; corrupted math/table extraction not certified original PDF"
+        },
+        {
+          "path": "ai_scientist/fewshot_examples/attention.txt",
+          "bytes": 33843,
+          "sha256": "f2c424b19d9ab414d3b6dbaf1f902be123fe6d3544d167c5217cc1c6eb464523",
+          "reader": "V050",
+          "reading_basis": "Entire cached prompt-input text including Methods/results/references/available appendix; corrupted math/table extraction not certified original PDF"
         }
       ],
       "default_review_fewshot": "Full cached132_automated_relational.txt and paired review read as actual prompt input; mathematical extraction visibly corrupted, not original-paper certification",
-      "remaining": "Optional additional two few-shot examples; experiment/plot templates and generated-study source/logs; current-main changes; Aider-internal prompts not established by this repository snapshot",
+      "remaining": "Generated-study code/results corpus not fully audited; Aider-internal prompts remain separate dependency; current-main changes separate. All three cached reviewer fewshot texts and paired JSONs read.",
       "observations": [
         "generate_next_idea labels implementation/writeup/review failure together asScore0; do not interpret as scientific loss",
         "launch main pre-generates all ideas; optional review improvement edits write-up and recompiles without a new experimental cycle",
@@ -1303,7 +1397,12 @@
         "Core citation flow retrieves abstracts/BibTeX after draft; existence of citation does not validate attributed claim",
         "Default one-shot review explicitly contains autoencoder-aggregator and gating-parameter critiques that recur in generated reviews; likely content contamination, not a replicated causal finding",
         "Review ensemble averages numerical fields then reflects on aggregate; default reflection placeholders are passed unformatted in this pinned code",
-        "Idea reflection says preserve original spirit unless glaring issues; do not import anchoring into whole-operation reconstruction"
+        "Idea reflection says preserve original spirit unless glaring issues; do not import anchoring into whole-operation reconstruction",
+        "V050: diffusion template evaluates denoising loss on same generated training dataset; EMA sampling and nearest-neighbor KL estimation are distinct endpoints, not patient-generalization evidence. Saved outputs are curves/samples, not automatically a deployable saved model.",
+        "V050: grokking uses exact disjoint operand-pair partitions but Python random shuffle/choice are not seeded by torch.manual_seed. Template model is complete causal Transformer on modular arithmetic/permutation groups; meaningful transfer requires our own observation/independence unit.",
+        "V050: grokking/nanoGPT final-info stderr uses np.std(v)/len(v); plot bands use np.std(v)/sqrt(len(v)). Both use population std by default; preserve actual estimator before interpreting uncertainty. nanoGPT_lite has one seed.",
+        "V050: nanoGPT never_save_checkpoint=True; best validation loss is observed but final generation uses final model, not restored best. Main learning loop takes max_iters+1 updates including iteration0 lr0. Predictive estimator and selected metric must refer to same saved state.",
+        "V050: optional recency-bias input uses recent categorical prediction entropy and decaying selection pressure; absent inverse-probability correction changes sampled objective, so native-count risk would require explicit weighting if transferred. Optional Transformer input changes communication paths and parallel computation, not merely adding heads; original-PDF version/figure certification remains separate."
       ]
     },
     {
@@ -1676,10 +1775,358 @@
         "V050: both reference fixtures give pretrained feature and mini-ImageNet training examples, including repeated test_accuracy in feedback and validation-based checkpointing. They are optional contextual code, not evidence of actual campaign execution or lawful VirtualST expansion. No fixture executed.",
         "V050: fixture LEARNING_RATE3e-3 is unused by actual SGD lr0.1; cosine_similarity has no shown import. References need operation-level reading before any transfer. Source LICENSE file contains Apache2.0 text; no source payload redistributed by our sync."
       ]
+    },
+    {
+      "id": "sakana_v2_optional_inputs",
+      "reader": "V050",
+      "commit": "c3ed369a546cd503fcc027467656adcb30e82e6b",
+      "files_full_read": [
+        {
+          "path": "ai_scientist/blank_icbinb_latex/template.tex",
+          "blob": "87ff993f595142b087e499ca72697ea8aa69ad20",
+          "bytes": 3671,
+          "sha256": "04ebf28be39f276fe068b64c82cb140c465dcd68ec4b4c5893aff7059490aa95"
+        },
+        {
+          "path": "ai_scientist/blank_icml_latex/template.tex",
+          "blob": "9f68843bdc00b4758e5e9ca314d7efee7e92ffb2",
+          "bytes": 4864,
+          "sha256": "b3c2c88bd06016a6d25f39cf17339a4dcdda04f32c310064c06c77bc5103e4ab"
+        },
+        {
+          "path": "ai_scientist/fewshot_examples/132_automated_relational.json",
+          "blob": "8a5b3ff2be93ebd3efaa22e3ae5931d653814af1",
+          "bytes": 2786,
+          "sha256": "a5a8aa30a6d2d3c4829293738124cb6fefaeaf36e5870394e3774fa00cca66a8"
+        },
+        {
+          "path": "ai_scientist/fewshot_examples/2_carpe_diem.json",
+          "blob": "828f070cf943f3bc3d801e0dfbc57b623bcbe71d",
+          "bytes": 4787,
+          "sha256": "82a277edc8f35a6208f7bbb4e10210b264767fe8fa4f138a18b1e6ba427281ef"
+        },
+        {
+          "path": "ai_scientist/fewshot_examples/attention.json",
+          "blob": "546a96d894f385c8eb83e76010e497a7f82bb9c2",
+          "bytes": 2293,
+          "sha256": "db57489ee9c76a71230a3426282ad346361c678bd0bd3a8a167e533d7118ef8d"
+        },
+        {
+          "path": "ai_scientist/ideas/i_cant_believe_its_not_better.json",
+          "blob": "bcf94a1e91faf61755db2adbe1e1966a1f738804",
+          "bytes": 11773,
+          "sha256": "e4ecb9bac4f1394ade07c6a8c8ade114ea4c7e8779cbaa9015e2bc9b461cc2e1"
+        },
+        {
+          "path": "ai_scientist/ideas/i_cant_believe_its_not_betterrealworld.json",
+          "blob": "99f0a9f26af2ee8c0eb3fca7371d3f09d7bd6276",
+          "bytes": 3219,
+          "sha256": "1fd29255862f6e2d7297c58aa77af592ff79ee31ba58d7aeb1b6ff3c94bc9780"
+        },
+        {
+          "path": "ai_scientist/treesearch/utils/viz_templates/template.html",
+          "blob": "d7ac761a90a18bff747032e11146a212de5fe192",
+          "bytes": 7687,
+          "sha256": "551ccb22d147f5945ed278c8a30f698257cbac1f9e0fb8e557ea933f90347a07"
+        },
+        {
+          "path": "ai_scientist/treesearch/utils/viz_templates/template.js",
+          "blob": "f2e6a174d8ea94ef135569021a4c283d23f3aa56",
+          "bytes": 22996,
+          "sha256": "38d2d9071caacf4c1100fdd701441f491d17fd8af57a11a11b707513f7feda00"
+        },
+        {
+          "path": "requirements.txt",
+          "blob": "3b3c932f5bd05390d0351718488fecf53421f4b2",
+          "bytes": 265,
+          "sha256": "b242936490cf4346a261ab2d5337e28ce06743888e5712c0af6e637433b48031"
+        }
+      ],
+      "status": "FULL_DOWNLOADED_TEXT_READ_NOT_EXECUTED",
+      "reading_basis": "All text/code/notebook cells read; campaign perform_review via inherited pinned v2 review plus entire223line diff",
+      "remaining": "Ancillary style assets and optional fewshot full-paper payloads require separate coverage; no full repository/runtime claim"
+    },
+    {
+      "id": "sakana_workshop_public_review_pipeline",
+      "reader": "V050",
+      "commit": "c05036b2e0dcc17056abfba398184f51a93087ca",
+      "files_full_read": [
+        {
+          "path": "README.md",
+          "blob": "eaa8088203677e2b222651d83c761ec99b719508",
+          "sha256": "a3dc0d5ccf625387d12f9f1f3c0e442c577919a33bb426a767019518e1e645b7",
+          "bytes": 4639
+        },
+        {
+          "path": "ai-reviewing/llm.py",
+          "blob": "386da5e6e85996cacf04367f05c1cecadbcaecf0",
+          "sha256": "984870b88814093eddc8f73d8239da444d34aea11c444fea9ba00ac66df8f92a",
+          "bytes": 9278
+        },
+        {
+          "path": "ai-reviewing/perform_review.py",
+          "blob": "ef566ab39a0dcbe41dac66fd302870476982b44f",
+          "sha256": "d1846c4565cf6af94ac7de6e89ffe7c365bbca77bc96258a5ba2ac0231f50170",
+          "bytes": 18567
+        },
+        {
+          "path": "ai-reviewing/reviews_conference.ipynb",
+          "blob": "20b1132f37bd66df309d10d72b84107c49f4b3c9",
+          "sha256": "131d48df2c96de089a1996dc977b6b336c052af57f1dd74933b2f4cfeb29e8d5",
+          "bytes": 3257
+        },
+        {
+          "path": "ai-reviewing/reviews_workshop.ipynb",
+          "blob": "733bbcc29ee72738aae511923a188d8cab587fda",
+          "sha256": "84fb5ba184972fd409532dd4eaf2ab1670f1b4fe329e18a7a19ba276806d874b",
+          "bytes": 5095
+        },
+        {
+          "path": "compositional-regularization/ai_reviews/20250310-104655_review_0_conference_track.txt",
+          "blob": "e712347f8bc0689bbbc81194c6ddac15c8e098e4",
+          "sha256": "91776a719d772e9f45421e5d16cb8397322ab89e08ec68d37bd4902fcd91462c",
+          "bytes": 2794
+        },
+        {
+          "path": "compositional-regularization/ai_reviews/20250310-104944_review_0_workshop_track.txt",
+          "blob": "f0504ee48cc6968a727eccb145ed1063ef21d048",
+          "sha256": "101a70cde66117327d659fa09c8307f8f1c6378970baea9556a77d394c8fc2e0",
+          "bytes": 3014
+        },
+        {
+          "path": "label-noise/ai_reviews/20250310-105952_review_0_conference_track.txt",
+          "blob": "45cdb37d9167240b0df61607b31faf1c6edcc65a",
+          "sha256": "e80ed6ca8fbbabebf0777bafcb9c06d674ecf9737a0559dc4ece33b70e8595a1",
+          "bytes": 2742
+        },
+        {
+          "path": "label-noise/ai_reviews/20250310-110008_review_0_workshop_track.txt",
+          "blob": "328b98e8bfbad6832dd2004bd4d26fc454187e04",
+          "sha256": "fa2bbf6288298330a69735d898b5e78b2030403d40a7010ae6e06df9d51c1142",
+          "bytes": 4241
+        },
+        {
+          "path": "pest-detection/ai_reviews/20250310-105914_review_0_conference_track.txt",
+          "blob": "996e97116eca412306b7717b4cca50d5526fcb00",
+          "sha256": "d034cf0650d38cf98cd51cceae93885cd66f827390c802af434afb38cefff31f",
+          "bytes": 4902
+        },
+        {
+          "path": "pest-detection/ai_reviews/20250310-105919_review_0_workshop_track.txt",
+          "blob": "3642c657d29c00945012382c83d21d67608aa935",
+          "sha256": "d3d5257542cec0dd3621a1188049c7ea10d17a2023e01f69ee240b1a97744639",
+          "bytes": 3045
+        }
+      ],
+      "status": "FULL_DOWNLOADED_TEXT_READ_NOT_EXECUTED",
+      "reading_basis": "All text/code/notebook cells read; campaign perform_review via inherited pinned v2 review plus entire223line diff",
+      "remaining": "Human review PDFs; optional fewshot full papers with inherited versions reconciled; actual training code/raw logs absent from campaign tree",
+      "observations": [
+        "Complete nontruncated37entry repository tree at c05036b2e0dcc17056abfba398184f51a93087ca has papers/reviews/review pipeline, no model experiment source or raw run logs. Release-era proxy cannot be certified as actual campaign revision from these files.",
+        "Conference and workshop notebooks use same model and ensemble5/reflections5/fs1; workshop changes system instructions to reward informative negative outcomes. Ensemble sampling overrides passed temperature0.1 with0.75; later meta-review/reflections use0.1.",
+        "All3 stored AI conference reviews reject(score3/4/3), all3 workshop reviews accept(score7); these are reviewer outputs, not performance or mechanistic evidence.",
+        "Label-noise workshop review asks about an autoencoder aggregator, matching unrelated default fewshot meta-learning review. This is concrete cross-context contamination evidence by textual correspondence, not proof of hidden generation causality.",
+        "Review notebook loads raw_paper.pdf but current public tree has annotated_paper.pdf only; cannot claim exact review input reconstruction from current tree. Model/API not invoked.",
+        "Pregenerated compositional proposal supplies broad target and experiment list without an explicit compositional operator/equation. Existing failure therefore calls for construction of the algebra/learning operation, not mere tuning of a generic embedding-distance penalty."
+      ]
+    },
+    {
+      "id": "sakana_workshop_human_reviews",
+      "reader": "V050",
+      "commit": "c05036b2e0dcc17056abfba398184f51a93087ca",
+      "files": [
+        {
+          "path": "compositional-regularization/sakana_review.pdf",
+          "bytes": 426825,
+          "sha256": "0717c5a6624b10ae0c0ac2251af990088b168e7b1553caf6c202a9c44030313d",
+          "pages": 3,
+          "status": "TEXT_READ_SELECTED_PIXELS_INSPECTED",
+          "text_pages_read": 3,
+          "overlap": [
+            {
+              "best_v2_page": 41,
+              "matched_probes": 3,
+              "probe_count": 3
+            },
+            {
+              "best_v2_page": 42,
+              "matched_probes": 1,
+              "probe_count": 3
+            },
+            {
+              "best_v2_page": null,
+              "matched_probes": 0,
+              "probe_count": 3
+            }
+          ]
+        },
+        {
+          "path": "label-noise/sakana_review.pdf",
+          "bytes": 431528,
+          "sha256": "ef60d8525c1db2a4b7b958daad7cc15d3217f43e71c5722d7ac365668899bb7f",
+          "pages": 3,
+          "status": "TEXT_READ_SELECTED_PIXELS_INSPECTED",
+          "text_pages_read": 3,
+          "overlap": [
+            {
+              "best_v2_page": 53,
+              "matched_probes": 2,
+              "probe_count": 3
+            },
+            {
+              "best_v2_page": 55,
+              "matched_probes": 3,
+              "probe_count": 3
+            },
+            {
+              "best_v2_page": null,
+              "matched_probes": 0,
+              "probe_count": 0
+            }
+          ]
+        },
+        {
+          "path": "pest-detection/sakana_review.pdf",
+          "bytes": 452751,
+          "sha256": "cb486a2c447e5ec2a9c8907d774ed35e9e7f06eec4828bbf5f01f0c9b2d98ff3",
+          "pages": 3,
+          "status": "TEXT_READ_SELECTED_PIXELS_INSPECTED",
+          "text_pages_read": 3,
+          "overlap": [
+            {
+              "best_v2_page": 65,
+              "matched_probes": 1,
+              "probe_count": 3
+            },
+            {
+              "best_v2_page": 66,
+              "matched_probes": 3,
+              "probe_count": 3
+            },
+            {
+              "best_v2_page": null,
+              "matched_probes": 0,
+              "probe_count": 0
+            }
+          ]
+        }
+      ],
+      "status": "ALL9TEXT_PAGES_READ_WITH_SELECTED_CODE_PIXEL_CHECKS",
+      "counting": "Standalone copies of already-read v2 appendix material; do not add9pages to inherited870 or count new independent studies",
+      "visual_pages": [
+        "compositional-regularization3",
+        "pest-detection2",
+        "label-noise2",
+        "label-noise3"
+      ],
+      "remaining": "No raw experiment code/logs released in current campaign tree; prior v2 visual/code findings retained"
+    },
+    {
+      "id": "kosmos_report_v2",
+      "reader": "V050",
+      "url": "https://arxiv.org/pdf/2511.02824v2",
+      "sha256": "bc1d107627c3f81bd551a6180f1d5739db46b2b3902dc2349a382de500f6b0a8",
+      "bytes": 8162544,
+      "pages_total": 42,
+      "pages_read": [
+        [
+          1,
+          42
+        ]
+      ],
+      "visual_pages_checked": [
+        3,
+        15,
+        36,
+        37
+      ],
+      "status": "COMPLETE_DOCUMENT_INCLUDING_ALL_PUBLIC_INPUT_PROMPTS_AND_EVALUATION_APPENDICES_CODE_PENDING",
+      "observations": [
+        "Shared world-model updates connect literature and analysis trajectories; implementation is not disclosed by the report.",
+        "Accuracy evaluation samples102statements from3reports; interpretation support is57.9%; expert-month estimates are not direct prospective time measurements.",
+        "Discovery6 uses precomputed pseudotime; selected ECM score and segmented regression localize an association, not causal chronology.",
+        "Discovery6 final report used manually curated cycle8 narratives and trajectories through35cycles.",
+        "Supplementary discovery1/3 labels swap connectome/metabolomics versus main text; minipool size10in prompt versus20in Methods.",
+        "Discovery5 prompt already specifies ranking criteria; ReMap evidence contributes to MRS and its reported validation, requiring independent evidence separation.",
+        "Figure5 coloc failure and reported PP.H4 require notebook tracing; fine-mapping alone does not establish colocalization.",
+        "Repeated prompted analyses are computational replication, distinct from new donors and validation cohorts."
+      ],
+      "remaining": "Read34public figure notebook/script files; inspect public trajectory/report availability and actual code. No Kosmos run or biomedical dataset analysis executed."
+    },
+    {
+      "id": "kosmos_figure_code",
+      "reader": "V050",
+      "commit": "819447258cb53782fb3b7ddd63be8d65acf8f078",
+      "status": "7_OF34_PUBLIC_FILES_FULL_SOURCE_READ",
+      "files_full_read": [
+        {
+          "path": "Figure_3_perovskite_solar_cell/solvent_pressure_jsc_analysis.py",
+          "blob": "7928cac232bc65083454d8b965d7339e12861681",
+          "bytes": 7312,
+          "sha256": "ec4aaf8aa8b5372d066129a470dfa27152a0f50cb35afa56a42f7a9449840fc5",
+          "reading_basis": "All code and markdown cells; stored outputs/images not exhaustively audited; source not executed"
+        },
+        {
+          "path": "Figure_5_SSR1_T2D/Validation-ReflectionPlot-science10.ipynb",
+          "blob": "d871229356b3bf594cca4d8100b158492c36e90b",
+          "bytes": 312422,
+          "sha256": "470e1bea85e5c008b6cc05efc81148f41d96e021d91976a71caad3a7c92a6df0",
+          "source_chars": 28666,
+          "reading_basis": "All code and markdown cells; stored outputs/images not exhaustively audited; source not executed"
+        },
+        {
+          "path": "Figure_5_SSR1_T2D/science10-rep2-r2/notebook.ipynb",
+          "blob": "59e0353185291194ba949f2b4eed9103c65ad1cf",
+          "bytes": 234387,
+          "sha256": "06f3242b69d95a93e03f7a0a98875961c5658fc1d11b0b288201dd12d32e292f",
+          "source_chars": 32795,
+          "reading_basis": "All code and markdown cells; stored outputs/images not exhaustively audited; source not executed"
+        },
+        {
+          "path": "Figure_5_SSR1_T2D/science10-rep2-r23/notebook.ipynb",
+          "blob": "253c8226762f66be78ba3d7f2befe4ee591d3bbc",
+          "bytes": 154243,
+          "sha256": "95566f2c1deb624c2377799706aa18e12a72e8cca4d15924356bb16c19d5148d",
+          "source_chars": 19072,
+          "reading_basis": "All code and markdown cells; stored outputs/images not exhaustively audited; source not executed"
+        },
+        {
+          "path": "Figure_7_temporal_events_AD/FHReport_Figure.ipynb",
+          "blob": "2a1933a66fcc3b824d5c82debb3f57fd90fd0fb2",
+          "bytes": 168254,
+          "sha256": "3e66da51117da194d9a66e3ba61feeb97f78d1c48b46b0aab7c3a5b7d5ca734f",
+          "source_chars": 13944,
+          "reading_basis": "All code and markdown cells; stored outputs/images not exhaustively audited; source not executed"
+        },
+        {
+          "path": "Figure_7_temporal_events_AD/finch_volcano_plot_nb.ipynb",
+          "blob": "a79240ed5f90b15893ad3720badaa3f19ee1a451",
+          "bytes": 71275,
+          "sha256": "6e83971ee319d68365dca57a853811bc9f14e73791895ca803ef0fd41021c8a9",
+          "source_chars": 9839,
+          "reading_basis": "All code and markdown cells; stored outputs/images not exhaustively audited; source not executed"
+        },
+        {
+          "path": "Figure_7_temporal_events_AD/rnaseq_ecm_plot_notebook.ipynb",
+          "blob": "3cbdc6269222c8f1c73c9776e4a7a7fe59e0affd",
+          "bytes": 212791,
+          "sha256": "ebab87cfc496ce3626a9869764137cbeabe4cb54a7e3ccc73a13b1c5f3da6651",
+          "source_chars": 19600,
+          "reading_basis": "All code and markdown cells; stored outputs/images not exhaustively audited; source not executed"
+        }
+      ],
+      "remaining": "27public files plus linked original trajectory logs and report notebooks. Next science10-rep2-r35/r53, then SOD2 and remaining source families.",
+      "observations": [
+        "Temporal model is continuous hinge regression with50Nelder-Mead starts. Bootstrap resamples individual rows and uses one default start; min_segment_size argument unused. Patient grouping and same optimizer require explicit reconstruction before transfer.",
+        "FHReport_Figure hardcodes p=0.017 in plotting and computes no Davies test. Original trajectory must supply its statistical provenance; do not infer fabrication from a replot notebook.",
+        "RNA ECM notebook compares cells, then drops zero-score cells before final plot. A donor-level unconditional native-count target would require different aggregation and inclusion.",
+        "MRS r2 sums directional agreement across cluster beta columns and includes ReMap support in scoring. r23 evaluates ReMap-support rates across ranks at SNP-TF level. This is not held-out validation of the evidence used to rank.",
+        "TWAS extraction maps first10model rows positionally to score columns4:14; schema correspondence needs explicit evidence; plot significance colors do not establish correct mapping."
+      ]
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Reconcile pinned Sakana v2 optional idea JSONs/templates/requirements and actual campaign source/log identity, then remaining v1 and company methods/public prompts, followed by177 theory-domain original records. Corpus NOT_COMPLETE; no new model experiments.",
+  "next": "Continue Kosmos figure code at science10-rep2-r35/r53, SOD2 and remaining27public files; original trajectories and remaining company/theory corpus stay open. No new model experiments.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "01a1ba42-d5d1-7ea3-96c7-0c76e518319d",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

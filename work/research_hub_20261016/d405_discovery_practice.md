@@ -160,3 +160,23 @@ The useful transferable workflow is a branching set of complete mechanisms with 
 For our reconstruction, retain each candidate's mathematical object, finite learner, saved H-only query and native-risk result together before synthesis; source-activity assumptions and posterior products must stay attached to the operation that produced them. Preserve branch failures and partial accepted states as inputs to the next mathematical repair. The reference fixture's repeated test feedback and scaling defaults do not change our fixed patient-grouped72/256/36 contract. This is learning-derived construction guidance, not a new model or validated gain.
 
 Static interface findings: ordinary writeup calls msg= where pinned llm requires prompt; batch token-tracker expects a provider response although wrapped function returns a tuple; interpreter killed-child EOF draining may block. None was runtime-reproduced. Optional fixtures contain broad download/pretraining examples and repeated test metrics; they were read only. Full-source content and actual campaign behavior remain distinct.
+
+
+### V050 / optional prompts, campaign evidence and v1 templates
+
+Read10 pinned v2 optional inputs (idea JSONs, reviewer examples, LaTeX and visualization templates, requirements),11 campaign review-pipeline/output files, all10 v1 experimental/plot template files and both remaining cached reviewer example papers. Human reviews9pages were reconciled as separate copies of already-read v2 appendices; no increase to870 PDF pages. Exact hashes/depth remain in learning_progress_v048.json.
+
+The campaign tree c05036b2e0dcc17056abfba398184f51a93087ca does not contain experiment source/raw logs; notebook raw_paper inputs are also absent. Do not certify the release proxy as the campaign revision. Workshop/conference AI reviews differ sharply with venue prompt, and the label-noise workshop review asks about the unrelated fewshot autoencoder aggregator. Follow reviewer suggestions back to the actual object and result before use.
+
+V1 provides a complete parent operation: diffusion denoising plus EMA sampling, grokking on disjoint group-operation pairs, or autoregressive Transformer learning. Source learning identifies transfer repairs: seed all actual partition randomness; preserve the saved estimator underlying reported metrics; distinguish conditional denoising risk, sample-distribution discrepancy and independent deployment error. Seed-summary std/n differs from curve-band std/sqrt(n). None of these source observations is a reproduced experiment.
+
+The optional recency-bias text illustrates an operation that changes the empirical sampling measure using recent prediction entropy. A native-risk adaptation needs a derived proposal/correction or an explicitly changed target, and group boundaries. The Transformer example illustrates reformulating the computation graph to shorten interactions while retaining a complete learning/query operator. These are construction inputs; all-company/theory completion and useful performance remain outstanding.
+
+
+### V050 / Kosmos report and first operative notebooks
+
+Read the complete42page v2 report, including published input prompts and evaluation instructions, with pixels checked on pages3/15/36/37. Keep2025discovery-cycle architecture distinct from the2026interactive-platform description. Source metadata: learning_progress_v048.json; pinned figure-code commit819447258cb53782fb3b7ddd63be8d65acf8f078. Seven of34 public files have all code/Markdown cells read; no external analysis executed.
+
+Transfer construction input: represent a state-dependent response as a continuous operation rather than a coarse early/late label. The observed parent is y=a+b*t+c*(t-tau)_+. Its finite implementation searches50breakpoint starts, but its bootstrap uses one start and individual rows. Our future H-only operation must learn t from fitting-legal information, carry patient/source hierarchy and retain an identical estimator in uncertainty calculations. A hinge added to an old head alone would not complete this reconstruction.
+
+The public RNA-score notebook removes observed zeros before its final comparison; that changes the estimand to a positive-score conditional distribution. Preserve our original counts/masks/zeros and patient units. MRS code puts ReMap evidence into ranking and then measures ReMap agreement; preserve independent information in mechanism tests. These are concrete source-derived repair obligations and useful operation ingredients, not empirical VirtualST results.

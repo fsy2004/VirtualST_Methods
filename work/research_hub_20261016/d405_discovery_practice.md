@@ -198,3 +198,24 @@ Useful transfer: bind the evolving mathematical object to executable operations 
 ## V050 Robin operative source learning
 
 Pinned current main4a5cce310f3bc7663a67117db88af43b84733ffe:14core files fully read, including notebook code/markdown. Saved full-notebook outputs6/8/13 read;15 remains. The complete operational loop is assay selection -> literature-grounded candidates -> experimental feedback -> updated candidates. The experimental-output directory and subsequent ranking input are disconnected in this source; reconstruct our loop around the actual saved current state. Current single-client ranking and repeated same-data analyses have different evidentiary roles from measured outcomes/independent patients. Cell13 saved logs separate successful API status from missing required result files. Initial preprint-era tree has no implementation, so current-source reading does not certify original campaign execution. Source observations and version pins are in learning_progress_v048.json.
+
+
+## V051 Robin version and feedback closure / 2026-11-08
+
+Read all remaining saved full/demo notebook output streams at pinned4a5cce3 (no execution). Full cell15 completes298/300pair comparisons after two JSON parse failures. Its root-level experimental directory differs from the current leaf-suffix code path, so source and trajectory remain distinct versions. Fresh Nature VOR XML (PMC13346116, SHA256aa4f5fc9bed5f73757a36fe17ad734821b5d4b015ff140895b657309ea8869ce) read in full: main, Methods, captions and references, with supplement/pixels pending. Source: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13346116/fullTextXML .
+
+Useful transfer: a mechanistic observation changes both the next candidate and its measurement operation; persist the resulting state as the actual next consumer input. For VirtualST, connect the observed morphology contrast restriction and source-activity ambiguity to representation/joint-inference reconstruction. Rank proposals for learning efficiency, while actual native-risk comparisons and explicit counterexamples determine scientific use. BTL preference is not patient evidence. The article explicitly distinguishes the original agent implementation from its simplified public notebook. Finch versus text-only base model bundles data/tool access; our comparator must retain the same H/training information. Primary RPE validation is one donor with technical wells; analysis ensembles repeat the same observations. Preserve patient-level uncertainty and distinguish algorithmic precision from biological replication.
+
+Finch original public implementation is now the next dependency to read; original theory completion remains NOT_COMPLETE.
+
+
+### Finch public operation closure / V051
+
+Pinned Future-House/finch aea66fdf2dd2be827727de50a73cae60dff59972;36selected source/config/test/tutorial files read, including3empty modules and license, not36 mechanisms. No source execution or data download. The complete notebook is re-executed after edits and its current text/image state becomes the next observation. Tortoise propagates concrete step files and dynamic prompts. This supports treating a scientific operation as an executable dependency chain rather than disconnected reports. In VirtualST, any changed representation must propagate through joint learning, persisted response and H-only prediction.
+
+The public tutorials ask for mode(log2FC) and mode(adjusted P) across repeated analyses without defining continuous-value aggregation or calibrating the result. Such agreement measures computational stability on the same observations. Our response averaging remains E[W theta], with response-level Monte Carlo precision distinct from patient uncertainty. Source/interface gaps are recorded in the canonical ledger; current public code is not a verified runnable reconstruction of the paper campaign.
+
+
+### Formal analytic bridge / V051
+
+New12 full files complete the local GammaFacts proof chain, explicit-formula normalization/integrability bridge and two comparator runners (canonical ledger has exact SHA/depth). Proof learning: derive sufficient envelopes before swapping integrals, sums or derivatives; maintain exact Fourier sign/2pi conventions; derive the finite-interval remainder and telescope it before taking limits. Comparator scripts require exact challenge statements, restricted standard axioms, pinned toolchains and independent NanoDa replay. These scripts were read, never executed here. Actual-zeta/Weil and external comparator implementation closure remains. This is reusable mathematical construction practice, not a claim the number-theory theorem establishes our statistical model.

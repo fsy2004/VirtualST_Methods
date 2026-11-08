@@ -1013,16 +1013,101 @@
           "sha256": "b64911caaf69328e0ca4fced1fd1f80fdca02d57bce390db34843b9849ccb4e2",
           "reader": "V050",
           "reading_basis": "Entire source read; no Lean execution"
+        },
+        {
+          "path": "zeta23/Zeta23/ExplicitFormula.lean",
+          "sha256": "f602f5ffe70f42eb5397b5128fc681f89cce7094a19b66e4de69ad4ed0cb8ae4",
+          "bytes": 38989,
+          "reader": "V051",
+          "reading_basis": "Entire source read in bounded untruncated segments; no execution"
+        },
+        {
+          "path": "zeta23/Zeta23/ExplicitFormula/Bridge.lean",
+          "sha256": "0d25f1f01122a9997546afd4e4188d04631e1148e87adc79b8f9352c381b3fba",
+          "bytes": 12112,
+          "reader": "V051",
+          "reading_basis": "Entire source read in bounded untruncated segments; no execution"
+        },
+        {
+          "path": "zeta23/Zeta23/GammaFacts.lean",
+          "sha256": "a93c29cf24e253f6f3b7af0fadf18cbc5fe9fe1a67c6e060322f425d2d677674",
+          "bytes": 5822,
+          "reader": "V051",
+          "reading_basis": "Entire source read in bounded untruncated segments; no execution"
+        },
+        {
+          "path": "zeta23/Zeta23/GammaFacts/Complete.lean",
+          "sha256": "d43b2d4f3fa0c1d22210e1f671b875a88b09747247e67becbbc38f85f34f2fb0",
+          "bytes": 1291,
+          "reader": "V051",
+          "reading_basis": "Entire source read in bounded untruncated segments; no execution"
+        },
+        {
+          "path": "zeta23/Zeta23/GammaFacts/Series.lean",
+          "sha256": "15a7ed9d63288e9630300898f9a1ed78fee3bf32c889f81cb5081d17d76a4f59",
+          "bytes": 24181,
+          "reader": "V051",
+          "reading_basis": "Entire source read in bounded untruncated segments; no execution"
+        },
+        {
+          "path": "zeta23/Zeta23/GammaFacts/Mu.lean",
+          "sha256": "71e4d99a73604b9e09009d897a0bbbaf5d3a950a470758f07738ccc67a171c97",
+          "bytes": 20861,
+          "reader": "V051",
+          "reading_basis": "Entire source read in bounded untruncated segments; no execution"
+        },
+        {
+          "path": "zeta23/Zeta23/Poisson/PaperFT.lean",
+          "sha256": "a95d70cc4b994afd4d78bcbf71948a133e7212c2e0f18e775ffa1bc55dc38e93",
+          "bytes": 7785,
+          "reader": "V051",
+          "reading_basis": "Entire source read in bounded untruncated segments; no execution"
+        },
+        {
+          "path": ".github/scripts/comparator-check.sh",
+          "sha256": "44e52bf00470eafe1b8c1b24d32ac28c2912b8151ae5d9a8ce57bd6f1be7bc3a",
+          "bytes": 6678,
+          "reader": "V051",
+          "reading_basis": "Entire source read in bounded untruncated segments; no execution"
+        },
+        {
+          "path": "zeta23/scripts/verify-comparator.sh",
+          "sha256": "da225511626d6aa3284204c6060a8d6af0ea6d6c9904ab2f9e6e3141004d609d",
+          "bytes": 4324,
+          "reader": "V051",
+          "reading_basis": "Entire source read in bounded untruncated segments; no execution"
+        },
+        {
+          "path": "zeta23/Zeta23/GammaFacts/IntMu.lean",
+          "sha256": "1a5e17a5e2482f5119a8e0b0f00b738fe4eece35edba818094c4f92c35d0c5a7",
+          "bytes": 25210,
+          "reader": "V051",
+          "reading_basis": "Entire source read in bounded untruncated segments; no execution"
+        },
+        {
+          "path": "zeta23/Zeta23/GammaFacts/StirlingVert.lean",
+          "sha256": "c982dc94e4193d2b3c69fd1f939b9055b6368332fd24d38bdf5bad37c487b661",
+          "bytes": 33054,
+          "reader": "V051",
+          "reading_basis": "Entire source read in bounded untruncated segments; no execution"
+        },
+        {
+          "path": "zeta23/Zeta23/Analytic/Stirling.lean",
+          "sha256": "db1638101a09faf22aac70ae379c3f37df5b7767e123bf4f6b6f2892d75d999d",
+          "bytes": 12691,
+          "reader": "V051",
+          "reading_basis": "Entire source read in bounded untruncated segments; no execution"
         }
       ],
       "partial_files": [],
-      "remaining": "Analytic dependencies and comparator runner;29listed files read including historical v1/audit inputs. Continue exact missing sources and bridge proof; upstream Mathlib not independently audited.",
+      "remaining": "Actual-zeta/zero-counting/Weil explicit-formula closure and external comparator implementation. GammaFacts/ExplicitFormula normalization+integrability+PaperFT and both comparator scripts read. Missing270Lean internal files still not acquired; no Lean replay.",
       "version_correction": "v1 base comparator has weaker Cauchy-Schwarz forms, but its separate multiplicity comparator already covers stronger forms; current main combines17 statements. Do not infer stronger mathematics was absent at v1.",
-      "mathematics_read": "Rank-trace via positive/negative decomposition and von Neumann; convex gc and Schur-Jensen/WW* to W*W spectral transfer; monotone kc norm bound and integer multiplicity accounting; tail-error propagation seam; V050 completed six remaining LinAlg bodies, trusted ChallengeDeps, Unconditional and FinalMult. Positive-subspace injection proves inertia; doubly-stochastic eigenbasis overlap plus Birkhoff/rearrangement proves trace bound; thresholded spectral range proves Weyl count; asymptotic moment/tail certificates propagate finite bounds.",
+      "mathematics_read": "Rank-trace via positive/negative decomposition and von Neumann; convex gc and Schur-Jensen/WW* to W*W spectral transfer; monotone kc norm bound and integer multiplicity accounting; tail-error propagation seam; V050 completed six remaining LinAlg bodies, trusted ChallengeDeps, Unconditional and FinalMult. Positive-subspace injection proves inertia; doubly-stochastic eigenbasis overlap plus Birkhoff/rearrangement proves trace bound; thresholded spectral range proves Weyl count; asymptotic moment/tail certificates propagate finite bounds. V051: Weierstrass product convergence and log derivative yield digamma series; local uniform bounds justify trigamma differentiation; exact unit-interval rational expansion with telescoping remainders yields vertical Stirling bound; FTC and explicit error bounds yield first/second mu integrals. All GammaFacts local files and their Analytic.Stirling dependency read.",
       "audit_limit": "Read author historical logs including real and stub-sandbox/nanoda-off runs and later full runs; no independent local reproduction",
       "V050_counterexample_and_repair": "Weyl file comment equates linfty operator norm of Hermitian matrix to max absolute eigenvalue. This equality is false: [[1,1],[1,-1]] has maximum absolute row sum2 and Euclidean spectral norm sqrt2. The actual theorem assumes an eigenvalue bound directly and is unaffected by that comment. Transfer uses explicit Euclidean operator norm or a valid upper bound, never interchangeable norm notation.",
       "internal_source_intake": "work/research_hub_20261016/nov08_deep/discovery/formal_math/internal_lean_intake.json",
-      "internal_source_intake_status": "55of326Lean files downloaded and blob-verified;271missing afterTLSfailure; onlyfiles_full_read counts reading"
+      "internal_source_intake_status": "56of326Lean files downloaded/blob verified;270missing; only files_full_read marks reading",
+      "V051_transfer": "ExplicitFormula proves normalization/sign dictionary and uses separate absolute integrability bridge. Fourier twice integration by parts supplies inverse-square decay; Gamma series via locally uniform product convergence justifies log differentiation. Monotonicity/tail bounds are derived from summable terms, not assumed from numeric convergence. For our Bayesian count inference, establish proper posterior and deployed-response moments before exchanging expectations/marginalization; precision of computation remains separate from patient uncertainty."
     },
     {
       "id": "alphaevolve_mathematical_results_notebook",
@@ -2548,21 +2633,316 @@
       "reader": "V050",
       "commit": "4a5cce310f3bc7663a67117db88af43b84733ffe",
       "intake": "work/research_hub_20261016/nov08_deep/discovery/robin/code_intake.json",
-      "status": "ALL14_CORE_FILES_READ_NOTEBOOK_OUTPUTS_PARTIAL",
-      "coverage": "All14 selected files read before actual V050 compaction, including every code/markdown cell in full/demo notebooks. Full notebook saved text outputs cells6,8,13 read; cell15 unread. Demo saved outputs unread. No code execution.",
+      "status": "ALL14_CORE_FILES_AND_BOTH_NOTEBOOK_SAVED_TEXT_OUTPUTS_READ_NOT_EXECUTED",
+      "coverage": "Inherited V050 all14 core/code/markdown and full outputs6/8/13; V051 newly read complete full cell15 text29812characters and demo outputs6/8. All saved notebook output types are text streams; no execution.",
       "observations": [
         "Experimental-feedback candidate reports use _experimental directories but ranking reads the nonexperimental directory; next inference must consume actual newly produced state.",
         "Current main uses one configured o4-mini client for generation/comparison; published Claude-judge description is not established for this route.",
         "Analysis supports RNA-seq prompt but upload/output routes use flow_results.csv. Repeated analyses share observations and are not independent biological replication.",
         "Saved notebook cell13 reports successful API tasks while two required flow_results.csv downloads are missing; consensus proceeds. Distinguish completed task status from actual complete analysis outputs.",
-        "Formatting drops task_run_id; ranking uses seeded unordered pairs and alpha0.1 BTL. These are source observations, not reproduced author experiments."
+        "Formatting drops task_run_id; ranking uses seeded unordered pairs and alpha0.1 BTL. These are source observations, not reproduced author experiments.",
+        "V051 saved full cell15 logs show300 comparisons,298successful,2JSON control-character errors followed by BTL ranking. Log paths put _experimental on root directory while pinned current source uses leaf suffixes; exact campaign code identity remains unresolved.",
+        "Demo saved output selected Complement Pathway Modulation using3successful comparisons, then ranked5candidates using10successful comparisons. These differ from paper campaign and are examples, not independent replication."
       ],
       "release_identity": "Initial preprint-era commit5889ccfd273f811a3c863d1b8792b65c342ebfdf tree contains only .gitignore and README; current main is not automatically original campaign code.",
-      "remaining": "Read full notebook cell15 saved outputs, demo saved outputs as relevant, Nature VOR/supplement, Finch dependencies/actual trajectory context."
+      "remaining": "Nature supplementary files/figure pixels and Finch original implementation/trajectory dependencies."
+    },
+    {
+      "id": "robin_nature_vor",
+      "reader": "V051",
+      "doi": "10.1038/s41586-026-10652-y",
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13346116/fullTextXML",
+      "path": "work/research_hub_20261016/nov08_deep/discovery/robin/nature_full.xml",
+      "sha256": "aa4f5fc9bed5f73757a36fe17ad734821b5d4b015ff140895b657309ea8869ce",
+      "bytes": 146584,
+      "status": "COMPLETE_XML_BODY_TEXT_ABSTRACT_METHODS_CAPTIONS_REFERENCES_READ_SUPPLEMENT_AND_PIXELS_PENDING",
+      "coverage": "All78392characters of XML body plus abstract/title/DOI, bounded segments without truncation. Same Robin study lineage; no new PDF page count.",
+      "observations": [
+        "Methods explicitly says original agent workflow was simplified into a deterministic notebook; current notebook is not exact campaign code.",
+        "Finch uses edit_cell and submit_answer in container; original judge prompt elicited from human pair comparisons via Gemini.",
+        "BixBench170questions38capsules:Finch had files and execution, base model had question text only. Contrast measures tool/data access bundle, not isolated same-information architecture.",
+        "RPE-SC validation from one donor;4wells technical replicates, not4independent donors. Eight analysis trajectories reuse same data.",
+        "Human workload estimates derive from surveys and551references per run, not controlled human wall-clock benchmarking.",
+        "New-source task reconstruction should couple feedback to actual state and use fixed matched-information controls, without importing experimental outcomes as query features."
+      ],
+      "remaining": "MOESM1-4 including supplement20figures/prompt images/reporting summary/tables/peer review and figure pixels. SpringerCDN HEAD attempts TLS/DNS failed; Nature main redirect inaccessible; XML successful. Finch code intake next."
+    },
+    {
+      "id": "finch_public_source",
+      "reader": "V051",
+      "repo": "Future-House/finch",
+      "commit": "aea66fdf2dd2be827727de50a73cae60dff59972",
+      "intake": "work/research_hub_20261016/nov08_deep/discovery/finch/intake.json",
+      "status": "ALL36_SELECTED_SOURCE_CONFIG_TEST_TUTORIAL_FILES_READ_NOT_EXECUTED",
+      "files_full_read": [
+        {
+          "path": "LICENSE",
+          "blob": "2bb15efbf1ef2f77bdea26294c6cff90becd0ba3",
+          "bytes": 11308,
+          "sha256": "68ff053b1f1a393ef7f9f8664973a8055da8e98d172fd332592955ee06afd9b8",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "README.md",
+          "blob": "f01fb971070ec7d3c73d52829721109d514a5024",
+          "bytes": 3606,
+          "sha256": "deacbed37dd1045cbde25ff1f8a57b8d0121a5df62dfab6f3a69719cce5c9c04",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "pyproject.toml",
+          "blob": "63032a749333f6a6c0e2dc60af7aaa13ac9a6359",
+          "bytes": 1099,
+          "sha256": "a177911a8f0f0315853839868423ee7d30f3812075ddeb19293848a9e2462295",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/__init__.py",
+          "blob": "695add5cb5d63ad6fd084af8d7979a03e9ff546c",
+          "bytes": 101,
+          "sha256": "02f39bbccf2ffd65800f3752c023fa2c99e3452bc62a405561e8f6ce482278dd",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/expts/__init__.py",
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "EMPTY_MODULE_VERIFIED"
+        },
+        {
+          "path": "src/expts/client.py",
+          "blob": "3db2eac7d3283329680727f24198a3a56a1758d2",
+          "bytes": 1758,
+          "sha256": "dbc6b5ae2416d2cf2f7975661d472fc44a6708fcf873933f2c9915d6ad62c7a1",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/expts/common.py",
+          "blob": "0720a80b1fbbdbd8950a967debdeffc7e6d52dcc",
+          "bytes": 5239,
+          "sha256": "f5371efcb3461d7bc7a76a0469b29708636c0dee53fb053dbbaa197c1e33c6bd",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/expts/dsbench.py",
+          "blob": "69bc278cb7789132db3745e4349f3300cc8a40fd",
+          "bytes": 3129,
+          "sha256": "2ae903185e14ac6ccc8bc58f56cdbc911065d9b42ac6eebeb1f766db320e41e6",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/expts/eval.py",
+          "blob": "2156a491bc50e79460f28c0c62f96e2bc3952b32",
+          "bytes": 7360,
+          "sha256": "b6be6379c831aae3a5b8e91b042ae69a835659cae01d63b008e278629622a526",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/expts/server.py",
+          "blob": "f15290840d1d49ae68305a981f1878db2d528b92",
+          "bytes": 3887,
+          "sha256": "a62819d7fde32fb401cb074ca7716095a3777b3a41b886473e271ea1a6b91c33",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/expts/training.py",
+          "blob": "ab37f63a25f2566832800f78b471fbf8fc4b20c4",
+          "bytes": 3878,
+          "sha256": "8877061582c0ba3a7c370d952765f9a1709d5229a05d94e6fd189c313da59942",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/fhda/Dockerfile.pinned",
+          "blob": "1add0158deb457aac91919c485d6e94c7114fb3f",
+          "bytes": 2743,
+          "sha256": "656950adfefa041ffae5bacd09f5f42e3b0f0a8700e43a60fb5b63c2206eeb5d",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/fhda/__init__.py",
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "EMPTY_MODULE_VERIFIED"
+        },
+        {
+          "path": "src/fhda/config.py",
+          "blob": "746e64792ecc2f8b263a35c42090571f1e0fce79",
+          "bytes": 697,
+          "sha256": "35f1d051fd5301bb744a8bdb616d9e7a909b56377279cbdd0ee5611289fc5940",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/fhda/data_analysis_env.py",
+          "blob": "27daeadb968adcd6dd9c29fe4aa7e575fd6499ce",
+          "bytes": 6232,
+          "sha256": "11895b03d6ab7a892040ce3f95b6881b659aa7e53c93a23d4dc23310946e370d",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/fhda/dataset.py",
+          "blob": "ab532336c2d46deb6a2e0c3177e4be886d164f8f",
+          "bytes": 6133,
+          "sha256": "1f81ca672ba11e798e23742817e547d3cb888a3f16be68619bb2daf1dec165c7",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/fhda/dev.yaml",
+          "blob": "59f062e37d08847001361e371d73f2c354d96650",
+          "bytes": 232,
+          "sha256": "f89782e430d08893c90e331384e25ab63849f3390cf3132399fb004b68cc42b8",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/fhda/kernel_requirements.txt",
+          "blob": "2443198d633816899358ccb4338000f2c064e53f",
+          "bytes": 413,
+          "sha256": "893d488705f19e6035e1f207a919d6faba5a4dca3ea6115870c1aed9e121cbe5",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/fhda/models.py",
+          "blob": "ee5dd09313592004cb22ee32bd5a4737ae89645c",
+          "bytes": 8804,
+          "sha256": "742dbe8b476d1d8d8552fa9aa9214484d7356f282e684a54370b5ac63566a693",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/fhda/notebook_env.py",
+          "blob": "bb4365c0071a8c6a4793f1192b77593ef30b25dd",
+          "bytes": 15450,
+          "sha256": "edf3701848f12651822aaeb9926e57447bc0cda994068a256c17e2e32d2cb77f",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/fhda/prompts.py",
+          "blob": "02f330dc4c8da07c563cb2cd317006b2592f6011",
+          "bytes": 10989,
+          "sha256": "0b366c5b2a324e5b4396764a2ecc3ad9ce55b24513d9a36a6b34eb466964ccfe",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/fhda/storage.py",
+          "blob": "e1ae98e38e9fec8b58896ce1824af99e562ef5b4",
+          "bytes": 14115,
+          "sha256": "a391c725a4181058fda85e29091c98d444ebb1a3105a8ce860e179653a55d649",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/fhda/tortoise.py",
+          "blob": "8e4b0cd8dffdae3ba8cd326d5b6c6c3db6d5f70b",
+          "bytes": 13877,
+          "sha256": "b1c7c9a801ca84964c6c3fbf5a745a3efbe88e25f9f3fdf75ad35ae694632350",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/fhda/utils.py",
+          "blob": "1b1c1a1cf9e604b99c2cdce308e23ee4f5f942ad",
+          "bytes": 15325,
+          "sha256": "52e52bcdc30d3364f51e655ca4f3b80febe58e60dd507fe1da1f1bd76989d78e",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/scripts/__init__.py",
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "EMPTY_MODULE_VERIFIED"
+        },
+        {
+          "path": "src/scripts/bixbench_evaluation/run.sh",
+          "blob": "5119b3260c044834db29d0146185d23ba0f92889",
+          "bytes": 293,
+          "sha256": "dc154dd9ec75e8d189af70fd494357f8ec69154a205667ddf2785246faff07d8",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/scripts/bixbench_evaluation/runner.yaml",
+          "blob": "33ff2cb96da51aaf21e516d53da387b461b806a9",
+          "bytes": 585,
+          "sha256": "df1b61d4f04c4be1c71fd5d23a840359262dcd1e97193d6ff1b6dfb2d2981053",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/scripts/bixbench_evaluation/server.yaml",
+          "blob": "e7c76d4fa3c09269f5f5e8954326b10342fb0a51",
+          "bytes": 232,
+          "sha256": "27ac78f1f0a2d9708a177bbcea0c0756ef28df10a25e18c57503c5fed7e08c89",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/scripts/config.py",
+          "blob": "531c1f0b8a17385eed180f5e2e881812b3718458",
+          "bytes": 7202,
+          "sha256": "f8db76f6a09b2a83b627945f9ef821306dcca22e139bb5be06d3fbe379d84114",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/scripts/configurable.py",
+          "blob": "0dc19853b6f2a1e4139f2830dfba267cf383ba00",
+          "bytes": 2620,
+          "sha256": "89c033f4110666b80844df94d2ca8d6487ad03732755ee99da13b68f00da1cbf",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "src/scripts/expt_logging.py",
+          "blob": "7fb9551f71c9c04aa4e1e3c530c43f9e6f62bc7a",
+          "bytes": 1701,
+          "sha256": "1f07d16d648a3eb3995aea99e0c7cb15220a5d484a150d2cfa5611baee241dec",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "tests/test_nb_env.py",
+          "blob": "c2395cd9f19234c4f22b5f20e9a0b89d59331886",
+          "bytes": 16077,
+          "sha256": "452990ca77249c0727a92de2fd1e9cb2f7fd4467f8b0df7c840e4958195bd287",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "tutorial/consensus.ipynb",
+          "blob": "94ab0b00f4e1a43b3270198e6344fe8b04f9cb79",
+          "bytes": 14665,
+          "sha256": "0430c72e881cdaff6c5720b91bef10655b916dd70300dc3bc0c6ce7e3cfd3398",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "tutorial/example.ipynb",
+          "blob": "7e66c25316aa6c04cdc6487b867bab8c28451aea",
+          "bytes": 8048,
+          "sha256": "7c307203b4284c654d56653211b7cb1e4ca3580a622698e1f6cb182f043ce8df",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "tutorial/multi_agent_orchestration.ipynb",
+          "blob": "a3d003d24f78f317842e4591bce332bc276d8334",
+          "bytes": 10243,
+          "sha256": "696b45db98f4dfd9dae4f79025d854828b079cc949826b243a094db3b8fee893",
+          "status": "FULL_TEXT_READ"
+        },
+        {
+          "path": "tutorial/platform_api.ipynb",
+          "blob": "97efb12100625c55a21b391ef81e44eb4da6f27b",
+          "bytes": 5633,
+          "sha256": "4f785c1e724fdc7f8f497cca124fd05ff2e0c17a98538f34397f4ccfceec5d5f",
+          "status": "FULL_TEXT_READ"
+        }
+      ],
+      "coverage": "All selected36 files including3empty modules and license. Four tutorial notebooks all code/markdown read; no saved outputs. Unselected presentation templates/lockfile/CI and stored example trajectories not audited. No external source imported or executed.",
+      "observations": [
+        "edit_cell reruns complete notebook; local kernel persists, Docker nbconvert creates execution context; full replay is not necessarily a clean state reset. Actual executed notebook state drives next action.",
+        "Environment returns notebook text/images and hides old environment states;3000character output truncation keeps ends, so summaries are not complete evidence.",
+        "Tutorial consensus requests mode of continuous log2FC and adjusted p-values on repeated same-data analyses; no binning/tie rule or statistical calibration supplied. Five operative repeats despite ten in narrative.",
+        "Current selected public tree has version/interface gaps: Tortoise cfg.DEFAULT_MODEL/get_custom_agent_config absent in config; CapsuleDataset references missing CAPSULE_PROMPT_TEMPLATES; tutorial passes run_notebook_on_edit absent from NBEnvironment signature; old evaluation sources rely on internal imports. Static observations only.",
+        "Tortoise carries per-step file references and dynamic prompts, but catches missing result downloads and continues; required artifacts must actually be available for dependent scientific inference.",
+        "Core paper and public implementation differ in tool list/config/version; no campaign reproduction claimed."
+      ],
+      "transfer": "Propagate changed upstream scientific objects through actual dependent computations. For joint W/theta use mean of complete response products and response-level Monte Carlo precision; preserve patient sampling uncertainty separately. Exact source/data/assay identities define each inference consumer.",
+      "remaining": "Published task-specific trajectories; render templates and lockfile/dependency closure if needed for an exact reproduction. Original Robin supplementary material and formal/theory source gaps remain."
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Read Robin robin_full.ipynb cell15 saved outputs (cells6,8,13 already read), then Nature VOR/supplement and remaining company/theoretical originals.14documents1053PDFpages; all-source completion NOT_COMPLETE. Core14 source files read, no execution.",
+  "next": "Actual-zeta/zero-counting/Weil explicit-formula closure and external comparator implementation. GammaFacts/ExplicitFormula normalization+integrability+PaperFT and both comparator scripts read. Missing270Lean internal files still not acquired; no Lean replay. Robin Nature supplements pending; full-company/theory scope NOT_COMPLETE.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "01a1bb01-725e-7541-acf8-ce0ac2e93d2a",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

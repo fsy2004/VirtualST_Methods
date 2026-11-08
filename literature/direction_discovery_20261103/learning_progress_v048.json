@@ -1165,15 +1165,44 @@
       "pdf_pages_text_read": [
         [
           1,
-          5
+          185
         ]
       ],
-      "status": "IN_PROGRESS_FULL_ORIGINAL_READING",
-      "next_page": 6
+      "status": "COMPLETE_ORIGINAL_DOCUMENT_ALL_GENERATED_APPENDICES_READ_CODE_PENDING",
+      "next_page": null,
+      "coverage": "All185pages: Sections1-9/references; every published representative promptA; hyperparametersB; all50idea recordsC; all10generated papersD.1-D.10 with their briefs/reviews/references. Generated manuscripts are studied as outputs, not certified scientific findings.",
+      "notes": [
+        "Appendix explicitly says representative prompts; complete list resides in code",
+        "Actual experimental campaign pre-generated ideas without waiting for paper-review feedback, unlike formal loop description",
+        "Reviewer human comparison uses different conference/corpus; camera-ready accepted vs initial rejected manuscripts differ",
+        "D.1 claimed local branch4D whereas printed forward uses only first2 transformed coordinates; source-author interprets as mixture of experts, not established scales",
+        "D.1 negative Moons KL change is called improvement; author main text flags this",
+        "Some idea text terminates after percent signs; inspect original pixels before inferring missing content",
+        "GeneratedD.2 states spatially dependent forward noise but reuses standard reverse coefficient formula without deriving the changed conditional; validate actual operator rather than infer from improved aggregate KL",
+        "GeneratedD.3 denotes f_theta as noise predictor in reconstruction loss and as a data sample in discriminator; printed discriminator minimizes log likelihood rather than negative. These are printed semantic inconsistencies; code/runtime requires separate inspection.",
+        "D.4 mixture gate specialization is inferred from gate histogram; matched-capacity and function-meaning evidence remain separate",
+        "D.5 style label provenance omitted in generated paper; main author analysis says labels appear randomly assigned per update; high consistency alone need not show meaningful styles",
+        "D.6 validation is used as RL reward and reported endpoint; independent assessment is separate; generated article misattributes Adam to policy gradient",
+        "D.7 prose fastest-Xavier conflicts with printed table where Orthogonal has smaller S99; 7500 ceiling is a censored run, not necessarily observed grokking; permutation pairs and modular-division zero denominator need exact data contract",
+        "Visualp38 confirms percent-related missing prose is already absent in printed PDF; no missing text invented",
+        "D.8 partially uniform-rate ablations have nearly identical displayed metrics; exact executed conditions need code/log verification",
+        "D.9 counting above-threshold weights is not a defined description-length code; Figure5 is visibly a missing-image placeholder, and table/prose conflict on threshold crossing",
+        "D.10 printed table contradicts chosen-best prose; augmentation orbit overlap with validation and label transformations require code audit before generalization claim",
+        "Author paper API-cost estimate excludes a general hardware-cost comparison; historical model/reviewer rankings not current routing policy"
+      ],
+      "visual_pages_checked": [
+        6,
+        38,
+        89,
+        145,
+        167,
+        170,
+        181
+      ]
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Continue Sakana v1 PDFpage6 through185 including public prompts and full generated-paper examples; v2 69pages downloaded/unread; all theory and other-company work remains",
+  "next": "Read release-era Sakana v1 full code/prompts and distinguish from current main; read v2 69pages; finish all remaining company/theory material before model experiments",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "01a1b9f2-6b09-78c0-963a-76d5b938547c",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

@@ -1199,10 +1199,156 @@
         170,
         181
       ]
+    },
+    {
+      "id": "sakana_v1_release_era_code",
+      "reader": "V049",
+      "commit": "51fa5d27629c11326fcb5f1d3f2724087fb552f4",
+      "current_head_observed": "1de1dbc1f4ee2c5f61e9c94348d55eb51d7fa2eb",
+      "version_basis": "Latest commit before2024-08-14UTC; release-era proxy, not verified actual experiment commit",
+      "status": "CORE_CODE_ALL_PROMPT_TEMPLATES_AND_DEFAULT_FEWSHOT_READ_NOT_EXECUTED",
+      "files_full_read": [
+        {
+          "path": "README.md",
+          "bytes": 9466,
+          "sha256": "7bc02cfc33a536e27783e6e19ad741f32a202d635fdb0a8490a781a6bf6adf7e"
+        },
+        {
+          "path": "launch_scientist.py",
+          "bytes": 13040,
+          "sha256": "0e8463d2ae907f55462304ea0dee619421665156f1fb8651d229f4f49d0b7f39"
+        },
+        {
+          "path": "ai_scientist/generate_ideas.py",
+          "bytes": 19050,
+          "sha256": "331e176a6de4a1b93c6c1c993c7f3fff40a582c63e06da24580221d1a52a6ddd"
+        },
+        {
+          "path": "ai_scientist/llm.py",
+          "bytes": 7737,
+          "sha256": "208add0c06697282119c8b40ecc3f55f57d7572d2f83fb729d4b5942d594e038"
+        },
+        {
+          "path": "ai_scientist/perform_experiments.py",
+          "bytes": 6151,
+          "sha256": "34130c587cedd8abaf175216a9c34b1f61568d0df186ea663becc94d65c74307"
+        },
+        {
+          "path": "ai_scientist/perform_review.py",
+          "bytes": 18580,
+          "sha256": "903380395f0f28993e432ab2abd59f300010fc8e9057b1aedeb54c4396dca004"
+        },
+        {
+          "path": "ai_scientist/perform_writeup.py",
+          "bytes": 24891,
+          "sha256": "64ef6fcfebb73bf0666db82aa52770edc64d245045c6c03102e90e13a8a7972d"
+        },
+        {
+          "path": "ai_scientist/fewshot_examples/132_automated_relational.json",
+          "bytes": 2786,
+          "sha256": "a5a8aa30a6d2d3c4829293738124cb6fefaeaf36e5870394e3774fa00cca66a8"
+        },
+        {
+          "path": "ai_scientist/fewshot_examples/132_automated_relational.txt",
+          "bytes": 61327,
+          "sha256": "44c80d1808917182cdea6ee47d911221975710e3a901f32a397ce5a35f314272"
+        },
+        {
+          "path": "templates/2d_diffusion/prompt.json",
+          "bytes": 518,
+          "sha256": "61df323eb2b57e0d2c9bc273a7873d54a22b413409d48aff552009d373d3a3a9"
+        },
+        {
+          "path": "templates/2d_diffusion/seed_ideas.json",
+          "bytes": 424,
+          "sha256": "76e6e175892f82e6161ac7388eefec6f451812846bd634385f362fab37acbb97"
+        },
+        {
+          "path": "templates/grokking/prompt.json",
+          "bytes": 1390,
+          "sha256": "33cd2b7e9ba7431aaaada817ee709cbb3bdb6f041f9574f377a35c9142c7dd30"
+        },
+        {
+          "path": "templates/grokking/seed_ideas.json",
+          "bytes": 458,
+          "sha256": "f6be68a474f474293c3646ffbc0491a44a1c15b65e95f14303316c3e577f9209"
+        },
+        {
+          "path": "templates/nanoGPT/prompt.json",
+          "bytes": 308,
+          "sha256": "7d538181999c13e9bfc46ceaf90485a85b451c064dfd637789be9f4b54a42a59"
+        },
+        {
+          "path": "templates/nanoGPT/seed_ideas.json",
+          "bytes": 1033,
+          "sha256": "cfe5f93f8a36efe47e2577d87dcd662b489cf3653e45cbfbb97852656fbafd92"
+        },
+        {
+          "path": "templates/nanoGPT_lite/prompt.json",
+          "bytes": 291,
+          "sha256": "337dccfa6ef36ffca7818199881adac40ab5a2cce855ddeea7973b1e3a791032"
+        },
+        {
+          "path": "templates/nanoGPT_lite/seed_ideas.json",
+          "bytes": 1033,
+          "sha256": "cfe5f93f8a36efe47e2577d87dcd662b489cf3653e45cbfbb97852656fbafd92"
+        }
+      ],
+      "default_review_fewshot": "Full cached132_automated_relational.txt and paired review read as actual prompt input; mathematical extraction visibly corrupted, not original-paper certification",
+      "remaining": "Optional additional two few-shot examples; experiment/plot templates and generated-study source/logs; current-main changes; Aider-internal prompts not established by this repository snapshot",
+      "observations": [
+        "generate_next_idea labels implementation/writeup/review failure together asScore0; do not interpret as scientific loss",
+        "launch main pre-generates all ideas; optional review improvement edits write-up and recompiles without a new experimental cycle",
+        "perform_experiments stores a source snapshot but removes failed/time-out run directories; preserve our failed evidence instead",
+        "Core citation flow retrieves abstracts/BibTeX after draft; existence of citation does not validate attributed claim",
+        "Default one-shot review explicitly contains autoencoder-aggregator and gating-parameter critiques that recur in generated reviews; likely content contamination, not a replicated causal finding",
+        "Review ensemble averages numerical fields then reflects on aggregate; default reflection placeholders are passed unformatted in this pinned code",
+        "Idea reflection says preserve original spirit unless glaring issues; do not import anchoring into whole-operation reconstruction"
+      ]
+    },
+    {
+      "id": "sakana_ai_scientist_v2",
+      "reader": "V049",
+      "source_url": "https://arxiv.org/pdf/2504.08066v1",
+      "source_sha256": "53bafd3028e3f8829a3d85220e84dcf0d18934f9b75c092a60de303ff3644bd2",
+      "total_pages": 69,
+      "pdf_pages_text_read": [
+        [
+          1,
+          69
+        ]
+      ],
+      "status": "COMPLETE_DOCUMENT_ALL_PROMPT_EXCERPTS_AND_THREE_ANNOTATED_PAPERS_READ_CODE_PENDING",
+      "next_page": null,
+      "visual_pages_checked": [
+        38,
+        42,
+        43,
+        55,
+        56,
+        66,
+        67
+      ],
+      "coverage": "All69pages including all printed prompts, manuscript/review/code-review appendices and code screenshots",
+      "notes": [
+        "Human selection from roughly40ideas and multiple complete seeded runs precedes3submissions; one workshop-level acceptance then withdrawal is not per-run success probability",
+        "Pest dataset manually acquired and reduced to one tenth; within-run autonomy does not remove input preparation",
+        "Code screenshots show embedding-distance penalty, not LSTM state composition; lower penalty is not an independent composition metric",
+        "Temperature-scaling class implemented but never invoked according to authors; failed domain-adaptation branch omitted from final executed method while prose retained plan",
+        "Fig11 shows all-zero domain labels and shared total_loss=clf_loss-0.1*domain_loss minimized by feature/classifier/discriminator optimizers. This is not the intended adversarial game; static screenshot reading, no runtime reproduction",
+        "Displayed regularizer sum over adjacent token embedding differences has constant embeddings as a zero-penalty solution, requiring a task-specific compositional operator before interpreting failure",
+        "Public prompt excerpts contain ellipses; complete runtime prompts still need code reading"
+      ],
+      "overlap_denominator_analysis": {
+        "basis": "Analytic expectation for displayed uniform independent generator with81number pairs and2operators; not actual run reproduction",
+        "test_row_seen_probability": 0.9979542079376471,
+        "unique_intersection_divided_by_test_row_count": 0.5740452596146516,
+        "interpretation": "Reported approximately57% aligns with unique-intersection/test-row denominator; row-level seen fraction would be near99.8%. Actual overlap-check code needed to establish which unit was used."
+      }
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Read release-era Sakana v1 full code/prompts and distinguish from current main; read v2 69pages; finish all remaining company/theory material before model experiments",
+  "next": "Read pinned Sakana v2 complete core prompts/code; original remaining company and177theory records; build substantial reconstruction before any model experiments",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "01a1b9f2-6b09-78c0-963a-76d5b938547c",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

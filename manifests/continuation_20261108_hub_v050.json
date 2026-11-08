@@ -2,12 +2,16 @@
   "event": "HUB_V050_20261108_OBSERVED_AUTOMATIC_COMPACTION",
   "basis": "Actual automatic-compaction summary after Robin pinned core source and full-notebook outputs6/8/13 reading; cell15 remains",
   "parent": "01a1ba42-d5d1-7ea3-96c7-0c76e518319d",
-  "status": "CHECKPOINT_PREPARATION_NO_CHILD_YET",
-  "child_create_calls": 0,
+  "status": "CHILD_CREATED_WAITING_READONLY_READY",
+  "child_create_calls": 1,
   "checkpoint": "work/research_hub_20261016/hub050_compaction_checkpoint.json",
   "root_count_after_event": 50,
   "app_count_before_creation": 39,
   "model": "gpt-6-astra",
   "thinking": "high",
-  "D408_reconfirmed": true
+  "D408_reconfirmed": true,
+  "private_sync_verified_commit": "aa33c4372a9ac69ac3d610bf436a5ce36afc6d80",
+  "unique_child_thread_id": "01a1bb01-725e-7541-acf8-ce0ac2e93d2a",
+  "child_host": "local",
+  "app_count_after_creation": 40
 }

@@ -1445,11 +1445,51 @@
           "blob": "9bc4e8141e9c49d868910e65212e7f144301b9c1",
           "sha256": "421de204a5cd58e96d83db5d45f660da051b8789f6d30ed73f6871f83bd51adf",
           "reading_basis": "Previously full-read v2 perform_ideation_temp_free.py plus entire unified diff to this pinned file; unchanged source reused"
+        },
+        {
+          "path": "ai_scientist/perform_writeup.py",
+          "bytes": 31995,
+          "blob": "7a2a23c4d44e653a9772a5e4976d8da0e7d3711a",
+          "sha256": "2b20ab122d0fc9871b8b6294ec3c0b436d372f532d70d4d4c200851d52aedcc4",
+          "reader": "V050",
+          "reading_basis": "Inherited full ICBINB source plus all1225 unified-diff lines; ordinary first210 lines also directly read"
+        },
+        {
+          "path": "ai_scientist/llm.py",
+          "bytes": 14858,
+          "blob": "78e06766b3eed9b324c08c45115fca03e219ae04",
+          "sha256": "2843ce7a0da7add4d36d33c3a83e2adfd0054d38c9f48769ec205a60c7922009",
+          "reader": "V050",
+          "reading_basis": "Entire source read"
+        },
+        {
+          "path": "ai_scientist/vlm.py",
+          "bytes": 9256,
+          "blob": "da1266affaa9eda627fac14bf3e36d55d5498546",
+          "sha256": "4f6f308c3819373a486fd779ecaff9eaf02b6331a2004b1d559dea892e575521",
+          "reader": "V050",
+          "reading_basis": "Entire source read"
+        },
+        {
+          "path": "ai_scientist/utils/token_tracker.py",
+          "bytes": 8091,
+          "blob": "0b0806b7037bef5ec8e61bded8a913c1ea995ac8",
+          "sha256": "faaf25cfa7cf468696727cd05f046dce1b64ea107959a4dae89093d0f7c653f8",
+          "reader": "V050",
+          "reading_basis": "Entire source read"
+        },
+        {
+          "path": "ai_scientist/treesearch/interpreter.py",
+          "bytes": 11772,
+          "blob": "0ad57cfa95b3c7b575996ddb69d7f575ae2ec094",
+          "sha256": "8e7c00573100c22384b8eefd72c87ee49fc2684907341ebd9ac5282a6c4ac7ad",
+          "reader": "V050",
+          "reading_basis": "Entire source read"
         }
       ],
       "files_partial_read": [],
       "source_inventory": "work/research_hub_20261016/nov08_deep/discovery/sakana/v2_code/intake.json",
-      "remaining": "Ordinary perform_writeup.py; backend/interpreter/config helpers/llm/vlm/token_tracker; idea fixtures/README; optional fewshot/template inputs; current-main differences and actual submitted-run logs separate",
+      "remaining": "Backend4files; config/helpers; fixtures/README/license; optional fewshot/template inputs; current-main differences and actual submitted-run logs separate",
       "observations": [
         "Manager stage1 accepts first good node; later stage budget exhaustion is completion irrespective of scientific maturity",
         "Stage2 adds two HuggingFace datasets and freezes architecture; stage3 requires three datasets and recommends using idle wall time by scaling models/data/epochs; these defaults do not transfer to fixed72/256/36",
@@ -1462,13 +1502,18 @@
         "Writeup filter_experiment_summaries carries best baseline/research including code but omits replicate/ablation numeric records; ablation appears via plot aggregation. Preserve exact executed condition and numerical provenance in our reconstruction.",
         "ICBINB writeup supplies full operative prompts; final-page prompt contains literal unformatted placeholder (static source observation).",
         "LLM review reuses v1 prompts, removes text-improvement path and skips empty numeric ensemble score lists; ideation variant conditions on provided codebase while temp-free path is separate.",
-        "Launcher defaults to ICBINB and loads pregenerated idea, then experiments/copy/plot aggregation/remove copied results/citations/writeup retries/review. Read only; no source code imported or executed."
+        "Launcher defaults to ICBINB and loads pregenerated idea, then experiments/copy/plot aggregation/remove copied results/citations/writeup retries/review. Read only; no source code imported or executed.",
+        "V050: ordinary perform_writeup supplies unfiltered baseline/research/ablation summaries; previous omission finding applies to ICBINB filter, not every writeup path. Ordinary path uses msg= but pinned llm.get_response_from_llm requires prompt; static interface mismatch, not executed.",
+        "V050: llm batch API is decorated with token tracker expecting result.model/created/usage although batch function returns a tuple; non-GPT batch fallback discards supplied history with msg_history=None. Track actual route and input context, not just model/prompt labels.",
+        "V050: token tracker records first choice interaction and provider usage; not all provider branches pass through tracked make_llm_call. Its cost table is historical source, not current pricing or complete run cost.",
+        "V050: VLM sends JPEG low-detail image subsets (default single25/batch200); client construction accepts o3-mini while VLM response methods exclude it. Visual review scope is transmitted images/resolution, not all available plots.",
+        "V050: interpreter defaults reset_session=True; persistent global_scope only applies to reused child. Timeout kills process after grace, then EOF-drain can wait for a marker never emitted by killed child. Preserve finite termination/accepted-state evidence separately from proposed mechanism viability. Static code analysis only; no imported/executed source."
       ]
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Read pinned Sakana v2 ordinary perform_writeup.py, then remaining code/prompts and company/theory originals; construct substantial changed learning/inference after full-source learning. New model experiments deferred.",
+  "next": "Read pinned Sakana v2 treesearch/backend four files, then config/helpers/fixtures/README and remaining company/theory original sources. Full learning and substantive reconstruction precede new model experiments.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
-  "continuation_owner": "01a1b9f2-6b09-78c0-963a-76d5b938547c",
+  "continuation_owner": "01a1ba42-d5d1-7ea3-96c7-0c76e518319d",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"
 }

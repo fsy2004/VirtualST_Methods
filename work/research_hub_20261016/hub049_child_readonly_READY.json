@@ -1,0 +1,201 @@
+{
+  "schema": "virtualst.readonly_ready.v1",
+  "status": "READONLY_READY_WAITING_ACTUAL_FINAL_ACK_AND_TRANSFER",
+  "thread_id": "01a1ba42-d5d1-7ea3-96c7-0c76e518319d",
+  "parent_thread_id": "01a1b9f2-6b09-78c0-963a-76d5b938547c",
+  "created_utc": "2026-11-08T08:28:32.321588+00:00",
+  "graph": {
+    "revision": 503,
+    "head": "3b499aadc152886dcf9ba5f3917d775a407ae156744de2614a3c18f48a0d0f77",
+    "owner": "01a1b9f2-6b09-78c0-963a-76d5b938547c",
+    "owner_epoch": 10
+  },
+  "pin_checks": {
+    "critical_pins": [
+      {
+        "path": "USER_RESEARCH_PROMPT.md",
+        "bytes": 32877,
+        "sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+        "actual_bytes": 32877,
+        "actual_sha256": "4ead2d888bbf4a3841ffa52d923fc80a74ccaf8c22d5dc940f5ca65b4e983a69",
+        "match": true
+      },
+      {
+        "path": "PLAN.md",
+        "bytes": 6963,
+        "sha256": "caa23c0d4082a9eacfd5d2b2fc4e67226526e6f6ef811d45fa55648cc62d4b1f",
+        "actual_bytes": 6963,
+        "actual_sha256": "caa23c0d4082a9eacfd5d2b2fc4e67226526e6f6ef811d45fa55648cc62d4b1f",
+        "match": true
+      },
+      {
+        "path": "protocols/RESEARCH_PRINCIPLES_20261014.md",
+        "bytes": 17563,
+        "sha256": "6203fb236ee9eb1a87354d2e981594d7e95937da634060ac3a2e1796059e26a4",
+        "actual_bytes": 17563,
+        "actual_sha256": "6203fb236ee9eb1a87354d2e981594d7e95937da634060ac3a2e1796059e26a4",
+        "match": true
+      },
+      {
+        "path": "knowledge/model_policy.json",
+        "bytes": 998,
+        "sha256": "6fc2f862de20ad8cb1a5b144a3127d8eac13d27bcdb279514e637170e7e6e0ec",
+        "actual_bytes": 998,
+        "actual_sha256": "6fc2f862de20ad8cb1a5b144a3127d8eac13d27bcdb279514e637170e7e6e0ec",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/hub049_handoff.md",
+        "bytes": 5312,
+        "sha256": "5f5a63105c115d023dd18048c6f51d3086d39c79ff8c396f2da4f13dffad0654",
+        "actual_bytes": 5312,
+        "actual_sha256": "5f5a63105c115d023dd18048c6f51d3086d39c79ff8c396f2da4f13dffad0654",
+        "match": true
+      },
+      {
+        "path": "literature/direction_discovery_20261103/learning_progress_v048.json",
+        "bytes": 67564,
+        "sha256": "09b65df722eada806ac489eb3db17a28613e7b3018579dda144b50b96dd769b4",
+        "actual_bytes": 67564,
+        "actual_sha256": "09b65df722eada806ac489eb3db17a28613e7b3018579dda144b50b96dd769b4",
+        "match": true
+      },
+      {
+        "path": "tools/research_hub_20261016/morphology_count_v048.py",
+        "bytes": 7016,
+        "sha256": "fdfcee835613f613731186259c59c3276b1f708f52221415b2f775d3e8c6e22b",
+        "actual_bytes": 7016,
+        "actual_sha256": "fdfcee835613f613731186259c59c3276b1f708f52221415b2f775d3e8c6e22b",
+        "match": true
+      },
+      {
+        "path": "tools/research_hub_20261016/morphology_allocation_v048.py",
+        "bytes": 733,
+        "sha256": "695f0e44e50dbf05eff6f6255c30c6f910664542238c4c792426228ece05fac9",
+        "actual_bytes": 733,
+        "actual_sha256": "695f0e44e50dbf05eff6f6255c30c6f910664542238c4c792426228ece05fac9",
+        "match": true
+      },
+      {
+        "path": "tools/research_hub_20261016/check_allocation_v048.py",
+        "bytes": 2765,
+        "sha256": "5b5ae7a563dec87c62583f0b4ed1902c7eb66ebc9b6fb346cb584de0812eb9d3",
+        "actual_bytes": 2765,
+        "actual_sha256": "5b5ae7a563dec87c62583f0b4ed1902c7eb66ebc9b6fb346cb584de0812eb9d3",
+        "match": true
+      },
+      {
+        "path": "work/research_hub_20261016/morphology_count_v048/allocation_check.json",
+        "bytes": 963,
+        "sha256": "ff855ae87f1aed6ca42e05247ec0d68a0e558f93aa9e9f670eed51a9429df624",
+        "actual_bytes": 963,
+        "actual_sha256": "ff855ae87f1aed6ca42e05247ec0d68a0e558f93aa9e9f670eed51a9429df624",
+        "match": true
+      }
+    ],
+    "parked_dirty_pins": [
+      {
+        "path": "src/virtualst/native_image_learning/amplitude_calibration.py",
+        "bytes": 13390,
+        "sha256": "2704f68ed1b1b814a624158e15f63dab17f10fbb4b1643cf8f3eea98444a1225",
+        "actual_bytes": 13390,
+        "actual_sha256": "2704f68ed1b1b814a624158e15f63dab17f10fbb4b1643cf8f3eea98444a1225",
+        "match": true
+      },
+      {
+        "path": "src/virtualst/native_image_learning/crossfit_teacher.py",
+        "bytes": 23672,
+        "sha256": "faad20afae58fb4ca6cc65a3bd835ffd4f525aa6920cca144fd3224dd0ad3498",
+        "actual_bytes": 23672,
+        "actual_sha256": "faad20afae58fb4ca6cc65a3bd835ffd4f525aa6920cca144fd3224dd0ad3498",
+        "match": true
+      },
+      {
+        "path": "src/virtualst/native_image_learning/native_amplitude_operation.py",
+        "bytes": 28191,
+        "sha256": "bec3b94c09332508c66072a65419c4e7a2982658387f64abb51046f4850657eb",
+        "actual_bytes": 28191,
+        "actual_sha256": "bec3b94c09332508c66072a65419c4e7a2982658387f64abb51046f4850657eb",
+        "match": true
+      },
+      {
+        "path": "src/virtualst/native_image_learning/native_graph_operation.py",
+        "bytes": 13311,
+        "sha256": "64461cdbc773ec93cfc82970d6278f8b17517ebc6e568df3435d44763280f859",
+        "actual_bytes": 13311,
+        "actual_sha256": "64461cdbc773ec93cfc82970d6278f8b17517ebc6e568df3435d44763280f859",
+        "match": true
+      },
+      {
+        "path": "src/virtualst/native_image_learning/encoder_replay_cache.py",
+        "bytes": 10090,
+        "sha256": "d095c3f7f85dd136e6dc1dc8b870af796fb39686f9afd1bac0849705ba2c9bae",
+        "actual_bytes": 10090,
+        "actual_sha256": "d095c3f7f85dd136e6dc1dc8b870af796fb39686f9afd1bac0849705ba2c9bae",
+        "match": true
+      },
+      {
+        "path": "src/virtualst/native_image_learning/fitting_application.py",
+        "bytes": 9726,
+        "sha256": "45d9d0980f1c257339577bf34bab38de47ffd2b881dacf00ca8685bca24ad0c9",
+        "actual_bytes": 9726,
+        "actual_sha256": "45d9d0980f1c257339577bf34bab38de47ffd2b881dacf00ca8685bca24ad0c9",
+        "match": true
+      },
+      {
+        "path": "tests/native_image_learning/test_teacher_targets.py",
+        "bytes": 15721,
+        "sha256": "95e92e27f2a16716558a8e3eded8824a8c04c528481463b20bd63a0977672571",
+        "actual_bytes": 15721,
+        "actual_sha256": "95e92e27f2a16716558a8e3eded8824a8c04c528481463b20bd63a0977672571",
+        "match": true
+      }
+    ]
+  },
+  "D408_reconfirmed": true,
+  "D408_statement": "Defensive programming, defensive output and defensive thinking are prohibited. Construct useful complete mechanisms and actual predictive improvements with equal priority. Use concrete counterexamples to repair operations; verification serves scientific questions. Both goals remain ACTIVE_UNPROVEN.",
+  "full_mandate_and_PLAN_reread": true,
+  "recovered_files": [
+    "USER_RESEARCH_PROMPT.md",
+    "PLAN.md",
+    "protocols/RESEARCH_PRINCIPLES_20261014.md",
+    "STATE.md",
+    "HANDOFF_N3.md",
+    "knowledge/model_policy.json",
+    "docs/agents/continuation.md",
+    "work/research_hub_20261016/hub049_handoff.md",
+    "work/research_hub_20261016/hub049_compaction_checkpoint.json",
+    "manifests/continuation_20261108_hub_v049.json"
+  ],
+  "mandate": "H&E-only native spatial-expression algorithm; substantive useful mechanism AND >=20% patient-grouped native-count MSE improvement over strongest distinct matched-information reference, then independent confirmation/manuscript/reproduction. Complete original theoretical and company method/prompt/code learning before substantial reconstruction and new model experiments.",
+  "constraints": "Original A1/B1/D1;72 fitting/256genes/36evaluation/seed405; serverOFFLINE; no install/newdata/weights/encoder extraction/panel expansion; parked7 and unrelated untracked preserved; sole repo/main/no worktree/no second PLAN.",
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "high",
+  "runtime_identity": "Not independently attested; no fallback",
+  "permissions": {
+    "declared_sandbox": "danger-full-access",
+    "declared_approval": "never",
+    "observed": "PowerShell read operations and Python312 -B -X utf8 original journal replay succeeded; this READY is the sole authorized write; no other write probe performed",
+    "sandbox_permissions_argument_used": false
+  },
+  "writer_acquired": false,
+  "graph_initialized": false,
+  "shared_writes_other_than_READY": false,
+  "reading": {
+    "completion": "NOT_COMPLETE",
+    "inherited_documents": 11,
+    "inherited_pdf_pages": 870,
+    "sakana_v2_files_full_read": 15,
+    "domain_inventory_records": 177,
+    "index_entries_are_not_full_reads": true
+  },
+  "next_action": "Read pinned Sakana v2 ordinary perform_writeup.py, then remaining code/prompts and company/theory originals; construct substantial changed learning/inference after full-source learning. New model experiments deferred.",
+  "release_condition": "Actual parent FINAL_ACK plus original journal owner=this actual thread and epoch11; until then no shared edits/experiments.",
+  "counters": {
+    "root": 49,
+    "app": 39,
+    "next_review_root": 50,
+    "next_review_app": 40
+  },
+  "new_compaction_inferred": false
+}

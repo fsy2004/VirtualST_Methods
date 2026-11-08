@@ -1,8 +1,8 @@
 # Current continuation
 
-V051 01a1bb01-725e-7541-acf8-ce0ac2e93d2a solely owns original journal epoch12 after actual parent FINAL_ACK and transfer event505. V050 and predecessors permanent ALLSTOP. Receipt: manifests/nov08_graph_owner_transfer_v050_v051.json. Read-only READY: work/research_hub_20261016/hub050_child_readonly_READY.json.
+V052 01a1bb3b-4dd3-78d3-86d6-8da4bdd96a64 solely owns original journal epoch13 after actual parent FINAL_ACK and transfer event506. V051 and predecessors permanent ALLSTOP. Receipt: manifests/nov08_graph_owner_transfer_v051_v052.json. READY: work/research_hub_20261016/hub051_child_readonly_READY.json. Takeover: work/research_hub_20261016/hub052_takeover_verified.json.
 
-Root50/app40; integrated review50/40 complete; next55/45. Record: work/research_hub_20261016/hub051_integrated_review.json. Full mandate/PLAN/D408 restored, critical10 and parked7 matched, original journal replay verified. Runtime declares danger-full-access/never; Python312 read/replay and READY write/read succeeded. Continue exact learning_progress_v048.json cursor; new model experiments deferred. This successor creation is not another compaction.
+Root51/app41; integrated review50/40 complete; next55/45. Full mandate/PLAN/D408 restored; critical10/parked7 and original journal verified. Continue canonical learning_progress_v048.json. New model experiments deferred. Creation is not another compaction.
 
 # Continue after an observed actual compaction
 

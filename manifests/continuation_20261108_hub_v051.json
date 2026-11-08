@@ -2,12 +2,18 @@
   "event": "HUB_V051_20261108_OBSERVED_AUTOMATIC_COMPACTION",
   "basis": "Actual automatic-compaction summary after iVAE models/nets.py first14000characters",
   "parent": "01a1bb01-725e-7541-acf8-ce0ac2e93d2a",
-  "status": "CHECKPOINT_VERIFIED_CHILD_NOT_YET_CREATED",
-  "child_create_calls": 0,
+  "status": "TRANSFERRED_ORIGINAL_JOURNAL506_EPOCH13_PARENT_ALLSTOP",
+  "child_create_calls": 1,
   "checkpoint": "work/research_hub_20261016/hub051_compaction_checkpoint.json",
   "root_count_after_event": 51,
   "app_count_before_creation": 40,
   "model": "gpt-6-astra",
   "thinking": "high",
-  "D408_reconfirmed": true
+  "D408_reconfirmed": true,
+  "private_sync_verified_commit": "dbaf00fde0c891ca17e20a50f25e46740b3b99e6",
+  "unique_child_thread_id": "01a1bb3b-4dd3-78d3-86d6-8da4bdd96a64",
+  "child_host": "local",
+  "app_count_after_creation": 41,
+  "takeover": "work/research_hub_20261016/hub052_takeover_verified.json",
+  "transfer_receipt": "manifests/nov08_graph_owner_transfer_v051_v052.json"
 }

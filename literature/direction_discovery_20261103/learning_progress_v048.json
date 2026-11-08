@@ -3595,7 +3595,7 @@
           ]
         }
       ],
-      "status": "ALL_MAIN10_SUPPLEMENT17_TEXT_READ_FIGURES_CHECKED_CODE_NEXT",
+      "status": "ALL_MAIN10_SUPPLEMENT17_TEXT_READ_FIGURES_CHECKED_PINNED27_CODE_READ",
       "visual_pages": {
         "main": [
           5,
@@ -3618,22 +3618,46 @@
         "fMRI illustration reuses84days from one individual, not84patients. Synthetic MCC/source recovery is separate from native-count prediction.",
         "SupplementC demonstrates finite-temperature invertible relaxation; its singular discrete limit needs a separate identifiability argument. Do not transfer that statement automatically to native Poisson counts."
       ],
-      "remaining": "Pinned author code cf6ff689f8ea957d70c54639132e3a875903a257 next; exact experiments not reproduced. Further proof regularity/manifold conditions need task-specific treatment."
+      "remaining": "Task-specific proof regularity/manifold and discrete-limit assumptions; exact experiments not reproduced."
     },
     {
       "id": "ivae2020_author_code",
-      "reader": "V051",
+      "reader": "V051 six full files and nets[0:14000); V052 completed remaining21 files, wrappers revisited",
       "repo": "ilkhem/iVAE",
       "commit": "cf6ff689f8ea957d70c54639132e3a875903a257",
       "source_root": "work/research_hub_20261016/nov08_deep/theory/ivae",
       "intake": "work/research_hub_20261016/nov08_deep/theory/ivae/intake.json",
-      "status": "SIX_FULL_FILES_NETS_FIRST14000_CHARS_READ_NO_EXECUTION",
+      "status": "ALL27_PINNED_SOURCE_CONFIG_LICENSE_FILES_FULL_READ_NO_EXECUTION",
       "full_read": [
+        {
+          "path": ".gitignore",
+          "blob": "1fe35bbc96a2daca3cb976d43b03f412a8f09e41",
+          "bytes": 1948,
+          "sha256": "95ae94caeeac29be08b5bf300de12259d98430b77409d1e518ec2bc828dea711"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "841593b3fe69e71e4a3a56297b00636681482316",
+          "bytes": 1072,
+          "sha256": "572e219e779a5dcea8997679446602b4dfac29d5e2d5f09652e2efe9ab51fd67"
+        },
         {
           "path": "README.md",
           "blob": "2a3e111d4bd5010533e02a377235d27e090b345e",
           "bytes": 239,
           "sha256": "850ae1184d56c93e74a24d08a82357b452cccb4c85e813a833548a653d0fec91"
+        },
+        {
+          "path": "configs/btcvae.yaml",
+          "blob": "397ad5c669afcf81493e0d0e47d164d84a3d1b1a",
+          "bytes": 388,
+          "sha256": "cc1490d707074cfe57a7dda6f06035108dbc185afb8fc48eb67cee0b2a88fd1e"
+        },
+        {
+          "path": "configs/bvae.yaml",
+          "blob": "1f416832d1efb33892b8dacebbc15a4a58b217c3",
+          "bytes": 387,
+          "sha256": "6d42ed4c6d4712a230f67a7812badf2e5fd0b29ec692394bce5d356144d210ec"
         },
         {
           "path": "configs/ivae.yaml",
@@ -3642,10 +3666,34 @@
           "sha256": "c137b627e96f3cef85b762406c99f7bcc9687e6b7d81e75a62e9914cd8383639"
         },
         {
+          "path": "configs/tcl.yaml",
+          "blob": "90cc606713acf029e88d16c3df7346a11ba69f0f",
+          "bytes": 182,
+          "sha256": "884d5915aa3d71c88b52fa68b241cdde49a58adc14c5abe0c4df95137fed1a12"
+        },
+        {
           "path": "configs/vae.yaml",
           "blob": "2883da77f14a9910d2203c55cffab2348049c86c",
           "bytes": 388,
           "sha256": "c567da72282058fd23c39947d93e92538f5599d49dcd029650b1ddc6bacb481e"
+        },
+        {
+          "path": "data/__init__.py",
+          "blob": "2ac2f6bf409f7751e413880f344139b296b3e760",
+          "bytes": 187,
+          "sha256": "b592b11963c6655421d5e004678297e960a9d0ac9b1c95ad8ba0e28894f8ab71"
+        },
+        {
+          "path": "data/data.py",
+          "blob": "ffac1d3273f65c5394f5d672ac409340f5421287",
+          "bytes": 17221,
+          "sha256": "6b389fe66ddec13c484ebd1924a926cd95b25f6d0e6cbf2e3b60d7946e2e30ca"
+        },
+        {
+          "path": "discrete.py",
+          "blob": "77db2aa7eff9a306fdf74f91e8c2e55c3d7f4e92",
+          "bytes": 5449,
+          "sha256": "3dcad1f5b4840fa66bfd8abc60a0ba67f9e01231f7aa0fc3f2fc99f12dd143c4"
         },
         {
           "path": "main.py",
@@ -3654,44 +3702,116 @@
           "sha256": "99be4e8a8544d4d997030764062683a79162b47dd4f57c5f51c30c73dd1c9c55"
         },
         {
+          "path": "metrics/__init__.py",
+          "blob": "6ca6093421b2e054ddea78a0c29b1df7193ff305",
+          "bytes": 31,
+          "sha256": "90fab3af64d78799e57454b4bd3f224fa8c18e792a4d73f0d17cbc5efe95d37d"
+        },
+        {
+          "path": "metrics/mcc.py",
+          "blob": "ff7f25ee8704a5aa537e9a0e9089505a07ebb783",
+          "bytes": 13610,
+          "sha256": "46c9c50d004621953ff52a70f752dc1bfd7df0148cc1b39d77ba02c4d88d9651"
+        },
+        {
+          "path": "models/__init__.py",
+          "blob": "f12124a0e394863e055ba026d39e8e826e93bb72",
+          "bytes": 157,
+          "sha256": "0522d11b2bf32c60d36c25f81b39b7a0987cb1f09b60fb1c19b5141812fe06d8"
+        },
+        {
+          "path": "models/nets.py",
+          "blob": "2286dfdd3907540b57446a73ee32100f98c1b02d",
+          "bytes": 35790,
+          "sha256": "fcb6ec5691538fe51de37c2a6c8f6156a8f5b3ff0b39f42a3ca90570bd1aa74d"
+        },
+        {
+          "path": "models/tcl/__init__.py",
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "models/tcl/tcl_core.py",
+          "blob": "3feac48202b4552b4c605d0c36b7b777b5ef0fdb",
+          "bytes": 21816,
+          "sha256": "cccb620ab416d857b2b8416b23cd5b850d2132dac16beb3f3b15614ef4e1023d"
+        },
+        {
+          "path": "models/tcl/tcl_eval.py",
+          "blob": "649d6792a34d11147de2b935664eb59a35de7ce0",
+          "bytes": 4333,
+          "sha256": "383d3f10fdd34a9f146ae62e1b992ef706862a16038a0fe504b699d4d0af79bf"
+        },
+        {
+          "path": "models/tcl/tcl_preprocessing.py",
+          "blob": "9e5bc15383f9b6aea47ac24c0ef91db4c76ad1e4",
+          "bytes": 2266,
+          "sha256": "e750b539fb99cbe6fcb1242c1ac95c85f742fbcfc160a79d33d3e4196e2b829e"
+        },
+        {
           "path": "models/wrappers.py",
           "blob": "f39a8169a08f9a1853c4a0d6f09e0891cb9e4e9d",
           "bytes": 11192,
           "sha256": "3952b04c2c23a2ee00b5ec7cf48cc2ea6ec890c58cf421266d02796a915abfa4"
         },
         {
+          "path": "runners/__init__.py",
+          "blob": "f0b0620ff0a02f70203f7024eb473b2c8f1fc75c",
+          "bytes": 77,
+          "sha256": "40d98824bd3ccd98831456b471ed94c52151784736ec558888710234f2b15efe"
+        },
+        {
           "path": "runners/ivae.py",
           "blob": "c072b1c9d1c5d516d1ca37ad04cfbc0fa6b243d4",
           "bytes": 4943,
           "sha256": "35bc7c1327f22f84eba96d2b0c19dd118d42ec4328bbbde92d56a0b5e8734b5e"
-        }
-      ],
-      "partial_read": [
+        },
         {
-          "path": "models/nets.py",
-          "sha256": "fcb6ec5691538fe51de37c2a6c8f6156a8f5b3ff0b39f42a3ca90570bd1aa74d",
-          "read_character_interval": [
-            0,
-            14000
-          ],
-          "next_character_interval": [
-            14000,
-            28000
-          ]
+          "path": "runners/tcl.py",
+          "blob": "e2bc68e05e8b00911d59201d84840c62a9ab1c6a",
+          "bytes": 1400,
+          "sha256": "2dcf74f523b2c37072cd83919e5b2d76917f5d90b32f893c67208a96731b6086"
+        },
+        {
+          "path": "utils/__init__.py",
+          "blob": "bb65f82bdd65f91bad7a6ecc8c1aa34f6e9c5324",
+          "bytes": 37,
+          "sha256": "05776b9494e4f504d3360b864d1f65f16bda8a0fdd39f25fc06738a5960c24b3"
+        },
+        {
+          "path": "utils/cmd_utils.py",
+          "blob": "7e3aad41ccbf5581af6248d2fce7de1aef5e8f5b",
+          "bytes": 1770,
+          "sha256": "67c84701a3070eb012b9f6dd09c9b756ba4b8bf7d33eac5e4dbd041468338385"
+        },
+        {
+          "path": "utils/utils.py",
+          "blob": "701ce68010344fba553b856fcca7dc6b499fcd94",
+          "bytes": 6884,
+          "sha256": "dfb52a65a5032159681cbd38c4fa9e192d1b5afbf5fe9a40fcf986b5d3af2391"
         }
       ],
+      "partial_read": [],
       "observations": [
         "README states example configurations are similar but not exactly paper configurations. No campaign reproduction.",
         "main seeds NumPy/Torch once; runner seed loop does not reset them each iteration. Whole-training-set MCC is source recovery, not held native prediction.",
         "cleanIVAE prior has zero mean and u-dependent variance. Gaussian decoder variance is0.1 versus paper0.01. Generalized decomposition reduces to ordinary ELBO only with a=b=c=d=1; example iVAE uses100,1,0,10 while VAE uses1000,1,1,1.",
-        "Separate wrapper/iVAE APIs still need complete inspection. Distribution helper discrepancies observed in partial nets.py need usage tracing before attributing an executed effect."
+        "Separate wrapper/iVAE APIs still need complete inspection. Distribution helper discrepancies observed in partial nets.py need usage tracing before attributing an executed effect.",
+        "V052 traced wrapper iVAE Gaussian variance0.01 and ordinary ELBO when anneal=False, versus runner cleanIVAE variance0.1 and configurable decomposed objective. Keep these entrypoints distinct.",
+        "DiscreteIVAE/DiscreteVAE optimize Bernoulli BCE plus analytic Gaussian KL; discrete.py generates Bernoulli(sigmoid(SA)), not Poisson counts. Discrete scheduler receives ELBO while default mode minimizes, unlike wrappers that pass negative ELBO; static source observation, no executed-effect claim.",
+        "TCL uses whole-array PCA, frozen-MLP classifier initialization followed by joint training, moving-average checkpoint evaluation and optional FastICA. Runner reports max MCC with/without ICA using true S squared. This is source recovery selection on the same synthetic data, not held-patient prediction.",
+        "Data generation multiplies standardized sources by L (scale; variance L squared). SyntheticDataset records aux_dim=u.shape[1], while TCL runner requests one_hot_labels=False; cache key omits this flag. Clean 1D-label loading therefore has a static shape inconsistency; cached historical execution unknown.",
+        "NumPy MCC uses absolute Pearson/Spearman matrix and exact linear assignment; Torch branch uses auction. Torch ordinal rank helper returns argsort+1 rather than inverse permutation; observed only in optional Torch Spearman branch, while studied runners pass NumPy default Pearson.",
+        "IVAE_wrapper needs observed X and U to infer posterior z; H-only deployment requires a defined conditioning-to-prediction map and integration over unobserved molecular state. Auxiliary-variable identification cannot be conferred by simply adding patient labels.",
+        "Library root MIT license retained; TCL evaluation file notes Apache2 incorporated work. Source payloads remain outsideGit; no imports/training performed."
       ],
-      "remaining": "models/nets.py characters14000:end, then remaining20files. All27 blobs are downloaded and pinned, not allread."
+      "remaining": "All27 downloaded source/config/license blobs fully read. External library implementation and exact historical paper-run configuration/results are not reproduced."
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Resume pinned iVAE models/nets.py characters14000:28000 then28000:end; six other files fully read. Finish operative author code and remaining foundations/company originals, integrate into substantial H-only whole-operation reconstruction. No new model experiments.",
+  "next": "Complete ITE helper dependency code, then imported formal proof dependencies and remaining indexed theory/company originals. Integrate conditional-distribution modulation with native-count/H-only contracts into substantial whole-operation reconstruction. New model experiments deferred.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
-  "continuation_owner": "01a1bb01-725e-7541-acf8-ce0ac2e93d2a",
+  "continuation_owner": "01a1bb3b-4dd3-78d3-86d6-8da4bdd96a64",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"
 }

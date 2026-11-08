@@ -1,16 +1,16 @@
 {
   "schema": "virtualst.thread_registry.v2",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "V051_SOLE_OWNER_EPOCH12",
+  "coordination_status": "V052_SOLE_OWNER_EPOCH13",
   "central_hub": {
-    "thread_id": "01a1bb01-725e-7541-acf8-ce0ac2e93d2a",
+    "thread_id": "01a1bb3b-4dd3-78d3-86d6-8da4bdd96a64",
     "host": "local",
-    "title": "VirtualST central hub V051",
-    "canonical_ownership": "OWNER_EPOCH12_ACTUAL_FINAL_ACK_ORIGINAL_JOURNAL505_VERIFIED",
+    "title": "VirtualST central hub V052",
+    "canonical_ownership": "OWNER_EPOCH13_ACTUAL_FINAL_ACK_ORIGINAL_JOURNAL506_VERIFIED",
     "latest_decision": "D408",
     "status": "ACTIVE_SOLE_OWNER",
-    "continuation_receipt": "manifests/nov08_graph_owner_transfer_v050_v051.json",
-    "predecessor_thread_id": "01a1ba42-d5d1-7ea3-96c7-0c76e518319d",
+    "continuation_receipt": "manifests/nov08_graph_owner_transfer_v051_v052.json",
+    "predecessor_thread_id": "01a1bb01-725e-7541-acf8-ce0ac2e93d2a",
     "predecessor_canonical_writes": "PERMANENT_ALLSTOP"
   },
   "method_worker": {
@@ -670,8 +670,8 @@
   "v040_verified_private_source": "1103cc432a50d058c51285117aa1d33912e78b4c",
   "d406_actual_graph": {
     "directory": "coordination/research_hub_20261016/scientific_loop",
-    "root_owner": "01a1b9f2-6b09-78c0-963a-76d5b938547c",
-    "owner_epoch": 10,
+    "root_owner": "01a1bb3b-4dd3-78d3-86d6-8da4bdd96a64",
+    "owner_epoch": 13,
     "actual_consumer_attempt": "c4cb2ba43c7c7702737889137049be252bd75e9dfe6447861573bb233dc53c8a",
     "consumer_status": "VERIFIED_SCOPED_IMPLEMENTATION_RELIABILITY",
     "KL_attempt": "71fa6c23b1a8d473f3c85b349c93aeb36710168d296cb1b4bd21dc5dc78e8c6a",
@@ -689,10 +689,10 @@
     "current_attempt": null,
     "current_status": "FULL_SOURCE_LEARNING_EXPERIMENTS_DEFERRED",
     "Count_control": "VERIFIED_SCOPED11_CHECKS_NO_REAL_GAIN",
-    "revision": 503,
+    "revision": 506,
     "context_control": "VERIFIED_SCOPED10_CHECKS_NO_REAL_GAIN",
-    "owner": "01a1b9f2-6b09-78c0-963a-76d5b938547c",
-    "epoch": 10,
+    "owner": "01a1bb3b-4dd3-78d3-86d6-8da4bdd96a64",
+    "epoch": 13,
     "next_node": "COMPLETE_THEORY_AND_AI_DISCOVERY_LEARNING"
   },
   "v041_scopes": [

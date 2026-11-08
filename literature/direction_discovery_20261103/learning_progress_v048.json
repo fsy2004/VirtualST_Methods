@@ -3341,11 +3341,11 @@
     },
     {
       "id": "distribution_regression_ite_code",
-      "reader": "V051",
+      "reader": "V051 selected38; V052 additional9 dependency/license files",
       "commit": "8834f4ef1228e72d4f415568c69625de0d061a60",
       "repo": "https://bitbucket.org/szzoli/ite",
       "intake": "work/research_hub_20261016/nov08_deep/theory/ite/intake.json",
-      "status": "ALL38_SELECTED_FILES_READ_NOT_EXECUTED",
+      "status": "ALL47_SELECTED_SOURCE_DEPENDENCY_LICENSE_FILES_READ_NOT_EXECUTED",
       "files_full_read": [
         {
           "path": "code/estimators/utilities/MERR/FN_Gram_matrix_k.m",
@@ -3536,6 +3536,60 @@
           "path": "code/estimators/base_estimators/Kexpected_initialization.m",
           "bytes": 3027,
           "sha256": "07fbf5c4b4f9aa82ec296218358c54cc8ffd6be904d4c8afd8ca7fa9e1c55adf"
+        },
+        {
+          "path": "code/shared/embedded/sqdistance/sqdistance.m",
+          "url": "https://api.bitbucket.org/2.0/repositories/szzoli/ite/src/8834f4ef1228e72d4f415568c69625de0d061a60/code/shared/embedded/sqdistance/sqdistance.m",
+          "bytes": 1151,
+          "sha256": "5b29f75e71fc5cb6b7396fe245c2a8d62a475476ccfcb5880fd0c955c5c735d7"
+        },
+        {
+          "path": "code/shared/embedded/sqdistance/license.txt",
+          "url": "https://api.bitbucket.org/2.0/repositories/szzoli/ite/src/8834f4ef1228e72d4f415568c69625de0d061a60/code/shared/embedded/sqdistance/license.txt",
+          "bytes": 1333,
+          "sha256": "3724c22bee14fe2351a75cd503af123c9c7134fd7da0697a15750adce8054ea0"
+        },
+        {
+          "path": "code/shared/embedded/combn/combn.m",
+          "url": "https://api.bitbucket.org/2.0/repositories/szzoli/ite/src/8834f4ef1228e72d4f415568c69625de0d061a60/code/shared/embedded/combn/combn.m",
+          "bytes": 4251,
+          "sha256": "fbd05b46084eddc0e53e3ea4fa6273df66d3a3ae7c8f59023226a9f01369224e"
+        },
+        {
+          "path": "code/shared/embedded/combn/license.txt",
+          "url": "https://api.bitbucket.org/2.0/repositories/szzoli/ite/src/8834f4ef1228e72d4f415568c69625de0d061a60/code/shared/embedded/combn/license.txt",
+          "bytes": 1317,
+          "sha256": "de2bed7e066f781325060eb2e9a679a8f4c2cc50882b997e8f48a29b0568927f"
+        },
+        {
+          "path": "code/estimators/utilities/post_initialization.m",
+          "url": "https://api.bitbucket.org/2.0/repositories/szzoli/ite/src/8834f4ef1228e72d4f415568c69625de0d061a60/code/estimators/utilities/post_initialization.m",
+          "bytes": 1665,
+          "sha256": "5a46d2dcf79b6f220eae042693c975a6fbf74ec4989395fe4c17265b48c1e367"
+        },
+        {
+          "path": "code/estimators/D_estimation.m",
+          "url": "https://api.bitbucket.org/2.0/repositories/szzoli/ite/src/8834f4ef1228e72d4f415568c69625de0d061a60/code/estimators/D_estimation.m",
+          "bytes": 1211,
+          "sha256": "5db43eb8285f263d63bf8f932031d13a361e3ab6b4b512599cf482f0541b581f"
+        },
+        {
+          "path": "code/estimators/D_initialization.m",
+          "url": "https://api.bitbucket.org/2.0/repositories/szzoli/ite/src/8834f4ef1228e72d4f415568c69625de0d061a60/code/estimators/D_initialization.m",
+          "bytes": 2271,
+          "sha256": "c3616f14de8e013d5dfe5fe8da778b1baaab0df3069e6450dba586f12509e8fe"
+        },
+        {
+          "path": "code/estimators/co_initialization.m",
+          "url": "https://api.bitbucket.org/2.0/repositories/szzoli/ite/src/8834f4ef1228e72d4f415568c69625de0d061a60/code/estimators/co_initialization.m",
+          "bytes": 1585,
+          "sha256": "ce7ef7af0428887e6b42c4e6f4a5007d5e5ef4f3062227da10744a36982965ef"
+        },
+        {
+          "path": "code/shared/all_even.m",
+          "url": "https://api.bitbucket.org/2.0/repositories/szzoli/ite/src/8834f4ef1228e72d4f415568c69625de0d061a60/code/shared/all_even.m",
+          "bytes": 993,
+          "sha256": "0db19e6102f4f6fa3a883c851c6b65c4f0e0b95df647f4d460080a4a2b28fc24"
         }
       ],
       "coverage": "24MERR utilities,6experiment/analysis scripts,README,Kdispatch/init,Gram utility and4expected-kernel/MMD base files. No data or Matlab execution.",
@@ -3543,10 +3597,14 @@
         "Positive transfer: exact sample-average kernel with normalized bag weights; rotating bag train/validation/test partitions and validation-only ridge/kernel choice in single-model path. Current defaults differ from paper grid/repetition counts.",
         "Entropy generator uses s=M(1,1) then0.5log(2pi e s^2); M is covariance so this squares variance relative to the stated Gaussian entropy. It also uses linspace angles instead of the paper uniform-random description. Exact campaign identity unknown.",
         "Nonlinear outer kernel consumes sqrt(abs(unbiased MMD estimate)); same sample used on diagonal, not independent draws. For2sample Gram[[1,r],[r,1]], Ustat expression at identical bags=r-1, giving sqrt(1-r)>0. This differs from empirical mean-embedding distance; theoretical PSD guarantee does not follow from this replacement.",
-        "Both ensemble analysis scripts select subset by mean RMSE against stored Y_test; that selected ensemble score is adaptive. This is a static current-source observation, not an allegation about unverified historical execution."
+        "Both ensemble analysis scripts select subset by mean RMSE against stored Y_test; that selected ensemble score is adaptive. This is a static current-source observation, not an allegation about unverified historical execution.",
+        "sqdistance one-argument branch centers samples and sets diagonal exactly zero; two-argument branch uses uncentered quadratic identity and leaves finite-precision negative distances possible. Kernel self/cross calls must preserve the intended empirical geometry.",
+        "post_initialization overwrites supplied cost-object fields after an even-length check; D_initialization binds the selected named estimator function. This confirms configured MMD_Ustat is the actual dispatched operation for that source path.",
+        "combn explicitly enumerates the Cartesian product of binary include/exclude choices. Ensemble selection in the read scripts searches subsets, making fitting-only selection boundary consequential. Auxiliary all_even and embedded BSD-style licenses read."
       ],
-      "remaining": "Underlying sqdistance/post_initialization/rotation/combn and Ddispatch not fully read; historical release/execution version remains unresolved.",
-      "transfer": "Use exact empirical embedding geometry, stable linear solves, fitting-only grouped selection and explicit native measurement. Retain strong matched-information controls; no copied source installed or run."
+      "remaining": "rotation_matrix helper remains unlocated; historical release/execution version unresolved. No Matlab execution or general toolbox dependency audit.",
+      "transfer": "Use exact empirical embedding geometry, stable linear solves, fitting-only grouped selection and explicit native measurement. Retain strong matched-information controls; no copied source installed or run.",
+      "dependency_intake_v052": "work/research_hub_20261016/nov08_deep/theory/ite/dependency_intake_v052.json"
     },
     {
       "id": "ivae2020_full_original",
@@ -3810,7 +3868,7 @@
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Complete ITE helper dependency code, then imported formal proof dependencies and remaining indexed theory/company originals. Integrate conditional-distribution modulation with native-count/H-only contracts into substantial whole-operation reconstruction. New model experiments deferred.",
+  "next": "Locate ITE rotation_matrix original helper; continue Claude formal imported proof dependencies (WeilEF/Effective, PNT StrongPNTPrefix/ResidueCalcOnRectangles/ZetaBounds) and remaining indexed theory/company originals. Integrate useful mechanisms into substantial H-only reconstruction; no new model experiments.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "01a1bb3b-4dd3-78d3-86d6-8da4bdd96a64",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

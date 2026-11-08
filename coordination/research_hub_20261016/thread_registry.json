@@ -1,16 +1,16 @@
 {
   "schema": "virtualst.thread_registry.v2",
   "sole_repository": "C:/Users/fsy/Desktop/VirtualST_Methods",
-  "coordination_status": "V050_SOLE_OWNER_EPOCH11",
+  "coordination_status": "V051_SOLE_OWNER_EPOCH12",
   "central_hub": {
-    "thread_id": "01a1ba42-d5d1-7ea3-96c7-0c76e518319d",
+    "thread_id": "01a1bb01-725e-7541-acf8-ce0ac2e93d2a",
     "host": "local",
-    "title": "VirtualST central hub V050",
-    "canonical_ownership": "OWNER_EPOCH11_ACTUAL_FINAL_ACK_ORIGINAL_JOURNAL504_VERIFIED",
+    "title": "VirtualST central hub V051",
+    "canonical_ownership": "OWNER_EPOCH12_ACTUAL_FINAL_ACK_ORIGINAL_JOURNAL505_VERIFIED",
     "latest_decision": "D408",
     "status": "ACTIVE_SOLE_OWNER",
-    "continuation_receipt": "manifests/nov08_graph_owner_transfer_v049_v050.json",
-    "predecessor_thread_id": "01a1b9f2-6b09-78c0-963a-76d5b938547c",
+    "continuation_receipt": "manifests/nov08_graph_owner_transfer_v050_v051.json",
+    "predecessor_thread_id": "01a1ba42-d5d1-7ea3-96c7-0c76e518319d",
     "predecessor_canonical_writes": "PERMANENT_ALLSTOP"
   },
   "method_worker": {
@@ -39,7 +39,7 @@
   "maintenance_job": null,
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/thread_registry.json",
   "model_policy": "knowledge/model_policy.json",
-  "latest_decision": "D407",
+  "latest_decision": "D408",
   "maintenance_completion": "archive/project_reset_20261024/cleanup_summary.json",
   "source_agents": "ALL_STOPPED_NO_LIVE_OR_RESERVED_RESEARCH_JOB",
   "sidebar": {
@@ -961,12 +961,5 @@
     "requested_effort": "low"
   },
   "immediate_next": "Complete original company/theory learning at learning_progress_v048.json cursor, then substantial reconstruction; new model experiments deferred",
-  "pending_successor": {
-    "thread_id": "01a1bb01-725e-7541-acf8-ce0ac2e93d2a",
-    "host": "local",
-    "title": "VirtualST central hub V051",
-    "status": "READONLY_RECOVERY_PENDING_FINAL_ACK",
-    "parent_thread_id": "01a1ba42-d5d1-7ea3-96c7-0c76e518319d",
-    "receipt": "manifests/continuation_20261108_hub_v050.json"
-  }
+  "latest_cadence_review": "work/research_hub_20261016/hub051_integrated_review.json"
 }

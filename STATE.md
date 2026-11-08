@@ -1,6 +1,6 @@
-# V050 current state / 2026-11-08 / PLAN21.53
+# V051 current state / 2026-11-08 / PLAN21.53
 
-V050 01a1ba42-d5d1-7ea3-96c7-0c76e518319d owns original journal epoch11 after actual V049 FINAL_ACK and replayed event504. V049 and predecessors permanent ALLSTOP. Root50/app39 before V051 creation; review50/40 due after transfer. All roles request gpt-6-astra/high, no fallback or hidden-runtime attestation. Sole repository/main; runtime danger-full-access/never; Python312 -B -X utf8 reads/replay and READY write/read verified.
+V051 01a1bb01-725e-7541-acf8-ce0ac2e93d2a owns original journal epoch12 after actual V050 FINAL_ACK and replayed event505. V050 and predecessors permanent ALLSTOP. Root50/app40; bounded integrated review50/40 complete; next55/45. Review: work/research_hub_20261016/hub051_integrated_review.json. All roles request gpt-6-astra/high, no fallback or hidden-runtime attestation. Sole repository/main; runtime danger-full-access/never; Python312 -B -X utf8 reads/replay and READY write/read verified.
 
 Complete all original theoretical foundations and company AI innovation methods/public prompts/code, then substantially reconstruct mathematical objects and H-only learning/inference. New model experiments remain deferred. Equal goals: substantive useful mechanism AND >=20% patient-grouped native-count MSE improvement over strongest distinct matched-information control; both ACTIVE_UNPROVEN. Full mandate/PLAN/D408 restored.
 
@@ -8,6 +8,6 @@ Exact reading ledger: literature/direction_discovery_20261103/learning_progress_
 
 Scientific frontier: literature/direction_discovery_20261103/morphology_count_v048.md; deterministic H-distribution integration, joint W/theta/source activity, saved E[W theta], exact two-stage allocation. Invented-input checks only. All six V047 comparisons/54fits and prior negatives preserved; real05/06 optimization incomplete. Next reconstruction must integrate original learning into representation/joint learner and source-activity precision/prior contracts before real validation.
 
-Fixed originalA1/B1/D1,72 fitting/256genes/36evaluation/seed405; serverOFFLINE. No installs/newdata/weights/encoder extraction/panel expansion. Parked7 and unrelated untracked nov08_reading_sources.py preserved. Current transfer: manifests/nov08_graph_owner_transfer_v049_v050.json; continuation: manifests/continuation_20261108_hub_v049.json. Parent private sync verified f1427e5bf66c0cf93dd7ccbe515cbf8f0f26adfd.
+Fixed originalA1/B1/D1,72 fitting/256genes/36evaluation/seed405; serverOFFLINE. No installs/newdata/weights/encoder extraction/panel expansion. Parked7 and unrelated untracked nov08_reading_sources.py preserved. Current transfer: manifests/nov08_graph_owner_transfer_v050_v051.json; continuation: manifests/continuation_20261108_hub_v050.json. Parent private sync verified f1427e5bf66c0cf93dd7ccbe515cbf8f0f26adfd.
 
-Actual V050 compaction recovery: full mandate/PLAN/D408 reread; innovation-first and equal mechanism/performance goals explicitly reconfirmed. Exact handoff: work/research_hub_20261016/hub050_handoff.md. No active jobs; continuation creation is pending, not another scientific result.
+Actual V050 compaction recovery: full mandate/PLAN/D408 reread; innovation-first and equal mechanism/performance goals explicitly reconfirmed. Exact handoff: work/research_hub_20261016/hub050_handoff.md. V051 takeover verified at original journal505/epoch12; no new compaction inferred. Continue Robin cell15 and remaining originals; new model experiments deferred.

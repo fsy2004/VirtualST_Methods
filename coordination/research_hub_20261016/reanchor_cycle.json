@@ -1,12 +1,12 @@
 {
   "schema": "virtualst.reanchor_cycle.v2",
   "observed_event_count": 50,
-  "last_completed_project_review_count": 45,
-  "next_due_after_this_review": 50,
+  "last_completed_project_review_count": 50,
+  "next_due_after_this_review": 55,
   "conversation_creation_review": {
     "confirmed_creation_count": 40,
-    "last_completed_review_creation_count": 35,
-    "next_due_creation_count": 40
+    "last_completed_review_creation_count": 40,
+    "next_due_creation_count": 45
   },
   "manual_review": {
     "decision": "D389",
@@ -21,7 +21,7 @@
     "id": "HUB_V050_20261108_OBSERVED_AUTOMATIC_COMPACTION",
     "receipt": "manifests/continuation_20261108_hub_v050.json",
     "child_create_calls": 1,
-    "status": "CHILD_CREATED_WAITING_READONLY_READY",
+    "status": "TRANSFER_VERIFIED_V051_EPOCH12",
     "unique_child_thread_id": "01a1bb01-725e-7541-acf8-ce0ac2e93d2a"
   },
   "previous_manual_review": {
@@ -33,13 +33,13 @@
   "due_review": {
     "root_count": 50,
     "app_count_after_one_successor": 40,
-    "status": "DUE_AFTER_V051_TRANSFER",
+    "status": "COMPLETE_BOUNDED_REVIEW_50_40",
     "prior_complete": "45/35",
     "scope": "Integrated project review with honest reused/fresh coverage; retain prior review as historical."
   },
   "latest_completed_review": {
-    "root": 45,
-    "app": 35,
-    "record": "work/research_hub_20261016/hub046_integrated_review.json"
+    "root": 50,
+    "app": 40,
+    "record": "work/research_hub_20261016/hub051_integrated_review.json"
   }
 }

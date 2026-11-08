@@ -3547,10 +3547,150 @@
       ],
       "remaining": "Underlying sqdistance/post_initialization/rotation/combn and Ddispatch not fully read; historical release/execution version remains unresolved.",
       "transfer": "Use exact empirical embedding geometry, stable linear solves, fitting-only grouped selection and explicit native measurement. Retain strong matched-information controls; no copied source installed or run."
+    },
+    {
+      "id": "ivae2020_full_original",
+      "reader": "V051",
+      "title": "Variational Autoencoders and Nonlinear ICA: A Unifying Framework",
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v108/khemakhem20a/khemakhem20a.pdf",
+          "path": "work/research_hub_20261016/nov08_deep/theory/ivae2020_main.pdf",
+          "sha256": "65c3f3713fedfa262f92159165434d3fd8ab8df559236456a9bb171b78c3814d",
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "url": "https://proceedings.mlr.press/v108/khemakhem20a/khemakhem20a-supp.pdf",
+          "path": "work/research_hub_20261016/nov08_deep/theory/ivae2020_supp.pdf",
+          "sha256": "dfd2a79b449b82969493192426b9711f8fdeb93db2f9e51fccb91226ead96e82",
+          "pages_read": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        }
+      ],
+      "status": "ALL_MAIN10_SUPPLEMENT17_TEXT_READ_FIGURES_CHECKED_CODE_NEXT",
+      "visual_pages": {
+        "main": [
+          5,
+          7,
+          8
+        ],
+        "supplement": [
+          3,
+          8,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      },
+      "observations": [
+        "Conditional exponential-family modulation plus invertible natural-parameter contrast matrix yields sufficient-statistic equivalence. Two training patient labels alone cannot furnish nk+1 distinct conditioning values for arbitrary nk.",
+        "ELBO consistency assumes posterior family coverage and optimized population likelihood; diagonal Gaussian implementation is an approximation, not proof those hypotheses hold.",
+        "fMRI illustration reuses84days from one individual, not84patients. Synthetic MCC/source recovery is separate from native-count prediction.",
+        "SupplementC demonstrates finite-temperature invertible relaxation; its singular discrete limit needs a separate identifiability argument. Do not transfer that statement automatically to native Poisson counts."
+      ],
+      "remaining": "Pinned author code cf6ff689f8ea957d70c54639132e3a875903a257 next; exact experiments not reproduced. Further proof regularity/manifold conditions need task-specific treatment."
+    },
+    {
+      "id": "ivae2020_author_code",
+      "reader": "V051",
+      "repo": "ilkhem/iVAE",
+      "commit": "cf6ff689f8ea957d70c54639132e3a875903a257",
+      "source_root": "work/research_hub_20261016/nov08_deep/theory/ivae",
+      "intake": "work/research_hub_20261016/nov08_deep/theory/ivae/intake.json",
+      "status": "SIX_FULL_FILES_NETS_FIRST14000_CHARS_READ_NO_EXECUTION",
+      "full_read": [
+        {
+          "path": "README.md",
+          "blob": "2a3e111d4bd5010533e02a377235d27e090b345e",
+          "bytes": 239,
+          "sha256": "850ae1184d56c93e74a24d08a82357b452cccb4c85e813a833548a653d0fec91"
+        },
+        {
+          "path": "configs/ivae.yaml",
+          "blob": "5a4e2ff97c7df2478564cc4cab2229f482e132ff",
+          "bytes": 387,
+          "sha256": "c137b627e96f3cef85b762406c99f7bcc9687e6b7d81e75a62e9914cd8383639"
+        },
+        {
+          "path": "configs/vae.yaml",
+          "blob": "2883da77f14a9910d2203c55cffab2348049c86c",
+          "bytes": 388,
+          "sha256": "c567da72282058fd23c39947d93e92538f5599d49dcd029650b1ddc6bacb481e"
+        },
+        {
+          "path": "main.py",
+          "blob": "e108791d293ec9b93761dc44ff455e376e99f0b4",
+          "bytes": 2173,
+          "sha256": "99be4e8a8544d4d997030764062683a79162b47dd4f57c5f51c30c73dd1c9c55"
+        },
+        {
+          "path": "models/wrappers.py",
+          "blob": "f39a8169a08f9a1853c4a0d6f09e0891cb9e4e9d",
+          "bytes": 11192,
+          "sha256": "3952b04c2c23a2ee00b5ec7cf48cc2ea6ec890c58cf421266d02796a915abfa4"
+        },
+        {
+          "path": "runners/ivae.py",
+          "blob": "c072b1c9d1c5d516d1ca37ad04cfbc0fa6b243d4",
+          "bytes": 4943,
+          "sha256": "35bc7c1327f22f84eba96d2b0c19dd118d42ec4328bbbde92d56a0b5e8734b5e"
+        }
+      ],
+      "partial_read": [
+        {
+          "path": "models/nets.py",
+          "sha256": "fcb6ec5691538fe51de37c2a6c8f6156a8f5b3ff0b39f42a3ca90570bd1aa74d",
+          "read_character_interval": [
+            0,
+            14000
+          ],
+          "next_character_interval": [
+            14000,
+            28000
+          ]
+        }
+      ],
+      "observations": [
+        "README states example configurations are similar but not exactly paper configurations. No campaign reproduction.",
+        "main seeds NumPy/Torch once; runner seed loop does not reset them each iteration. Whole-training-set MCC is source recovery, not held native prediction.",
+        "cleanIVAE prior has zero mean and u-dependent variance. Gaussian decoder variance is0.1 versus paper0.01. Generalized decomposition reduces to ordinary ELBO only with a=b=c=d=1; example iVAE uses100,1,0,10 while VAE uses1000,1,1,1.",
+        "Separate wrapper/iVAE APIs still need complete inspection. Distribution helper discrepancies observed in partial nets.py need usage tracing before attributing an executed effect."
+      ],
+      "remaining": "models/nets.py characters14000:end, then remaining20files. All27 blobs are downloaded and pinned, not allread."
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Read iVAE original main/supplement in full beyond inherited theorem1/4 andB.2/H.1-H.2 excerpts; continue all theoretical foundations and company sources. Formal importedPNT/Effective/comparator, Robin supplement and ITE exact campaign/dependency gaps retained.",
+  "next": "Resume pinned iVAE models/nets.py characters14000:28000 then28000:end; six other files fully read. Finish operative author code and remaining foundations/company originals, integrate into substantial H-only whole-operation reconstruction. No new model experiments.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "01a1bb01-725e-7541-acf8-ce0ac2e93d2a",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

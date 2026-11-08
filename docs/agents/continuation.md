@@ -1,7 +1,7 @@
 # Current continuation
 
-V048 01a1b986-1f9f-7c41-a029-55636cc19a89 solely owns original journal epoch9 after actual FINAL_ACK and original transfer event483. V047 and predecessors permanent ALLSTOP. Receipt: manifests/nov08_graph_owner_transfer_v047_v048.json. READY: work/research_hub_20261016/hub047_child_readonly_READY.json.
-Root47/app37; next reviews50/40. Two creation attempts produced exactly one successor. D408/full mandate/PLAN reread confirmed. This completes the V047 event; it is not another compaction. User intent active; last platform goal snapshot PAUSED.
+V049 01a1b9f2-6b09-78c0-963a-76d5b938547c solely owns original journal epoch10 after actual FINAL_ACK and transfer event503. V048 and predecessors permanent ALLSTOP. Receipt: manifests/nov08_graph_owner_transfer_v048_v049.json. READY and permission probe: work/research_hub_20261016/hub048_child_readonly_READY.json and hub048_child_permission_probe.json.
+Root48/app38 already recorded; next reviews50/40. D408/full mandate/PLAN reread and original journal replay verified. The new turn directly executed Python312 and wrote/read the permission probe under danger-full-access/never. This completes the V048 event; no new compaction is inferred. Continue full-source learning with new model experiments deferred.
 
 # Continue after an observed actual compaction
 

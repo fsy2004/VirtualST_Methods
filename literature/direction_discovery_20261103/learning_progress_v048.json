@@ -697,9 +697,210 @@
         98,
         107
       ]
+    },
+    {
+      "id": "claude_zeta_paper",
+      "lineage": "CLAUDE_ZETA_2026",
+      "source_url": "https://www-cdn.anthropic.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf",
+      "source_sha256": "19f827bee5834d61aa6dd756cdaea582492703ddbfd6bdc2058de10b93f7e814",
+      "pdf_pages_text_read": [
+        [
+          1,
+          17
+        ]
+      ],
+      "visual_pages_checked": [
+        4,
+        6,
+        14,
+        15
+      ],
+      "status": "COMPLETE_PAPER_READING_FORMAL_CODE_NOT_YET_AUDITED",
+      "reader": "V048",
+      "notes": [
+        "Published stage strengthens transcript distinct-zero statement by regrouping simple on-line terms into positive rank part and multiple/on-line/off-line terms into index part. Same core rank-trace inequality, changed decomposition and accounting.",
+        "Lemma3.2 proof uses Jordan parts, von Neumann trace inequality and scalar quadratic lower bounds; no eigenvalue-integrality assumption. Equality configuration gives the sharpness construction.",
+        "AppendixA claims main statements against Mathlib riemannZeta have only standard axioms and no sorry; code and Lean replay have not been independently checked here.",
+        "Bandwidth-one ceiling is explicitly different: external EnclOK interval certificate not kernel checked at cited v1.0, plus an expectation argument performed in prose. Do not collapse its assurance into TheoremsA/B.",
+        "Observed printed dimension inconsistency onp4: d=floor(LT/(2pi)), L=log(T/(2pi)), but d=N(T,2T)+O(L) conflicts with stated N expansion; difference is orderT. Asymptotic d/N->1 remains compatible. Scope and formal implementation need checking; this observation does not certify or refute whole theorem."
+      ],
+      "transfer": [
+        "Replace a failed componentwise positivity demand by a globally verifiable matrix relation while preserving valid analytical inputs.",
+        "Change decomposition to match desired observable (simple versus distinct), not just optimize same certificate.",
+        "For VirtualST, derive the measured object and what can be bounded/identified under actual H-only deployment; every prompt should allow useful problem decomposition changes and retain valid intermediate statements. This is a methodological transfer, not a claim the zeta inequality directly solves expression prediction."
+      ]
+    },
+    {
+      "id": "claude_zeta_process",
+      "lineage": "CLAUDE_ZETA_2026",
+      "source_url": "https://www-cdn.anthropic.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf",
+      "source_sha256": "271aba2d2083ffa778a53c2994f2061fad7fdda450bc296ec49c7cc41e91dd2d",
+      "pdf_pages_text_read": [
+        [
+          1,
+          95
+        ]
+      ],
+      "status": "COMPLETE_RETROSPECTIVE_READING_NOT_RAW_TRANSCRIPT_OR_MATH_CERTIFICATION",
+      "notes": [
+        "All coordinator overview, both run narratives, complete briefs, derivations, numerical tables and literature-provenance appendix read in sequential bounded chunks.",
+        "Retrospective is explicitly Claude-rewritten and intermediate mathematics unverified; not evidence of hidden runtime or actual thinking.",
+        "Read-chain provenance separates recalled foundations, source verification, framing and construction; two coordinator attribution errors corrected in source.",
+        "Preserve useful mathematical inputs, permit a fourth outcome outside a brief trichotomy, replace a wrong object or bound direction, use failed quadratic pricing to construct global linear rank/inertia inequality, avoid unnecessary per-component obligations through total accounting.",
+        "Formal paper later uses a different decomposition to reach simple-zero claim; original run only distinct. Study lineage/version is retained."
+      ],
+      "reader": "V048"
+    },
+    {
+      "id": "google_alphaevolve",
+      "source_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf",
+      "source_sha256": "3bd3647f94fcd7b29c7c197585dfaf42127db79999222cba6a8cb9d5abc1583e",
+      "pdf_pages_text_read": [
+        [
+          1,
+          44
+        ]
+      ],
+      "visual_pages_checked": [
+        6,
+        18,
+        41,
+        43,
+        44
+      ],
+      "status": "COMPLETE_WHITE_PAPER_READING_LINKED_NOTEBOOK_AND_VERIFICATION_CODE_PENDING",
+      "operative_notes": "Evolve construction/constructor/search procedure/intermediate state at chosen abstraction; executable evaluation scope; diverse program database and rich prompt context; sequential specialized refinement; separate unseen workload validation; revised prior-art caseB4.",
+      "synthesis": "work/research_hub_20261016/d405_discovery_practice.md",
+      "reader": "V048"
+    },
+    {
+      "id": "google_coscientist_v1",
+      "reader": "V049",
+      "source_url": "https://arxiv.org/pdf/2502.18864v1",
+      "source_sha256": "80730ea110ad450411aa8352a785e996cfcda06afd6e1c60277cb64a65cb676a",
+      "pdf_pages_text_read": [
+        [
+          1,
+          81
+        ]
+      ],
+      "visual_pages_checked": [
+        15,
+        16,
+        25,
+        60,
+        63,
+        80
+      ],
+      "status": "COMPLETE_DOCUMENT_READING_PUBLIC_PROMPT_EXAMPLES_NOT_COMPLETE_RUNTIME_OR_EXPERIMENT_REPRODUCTION",
+      "coverage": {
+        "main": "Sections1-9,pp1-33",
+        "references": "pp34-38 and81",
+        "public_prompts": "AppendixA.2 FiguresA.1-A.8 pp40-46, full published templates read",
+        "worked_examples": "A.3 pp47-59 andA.5 pp64-79; several explicitly abbreviated",
+        "methods_and_negatives": "A.4 pp60-63 including four low-effect candidates",
+        "tool_use": "A.6 p80, structural metrics do not establish binding improvement"
+      },
+      "unresolved_artifacts": [
+        "Companion experimental reports",
+        "Undisclosed complete implementation and campaign prompts; do not invent them"
+      ],
+      "source_observations": [
+        "p16 figure legend says OpenAI o3 whereas caption/text say o3-mini-high",
+        "p26 citation85 resolves to security-code paper in bibliography; cf-PICI companion at20/21",
+        "p5 attribution45 for HypoGeniC resolves to Least-to-Most prompting in bibliography",
+        "p60 displayed cancer list includes LCML and FPPP beyond stated33 TCGA count; exact executed search set needs provenance",
+        "p75 model output admits no human trials; established drug safety language elsewhere is not automatically applicable to KIRA6",
+        "p80 POU pTM .84 to .72; other confidence scores similar; no binding-affinity measurement"
+      ]
+    },
+    {
+      "id": "claude_formal_math_code",
+      "reader": "V049",
+      "main_commit": "16a5ce41304fcdaea4e0be7c132e1c361dc26da5",
+      "v1_commit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+      "status": "PARTIAL_FULL_FILES_READ_NO_LOCAL_LEAN_REPLAY",
+      "files_full_read": [
+        {
+          "path": "README.md",
+          "sha256": "a790f7c00b5d2f877c8d17dee860b4354e4c7207c4d7d81b37a37300fac385a2",
+          "bytes": 3596
+        },
+        {
+          "path": "zeta23/README.md",
+          "sha256": "b92f3ebfedb8ce299c3b18239e9a165af751fd89b32e07922c099087b52f9889",
+          "bytes": 26989
+        },
+        {
+          "path": "zeta23/Challenge.lean",
+          "sha256": "6f2a4ba95ab8c5319e541a1cc1b3699c0ae8cef23ea8e68f958e11b07281761e",
+          "bytes": 13335
+        },
+        {
+          "path": "zeta23/Solution.lean",
+          "sha256": "ba75f3cd7092764060089160e1458aee59e1f2f9913ab98994a492a112c3c815",
+          "bytes": 7318
+        },
+        {
+          "path": "zeta23/comparator.json",
+          "sha256": "610d95c6c84f13b3e2238b476fe45f0b28567108f536f67a0b9ed1586a2c68f1",
+          "bytes": 1025
+        },
+        {
+          "path": "zeta23/Zeta23/LinAlg/RankTrace.lean",
+          "sha256": "960a7b4e4f1091bf7fce2efe1135e52aa4e16c9d1c389aca382a1f1795c8a9c5",
+          "bytes": 12371
+        },
+        {
+          "path": "zeta23/Zeta23/ZeroSide/RankTraceMult.lean",
+          "sha256": "d58c03b0b8701f791fa47adab197382f0d468aaa946a9f37ead56d0193c74d71",
+          "bytes": 24559
+        },
+        {
+          "path": "zeta23/Zeta23/ZeroSide/Mult.lean",
+          "sha256": "8b16d42b3cc096dfbe207c2174a73d11e302311b89c8c31a5a82c8b8aa7db57d",
+          "bytes": 9971
+        },
+        {
+          "path": "zeta23/Zeta23/Assembly/SeamMult.lean",
+          "sha256": "578d12241b3d0de69905c59f29130d55148d55b33c5b8796659433f8225aaf8f",
+          "bytes": 4817
+        },
+        {
+          "path": "v1/comparator/Challenge.lean",
+          "sha256": "8b56a6f1cf33ac1fee63a13777395d6b9555c21b354b7e6182da78fd88848463",
+          "bytes": 7557
+        },
+        {
+          "path": "v1/comparator/config.json",
+          "sha256": "2d39de1fcb20f7978d019976fac2a48ac6344c0d3f77ed8074ca376c7c0b9033",
+          "bytes": 855
+        }
+      ],
+      "partial_files": [
+        {
+          "path": "zeta23/AUDIT.md",
+          "lines": [
+            1,
+            150
+          ]
+        },
+        {
+          "path": "v1/README.md",
+          "lines": [
+            1,
+            110
+          ]
+        }
+      ],
+      "remaining": "Full analytic proof dependency closure, other LinAlg files, remainder of audit/version README, comparator runner and formalization metadata; no claim of full code completion",
+      "version_correction": "v1 base comparator has weaker Cauchy-Schwarz forms, but its separate multiplicity comparator already covers stronger forms; current main combines17 statements. Do not infer stronger mathematics was absent at v1.",
+      "mathematics_read": "Rank-trace via positive/negative decomposition and von Neumann; convex gc and Schur-Jensen/WW* to W*W spectral transfer; monotone kc norm bound and integer multiplicity accounting; tail-error propagation seam"
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Claude95-page process and17-page paper/formal code; Google44/81-page originals; all remaining company methods/prompts and theoretical sources, with full artifact/section/proof/code coverage",
-  "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED"
+  "next": "Claude formal-math pinned code and AlphaEvolve linked verification notebook; remaining company artifacts and177 theory-domain records",
+  "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
+  "continuation_owner": "01a1b9f2-6b09-78c0-963a-76d5b938547c",
+  "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"
 }

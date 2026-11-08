@@ -1,5 +1,5 @@
 # Current operating authority
-V048 01a1b986-1f9f-7c41-a029-55636cc19a89 solely owns original journal epoch9 (transfer event483); V047 and predecessors permanent ALLSTOP. All roles request gpt-6-astra/high, fork none, no fallback; knowledge/model_policy.json governs routing.
+V049 01a1b9f2-6b09-78c0-963a-76d5b938547c solely owns original journal epoch10 (transfer event503); V048 and predecessors permanent ALLSTOP. All roles request gpt-6-astra/high, fork none, no fallback; knowledge/model_policy.json governs routing.
 
 D408 (2026-11-07): defensive programming, defensive output and defensive thinking are completely prohibited. Build useful complete mechanisms and improve actual native prediction performance with equal priority. Apply protocols/RESEARCH_PRINCIPLES_20261014.md D408. After EVERY actual compaction, reread and explicitly reconfirm D408 in the continuation record before resuming substantive work. Proceed through the sole PLAN; ordinary progress needs no repeated approval.
 
@@ -49,7 +49,7 @@ Read current thread registry before dispatch; independent scopes only. Root inte
 
 Authorized owned-private sync checks actual diff/staging/branch, sensitive patterns, bytes and relevant validation; verify account/private destination/remote result. No force/public/PR/contact/automation beyond scope. Raw data/weights/restricted papers/credentials remain outside Git.
 
-At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. Current counters and review cadence are in coordination/research_hub_20261016/reanchor_cycle.json. The current transfer receipt is manifests/continuation_20261101_hub_v045.json. Historical flags create no new event.
+At an observed actual compaction save/verify a compact active checkpoint and create one successor under docs/agents/continuation.md. Current counters and review cadence are in coordination/research_hub_20261016/reanchor_cycle.json. The current transfer receipt is manifests/continuation_20261108_hub_v048.json. Historical flags create no new event.
 
 D403 latest human correction: sustain broad-direction and small whole-mechanism construction, independent counterexample/repair and actual integration. The prepared S0 real pilot is HELD and NEVER launched. Production/code checks do not establish scientific maturity; current action is scientific construction, with original two goals unchanged.
 

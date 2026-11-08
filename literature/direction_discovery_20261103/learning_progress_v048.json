@@ -1961,6 +1961,62 @@
           "bytes": 21090,
           "sha256": "f6e928d088ccaf175a23753561a85e03612f491f094cf837c52096c1b94a7a9b",
           "reader": "V053"
+        },
+        {
+          "path": "zeta23/Zeta23/ThmE/AssemblyQ.lean",
+          "blob": "97133fcbca06259ea84eb596e061c03b52f484d9",
+          "bytes": 29530,
+          "sha256": "e155f8fb96b668c88e46bd82ed7c104391ae97642c4b58a72a19ee596e57085a",
+          "reader": "V054"
+        },
+        {
+          "path": "zeta23/Zeta23/ThmE/FullLineChi.lean",
+          "blob": "b7bb191530c723adbf736cc86475dfc886f394ad",
+          "bytes": 16102,
+          "sha256": "f9fe0a8dde95b39c68f5b458f559e8632a061c8f0179e4bbaaf888c491111248",
+          "reader": "V054"
+        },
+        {
+          "path": "zeta23/Zeta23/ThmE/FullLineChiAssembly.lean",
+          "blob": "d2b8da4f4226a668cb8a6102ad529304e7ba7452",
+          "bytes": 10866,
+          "sha256": "aca3905ef56e4ed777cf5d7c90a77c2c370650422192a6cc8c937f070dca47a0",
+          "reader": "V054"
+        },
+        {
+          "path": "zeta23/Zeta23/ThmE/FullLineChiProof.lean",
+          "blob": "9416a67313657b74c4c490f7fc262e07c4d0ce9c",
+          "bytes": 35525,
+          "sha256": "44555fa69befdc933a871ea6212c97aa494d4282a8584552eaa43ea1ac6bd3b5",
+          "reader": "V054"
+        },
+        {
+          "path": "zeta23/Zeta23/ThmE/SeamL.lean",
+          "blob": "a3ea63e64d7797979babbd0b3690aa95ded64f2b",
+          "bytes": 18347,
+          "sha256": "7ae031e5189cf51808c82913a3fb866e95458ee1be204131336665d3aee2df9b",
+          "reader": "V054"
+        },
+        {
+          "path": "zeta23/Zeta23/ThmE/TracesChi.lean",
+          "blob": "27944502232eac80c7f2ae0c95bbd1998c72d40a",
+          "bytes": 23730,
+          "sha256": "3ee19ecc36e68a5f2805a56324b7479dcaaccef4d5e7dc887249e6901dbdb9ee",
+          "reader": "V054"
+        },
+        {
+          "path": "zeta23/Zeta23/ThmE/TracesHypChi.lean",
+          "blob": "c8dfa95eeb6b427582bfac10cceaa16f7400d322",
+          "bytes": 2823,
+          "sha256": "2d86d289a05e18c06e3bda23ee570819c9c64197f6b5871b82486ffb9b31ad19",
+          "reader": "V054"
+        },
+        {
+          "path": "zeta23/Zeta23/ThmE/ContourChi.lean",
+          "blob": "174a65a6e6ac9c6b2cced65086223424ca61151d",
+          "bytes": 6213,
+          "sha256": "fece3bfc902080bfa5e588b3af67982e1bde6f5c0f02324279a9ab34d4beed8a",
+          "reader": "V054"
         }
       ],
       "partial_files": [],
@@ -1970,18 +2026,35 @@
       "audit_limit": "Read author historical logs including real and stub-sandbox/nanoda-off runs and later full runs; no independent local reproduction",
       "V050_counterexample_and_repair": "Weyl file comment equates linfty operator norm of Hermitian matrix to max absolute eigenvalue. This equality is false: [[1,1],[1,-1]] has maximum absolute row sum2 and Euclidean spectral norm sqrt2. The actual theorem assumes an eigenvalue bound directly and is unaffected by that comment. Transfer uses explicit Euclidean operator norm or a valid upper bound, never interchangeable norm notation.",
       "internal_source_intake": "work/research_hub_20261016/nov08_deep/discovery/formal_math/internal_lean_intake.json",
-      "internal_source_intake_status": "162of326Lean files acquired/blob verified; no live downloader",
+      "internal_source_intake_status": "184of326Lean files acquired/blob verified; no live downloader",
       "V051_transfer": "ExplicitFormula proves normalization/sign dictionary and uses separate absolute integrability bridge. Fourier twice integration by parts supplies inverse-square decay; Gamma series via locally uniform product convergence justifies log differentiation. Monotonicity/tail bounds are derived from summable terms, not assumed from numeric convergence. For our Bayesian count inference, establish proper posterior and deployed-response moments before exchanging expectations/marginalization; precision of computation remains separate from patient uncertainty.",
       "V052_transfer": "Effective replaces existential links with named rational constants and separate small/large-domain arguments. StrongPNTPrefix constructs zero-free Blaschke quotient and logarithm before a derivative bound. Residue calculus explicitly restricts its limUnder residue to simple poles, proves normal-form and boundary-integral equivalence, then sums finite principal parts. GammaChi tracks conductor cancellation and uniform constants across allowed parities/moduli. Transfer: preserve mathematical object and domain when normalizing posterior moments; bound denominator and response numerators separately before reporting finite prediction precision. ZetaBounds establishes Euler-Maclaurin integral derivatives through a local integrable log-weighted envelope before analytic continuation and upper/lower bounds. Its totalized inverse bound alone does not prove nonvanishing; the separate positive lower bound does. Posterior response sensitivities likewise need a nonzero normalizer and dominated derivatives. ThmE separates abstract PaperInputsChi from proofs realizing those hypotheses; IntMuChi cancels log q analytically and controls shifted second moments by the actual main scale. Imported rectangle geometry, additive tactic, first-order Euler-Maclaurin and Fourier decay files fully read. MV derives a bilinear bound by polarization and balancing scale with factor2 relative to a diagonal bound; Sobolev proves cutoff approximation with derivative integrability and an explicit dominating function. Final wrappers distinguish hypotheses carried by an abstract theorem from downstream proofs that discharge them. Assembly tracks tilde versus hat matrix units and finite perturbation losses before asymptotic wrappers; ZeroSide separates distinct indices, multiplicities and conjugate-pair blocks. Our exact positive/simplex two-state witness shows E[W theta] can exceed each state rank, motivating a full direct-response comparator rather than a rank-limited product-of-means control. Theorem D/E multiplicity wrappers retain the c=2/c=3 rank-trace inequalities and changed error coefficients; weaker Cauchy-Schwarz exports remain separate from multiplicity-aware constants. The concrete bridges instantiate every LocalHyps/Facts field for actual taper data before reusing abstract assembly, with constants and normalization identities retained. Eigen/Duality use a Hermitian transform of a skew kernel and Euclidean norm identities; their weighted Hilbert constants are sufficient rather than sharp. Poisson summation proof constructs a compactly supported convolution whose Fourier transform is the sampled-product kernel, proves product integrability before Fubini, and establishes summability by inverse-square decay. D/DE endgames require the actual window realization and a strictly positive ratio limit; MainChi separates common archimedean terms and conjugated-character prime legs before reassembly. Chebyshev uses Abel summation plus a nonnegative proper-prime-power defect controlled by a summable/telescoping majorant; explicit constants are retained before asymptotics. This is full source reading, not independent theorem compilation.",
       "unread_direct_internal_imports": [
-        "zeta23/Zeta23/ThmE/AssemblyQ.lean",
-        "zeta23/Zeta23/ThmE/FullLineChi.lean",
-        "zeta23/Zeta23/ThmE/FullLineChiAssembly.lean",
-        "zeta23/Zeta23/ThmE/FullLineChiProof.lean",
-        "zeta23/Zeta23/ThmE/SeamL.lean",
-        "zeta23/Zeta23/ThmE/TracesChi.lean"
+        "zeta23/Zeta23/PrimeSideA/Basic.lean",
+        "zeta23/Zeta23/PrimeSideA/CrossMuP.lean",
+        "zeta23/Zeta23/PrimeSideA/Ends.lean",
+        "zeta23/Zeta23/PrimeSideA/MuMu.lean",
+        "zeta23/Zeta23/PrimeSideB/PPKernel.lean",
+        "zeta23/Zeta23/PrimeSideB/PPOffDiag.lean",
+        "zeta23/Zeta23/ThmD/Functional.lean",
+        "zeta23/Zeta23/ThmD/Window.lean",
+        "zeta23/Zeta23/ThmD/WindowLocalHyps.lean",
+        "zeta23/Zeta23/ThmE/CountByIntegralChi.lean",
+        "zeta23/Zeta23/ThmE/CrossMuPChi.lean",
+        "zeta23/Zeta23/ThmE/FoldChi.lean",
+        "zeta23/Zeta23/ThmE/FullLineChiFold.lean",
+        "zeta23/Zeta23/ThmE/GammaSideChi.lean",
+        "zeta23/Zeta23/ThmE/HorizontalChi.lean",
+        "zeta23/Zeta23/ThmE/LandauChi.lean",
+        "zeta23/Zeta23/ThmE/LocalCountChi.lean",
+        "zeta23/Zeta23/ThmE/MainTermChi.lean",
+        "zeta23/Zeta23/ThmE/MuMuChi.lean",
+        "zeta23/Zeta23/ThmE/PPChi.lean",
+        "zeta23/Zeta23/ThmE/PrimeSideChi.lean",
+        "zeta23/Zeta23/ThmE/VerticalLineChi.lean"
       ],
-      "V053_transfer": "Mertens port separates exact floor/divisor identities from explicit remainder bounds and imports only the proved finite region; local Euler-Maclaurin dependency already read. Concrete normalization and finite approximation errors remain explicit in our distribution-response construction. EigenIdentity derives exact off-diagonal cancellation from conjugate eigen-relations before bounding. Spacing integrates over disjoint intervals away from poles to obtain explicit9/27/36constants; Quadratic combines them by Cauchy-Schwarz and a scalar quadratic inequality to get73. Constants are sufficient, not empirical optimum; no Lean replay. PiFacts constructs explicit pole-density bounds and thresholds, while PrimeSideA separates uniform local hypotheses from fixed-lambda error constants and records that weaker uniformity relative to the paper. Concrete bridges explicitly discharge parameter/data identities; an abstract conditional theorem is not a completed concrete application. PrimeSideB proves denominator positivity from relative trace-error bounds before ratio assembly. PP separates exact diagonal/off-diagonal integrals and uses explicit finite sandwich bounds before asymptotic packaging. Taper Basic/Norms/Strip constructs compact smooth support, exact total variation and derivative-integral scaling before Fourier tail bounds. Decay was subsequently fully read. Decay derives an integrable piecewise envelope from0th/1st/2ndderivative bounds and explicit moment integrals. Fourier then applies inversion only after both function and transform integrability and translates the exact2pi/sign convention. This informs using actual regularity and support contracts for response approximation. D/DE parametric bridges realize a changed window at each height while keeping scale definitions identical; Abel summation retains boundary/support and derivative conditions and separates low-domain error. Dirichlet reflection uses rho->1-conj(rho), not a false same-character height-sign symmetry. ThmD Traces retains symbolic a,b,J and positive denominator bounds before positive-part ratio inequalities. ChebCoprime bounds removed prime-power loss by W(log q)^2 and separates fixed-q and uniform bounds. EFLitChi tracks character/conjugate-character prime legs and exact Fourier signs; primitive q>1 removes pole terms, compact source makes the prime sum finite, and Gamma growth with Fourier decay yields an integrable envelope. Its abstract-to-paper bridge does not replace independent kernel replay."
+      "V053_transfer": "Mertens port separates exact floor/divisor identities from explicit remainder bounds and imports only the proved finite region; local Euler-Maclaurin dependency already read. Concrete normalization and finite approximation errors remain explicit in our distribution-response construction. EigenIdentity derives exact off-diagonal cancellation from conjugate eigen-relations before bounding. Spacing integrates over disjoint intervals away from poles to obtain explicit9/27/36constants; Quadratic combines them by Cauchy-Schwarz and a scalar quadratic inequality to get73. Constants are sufficient, not empirical optimum; no Lean replay. PiFacts constructs explicit pole-density bounds and thresholds, while PrimeSideA separates uniform local hypotheses from fixed-lambda error constants and records that weaker uniformity relative to the paper. Concrete bridges explicitly discharge parameter/data identities; an abstract conditional theorem is not a completed concrete application. PrimeSideB proves denominator positivity from relative trace-error bounds before ratio assembly. PP separates exact diagonal/off-diagonal integrals and uses explicit finite sandwich bounds before asymptotic packaging. Taper Basic/Norms/Strip constructs compact smooth support, exact total variation and derivative-integral scaling before Fourier tail bounds. Decay was subsequently fully read. Decay derives an integrable piecewise envelope from0th/1st/2ndderivative bounds and explicit moment integrals. Fourier then applies inversion only after both function and transform integrability and translates the exact2pi/sign convention. This informs using actual regularity and support contracts for response approximation. D/DE parametric bridges realize a changed window at each height while keeping scale definitions identical; Abel summation retains boundary/support and derivative conditions and separates low-domain error. Dirichlet reflection uses rho->1-conj(rho), not a false same-character height-sign symmetry. ThmD Traces retains symbolic a,b,J and positive denominator bounds before positive-part ratio inequalities. ChebCoprime bounds removed prime-power loss by W(log q)^2 and separates fixed-q and uniform bounds. EFLitChi tracks character/conjugate-character prime legs and exact Fourier signs; primitive q>1 removes pole terms, compact source makes the prime sum finite, and Gamma growth with Fourier decay yields an integrable envelope. Its abstract-to-paper bridge does not replace independent kernel replay.",
+      "V054_transfer": "AssemblyQ keeps conductor q fixed and explicitly assembles trace/tail/normalization error terms before little-o packaging. FullLineChi constructs one height separated from both positive and negative zero families without assuming same-character conjugation symmetry. FullLineChiAssembly separates horizontal vanishing, vertical integral convergence and zero-sum convergence. FullLineChiProof derives compact-plus-tail digamma bounds and a common integrable envelope before line shifts. SeamL transports multiplicities through analytic nonvanishing prefactors and reflection rho->1-conj(rho). TracesChi discharges concrete FactsChi and makes relative trace errors <=1/2 before the ratio estimate. Source reading only; no independent Lean execution. TracesHypChi packages explicit hypotheses; ContourChi separately proves border nonvanishing, finite interior zero-set identity and analytic multiplicity equality before applying the rectangle argument principle."
     },
     {
       "id": "alphaevolve_mathematical_results_notebook",
@@ -5188,8 +5261,8 @@
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Resume pinned zeta23/Zeta23/ThmE/AssemblyQ.lean characters0:16000 then16000:28248; continue FullLineChi, FullLineChiAssembly, FullLineChiProof, SeamL and TracesChi, then recompute unread internal imports. Complete remaining company/theory originals and substantive whole-operation reconstruction before new model experiments.",
+  "next": "Read pinned zeta23/Zeta23/ThmE/FullLineChiFold.lean in full, then FoldChi, GammaSideChi, HorizontalChi, LandauChi and LocalCountChi; continue every unread internal import in canonical ledger and recompute closure. Complete remaining theory/company original sources and substantial whole-operation reconstruction before new model experiments.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
-  "continuation_owner": "01a1bb6f-0cfc-7752-8d9d-d6f3780a5cc8",
+  "continuation_owner": "01a1bb9d-d57a-7222-968a-58b9412d649f",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"
 }

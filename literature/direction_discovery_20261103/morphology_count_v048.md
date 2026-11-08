@@ -458,3 +458,55 @@ splitting gives the same measure and hence zero change. This provides explicit
 representation/context/response sensitivity, not an estimate of actual patient
 shift or a performance gain. Learning the contextual map and selecting its
 finite fitting operation remain part of the substantial reconstruction.
+
+
+## Joint-response integration with explicit normalization error / V054
+
+Full reading of AssemblyQ, FullLineChi, FullLineChiAssembly, FullLineChiProof,
+SeamL and TracesChi at formal-math commit16a5ce41304fcdaea4e0be7c132e1c361dc26da5
+provides a transferable construction practice: establish the domain and common
+majorant, discharge the concrete identities, retain separate approximation terms,
+and establish denominator positivity before assembling a ratio. The following
+is our elementary response derivation, not a theorem about VirtualST from that
+number-theory source and not a replacement for the unfinished whole mechanism.
+
+Consider a finite saved joint-state collection indexed by j, with nonnegative
+unnormalized weights u_j and Z=sum_j u_j>0. State j contains its own contextual
+map s_j and molecular response B_j; define f_j(nu)=s_j(nu) B_j. The target for
+this collection is F_g(nu)=sum_j u_j f_jg(nu)/Z. Keeping each pair together
+preserves the representation/molecular dependence. The following bounds compare
+finite calculations of this target; posterior approximation needs its own bound.
+
+Let approximate weights v_j>=0 have V=sum_j v_j, and assume
+sum_j |v_j-u_j|<=epsilon<Z. Then V>=Z-epsilon>0. For any common scalar center c_g,
+write N_g=sum_j u_j(f_jg-c_g). If |f_jg-c_g|<=M_g over all retained states and
+queries under consideration, then |N_g|<=Z M_g and the centered numerator
+perturbation is <=epsilon M_g. Direct ratio subtraction yields
+
+    |sum_j v_j f_jg/V - F_g| <= 2 M_g epsilon/(Z-epsilon).
+
+For a verified range [a_g,b_g] of every state response, choose c_g=(a_g+b_g)/2,
+giving (b_g-a_g) epsilon/(Z-epsilon). A common multiplicative weight rescaling
+cancels exactly; the bound describes general absolute perturbations and is not
+an assertion that such rescaling changes the predictor. For softmax contextual
+responses, the range of the entries of all B_j[:,g] supplies a query-uniform
+finite-state range because s_j is simplex. This range must include every saved
+state, not just the averaged response matrix.
+
+If each state is instead evaluated on a deterministic image coreset nu_tilde,
+with W1(nu,nu_tilde)<=delta and per-state response Lipschitz constant K_jg from
+the preceding section, and its numerical response error is bounded by eta_jg,
+then, with the approximate nonnegative weights actually used at deployment,
+
+    |Fhat_g(nu_tilde)-F_g(nu)|
+      <= sum_j (v_j/V) (K_jg*delta+eta_jg)
+         + (b_g-a_g) epsilon/(Z-epsilon).
+
+Thus the finite saved-query operation can separately allocate image integration,
+state response arithmetic and weight-normalization error, retaining their native
+count units. Equal-weight saved states have epsilon=0 when equal weights are
+represented exactly. The missing error between the finite collection and the
+intended joint posterior is additional; autocorrelated samples do not inherit an
+independent-sampling confidence bound. Unbounded posterior molecular responses
+also do not inherit the finite saved-state range. The next integrated learner
+must specify which posterior target and finite estimator it actually computes.

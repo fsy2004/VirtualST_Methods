@@ -4,7 +4,7 @@
   "last_completed_project_review_count": 50,
   "next_due_after_this_review": 55,
   "conversation_creation_review": {
-    "confirmed_creation_count": 42,
+    "confirmed_creation_count": 43,
     "last_completed_review_creation_count": 40,
     "next_due_creation_count": 45
   },
@@ -20,10 +20,11 @@
   "last_event": {
     "id": "HUB_V053_20261108_OBSERVED_AUTOMATIC_COMPACTION",
     "receipt": "manifests/continuation_20261108_hub_v053.json",
-    "child_create_calls": 0,
-    "status": "CHECKPOINT_READY_BEFORE_CREATION",
+    "child_create_calls": 1,
+    "status": "TRANSFERRED_V054_EPOCH15_PARENT_PERMANENT_ALLSTOP",
     "owner": "01a1bb6f-0cfc-7752-8d9d-d6f3780a5cc8",
-    "owner_epoch": 14
+    "owner_epoch": 14,
+    "unique_child_thread_id": "01a1bb9d-d57a-7222-968a-58b9412d649f"
   },
   "previous_manual_review": {
     "decision": "D369",
@@ -42,5 +43,13 @@
     "root": 50,
     "app": 40,
     "record": "work/research_hub_20261016/hub051_integrated_review.json"
+  },
+  "current_takeover": {
+    "thread_id": "01a1bb9d-d57a-7222-968a-58b9412d649f",
+    "root_count": 53,
+    "app_count": 43,
+    "last_review": "50/40",
+    "next_review": "55/45",
+    "receipt": "manifests/nov08_graph_owner_transfer_v053_v054.json"
   }
 }

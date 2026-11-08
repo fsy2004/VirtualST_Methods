@@ -1352,7 +1352,7 @@
       "commit": "c3ed369a546cd503fcc027467656adcb30e82e6b",
       "current_head_observed": "96bd51617cfdbb494a9fc283af00fe090edfae48",
       "version_basis": "Latest commit before2025-04-15UTC; release-era proxy, not verified exact campaign revision",
-      "status": "IN_PROGRESS_CORE_METHOD_READ_REMAINING_PROMPT_MODULES_OPEN",
+      "status": "PINNED40FILE_INTAKE_READ_OPTIONAL_INPUT_AND_CAMPAIGN_CLOSURE_OPEN",
       "files_full_read": [
         {
           "path": "ai_scientist/perform_ideation_temp_free.py",
@@ -1485,11 +1485,171 @@
           "sha256": "8e7c00573100c22384b8eefd72c87ee49fc2684907341ebd9ac5282a6c4ac7ad",
           "reader": "V050",
           "reading_basis": "Entire source read"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 10238,
+          "blob": "120877f5ed1e2cc0444386bce44db2ef82595358",
+          "sha256": "0dc1811264bb76e119d3f58a8e775d79abeb1708c9486d3861354c1688062350",
+          "reader": "V050",
+          "reading_basis": "Entire source text read"
+        },
+        {
+          "path": "README.md",
+          "bytes": 7968,
+          "blob": "d68390fb5ffe7c6ffc6e6a223e3e55300e7806c4",
+          "sha256": "0ef47b35a6e1a379bfbef8edbffb42119ab8cb8f061f1bc3611be47cf71e19f9",
+          "reader": "V050",
+          "reading_basis": "Entire source text read"
+        },
+        {
+          "path": "ai_scientist/__init__.py",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reader": "V050",
+          "reading_basis": "Verified empty module, zero bytes; no substantive content"
+        },
+        {
+          "path": "ai_scientist/ideas/i_cant_believe_its_not_better.py",
+          "bytes": 13625,
+          "blob": "eaa5a553e3eb7e8e7c86e726c784be128dc1ec73",
+          "sha256": "71fcf1b647a58401f825a35b2ac290e3ba3f4f3bf04af8cd8a8f0bf55f19e868",
+          "reader": "V050",
+          "reading_basis": "Entire source text read"
+        },
+        {
+          "path": "ai_scientist/ideas/i_cant_believe_its_not_betterrealworld.py",
+          "bytes": 12919,
+          "blob": "ce937f1115f60cf5fcbe0dfc6d786ebb73449a6d",
+          "sha256": "4135344849bed0be61db2ab8dec18f23bcdd841fe3beec6a7887b86092ddd7f8",
+          "reader": "V050",
+          "reading_basis": "Entire source text read"
+        },
+        {
+          "path": "ai_scientist/tools/__init__.py",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reader": "V050",
+          "reading_basis": "Verified empty module, zero bytes; no substantive content"
+        },
+        {
+          "path": "ai_scientist/tools/base_tool.py",
+          "bytes": 980,
+          "blob": "935947e50c197bd34bea48a7089df9089af8373f",
+          "sha256": "60b7a77082c65ea34a6f2f5f0eb03c643a9c8444fb1d06ec19d07e6cc717d451",
+          "reader": "V050",
+          "reading_basis": "Entire source text read"
+        },
+        {
+          "path": "ai_scientist/treesearch/__init__.py",
+          "bytes": 0,
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reader": "V050",
+          "reading_basis": "Verified empty module, zero bytes; no substantive content"
+        },
+        {
+          "path": "ai_scientist/treesearch/backend/__init__.py",
+          "bytes": 2778,
+          "blob": "926faf0f3ee3b350df9e93d41c9bc9eeadfd901a",
+          "sha256": "22804812fa6594b49d3cddcda70b0c6dafd90e86127585f04558a11f9dd3ad4c",
+          "reader": "V050",
+          "reading_basis": "Entire source text read"
+        },
+        {
+          "path": "ai_scientist/treesearch/backend/backend_anthropic.py",
+          "bytes": 2495,
+          "blob": "d8f196fb0b56b9bc51022a01e09915ac5724d2a3",
+          "sha256": "c86177b550c0f6fe56e74155064a105b1526770c5ecf60f82b05f89c0d5b0de5",
+          "reader": "V050",
+          "reading_basis": "Entire source text read"
+        },
+        {
+          "path": "ai_scientist/treesearch/backend/backend_openai.py",
+          "bytes": 2409,
+          "blob": "ae318ec48e3a12dce550cfa12acfaacce3c11de8",
+          "sha256": "08fbffc5f25f6f4a8ce0e8eef04353e7ec384522ca9f184c395316d8c65896d6",
+          "reader": "V050",
+          "reading_basis": "Entire source text read"
+        },
+        {
+          "path": "ai_scientist/treesearch/backend/utils.py",
+          "bytes": 3971,
+          "blob": "60419c7cf45bc54c934d2c3277ed3a566acc40ff",
+          "sha256": "417be30e00dabecd2f0815c110b227faee2aa5074a73cd38d791a7fac6d5d654",
+          "reader": "V050",
+          "reading_basis": "Entire source text read"
+        },
+        {
+          "path": "ai_scientist/treesearch/bfts_utils.py",
+          "bytes": 2465,
+          "blob": "4f7a1ba446190dd51d3e9c11f1181cde9a8f8535",
+          "sha256": "fe2157451954a438205d634671ad9ea6d90b5b9dab06c073054a48a3bbfc17a3",
+          "reader": "V050",
+          "reading_basis": "Entire source text read"
+        },
+        {
+          "path": "ai_scientist/treesearch/journal2report.py",
+          "bytes": 1391,
+          "blob": "3dd47e9af4fc6a9655142dd3adcb755443971807",
+          "sha256": "56d301a96067eaf565adc707a081c4f7212307ecc15ab2b3949beb55bba853b4",
+          "reader": "V050",
+          "reading_basis": "Entire source text read"
+        },
+        {
+          "path": "ai_scientist/treesearch/utils/__init__.py",
+          "bytes": 3330,
+          "blob": "edd72d1e232f77fa4e944be55dd6c182c672b39c",
+          "sha256": "d6094430e4e87f170f80305c8b19053e2deacdc32bda61aadf70571334f2e238",
+          "reader": "V050",
+          "reading_basis": "Entire source text read"
+        },
+        {
+          "path": "ai_scientist/treesearch/utils/config.py",
+          "bytes": 7114,
+          "blob": "cb795f9d26b49f451567c421b89cb47cb4b16cd3",
+          "sha256": "d6547b5147c51ec5abe24f05b18bcbf8137ba2c687bcf8708a3ebd985f2c2b19",
+          "reader": "V050",
+          "reading_basis": "Entire source text read"
+        },
+        {
+          "path": "ai_scientist/treesearch/utils/data_preview.py",
+          "bytes": 5266,
+          "blob": "cfdf6a90a3780ae3a1177a28d88afb0c7205fb3e",
+          "sha256": "d372563465f2f2a30169b2f535186f3b9a8e59aeddfd11db5eadb599d19666ae",
+          "reader": "V050",
+          "reading_basis": "Entire source text read"
+        },
+        {
+          "path": "ai_scientist/treesearch/utils/response.py",
+          "bytes": 2755,
+          "blob": "5c5ab110c5c6370bfe879330a05eab44cc448331",
+          "sha256": "d166ee59f885fa5becb17d269f9f9ab1a7296054fce22a053d726a785fdd0ae8",
+          "reader": "V050",
+          "reading_basis": "Entire source text read"
+        },
+        {
+          "path": "ai_scientist/treesearch/utils/serialize.py",
+          "bytes": 2137,
+          "blob": "73c9c5a1d5ba51e2bed75b3fdb29f6bdc0949948",
+          "sha256": "42dee5d0077f6ce78d1d9c6b59d8751512be1f8e0f15da9c2824528f5dfc38d2",
+          "reader": "V050",
+          "reading_basis": "Entire source text read"
+        },
+        {
+          "path": "ai_scientist/treesearch/utils/tree_export.py",
+          "bytes": 14715,
+          "blob": "3ae83cfc2c704db8b8b543266b41c501bc5afb37",
+          "sha256": "aeafa317396f6743c1dd37fcdcb8b5ad07ed3d445945835617be3de03366cd3c",
+          "reader": "V050",
+          "reading_basis": "Entire source text read"
         }
       ],
       "files_partial_read": [],
       "source_inventory": "work/research_hub_20261016/nov08_deep/discovery/sakana/v2_code/intake.json",
-      "remaining": "Backend4files; config/helpers; fixtures/README/license; optional fewshot/template inputs; current-main differences and actual submitted-run logs separate",
+      "remaining": "Outside40file intake: pregenerated idea JSONs, visualization/LaTeX templates and requirements; release-era versus actual submitted-run code/log identity; remaining v1 code/optional inputs; other company and177 theory-domain originals.",
       "observations": [
         "Manager stage1 accepts first good node; later stage budget exhaustion is completion irrespective of scientific maturity",
         "Stage2 adds two HuggingFace datasets and freezes architecture; stage3 requires three datasets and recommends using idle wall time by scaling models/data/epochs; these defaults do not transfer to fixed72/256/36",
@@ -1507,12 +1667,19 @@
         "V050: llm batch API is decorated with token tracker expecting result.model/created/usage although batch function returns a tuple; non-GPT batch fallback discards supplied history with msg_history=None. Track actual route and input context, not just model/prompt labels.",
         "V050: token tracker records first choice interaction and provider usage; not all provider branches pass through tracked make_llm_call. Its cost table is historical source, not current pricing or complete run cost.",
         "V050: VLM sends JPEG low-detail image subsets (default single25/batch200); client construction accepts o3-mini while VLM response methods exclude it. Visual review scope is transmitted images/resolution, not all available plots.",
-        "V050: interpreter defaults reset_session=True; persistent global_scope only applies to reused child. Timeout kills process after grace, then EOF-drain can wait for a marker never emitted by killed child. Preserve finite termination/accepted-state evidence separately from proposed mechanism viability. Static code analysis only; no imported/executed source."
+        "V050: interpreter defaults reset_session=True; persistent global_scope only applies to reused child. Timeout kills process after grace, then EOF-drain can wait for a marker never emitted by killed child. Preserve finite termination/accepted-state evidence separately from proposed mechanism viability. Static code analysis only; no imported/executed source.",
+        "V050: tree backend compiles nested dictionaries into heading-based Markdown; o1 path mutates provided system dictionary and places user fields under Main Instructions, fixes reasoning_effort high and max_completion_tokens100000. Top query discards returned usage/timing metadata. Prompt text and representation transformation jointly define actual input.",
+        "V050: tree Anthropic backend is explicitly Bedrock, lacks func_spec support, while OpenAI forces named tool and parses JSON. FunctionSpec validates schema definition only; query does not validate returned argument values against that schema. These are pinned historical implementation facts.",
+        "V050: config load_task_desc gives desc_file precedence over goal/eval. save_run serializes original parent edges then exports best solution with only_good=False. Tree completed_stages means a tree/journal artifact exists, not completed scientific validation.",
+        "V050: README explicitly says k_fold_validation/expose_prediction/data_preview are unused in this version; field presence is not implementation of evaluation. Templates optionally supplied by load_code remain useful human starting context despite template-free framing.",
+        "V050: helper data preview is a selected file/column summary, not full data inspection; response parser joins only syntactically valid extracted code blocks and can omit invalid blocks. Preserve proposed versus parsed/executed mechanisms.",
+        "V050: both reference fixtures give pretrained feature and mini-ImageNet training examples, including repeated test_accuracy in feedback and validation-based checkpointing. They are optional contextual code, not evidence of actual campaign execution or lawful VirtualST expansion. No fixture executed.",
+        "V050: fixture LEARNING_RATE3e-3 is unused by actual SGD lr0.1; cosine_similarity has no shown import. References need operation-level reading before any transfer. Source LICENSE file contains Apache2.0 text; no source payload redistributed by our sync."
       ]
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Read pinned Sakana v2 treesearch/backend four files, then config/helpers/fixtures/README and remaining company/theory original sources. Full learning and substantive reconstruction precede new model experiments.",
+  "next": "Reconcile pinned Sakana v2 optional idea JSONs/templates/requirements and actual campaign source/log identity, then remaining v1 and company methods/public prompts, followed by177 theory-domain original records. Corpus NOT_COMPLETE; no new model experiments.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "01a1ba42-d5d1-7ea3-96c7-0c76e518319d",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

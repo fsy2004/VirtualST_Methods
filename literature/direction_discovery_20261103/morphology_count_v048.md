@@ -550,3 +550,91 @@ a context-dependent kernel must additionally account for its changed context.
 These finite bounds connect image integration choices to native-response error
 and pair-interaction error. They do not select a cropping rule, release a model
 experiment, or imply that the current representation captures useful biology.
+
+
+## Finite native-risk learning with optimization error / V054 / 2026-11-11
+
+The previously unread pp29-82 of Reinhardt-Wang-Zech, JMLR27(102), were read,
+with equation pixels checked on pp31/46/48/51. Their Hilbert regression analysis
+separates approximation, empirical-process complexity and random-design error.
+Its white-noise/sub-Gaussian assumptions and ideal ERM are not automatically the
+native-count experiment. We retain the decomposition and derive the finite-count
+version directly, to connect the learning operation to its actual optimizer.
+
+For observed fitting entries i (including observed zeros), let omega_i>=0 be
+fixed fitting weights summing to1, mu_i the conditional native-count mean and
+Y_i=mu_i+epsilon_i. Write ||h||_omega^2=sum_i omega_i*h_i^2. For any feasible
+comparator f_star, an actual fitted output f_hat satisfying
+
+    sum_i omega_i*(Y_i-f_hat_i)^2
+       <= sum_i omega_i*(Y_i-f_star_i)^2 + eta
+
+obeys the exact basic inequality
+
+    ||f_hat-mu||_omega^2 <= ||f_star-mu||_omega^2
+          +2*sum_i omega_i*epsilon_i*(f_hat_i-f_star_i)+eta.
+
+This follows by expanding both squares and cancelling sum omega_i*epsilon_i^2.
+Eta is an objective comparison gap for this loss; a gradient norm, an elapsed
+budget or a sampler's acceptance count is not eta. A variational/likelihood
+optimizer needs an additional bridge to this native-risk comparison. This makes
+the missing bridge an explicit part of whole-operation construction.
+
+Conditional on fixed rates and weights chosen independently of these counts, if
+Y_i are independent Poisson(mu_i), then for a
+fixed deterministic contrast h define X_h=sum_i omega_i*h_i*(Y_i-mu_i),
+v_h=sum_i mu_i*(omega_i*h_i)^2 and b_h=max_i |omega_i*h_i|. Its exact log MGF is
+
+    log E exp(t X_h) = sum_i mu_i*(exp(t*omega_i*h_i)-1-t*omega_i*h_i).
+
+Using exp(u)-1-u <= u^2/[2*(1-|u|/3)] for |u|<3 gives
+log E exp(t X_h) <= t^2*v_h/[2*(1-|t|*b_h/3)]. Thus for z>0,
+
+    P(|X_h| > sqrt(2*v_h*z)+(b_h/3)*z) <= 2*exp(-z).
+
+For a fixed finite contrast class of size M, a union bound with
+z=log(2*M/delta) controls every member simultaneously. This permits selection
+within that prespecified class; a fitted continuous class requires its own
+covering/chaining argument. A fixed-contrast bound cannot be substituted at a
+response chosen using the same counts without that step. The rates mu_i are
+unknown, so this is not an already computable error certificate. Shared latent
+source activity can induce marginal dependence; the stated calculation is
+conditional on rates and requires a separate treatment of that mixing. Patient
+sampling/generalization is also separate from conditional count fluctuations.
+
+Useful construction consequence: choose a finite learning objective and saved
+H-only response first, then derive its approximation, count fluctuation and
+optimization terms in the same units. Patient/source weighting is fixed inside
+fitting; neither a larger spot count nor the source's IID-function sample size
+can substitute for independent patients. This does not reopen any frozen run.
+
+### Source formula repairs retained for transfer
+
+On p31, the proof's claim N(H,d,tau)>=2 for tau<=U/2 does not follow for an
+arbitrary class: a singleton nonzero function has U>0 and entropy0. Anchor the
+class at zero or retain a separate U/sqrt(n) term in the chaining bound. Theorem5
+already has localized finite-entropy assumptions; this observation concerns the
+written proof step, not a claim that every downstream theorem is false.
+
+On p46, with K=floor(log2(alpha)), the printed residual2^(-K+1)*alpha is not<1.
+A concrete corrected scalar construction uses K=ceil(log2(alpha)), exactly K
+doublings and final multiplier alpha*2^(-K) in(1/2,1] for alpha>1; handle sign
+separately. On p51, the signed-polynomial scale needs max(1,max_i |a_i|), as in
+the adjacent ReLU statement, to bound every normalized coefficient in Horner's
+construction. A large negative constant is a direct counterexample to using
+max_i a_i alone.
+
+On p48, D_l=2^l*D^(2^l) does not satisfy the displayed identity2*D_l^2=D_(l+1).
+A simultaneous range/error induction repairs that step without using the false
+identity: let e_l=max_j |y_j^l-z_j^l|, exact products |z_j^l|<=D^(2^l), and
+local multiplication errors |r_lj|<=delta_prime. Then
+
+    e_(l+1) <= 2*D^(2^l)*e_l + e_l^2 + delta_prime.
+
+For delta_prime=delta/(Ntilde^2*D^(2*Ntilde)), D>=1 and0<delta<1/2,
+e_l<=4^l*D^(2^(l+1))*delta_prime<=delta<1 for l<=log2(Ntilde).
+The recurrence proves this bound inductively; e_l<=1 bounds its square term.
+At l=0 the inputs satisfy D_0=D exactly; at l>=1, |y_j^l|<=D^(2^l)+1
+<=2*D^(2^l)<=D_l, which justifies every local multiplier's input range. These
+are analytical repairs of the displayed construction, not a new implementation
+or certification of all complexity claims in that paper.

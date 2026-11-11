@@ -510,3 +510,43 @@ intended joint posterior is additional; autocorrelated samples do not inherit an
 independent-sampling confidence bound. Unbounded posterior molecular responses
 also do not inherit the finite saved-state range. The next integrated learner
 must specify which posterior target and finite estimator it actually computes.
+
+
+## Finite image-window modification and joint response / V054 / 2026-11-11
+
+The pinned ThmD/Window.lean construction first controls the L1 change introduced
+by its two ramps and then transfers that change to autocorrelation and moments.
+Our corresponding finite-image calculation uses probability mass, preserving
+image weights and the contextual operation already defined above. It is a
+sensitivity calculation for a proposed operation, not a measured improvement.
+
+Let nu=(1-alpha)*mu+alpha*rho, where mu is the normalized retained image measure,
+rho is the normalized discarded measure and 0<=alpha<1 is discarded statistical
+weight. If the union of their supports has Euclidean feature diameter D, couple
+the retained mass identically and transport the remaining alpha mass from rho
+to mu. This gives W1(nu,mu)<=alpha*D. For saved joint states with normalized
+nonnegative weights p_j and response Lipschitz constants K_jg as derived above,
+
+    |sum_j p_j f_jg(nu)-sum_j p_j f_jg(mu)|
+       <= alpha*D*sum_j p_j K_jg.
+
+Every context layer must be recomputed on mu; evaluating its old context on
+retained tokens is a different operation. D is the feature-space diameter of
+this comparison, not a physical capture length, and alpha is removed weight,
+not token count. Splitting identical weighted tokens preserves both measures.
+At alpha=0 the measures are identical and the response change is exactly zero.
+This bound requires no target RNA, but does require finite Lipschitz constants
+for the saved feature/context map; it does not bound encoder changes.
+
+For a bounded pair statistic Q(nu)=integral k(x,y)dnu(x)dnu(y), with a<=k<=b,
+the product-law expansion is exact:
+
+    Q(nu)=(1-alpha)^2 Q(mu)
+          +alpha*(1-alpha)*[Q(mu,rho)+Q(rho,mu)]+alpha^2 Q(rho).
+
+Hence |Q(nu)-Q(mu)|<=alpha*(2-alpha)*(b-a). This explicitly retains interactions
+between kept and discarded tissue. It supplies a bound for a fixed pair kernel;
+a context-dependent kernel must additionally account for its changed context.
+These finite bounds connect image integration choices to native-response error
+and pair-interaction error. They do not select a cropping rule, release a model
+experiment, or imply that the current representation captures useful biology.

@@ -876,3 +876,49 @@ through the existing ratio-response bounds. Do not import an oscillatory-series
 heuristic into positive latent-state integration. ERA contributes the practice
 of substantive operator replacement and retention of prior branches; exact
 mathematical contracts determine which operation is useful to our problem.
+
+
+## V056 constrained positive-state refinement from exact moment restoration / 2026-11-12
+
+Source operation: Navier-Stokes Appendix B/C, fully read through p166, restores
+finite moments after a structural change using an invertible local moment map,
+with perturbation size selected after its conditioning and positivity margins.
+The following finite mixture construction is our transfer, not a PDE theorem
+applied to biological counts or a completed new model.
+
+For a fixed lawful H and finite molecular states z_j, let q_j>0, sum q_j=1,
+and native intensities lambda_j(H)>=0. A richer proposed state law q_tilde can
+be corrected while preserving explicitly selected moments. Form the constraint
+matrix A with first row1 and additional rows a_k(z_j,H), and desired vector b.
+With fixed positive diagonal D and A of full row rank, the minimum D^{-1}-norm
+correction to the proposal is exactly
+
+    delta = D A^T (A D A^T)^{-1} (b - A q_tilde),
+    q_new = q_tilde + delta,   A q_new = b.
+
+This identity follows by Lagrange multipliers for
+min_delta .5 delta^T D^{-1} delta subject to A delta=b-A q_tilde.
+If ||delta||_infinity < min_j q_tilde_j, positivity is retained and normalization
+is exact. The conditioning of A D A^T and the minimum proposed mass therefore
+determine an admissible discrepancy; small raw residual alone is insufficient.
+Dependent moment rows must be removed by their actual rank, not silently inverted.
+For a larger discrepancy, a nonnegative constrained projection or successive
+small proposals is a different finite operation requiring its own solver.
+
+This supplies a precise refinement interface for shared-state integration:
+propose richer conditional state support/weights; restore designated physical
+or fitted moments; then recompute the entire native response and objective.
+If A includes every lambda_g row, q_new has the same native point prediction,
+so refinement changes covariance/higher structure but cannot itself improve
+squared-error point predictions. To obtain a prediction gain, the joint learning
+operation must change H-conditioned means through useful state sharing or
+representation, while preserving only constraints justified by the task. No
+unobserved target RNA total can be supplied as b during H-only deployment.
+A deployment b must be determined by lawful H/geometry and saved fitting state.
+
+The source's derivative-changing oscillation has no automatic capture-resolution
+benefit here: a finite observed H measure may not resolve that oscillation.
+The transferable constructive operation is controlled joint refinement followed
+by exact finite constraint restoration and complete response recomputation.
+Its practical use and conditioning remain part of full-source reconstruction;
+no new real experiment or empirical increment is claimed.

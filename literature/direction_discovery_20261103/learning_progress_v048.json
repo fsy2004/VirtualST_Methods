@@ -7386,6 +7386,162 @@
           "sha256": "06b9d8d6439b0bdd72f44ce404b1ce986e68f367c03c7dfd5edca8e2d2a0140a",
           "reader": "V056",
           "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/CorrectionStep.lean",
+          "blob": "34d00e34b2819f1b7c3b04bf4cb77ff98f96a9a3",
+          "bytes": 575619,
+          "sha256": "a5ab01cd25d186deec3f136cc15d2d31032151ae7ddb5213a7f3d6b244ec8f8f",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "total_characters": 561370
+        },
+        {
+          "path": "NavierStokes/ActualParticularStageControls.lean",
+          "blob": "c93e512cafed836c5244c1826d85c3e6f2eefb4b",
+          "bytes": 79988,
+          "sha256": "fa9e51f5e110789977611e8dc8730fea8ff0c55a98600db3c59d258c8c2540c6",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "total_characters": 78769
+        },
+        {
+          "path": "NavierStokes/ActualSignedStageControls.lean",
+          "blob": "2fbf770ce6cd9200f57238c92b73894f1a9f1389",
+          "bytes": 77080,
+          "sha256": "8cd7fbdc7cafaec24cfd1527f6f430eb405552a9fe0b7ee8ea732128a20c5a11",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "total_characters": 75863
+        },
+        {
+          "path": "NavierStokes/ActualCyclePreservation.lean",
+          "blob": "5d9a774d040ad3d8c83982a84069b99ab411f68d",
+          "bytes": 47390,
+          "sha256": "f6d26b802063ee803bcc2e7923555481144e6919f64ddcb4d265cdd4d0d4674c",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "total_characters": 46687
+        },
+        {
+          "path": "NavierStokes/R3/PressureFlux.lean",
+          "blob": "542377decf40306a50ce2170783de99a384b8d41",
+          "bytes": 34598,
+          "sha256": "0adffc7879e8e5e226e5d4b2d721139a4ff12a04b4c9b4ebc12cf0d0f597fc2a",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/WholeSpaceComparisonClosure.lean",
+          "blob": "7832b2779f0f47f351afd90692203b0610589c72",
+          "bytes": 8409,
+          "sha256": "a341c40686a2ab0f4b5916b2813814a176438210df63350b2d88b308ce106b3d",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/CompactEnergy.lean",
+          "blob": "2e15f9a32ed1d0d9dc72b2c9962a95317db65404",
+          "bytes": 19508,
+          "sha256": "5f6b0e17cd55b82672d52d04de70a973d74ee483316a5fe993aee7ccdb9ac71e",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/PositiveTimeForce.lean",
+          "blob": "41fba0eb7c2caa2797aab638674f2cc332b09eb9",
+          "bytes": 3008,
+          "sha256": "5a127cdeba096bf91e65191c05f67ac2ac450454f4912365b19635e0a5e2788b",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/IntegratedDissipation.lean",
+          "blob": "6a6efc2b3bd94a2d77bdf21318a01ca635d214ca",
+          "bytes": 16138,
+          "sha256": "62e55af0514efd6f2c2d22a5b61add9dfc591b7a479868a0b9948e2307b84b80",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/ActualPressureFlux.lean",
+          "blob": "7ab3e17b94bc5f47c338d42bf4b0f55623bc0fac",
+          "bytes": 2777,
+          "sha256": "56c026a1fe91d64a8e05b13ca678cffa9073d39d308f990939d72286c094f0ee",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/PressureRecoveryHelpers.lean",
+          "blob": "dd6717a26becc6da87023c04673e888df1f38b26",
+          "bytes": 9441,
+          "sha256": "efa98613cf549e064efb6bc44b92648e0b00a461bb423864586fe4ff3fcc24b7",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/HeatKernelCommutator.lean",
+          "blob": "db6dc323c0ea07df3f79b6421616152163578d31",
+          "bytes": 5535,
+          "sha256": "a72f167f34047e271508da9bcda8ee5bf7739247a36e85da9769d87051a08e20",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/WholeSpaceEnergyLimit.lean",
+          "blob": "c336808482cb1da2a142f11302b018c72c9f3f25",
+          "bytes": 4530,
+          "sha256": "1a0518847b2b01324506d288a28148f4ec24b87f584d838383f469ef8a5589e1",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/ComparisonRateBound.lean",
+          "blob": "1597c3cc1aae6f5261c66b47504e31a523c38b09",
+          "bytes": 7102,
+          "sha256": "b992584a72424037527f2db635834446b873f3d77ebe362f3f896c777ae9334b",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/PressureRecovery.lean",
+          "blob": "8cbc730edba121d3a8c172b27e13b7047c8ae044",
+          "bytes": 26070,
+          "sha256": "089962e70d0e0c8aa1970785e4203910bdb56d9e16cd98cf80d5bbe72d4e6098",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/PressureFluxIdentity.lean",
+          "blob": "e9c23cdc8fbf9daddb9e1129f25abb18d54d23ae",
+          "bytes": 9317,
+          "sha256": "a6167833447ef6e0f03e0b91e98266820c8fa40b6dae34bce99a3ac42f5fc25e",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/ActualInitialMean.lean",
+          "blob": "b57eea153d02076341e2df4a6da6290e75159820",
+          "bytes": 37691,
+          "sha256": "011d45ba60429ffcceedf25d9d6867a58209a1d34bfdd2e01aeb4dfef2de8880",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/ActualMeanPhysicalData.lean",
+          "blob": "d113352c357901c56f68d049d1b2734353f504dc",
+          "bytes": 73184,
+          "sha256": "c02d02e1af34d47b5d9fd5a58dec92ccfc8884033f783377fb2dee68bf147648",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/ActualMeanStageData.lean",
+          "blob": "50843212cce82c4a27bc9bc7f021098c6b06adee",
+          "bytes": 27199,
+          "sha256": "7195488e5bed2a1261067ff7e997c7b1ce230747b235b9178c53da3a7184b471",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
         }
       ],
       "execution": "NONE",
@@ -7408,31 +7564,34 @@
         "ActualCandidateConstruction all50603characters read: fixed carrier parameters regenerated identically at each state, literal recurrence retains base error and accumulated temporal aliases plus current pressure alias; mean atlas independent of scalar makes differences telescope; chart residual/jet equality derives from local field equality. Same selectedBudget0 and geometry-derived threshold bind all sequences; source budgets here are formal indices, not VirtualST compute budgets.",
         "ActualCycleParameters/IterationLedger/CyclePhysicalPrefixes/CycleStateCoherence/ExponentLedger/ActualCycleGeometry/ActualInitialization fully read. Reindexing is a bijective transport of stored coefficients, not fresh labels; fixed primitives coexist with current-state source inputs. Four actual updates telescope to physical prefixes, including base/pressure normalization. Pressure alias replaced by current-minus-old, temporal aliases accumulate. Arithmetic sigma=.2+.1J and gain=hJ/10 are conditional bookkeeping, not analytic existence/estimates.",
         "ActualInitialization all82135characters read: one primary family carries exact curl, pressure, Gaussian and axis aliases; local support and coefficient smoothness produce full analytic invariant at sigma=.2. Full residual equals grouped nonconstant waves plus mean residual plus excluded total; source dependencies still OPEN.",
-        "CorrectionStep characters0:90000 read: full nonlinear differential update retains both old/new transports and increment square; actual covariance increment is uv+vu+vv; excluded errors are subtracted bookkeeping, not extra PDE forcing. Pressure refresh changes good-residual decomposition but leaves fullResidual unchanged. Temporal zero means preserve radial masses; rank stream preserves divergence with pressure recomputed. Remaining471370characters unread."
+        "CorrectionStep characters0:90000 read: full nonlinear differential update retains both old/new transports and increment square; actual covariance increment is uv+vu+vv; excluded errors are subtracted bookkeeping, not extra PDE forcing. Pressure refresh changes good-residual decomposition but leaves fullResidual unchanged. Temporal zero means preserve radial masses; rank stream preserves divergence with pressure recomputed. Remaining471370characters unread.",
+        "CorrectionStep90000:147000 read: common-clock inverse and stream scale together; same-carrier signed tensor exact remainder retains symCov(old-primary,tangent), symCov(old,curl), and full increment square. Target exponent follows actual component bounds and derivative loss, not assumed residual improvement. Local source estimates pass through actual compact inverse; current mean-wave cross-advection retained.",
+        "CorrectionStep147000:204000 read: variable gauge retains entire desired-minus-realized axial inverse derivative as temporal alias. Full residual remains invariant under pressure-alias bookkeeping refresh. Physical decomposition uses actual field chart agreement and units; signed construction derives request from current residual and primitive covariance control. Harmonic coefficient cancellation additionally requires actual carrier/conjugacy identities.",
+        "CorrectionStep204000:261000 read: primitive WaveFrameMatch and dynamics derive actual linear cancellation/coefficient bounds; signed curl gives solenoidality; Gaussian all-order estimates follow localization, not deletion. Moving annular support is retained through differentiation and pressure re-integration. Rank stage preserves earlier subtracted temporal alias while changing current fields.",
+        "CorrectionStep261000:318000 read: actual cycle sources are sequentially rebased (particular -> signed -> temporal -> rank), fixed labels persist, pressure alias refreshed once. Constructed temporal/rank stages derive increments and pressure bounds from incoming residual/debt, preserving masses. Native periodized controls require uniform copy-cell bounds and source support, not independently assumed output estimates.",
+        "CorrectionStep318000:375000 read: real/imag native Volterra controls give same-current-source coefficients; missing phase patches require zero source along actual integration path, not pointwise omission. Local principal cancellation -> cutoff/curl common equation -> exact angular representation -> physical linear sum -> coefficient cancellation. No independent Lean replay.",
+        "CorrectionStep375000:432000 read: represented states and literal coefficients advance together; axisymmetric aliases separate from spatial support labels; residual bandwidth doubles under nonlinear convolution. Actual curl divergence and uniform label bounds feed constructed wave residual gains; pressure/debt changes derive from full covariance. Signed-family old field includes the current particular increment.",
+        "CorrectionStep432000:489000 read: native signed mean/debt bounds assembled from same covariance; uniform estimates obtained before label/copy summation. Coherent reference particular solve transports one reference geometry/clock/cutoff while supplying current residual. FourStage_mean_gain derives intermediate primitives and sums actual adjacent pressure changes; incoming primitive hypotheses remain explicit.",
+        "CorrectionStep entire561370characters now fully read including489000:end: exact finite update/representation and residual bandwidth, raw/good mean conversion with preserved Gaussian zero mean and axis aliases, constructed wave gains and complete cumulative/support/mass/regularity consequences. This module defines analytic invariant and proves component preservation; actual producer assumptions and dependent full iteration remain separate source obligations. No Lean execution or independent theorem certification.",
+        "ActualParticularStageControls all78769characters read: fixed canonical reference tangent/clock/geometry retain carrier and receive current harmonic residual at solve time. Active-pair selection only reindexes uniform bounds; grouped Gaussian weight exactly preserved by clock transport. Input support proves controlled-or-cutoff-zero-or-full-source-path-zero alternative. Actual native real/imag coefficient jets -> supported common bounds -> finite harmonic assembly -> exact invariant interface; producer dependencies remain open.",
+        "ActualSignedStageControls all75863characters read: fixed selected covariance and target yield explicit determinant/entry/positive-weight margins after bounded scale transport. Raw mask is slow spatial factor; compact time/transverse factors belong to cutoff and are not falsely fast-frozen. Current residual derives request jets; primitive pulse ODE/action/tangency establish homogeneous principal equation on actual closed control cells.",
+        "ActualCyclePreservation entire46687characters read: strengthened source core implies actual active-label inclusion including closed edges; RunInvariant separates analytic/coherent/periodic. Actual particularData producer feeds waveData then generic step, induction supplies all actual stages. Generic CorrectionAnalyticStep and lower actual_data producers remain dependency gaps; no executable verification.",
+        "R3 PositiveTimeForce/WholeSpaceComparisonClosure/CompactEnergy/PressureFlux/IntegratedDissipation fully read: compact smooth force support separated from zero; ordinary Lebesgue integrability explicit; actual pressure paired through canonical Riesz functional and cutoff commutator with constants uniform before radius/time. Short-interval energy identity plus exhaustion proves dissipation integrable up to singular time, followed by sharp force-norm bound. Pressure recovery/heat-kernel and energy-limit producer bodies remain to read.",
+        "R3 ActualPressureFlux/PressureRecoveryHelpers/HeatKernelCommutator/WholeSpaceEnergyLimit/ComparisonRateBound fully read. Actual pressure-gradient pairing is connected to canonical tests; commutator cancels heat evolutions before absolute-integrability Fubini; cutoff removal uses fixed-time L2 domination and radius-uniform energy bound. ComparisonRateBound absorbs fixed Sobolev coefficients with Young before R->infinity. Lower pressure recovery and kernel identities remain pending.",
+        "R3 PressureRecovery all25040characters and PressureFluxIdentity all8832characters read. Conservative equation plus time averaging yields a harmonic Sobolev-bounded pressure-gradient difference functional; compact harmonic vanishing and temporal-test uniqueness recover actual gradients without pressure normalization at infinity. Lower harmonic-functional, Riesz and temporal uniqueness proofs remain source dependencies.",
+        "ActualInitialMean entire37382characters read: literal seed covariance versus fixed tangent covariance controlled through actual curl correction; matched averaged fluxes feed constructed temporal and rank bounds. Initial Gaussian mean zero and explicit temporal/pressure aliases retained; support/periodicity come from same selected primary family.",
+        "ActualMeanPhysicalData72068chars and ActualMeanStageData26729chars fully read: one atlas uses only overlapping valid strips, choice independence proven; same selector makes addition/subtraction commute and increments telescope. Native source/debt classes yield physical jets; common stream curl realizes both actual mean increments. Native annular support gives positive inner radius and shrinking outer support, so axis zero germ derived."
       ],
-      "next": "Continue pinned NavierStokes/CorrectionStep.lean at exact character90000 through561370 in bounded chunks (currently CommonTemporalConstruction); then ActualParticularStageControls/ActualSignedStageControls and remaining actual mean/pressure/energy dependencies, Euler companion/public workflow and requested originals. Full learning and integrated mechanism remain prerequisites for new model experiments.",
+      "next": "Continue acquired NavierStokes/CandidateConsequences.lean, ComparatorBridge.lean and LocalAngularGrowth.lean, then unresolved original import closure listed in code_dependency_frontier.json; Euler companion/public workflow and remaining requested originals remain in scope. Full learning and integrated mechanism precede new model experiments.",
       "formal_code_intake": "work\\research_hub_20261016\\nov08_deep\\openai_navier\\code_intake.json",
-      "formal_code_acquired_count": 60,
+      "formal_code_acquired_count": 76,
       "formal_dependency_status": "OPEN; direct imports acquired, lower transitive closure and proof bodies remain",
-      "formal_code_partial": [
-        {
-          "path": "NavierStokes/CorrectionStep.lean",
-          "blob": "34d00e34b2819f1b7c3b04bf4cb77ff98f96a9a3",
-          "bytes": 575619,
-          "sha256": "a5ab01cd25d186deec3f136cc15d2d31032151ae7ddb5213a7f3d6b244ec8f8f",
-          "reader": "V056",
-          "read_status": "PARTIAL_TEXT_READ_NO_EXECUTION",
-          "characters_read": [
-            0,
-            90000
-          ],
-          "total_characters": 561370
-        }
-      ]
+      "formal_code_partial": [],
+      "dependency_frontier": "work\\research_hub_20261016\\nov08_deep\\openai_navier\\code_dependency_frontier.json"
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Continue pinned NavierStokes/CorrectionStep.lean at exact character90000 through561370 in bounded chunks (currently CommonTemporalConstruction); then ActualParticularStageControls/ActualSignedStageControls and remaining actual mean/pressure/energy dependencies, Euler companion/public workflow and requested originals. Full learning and integrated mechanism remain prerequisites for new model experiments.",
+  "next": "Continue acquired NavierStokes/CandidateConsequences.lean, ComparatorBridge.lean and LocalAngularGrowth.lean, then unresolved original import closure listed in code_dependency_frontier.json; Euler companion/public workflow and remaining requested originals remain in scope. Full learning and integrated mechanism precede new model experiments.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "01a1cf76-d990-7052-812d-f97c583ff99d",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

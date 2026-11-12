@@ -922,3 +922,62 @@ The transferable constructive operation is controlled joint refinement followed
 by exact finite constraint restoration and complete response recomputation.
 Its practical use and conditioning remain part of full-source reconstruction;
 no new real experiment or empirical increment is claimed.
+
+
+## V056 exact joint native-risk step with retained cross terms / 2026-11-12
+
+Source learning from the literal four-stage recurrence and physical-prefix
+identities motivates evaluating the complete changed response at each update.
+The following is a finite learning construction for our positive shared-state
+response. It addresses a concrete missing optimizer bridge, without asserting
+that it solves the earlier real05/06 fits or improves held-patient predictions.
+
+For a fixed fitting-only image dictionary S, a row-simplex W, positive profile
+Theta, and feasible directions U,V with U1=0, put
+
+    mu(t) = S (W+tU)(Theta+tV) = mu0 + t A + t^2 B,
+    A = S(U Theta + W V),   B = S U V.
+
+With fixed patient/observed-entry weights omega and e=Y-mu0, the exact native
+squared risk on a feasible segment 0<=t<=tau is
+
+    R(t) = R0 - 2t<e,A>_omega
+           + t^2(||A||_omega^2 - 2<e,B>_omega)
+           + 2t^3<A,B>_omega + t^4||B||_omega^2.
+
+Thus an exact line minimizer lies at an endpoint or a real root of the cubic
+R'(t) in that interval. Recompute R using the complete updated response before
+acceptance. The quadratic term B cannot be discarded merely because each block
+update is linear separately. The feasible upper bound is determined by negative
+direction entries: W_ij/(-U_ij) and Theta_jg/(-V_jg), together with a chosen
+finite maximum step. Retaining strict positive profiles uses a fraction below
+the first boundary crossing. This is linewise finite minimization, not a global
+nonconvex optimizer theorem or a claim that a numerical root solver is exact.
+
+The same construction retains finite shared-state integration. For fixed
+positive weights pi_m, sum pi_m=1, and state pairs (W_m,Theta_m), average the
+A_m and B_m before forming R; never average separate W and Theta factors.
+If the state weights also follow pi_m(t)=pi_m+t d_m, sum d_m=0, then
+
+    mu(t) = mu0 + t A1 + t^2 A2 + t^3 A3,
+    A1 = S sum_m [pi_m(U_m Theta_m+W_m V_m)+d_m W_m Theta_m],
+    A2 = S sum_m [pi_m U_m V_m+d_m(U_m Theta_m+W_m V_m)],
+    A3 = S sum_m d_m U_m V_m.
+
+The exact risk is a degree-six polynomial; coefficients are finite weighted
+inner products of e,A1,A2,A3, and stationary candidates solve a degree-five
+polynomial. Positivity of pi(t) adds its own boundary constraints. These are
+joint optimization weights of a declared finite state model; changing them is
+not automatically a valid posterior Monte Carlo transition. An H-dependent
+softmax gate or a changing learned image representation requires its actual
+nonpolynomial response evaluation instead of this polynomial identity.
+
+A practical whole learner may use sequential convex blocks plus an exact joint
+proposal and native-risk acceptance, with the same saved H-only response and
+fitting-only patient weights. The unchanged parameters are a feasible option,
+so exact minimization cannot increase this fitting risk; regularization must be
+included in both comparison and acceptance if used. A strong direct native-risk
+control remains necessary to establish whether molecular sharing improves
+out-of-patient prediction. Finite adequate fitting, source activity integration,
+representation learning and state-complexity choice remain to be jointly designed
+after all requested original learning. No new experiment is released here.

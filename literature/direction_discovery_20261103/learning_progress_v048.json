@@ -7274,6 +7274,118 @@
           "sha256": "3107919d5407ecc43d165e197a4b4e73c69475246c4748de620d764351ee6948",
           "reader": "V056",
           "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/ActualCandidateAssembly.lean",
+          "blob": "820bd414afdb55d4d74a78be357311e6b234a2e4",
+          "bytes": 65609,
+          "sha256": "bba2f74a938039caec486ca6a35576efd21e6fe35c1ba695e4d21609d89b8a94",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/ActualCandidate.lean",
+          "blob": "fef263fb3e99e1d452885a30ba1bdf237b27f7c1",
+          "bytes": 7494,
+          "sha256": "93d728679c20650ca6ae256b8f96618aaaf004904b589d8f69da759e740046fa",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/CandidateBreakdown.lean",
+          "blob": "a9fd78b2c14ef103747ed8f923f37b65f1da21ae",
+          "bytes": 3373,
+          "sha256": "a9aa816d3aa474012f5e4020e1a2744ffcab3a89e8ef3d172235c8046e2c09e5",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/ProblemStatement.lean",
+          "blob": "5615bd49a5d2077a63361df1c01369913933f97d",
+          "bytes": 10258,
+          "sha256": "8b0a28b3b93fb8dfcf967d0082a5a2829a5e5f079de6662c846417057b0856d7",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/ViscosityScaling.lean",
+          "blob": "ac0343b0c84bffb0c6fd2d2793cb60c5564ec742",
+          "bytes": 9373,
+          "sha256": "c7c4b8a2aaf54c4ecdd0b3f0f7dc2fdfe20c910dc0fcf0780b0101c56a681f98",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/WholeSpaceUniqueness.lean",
+          "blob": "ad83465eedc6b723fb01d10603453234cf7f84b4",
+          "bytes": 5893,
+          "sha256": "c5db96b5a524d852cecc34947be821e1ccab983febdb3fd71f398cabf5e46dcf",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/ActualCandidateConstruction.lean",
+          "blob": "fa13ab444390073c072f27af11fb0c698107da14",
+          "bytes": 51337,
+          "sha256": "c8ac0ed2cac0390ea16ad9e2fa300e23cbc9950220dba0432f61724a3ea8c20f",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/ActualCycleParameters.lean",
+          "blob": "2f390da3814d07756b67f490db753d247e6a3a6a",
+          "bytes": 25793,
+          "sha256": "4101ac8a09f5fddcd893994d9417e79e9adf5525d079bed315313023406339a0",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/ActualIterationLedger.lean",
+          "blob": "9df0c225dafdbe8c0dfb00de82b66af0149ca18f",
+          "bytes": 19306,
+          "sha256": "25a1b7e920cfe0af7cdda488c4d0407ee47c526abcfa3a6491a8fb335a1a6a31",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/CyclePhysicalPrefixes.lean",
+          "blob": "a69f046316c788386c183a17fa2b2fa746696757",
+          "bytes": 22652,
+          "sha256": "1e3d449ccf5d8766a0ab9ef029ffac2df956705c97c51ae3008a9724fe1f7af0",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/CycleStateCoherence.lean",
+          "blob": "cb6be7432e5257ca4fc758e449713b90044ac293",
+          "bytes": 39667,
+          "sha256": "11bad00b20157137ef295733fe6f486b511cb1503e150fa886bcdf64f87bf662",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/ActualInitialization.lean",
+          "blob": "63b82b5a14989e2d94037ae18b1ef10f63cc9546",
+          "bytes": 83267,
+          "sha256": "90c3c2e2b815a1cea3d0462312369579d5de0f0dbc9a674e2942cd6d47c01415",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/ActualCycleGeometry.lean",
+          "blob": "52ee2864be3e20749e4620b26b52ac482398ed80",
+          "bytes": 5047,
+          "sha256": "973aed720304308accc9f1fadfefba526b69e74092e9040ee40bc226dd5d3d7c",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/ExponentLedger.lean",
+          "blob": "5156db4f970f9cc28163c06a8a1c5108f4a04c09",
+          "bytes": 11470,
+          "sha256": "06b9d8d6439b0bdd72f44ce404b1ce986e68f367c03c7dfd5edca8e2d2a0140a",
+          "reader": "V056",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
         }
       ],
       "execution": "NONE",
@@ -7290,16 +7402,37 @@
         "V056 pp144-157: weighted analytic coefficient norm trades radial integration degree for parameter derivatives; factorial iterate bound inverts order-one Volterra term before small nonlinear contraction. Complex-neighborhood amplitude bound controls derivatives; finite parameter order and sequential choices are explicit. Five normalized moments repaired with uniformly invertible fixed-patch Jacobian plus quadratic remainder.",
         "V056 pp158-166: admissible shear loop uses exponential tilt with prescribed variance then positive time reparameterization to preserve BOTH mean components. Periodic antiderivatives divided by N change field values/moments O(1/N), shear O(1); fixed subsequent bump correction restores five moments exactly. N chosen after finite profile parameters and before physical q. Full text read, no independent theorem/Lean certification.",
         "Pinned build: Lean4.34.0-rc2; mathlib85e3a25e006c35636f0e53b0e9296caca2685bc0; Comparator19e111e2141cf333c7daff0f64c5f24acc91dd2e. Metadata review self-assessed. README/build/reference definitions and top-level proof adapters fully read. Comparator challenge sorry placeholders isolated in reference modules; full solution import closure not yet independently checked. No Lean/Comparator execution.",
-        "R3/Theorem and ComparatorBridge full read: same candidate/force carried through viscosity scaling and finite-energy comparison; periodic theorem compresses supports into fundamental cube before periodization. Top-level assembly remains a chain of proved imports to inspect, not independent verification. LocalPaperHeat traces literal radial heat amplitude and integrable pressure tail."
+        "R3/Theorem and ComparatorBridge full read: same candidate/force carried through viscosity scaling and finite-energy comparison; periodic theorem compresses supports into fundamental cube before periodization. Top-level assembly remains a chain of proved imports to inspect, not independent verification. LocalPaperHeat traces literal radial heat amplitude and integrable pressure tail.",
+        "ActualCandidateAssembly all64730characters read: one selected budget/threshold and raw potential/direct/pressure sequences; actual state invariant/transport yields mean input and post-particular primitive; representations and chart identities feed same physical residual estimates, endpoints and selected witness. Lower producer dependencies remain unread.",
+        "R3 actual candidate/statement/breakdown/whole-space uniqueness/viscosity scaling full read: explicit square integrability accompanies energy to avoid totalized-integral ambiguity; arbitrary smooth finite-energy competitors get pressure flux from imported recovery/commutator results. Spatial sqrt(nu) scaling preserves singular time. ActualCandidateConstruction and pressure-recovery closure remain next.",
+        "ActualCandidateConstruction all50603characters read: fixed carrier parameters regenerated identically at each state, literal recurrence retains base error and accumulated temporal aliases plus current pressure alias; mean atlas independent of scalar makes differences telescope; chart residual/jet equality derives from local field equality. Same selectedBudget0 and geometry-derived threshold bind all sequences; source budgets here are formal indices, not VirtualST compute budgets.",
+        "ActualCycleParameters/IterationLedger/CyclePhysicalPrefixes/CycleStateCoherence/ExponentLedger/ActualCycleGeometry/ActualInitialization fully read. Reindexing is a bijective transport of stored coefficients, not fresh labels; fixed primitives coexist with current-state source inputs. Four actual updates telescope to physical prefixes, including base/pressure normalization. Pressure alias replaced by current-minus-old, temporal aliases accumulate. Arithmetic sigma=.2+.1J and gain=hJ/10 are conditional bookkeeping, not analytic existence/estimates.",
+        "ActualInitialization all82135characters read: one primary family carries exact curl, pressure, Gaussian and axis aliases; local support and coefficient smoothness produce full analytic invariant at sigma=.2. Full residual equals grouped nonconstant waves plus mean residual plus excluded total; source dependencies still OPEN.",
+        "CorrectionStep characters0:90000 read: full nonlinear differential update retains both old/new transports and increment square; actual covariance increment is uv+vu+vv; excluded errors are subtracted bookkeeping, not extra PDE forcing. Pressure refresh changes good-residual decomposition but leaves fullResidual unchanged. Temporal zero means preserve radial masses; rank stream preserves divergence with pressure recomputed. Remaining471370characters unread."
       ],
-      "next": "Continue pinned NavierStokes/ActualCandidateAssembly.lean from character0 in bounded complete chunks; follow R3/ActualCandidate, CandidateBreakdown, scaling and finite-energy uniqueness dependencies. Then Euler paper/public workflow and remaining requested originals; integrate whole mechanism before new model experiments.",
+      "next": "Continue pinned NavierStokes/CorrectionStep.lean at exact character90000 through561370 in bounded chunks (currently CommonTemporalConstruction); then ActualParticularStageControls/ActualSignedStageControls and remaining actual mean/pressure/energy dependencies, Euler companion/public workflow and requested originals. Full learning and integrated mechanism remain prerequisites for new model experiments.",
       "formal_code_intake": "work\\research_hub_20261016\\nov08_deep\\openai_navier\\code_intake.json",
-      "formal_code_acquired_count": 44,
-      "formal_dependency_status": "OPEN; direct imports acquired, lower transitive closure and proof bodies remain"
+      "formal_code_acquired_count": 60,
+      "formal_dependency_status": "OPEN; direct imports acquired, lower transitive closure and proof bodies remain",
+      "formal_code_partial": [
+        {
+          "path": "NavierStokes/CorrectionStep.lean",
+          "blob": "34d00e34b2819f1b7c3b04bf4cb77ff98f96a9a3",
+          "bytes": 575619,
+          "sha256": "a5ab01cd25d186deec3f136cc15d2d31032151ae7ddb5213a7f3d6b244ec8f8f",
+          "reader": "V056",
+          "read_status": "PARTIAL_TEXT_READ_NO_EXECUTION",
+          "characters_read": [
+            0,
+            90000
+          ],
+          "total_characters": 561370
+        }
+      ]
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Continue pinned NavierStokes/ActualCandidateAssembly.lean from character0 in bounded complete chunks; follow R3/ActualCandidate, CandidateBreakdown, scaling and finite-energy uniqueness dependencies. Then Euler paper/public workflow and remaining requested originals; integrate whole mechanism before new model experiments.",
+  "next": "Continue pinned NavierStokes/CorrectionStep.lean at exact character90000 through561370 in bounded chunks (currently CommonTemporalConstruction); then ActualParticularStageControls/ActualSignedStageControls and remaining actual mean/pressure/energy dependencies, Euler companion/public workflow and requested originals. Full learning and integrated mechanism remain prerequisites for new model experiments.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "01a1cf76-d990-7052-812d-f97c583ff99d",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

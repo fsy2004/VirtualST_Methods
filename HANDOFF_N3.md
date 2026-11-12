@@ -10,7 +10,7 @@ Scientific construction morphology_count_v048.md now adds conditional Gamma resp
 
 V054 formal progress:201 full-file records;199of326Lean source files acquired/blob verified. PrimeSideB, Taper, D/DE traces and bridges, ChebCoprime and EFLitChi now fully read at exact ledger depth. Read zeta23 internal-import closure complete; other repository extensions are not all read. No independent Lean replay.
 
-Next: Continue pinned NavierStokes/ActualCandidateAssembly.lean from character0 in bounded complete chunks; follow R3/ActualCandidate, CandidateBreakdown, scaling and finite-energy uniqueness dependencies. Then Euler paper/public workflow and remaining requested originals; integrate whole mechanism before new model experiments.
+Next: Continue pinned NavierStokes/CorrectionStep.lean at exact character90000 through561370 in bounded chunks (currently CommonTemporalConstruction); then ActualParticularStageControls/ActualSignedStageControls and remaining actual mean/pressure/energy dependencies, Euler companion/public workflow and requested originals. Full learning and integrated mechanism remain prerequisites for new model experiments.
 
 Fixed originalA1/B1/D1,72fitting/256genes/36evaluation/seed405; serverOFFLINE; no installs/newdata/weights/encoder extraction/patient/panel/seed expansion. C1/E1/F1/G2/H1 sealed; old44/S0/RRR/kernel/resource queues frozen. Parked7 and unrelated nov08_reading_sources.py verified unchanged and unstaged. Owned-private main verified by GitHub API at3c707699071a6b46a43747c9445ba8fb75b6ff8a on2026-11-12; subsequent Navier reading and current handoff edits await scoped sync. Transfer receipt manifests/nov11_graph_owner_transfer_v054_v055.json; takeover work/research_hub_20261016/hub055_takeover_verified.json. Previous detail preserved in hub052_handoff.md and canonical ledger; actual V053 automatic compaction observed after EFLitChi full reading. Full mandate/current PLAN/D408 reread; innovation-first and equal goals explicitly reconfirmed. Unique V054 takeover verified at event508/epoch15; V053 permanent ALLSTOP.
 
@@ -21,4 +21,4 @@ Actual V055 compaction observed after Navier page137 ledger save. Full mandate a
 
 Current takeover: work/research_hub_20261016/hub056_takeover_verified.json. Historical continuation paragraphs above retain their dates; current authority is this file header.
 
-V056 progress: Navier166/166 pages complete, all6 figures inherited;29 pinned build/reference/theorem source files fully read,44 acquired with Git blob verification. Transitive formal closure OPEN; no Lean execution. Positive-state finite moment restoration derived in morphology_count_v048.md.
+V056 progress: Navier166/166 pages complete, all6 figures inherited;43 pinned build/reference/theorem source files fully read,60 acquired with Git blob verification. Transitive formal closure OPEN; no Lean execution. Positive-state finite moment restoration derived in morphology_count_v048.md.

@@ -1,10 +1,10 @@
 {
   "schema": "virtualst.reanchor_cycle.v2",
-  "observed_event_count": 56,
+  "observed_event_count": 57,
   "last_completed_project_review_count": 55,
   "next_due_after_this_review": 60,
   "conversation_creation_review": {
-    "confirmed_creation_count": 46,
+    "confirmed_creation_count": 47,
     "last_completed_review_creation_count": 45,
     "next_due_creation_count": 50
   },
@@ -18,13 +18,13 @@
   "history": "archive/project_reset_20261024/records_before_reset/coordination/research_hub_20261016/reanchor_cycle.json",
   "each_actual_compaction_recovery_retained": true,
   "last_event": {
-    "id": "HUB_V056_20261112_OBSERVED_AUTOMATIC_COMPACTION",
-    "receipt": "manifests/continuation_20261112_hub_v056.json",
+    "id": "HUB_V057_20261112_OBSERVED_AUTOMATIC_COMPACTION",
+    "receipt": "manifests/continuation_20261112_hub_v057.json",
     "child_create_calls": 1,
-    "status": "TAKEOVER_VERIFIED_PREDECESSOR_ALLSTOP",
-    "owner": "01a1cfbb-9838-7b81-9aa0-4dec5c9de977",
-    "owner_epoch": 18,
-    "unique_child_thread_id": "01a1cfbb-9838-7b81-9aa0-4dec5c9de977"
+    "status": "TAKEOVER_VERIFIED",
+    "owner": "01a1cff8-8045-7503-9c44-3cf0da9a7cb3",
+    "owner_epoch": 19,
+    "unique_child_thread_id": "01a1cff8-8045-7503-9c44-3cf0da9a7cb3"
   },
   "previous_manual_review": {
     "decision": "D369",
@@ -45,11 +45,11 @@
     "record": "work/research_hub_20261016/hub056_integrated_review.json"
   },
   "current_takeover": {
-    "thread_id": "01a1cfbb-9838-7b81-9aa0-4dec5c9de977",
-    "root_count": 56,
-    "app_count": 46,
+    "thread_id": "01a1cff8-8045-7503-9c44-3cf0da9a7cb3",
+    "root_count": 57,
+    "app_count": 47,
     "last_review": "55/45",
     "next_review": "60/50",
-    "receipt": "manifests/nov12_graph_owner_transfer_v056_v057.json"
+    "receipt": "manifests/nov12_graph_owner_transfer_v057_v058.json"
   }
 }

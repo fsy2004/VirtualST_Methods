@@ -1283,3 +1283,110 @@ prediction. This repair closes a concrete learning-to-deployment seam and tells
 us which contrast must be learned to affect the target. Useful contrast learning,
 source generalization and the full original-reading queue remain active; no new
 model fit or efficacy claim follows from the pushforward identity.
+
+
+## V058 H-conditioned joint-state learning and residual-coupled expansion / 2026-11-12
+
+DestVI transfers a cell-type-conditioned expression decoder and infers local
+continuous states from observed spatial RNA. The pinned reproduction code and
+four simulation notebooks make the operative seam explicit: spatial RNA,
+observed library and sometimes neighbor RNA enter the query. The transferable
+operation is a shared state coordinating composition and molecular response.
+For this project the state-selection operation itself must be learned from H.
+The following is a constructed predictive-mixture route, not an assertion that
+these learned states are posterior samples of the original Gamma/Dirichlet law.
+
+Let s_i be the existing normalized image-distribution representation and let
+h_i=psi(s_i,whole-image-context) be a saved deterministic H-only feature map.
+For each finite state m retain row-simplex W_m and positive Theta_m, and define
+f_im=s_i W_m Theta_m. Learn pi_im=softmax_m(a_m^T h_i+b_m). One state index
+selects the complete pair (W_m,Theta_m), giving
+
+    mu_ig = sum_m pi_im f_img.
+
+Do not replace this by (sum pi W)(sum pi Theta): that operation includes
+cross-state products absent from the specified mixture. A new-source activity
+with independent mean1 is integrated as before; no query RNA-derived library
+or learned target-source lookup is supplied. H token duplication with split
+statistical weights still leaves the whole operation unchanged when psi depends
+only on the invariant image measure and declared geometry/context.
+
+Use the patient-weighted masked native risk R=sum_ig d_ig(mu_ig-y_ig)^2,
+with d fixed by the original endpoint and fitting patients. A finite whole-
+learner alternates gate and positive response updates against this same mean
+risk. With r_ig=mu_ig-y_ig and logits l_im, the exact gate derivative is
+
+    dR/dl_im = 2*pi_im sum_g d_ig r_ig (f_img-mu_ig).
+
+Thus dR/da_m=sum_i h_i*dR/dl_im. For fixed gates, define
+D_m=diag(pi_:m)S. The response gradients are
+
+    dR/dW_m = 2 D_m^T (d*r) Theta_m^T,
+    dR/dTheta_m = 2 W_m^T D_m^T (d*r).
+
+Project W rows to their simplex and Theta to the declared nonnegative domain,
+with a positive interior parameterization if the subsequent count law requires
+strict positivity. Compare the complete objective after each finite proposed
+update, using a prospectively bounded line search and optimizer budget. These
+are optimization operations, not a claim of global convergence. An optional
+count-mixture likelihood or RNA teacher changes the objective/information
+contract and must be declared separately; neither is needed to define this
+native-risk learner. Averaging component losses would instead add the
+component-disagreement penalty sum d*Var_m(f_img), changing the estimand's
+training operation. Optimize the deployed mixture mean directly here.
+
+A concrete coupled-contrast proposal is now available. Let r=y-mu and form
+A_m=S^T diag(pi_:m)(d*r). For a parent program in each state, the split
+(w_m/2 +/- t u_m, theta_m +/- t v_m) changes the mean by
+B_i=2 sum_m pi_im (s_i u_m) v_m. The residual correlation is exactly
+
+    <r,B>_d = 2 sum_m u_m^T A_m v_m.
+
+A leading singular-vector pair of A_m supplies a correlated proposal, followed
+by statewise scaling to the explicit parent positivity box. This is a finite
+proposal, not the solution of the constrained rank-one problem. It gives a
+specific way to learn image-participation/molecular-profile contrast from
+remaining fitting error, replacing independent centered perturbations whose
+mean response is zero. When a parent has zero mass/profile entries, the box
+restricts its support; a positive nonlocal branch supplies expansion outside
+that support. Several proposals enter the full coupled Gram quadratic from
+V057, with z=t^2 and all cross terms retained. A common mixture replacement
+lambda and alpha keeps 0<=z_k<=lambda*tau_k^2. Gates and component maps are fixed
+while solving this subproblem; afterwards a whole-branch update recomputes the
+actual objective rather than retaining stale response directions.
+
+Finite operation: initialize from an existing saved positive state/mixture;
+learn the H gate and state factors; compute fitting residual correlations;
+propose bounded coupled splits and positive H-only branches; optimize their
+joint constrained response amplitudes; consolidate/refit accepted structure;
+retain the declared best fitting-selection state under the fixed internal
+selection policy. All opportunity, stopping and group split choices precede a
+real study. No target evaluation observation participates in proposal learning.
+This closes the missing contrast-learning rule at construction level while
+leaving actual input optimization and source generalization to later evidence.
+
+Persist the H preprocessing/psi, gate coefficients, each C_m=W_m Theta_m and
+accepted positive branch/split representation. Query computes sum_m pi_m(H)S(H)C_m.
+Unlike the constant-mass case, one global C=sum pi C_m is insufficient when
+pi depends on H. Full factors/joint states are additionally needed for molecular
+component or count-distribution queries. Point prediction costs O(NVMG) by a
+direct contraction, or O(NM(VR+RG)) using factors; stream states to avoid an
+N-by-M-by-G persistent tensor. This changes the saved-query contract explicitly.
+
+The same-H direct nonlinear predictor and an equally optimized H-gated response
+mixture are essential distinct comparisons. The mere gating/factorization
+form is established mixture-of-experts structure; a substantive contribution
+must arise from the coupled molecular operation and demonstrate useful benefit.
+No new model experiment was performed in deriving this operation.
+
+Source reconciliation: main-result notebook cells20/28/44 aggregate ct0..ct4
+and proportions. These particular outputs do not consume the later mislabeled
+ct_long/allct columns. Supplement plots use specified short-list ct columns.
+The in-place subtype aggregation remains a separate upstream issue. Cached
+notebook outputs and static code do not establish which revision produced a
+published result. Spatial-prior notebook uses50 lambda values from1e3 to1e9,
+while the read supplement specifies a different upper endpoint; preserve both
+versions. Its loop called seed does not set a random seed, KMeans partitions
+are constructed but unused in the shown training, and the held-gene phase
+explicitly fits eta/beta to held genes. These facts guide faithful comparisons,
+not claims that the author's biological findings have been refuted.

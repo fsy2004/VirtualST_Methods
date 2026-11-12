@@ -981,3 +981,85 @@ control remains necessary to establish whether molecular sharing improves
 out-of-patient prediction. Finite adequate fitting, source activity integration,
 representation learning and state-complexity choice remain to be jointly designed
 after all requested original learning. No new experiment is released here.
+
+
+## V057 function-preserving program split and second-order native descent / 2026-11-12
+
+Original learning input: Euler pp34-57 separates amplitude from direction,
+controls error relative to a growing reference, and transfers an operation
+between stages while preserving the hypotheses needed by the next stage.
+The following finite factor operation is our construction, not a transfer of
+Euler blowup or a claim of new factorization theory. It completes a concrete
+escape direction left open by the V056 joint-risk line formula.
+
+Let the saved H-only response be mu=S W Theta, S>=0 fixed fitting-only image
+features, W row-simplex and Theta positive. Replace one column w of W and its
+profile row theta by two columns w/2,w/2 and identical rows theta,theta. The
+response is exactly unchanged for every H, including unseen patients; the
+row sums and positivity constraints are preserved. Duplication alone adds no
+prediction capability in use. Now change the two columns to w/2+t u,w/2-t u,
+and their profiles to theta+t v,theta-t v. Their total contribution is
+
+    (w/2+t u)(theta+t v)+(w/2-t u)(theta-t v)
+      = w theta + 2 t^2 u v,
+    mu(t)=mu0+t^2 B,  B=2(Su)v.
+
+Thus the first derivative of the entire response vanishes at t=0 while a
+structured H-dependent molecular correction appears at second order. With
+patient/observed-entry weights omega>=0, e=Y-mu0, c=<e,B>_omega and
+b=||B||_omega^2, the exact native squared risk is
+
+    R(t)=R0-2c t^2+b t^4.
+
+If c>0, b>0 and a positive feasible interval exists, every sufficiently small
+nonzero t reduces this fitting risk even though a first-order derivative at
+the duplicated state is zero. The segment minimizer is
+
+    t*=min(tau,sqrt(c/b)).
+
+A finite nonnegative bound is tau=min_j:w_j,u_j applicable w_j/(2|u_j|),
+min_g:v_g!=0 theta_g/|v_g|, and an explicit finite cap; rows with u_j=0 impose
+no bound. If w_j=0, require u_j=0. For strict positivity use a fixed fraction
+of the first crossing. Switching v to -v switches c and leaves b and the
+symmetric feasibility bound unchanged. When c=0 this operation cannot reduce
+risk; when b=0 the weighted response is unchanged. These cases follow from
+the actual quadratic response, without a numerical fallback. Floating-point
+implementation must evaluate the complete saved-query response before accepting.
+
+For a proposed u, put a=Su, h_g=sum_n omega_ng e_ng a_n and
+d_g=sum_n omega_ng a_n^2. For fixed t, an unconstrained optimal v is
+v_g=h_g/(2 t^2 d_g) where d_g>0. To construct a direction before selecting t,
+use v_g proportional to h_g/d_g, then apply the exact feasible line operation.
+If d_g=0, h_g=0 and choose v_g=0. The upper envelope of available residual
+alignment for that u is sum_{g:d_g>0} h_g^2/d_g; profiling this expression
+selects a morphology-dependent direction within rows carrying the parent
+program. Masked native weights make this a weighted low-rank approximation
+problem, not automatically an ordinary SVD. Full matrix/native-response scoring
+retains cross-gene and shared-source terms at their actual observation weights.
+
+Finite learner integration: fit an existing feasible state; compute its full
+native residual using fitting patients only; propose occupied-program splits;
+choose u,v by fitting-only residual alignment; select the analytic feasible
+step; recompute the whole risk; retain a split only against its declared state
+complexity cost and subsequent finite optimization. With penalty lambda per
+added program, acceptance requires actual risk reduction greater than lambda;
+otherwise the unsplit state is retained. Source activity or posterior weights
+that change with this proposal must be recomputed: the formula above applies
+to fixed S and the declared deterministic/fixed-mixture response. For a finite
+joint mixture, split within a state and multiply its B by its fixed mass, then
+form risk from the combined response, as in V056. A changed posterior law is
+a separate inference operation, not licensed by this factor identity.
+
+The operation links image-conditioned participation and molecular profile
+contrast through one shared direction. It addresses a representational and
+optimization seam, not independent evidence that the fitted contrasts are true
+cell states. It belongs to the lineage of function-preserving model expansion
+and low-rank residual fitting; closest-original comparisons remain to be read
+before a novelty claim. With fixed S, every resulting mean remains in the
+same direct coefficient class S C with C=W Theta>=0. Consequently an adequately
+optimized unrestricted same-S nonnegative native-risk reference can match or
+beat its unpenalized fitting optimum. Any useful held-patient advantage must
+come from structured sharing, state-complexity selection, or a changed lawful H
+representation, and must survive that strong reference. No new model experiment
+is started. This construction supplies a usable direction/feasibility/step/saved
+response seam for the whole learner while full-source reconstruction continues.

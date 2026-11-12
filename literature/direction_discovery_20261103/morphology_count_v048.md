@@ -1390,3 +1390,89 @@ versions. Its loop called seed does not set a random seed, KMeans partitions
 are constructed but unused in the shown training, and the held-gene phase
 explicitly fits eta/beta to held genes. These facts guide faithful comparisons,
 not claims that the author's biological findings have been refuted.
+
+
+### Source-activity coupling for the V058 predictive learner
+
+The H-gated predictive construction must retain the source-activity correction
+that supplied the earlier invented positive witness. Directly fitting mu to all
+source-specific counts would discard that operation. A complete alternative to
+claiming a Bayesian posterior is a penalized predictive learner with positive
+fitting-source nuisance activity. For a declared scope (none, shared or gene),
+let e_dg be1, e_d, or a fitted e_dg and minimize
+
+    L = sum_ig d_ig (e_d(i),g mu_ig - y_ig)^2
+        + sum_dg kappa_dg (e_dg-1)^2 + Omega(model).
+
+Count masks and patient weights are exactly those in d. kappa>0 is a declared
+fitting-only regularization parameter. For gene scope the exact conditional
+coordinate optimum is
+
+    e_dg = [sum_{i in d} d_ig mu_ig y_ig + kappa_dg]
+           / [sum_{i in d} d_ig mu_ig^2 + kappa_dg].
+
+Nonnegative counts and means make this strictly positive. Shared scope uses
+the corresponding sums across all genes and one penalty per source; none sets
+e=1. An unobserved source-gene coordinate returns1 by the objective itself.
+This is a regularized squared-risk nuisance update, distinct from the original
+Gamma-Poisson posterior/source-scope averaging. Retain the Bayesian operation
+as a separate candidate rather than labeling this coordinate update its sampler.
+
+At fixed activity replace (d*r) in the preceding factor/gate derivatives by
+Q_ig=d_ig e_d(i),g (e_d(i),g mu_ig-y_ig). For contrast proposals with residual
+r=y-e*mu, A_m=S^T diag(pi_:m)(d*e*r), and the Gram matrix uses e*B directions.
+The exact constrained quadratic and positivity bounds therefore remain usable.
+Alternating exact activity updates, finite gate/factor updates and joint split
+amplitudes decreases the same declared penalized fitting objective when each
+accepted block is checked against it. A changed gate requires recomputing both
+the residual and every split response, as before.
+
+Deployment sets the unseen source's activity mean to1 and uses the saved H-only
+mixture; no local outcome can estimate it. Scope/kappa, gate capacity and growth
+selection must be decided by fitting-patient-grouped selection with nuisance
+refitted inside each training fold, not by conditional fitting error alone.
+With only two fitting sources in the fixed setup that selection has limited
+support, but the operation remains concrete. A direct matched-H competitor
+receives the same source-nuisance choices and tuning opportunity. Its removal
+control e=1 isolates the activity operation; constant gates isolate state
+selection; uncoupled splits isolate residual-dependent molecular contrast.
+These specify comparisons for later concentration, not new experiments now.
+
+Source learning also changes the mechanism-analysis operation. For a saved
+molecular program contrast c_g, report its H-predicted value sum_g c_g mu_ig
+and aggregate differences within real patient/source units. Monte Carlo draws
+can estimate a model expectation/integration error but never add biological
+replicates. Continuous state maps, composition maps and orthogonal measurements
+remain distinct evidence channels. The DestVI LN/Tumor source uses varying
+Gamma-draw counts and different negative-log conventions; reproducing those
+operations faithfully is separate from adopting their inferential unit here.
+
+
+### V058 exact overlap geometry for finite molecular expansion
+
+Source: pinned NavierStokes/LocalResidualGrouping.lean removes nonlinear
+cross-label transport using disjoint closed supports on the valid chart;
+ActualBaseResidual.lean then keeps scaled pressure/error tied to the same
+physical base. Transfer the support bookkeeping, not the fluid theorem.
+For our proposed native-response directions B_k define fitting support
+I_k={(i,g):d_ig>0 and e_d(i),g B_k,ig is nonzero}. The quadratic Gram entry
+G_kl=sum_ig d_ig e_d(i),g^2 B_k,ig B_l,ig vanishes when I_k and I_l are disjoint.
+An overlap graph therefore specifies exact off-diagonal contractions. Stream
+only intersecting support blocks; solve the same coupled positive-amplitude
+quadratic, including global mixture constraints. Disconnected Gram blocks do
+not automatically imply independent optimizations when they share lambda or
+a complexity budget. Dense softmax gates usually overlap everywhere, so a
+numerical small value cannot be silently treated as mathematical zero.
+A new branch can instead declare a compact-support H-feature gate and its
+outside-support behavior at construction time; boundaries retain any overlap.
+This supplies an exact computational simplification for genuinely local
+contrast families while preserving the full objective of the whole learner.
+The support graph is model-response geometry, not measured molecular adjacency
+or evidence that two tissue states are independent.
+
+The V058 invented derivative check of gate/W/Theta with source activity gave
+maximum absolute errors2.38e-9,1.19e-9,1.69e-9; the activity normal-equation
+residual was1.78e-15. It used seed405, five invented rows, no real arrays and
+no model fit. Receipt: work/research_hub_20261016/hub058_joint_gradient_check.json.
+These validate the specified local algebra only. Full implementation and real
+source-transfer benefit remain subsequent research steps.

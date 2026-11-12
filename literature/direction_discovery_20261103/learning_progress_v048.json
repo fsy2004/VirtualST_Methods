@@ -8370,6 +8370,86 @@
           "sha256": "a1d42d513bef215c34707bb2e6f155ae307138484d6cb71e4404745b839fa492",
           "reader": "V057",
           "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/BaseFirstPacketChoice.lean",
+          "blob": "325e6886252a2ea245760008214302d993e5e65f",
+          "bytes": 5734,
+          "sha256": "9228a29fbbff5edb1505091f60cb3b01ce00bfc6f9461e2b139feef9f8251fc0",
+          "reader": "V058",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/BaseFirstPacketFrame.lean",
+          "blob": "ec347acac375f67ed53017c69891a0940c1381d4",
+          "bytes": 2401,
+          "sha256": "956ff421b3a046476cb1108011ce44aa235b2e60f5557b22b8b2942f850c9e0c",
+          "reader": "V058",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/BaseFirstPacketScales.lean",
+          "blob": "7391a43ea412aba7ae2035e6cbba49addc016875",
+          "bytes": 5141,
+          "sha256": "703b4e62357dcb58f80ed19d95a43debd6cc027fba754f0b26a9b7b938c189ff",
+          "reader": "V058",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/CompactCurlBounds.lean",
+          "blob": "680f9817ceea08af2d0ccd7b72c6962b7b04e82e",
+          "bytes": 1308,
+          "sha256": "d28436371730e0d4665d05871c522d72057922f2ff0fd2ebff2222cb75495aa4",
+          "reader": "V058",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/ActualBaseResidual.lean",
+          "blob": "8ba2595761cc1387bac81d0af6fddec2ac606a38",
+          "bytes": 49916,
+          "sha256": "f09e02e5df8a28cf4b8b020088fd92cfae40f3d356f116fbda89a5d1fa68e765",
+          "reader": "V058",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/LocalResidualGrouping.lean",
+          "blob": "ea5ea01af6401ae178af1eeca6df4e0c94dc8e3f",
+          "bytes": 20250,
+          "sha256": "d09727062da141a299743d7337a3a217f3ede082c61a4989c593365dcdb7f744",
+          "reader": "V058",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/CompactSmoothBounds.lean",
+          "bytes": 2041,
+          "blob": "37eb7afe989cddb93a3332c633a33c9307bfe2de",
+          "sha256": "f558951633a0569d06fbdced9bec6e0885ec69d0f3b2960c343dfe41652173b4",
+          "reader": "V058",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/CurlTimeDerivative.lean",
+          "bytes": 9638,
+          "blob": "d6bf79ade6915c6d429ab785a78e7348760ee856",
+          "sha256": "394a030c1f55288baddbd61b6c9ab648265e9981ebcb9bb6babb3aaee128edbb",
+          "reader": "V058",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/BaseFirstPacketEvolution.lean",
+          "bytes": 7429,
+          "blob": "3283db45efdd02118df4a07fbbf5eb58c0974eca",
+          "sha256": "4412ae52a75fdb99b9438866f2cd9c1c11a530ee13f5809851ed452497895c5a",
+          "reader": "V058",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/AxisymmetricResidualGrouping.lean",
+          "bytes": 14997,
+          "blob": "a0526ffa68e2703b3839888f0edf81f7b4fa7574",
+          "sha256": "655bbbab367234f72c289b1801f9ee8d6afaacb15274f9f554722957cf9f5b03",
+          "reader": "V058",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
         }
       ],
       "execution": "NONE",
@@ -8414,11 +8494,14 @@
         "V057 next12files fully read: varying-horizon packet contradiction, uniform transported compact curl, initial-H3 to pointwise-curl convergence, maximal field consistency, Gaussian-based whole-space logarithmic gradient and BKM reduction/extended integral, local comparison identification, finite-energy truncations and compact-curl spatial-jet recovery. These explicitly instantiate some previous abstract obligations; lower producer imports remain unread.",
         "V057 next12 full source reads: recursive concrete forward/joined packet succession, literal initial tail series, local Cauchy evolution, supremal lifespan, Gaussian logarithmic estimate and coordinate recovery, logarithmic Gronwall, actual continuation/stability, no-incoming-vorticity escape-volume bound, truncation interface and square-time smoothness. NoIncomingVorticity bounds positive-volume escaping endpoints by energy*T^2/(R-K0)^2, then continuity removes null exceptional support; it does not assume globally bounded original trajectories.",
         "V057 next8 fully read: concrete base stage plus forward/joined same-correction successors preserve low bounds and renewed frame; actual activation gradient grows. FiniteEnergyTruncation explicitly constructs radial potential/curl cutoff with radius-independent energy cost; FlowEscapeBound derives displacement action via Cauchy-Schwarz, measure-preserving Fubini and Markov bound. Gaussian elliptic middle heat scales plus optimized cutoff produce logarithmic bound. Lower imported producers remain open.",
-        "V057 next10 full sources: Stage source-only invariant, literal seed packet, explicit history/forward inputs, finite cumulative pressure/initial/renewal costs, restricted physical bounds, same-selected-correction low bounds, center-derived frame renewal, literal high+mean initial trace, radial-homotopy L2 norm<=2 via t=r^2 Jacobian cancellation, Gaussian high-scale remainder. Same correction identity connects all downstream conclusions; imported core factories remain open."
+        "V057 next10 full sources: Stage source-only invariant, literal seed packet, explicit history/forward inputs, finite cumulative pressure/initial/renewal costs, restricted physical bounds, same-selected-correction low bounds, center-derived frame renewal, literal high+mean initial trace, radial-homotopy L2 norm<=2 via t=r^2 Jacobian cancellation, Gaussian high-scale remainder. Same correction identity connects all downstream conclusions; imported core factories remain open.",
+        "V058 fully read6additional pinned files: Euler BaseFirstPacketChoice/Frame/Scales/CompactCurlBounds; Navier ActualBaseResidual andLocalResidualGrouping. First-scale guards construct one common eventual parameter satisfying all finite bounds; no finite numerical threshold computed.",
+        "LocalResidualGrouping removes nonlinear cross-label transports only under disjoint closed supports intersected with the valid chart, then reconstructs wave+mean-axisymmetric alias+total error. ActualBaseResidual derives residual scaling on entire free auxiliary lift and coherently transfers pressure/error of the same physical base. These are scoped formal-source reads, not Lean replay or independent theorem certification.",
+        "V058 additionally read CompactSmoothBounds, CurlTimeDerivative, BaseFirstPacketEvolution and AxisymmetricResidualGrouping completely. Local jointC2 supports curl/time commutation; compactness plus joint smoothness includes time-zero bounds. Independent axisymmetric alias shifts mean and excluded error with exact cancellation in full residual, leaving nonconstant component unchanged. No Lean execution."
       ],
       "next": "Continue pinned Euler formal source dependencies, refresh their import frontier, and integrate relative-error geometry into the whole H-only molecular response learner; complete remaining requested originals before new model experiments.",
       "formal_code_intake": "work\\research_hub_20261016\\nov08_deep\\openai_navier\\code_intake.json",
-      "formal_code_acquired_count": 118,
+      "formal_code_acquired_count": 128,
       "formal_dependency_status": "OPEN; direct imports acquired, lower transitive closure and proof bodies remain",
       "formal_code_partial": [],
       "dependency_frontier": "work\\research_hub_20261016\\nov08_deep\\openai_navier\\code_dependency_frontier.json",
@@ -9213,7 +9296,7 @@
         99,
         101
       ],
-      "status": "27SOURCEFILES_4NOTEBOOKSOURCES_5MAINFIGURES_SUPPLEMENT_AND_WORKBOOK_SCOPED_READ",
+      "status": "27SOURCEFILES_16NOTEBOOK_SOURCE_BODIES_5MAINFIGURES_SUPPLEMENT_AND_WORKBOOK_SCOPED_READ",
       "main_body": "Inherited V048 full main narrative/OnlineMethods and pinned mrdeconv/destvi code already read; do not restart",
       "observations": [
         "Notes1-9 and complete analysis reports read; all63image-containing pages plus math pages51/53/66/67/68 visually inspected. All31supplement figures covered. Main5figure pixels and supplementary workbook remain open.",
@@ -9230,9 +9313,16 @@
         "Original baseline wrappers use measured spatial RNA: RCTD full deconvolution, Seurat SCT/CCA transfer, SPOTlight marker-seeded nsNMF, cell2location 10000iterations with cells_per_spot8/factors9/groups5, Stereoscope two-stage count fitting. Shell drivers include commented fit calls with active evaluation calls and overwritten experiment paths; they are historical orchestration snippets rather than a fresh complete benchmark replay.",
         "Main5figure pixels read. SupplementTable6 maps serial sections3/4/5 at20/30/60 micrometers fromSection2 within tumor sample1, andSectionA tosample2; serial sections are not extra independent biological samples.",
         "Main results notebook cells20/28/44 aggregate ct0..ct4/proportions, so later ct_long/allct label displacement does not directly affect those plotted aggregates. Separate in-place proportion mutation remains upstream. No published ranking error inferred.",
-        "Spatial-prior notebook full source read:50lambdas1e3..1e9 differs from supplement endpoint; seed loop does not set RNG; computed spatial KMeans partitions unused; gene-CV second phase fits eta/beta to test_mask. Preserve version and estimand distinctions."
+        "Spatial-prior notebook full source read:50lambdas1e3..1e9 differs from supplement endpoint; seed loop does not set RNG; computed spatial KMeans partitions unused; gene-CV second phase fits eta/beta to test_mask. Preserve version and estimand distinctions.",
+        "LN notebook all110source cells read. Genes selected by scRNA SeuratV3 HVG2000 then spatial intersection; count layers retained. Bcell/monocyte state analyses threshold inferred proportions0.2/0.03; generated Gamma draws are flattened for KS tests, not independent patients. CSV neglogpval is -natural-log(p), recovered by exp(-value); displayed volcano uses -log10(BH-adjusted p).",
+        "LN stored source includes incomplete B-cell data= expression atcell52 and hs versus hs_mono reuse atcells82/83. Train/run_DE flags defaultFalse and load saved objects; source static reading does not establish fresh sequential replay.",
+        "Tumor notebook all126source cells read. Its DE outputs atcells81/104 use -log10(p), unlike LN natural-log output; cell104 dormant load branch uses exp(-value), so log convention must be retained per artifact. Main macrophage DE selects imputed hypoxia>4.8 and samples361control indices with default replacement, then3Gamma draws per selected spot. These are model-derived spatial contrasts, not patient replication.",
+        "Tumor imaging comparison cells110-125 correlates four regions plus whole-Tissue aggregate; the fifth is not independent of constituent tissue. NK table drops indexed rows2/5 and replaces row0 counts with means. Spatial section display labels Tumor-1/2 need supplement sample mapping rather than automatic biological-independence assumptions.",
+        "All16original notebook code/markdown bodies now read at pinned commit; outputs remain separately incomplete. LN preprocessing imports totalVI lymph/spleen reference annotations, scVI/scANVI and manual cluster curation, then restricts nova batches; lowquality BC spatial lymph node is removed before4000..50000count filtering.",
+        "Embryo notebook pools the same scRNA cells into synthetic spatial observations with0.1binomial thinning, plus a fivefold non-neuronal reweighting; reference is exported before aggregation. RtC is row*column*slide suffix, a noninjective product rather than a tuple key. Actual collisions unverified without data; no independent split is supplied in the shown preparation.",
+        "Liver notebook replaces its earlier GSE84498reference with TabulaMurisSenis and retains hepatocyte/Kupffer/endothelial types; exploratory l1_scalar outcomes and marker subsets are recorded. Rare-cell scoring uses Seurat labels OR observed marker positivity, not orthogonal truth. RCTD export follows log normalization of X whereas DestVI explicitly uses preserved counts; source boundary requires a corrected common-count adapter for any new fair reproduction."
       ],
-      "next": "Read remaining12original DestVI notebooks, including LN/Tumor deconvolution and preprocessing; inspect stored notebook outputs at explicit scope. Continue remaining original theory/company workflow sources and Euler/Navier imports; integrate V058 H-gated joint-state residual contrast with whole operation before experiments.",
+      "next": "Inspect original saved notebook text/figure outputs at exact scope; continue remaining primary theoretical/company materials and Euler/Navier import dependencies. H-gated joint-state and source-activity construction remains open; no model experiments.",
       "code_intake": "work\\research_hub_20261016\\nov08_deep\\destvi\\code_intake.json",
       "code_commit": "74c198ac78075a62380b6311a50da33b7e2506f4",
       "code_acquired": 27,
@@ -9518,11 +9608,165 @@
           "stored_text_outputs": "PARTIAL_READ",
           "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
         }
-      ]
+      ],
+      "notebooks_remaining_v058": [
+        {
+          "path": "embryo/exploration.ipynb",
+          "bytes": 2929241,
+          "blob": "5274f6a77340a7f7d0de32743e7d675ad1f9c0b1",
+          "sha256": "3932c12bf3132df9f4ed9b5a77e8cc891f06eea9250fb2a4478b037f4fcb02db",
+          "cells": 45,
+          "status": "ALL45CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
+          "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\embryo\\exploration.ipynb",
+          "reader": "V058",
+          "stored_text_outputs": "NOT_READ",
+          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+        },
+        {
+          "path": "embryo/open file.ipynb",
+          "bytes": 5833,
+          "blob": "ca579f811c95fe043721f6d2b9445a3ca69d81ff",
+          "sha256": "0b3786aa00c5eb586fa5cde425ca793c7289cfd6a19157438e9b994afad88101",
+          "cells": 10,
+          "status": "ALL10CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
+          "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\embryo\\open file.ipynb",
+          "reader": "V058",
+          "stored_text_outputs": "NOT_READ",
+          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+        },
+        {
+          "path": "lymph_node/deconvolution/DestVI-LN.ipynb",
+          "bytes": 11309810,
+          "blob": "05213eaf72dccc68beca9e27b204c004a9d0165f",
+          "sha256": "86fb38b2038528e3d00b0520cc53bbf0ac539f97cd06077e734c31af89c5593c",
+          "cells": 110,
+          "status": "ALL110CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
+          "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\lymph_node\\deconvolution\\DestVI-LN.ipynb",
+          "reader": "V058",
+          "stored_text_outputs": "NOT_READ",
+          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+        },
+        {
+          "path": "lymph_node/nova/Step1: annotation nova-seq run with totalVI data.ipynb",
+          "bytes": 1112100,
+          "blob": "3b3e726abfae2832d3c17422883a50cb2e9fecfb",
+          "sha256": "195f77bb91b9da96a25baad8e08bd1c3d5732bf549a0bc76a87838978e2913c2",
+          "cells": 45,
+          "status": "ALL45CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
+          "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\lymph_node\\nova\\Step1_ annotation nova-seq run with totalVI data.ipynb",
+          "reader": "V058",
+          "stored_text_outputs": "NOT_READ",
+          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+        },
+        {
+          "path": "lymph_node/nova/Step2: annotation curation and filtering for our nova data.ipynb",
+          "bytes": 1537189,
+          "blob": "793b144f78bd8bf7cc51520abf3f58e0bef36969",
+          "sha256": "1ab1c8585eee37a664ff3c85a5d2f17d8c9426c80391e0ffbd3158cd3e830349",
+          "cells": 34,
+          "status": "ALL34CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
+          "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\lymph_node\\nova\\Step2_ annotation curation and filtering for our nova data.ipynb",
+          "reader": "V058",
+          "stored_text_outputs": "NOT_READ",
+          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+        },
+        {
+          "path": "lymph_node/nova/Step3: further clustering.ipynb",
+          "bytes": 686872,
+          "blob": "773411bedff3fcab8c3ba3656dbde28a4b06d428",
+          "sha256": "57a32b819c0f5cf393785b7f64743832a1bebacbc3c1f4a0aa11564efabcdefc",
+          "cells": 16,
+          "status": "ALL16CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
+          "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\lymph_node\\nova\\Step3_ further clustering.ipynb",
+          "reader": "V058",
+          "stored_text_outputs": "NOT_READ",
+          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+        },
+        {
+          "path": "lymph_node/spatial/Step 4:joint_analysis.ipynb",
+          "bytes": 2008973,
+          "blob": "53002a6bdede04846d8c86b5d50847e3ef610bc0",
+          "sha256": "d48efdb70f1e4ecf3d0c78f87bc45706f9e4a81f5900486ec81675bb842e04c4",
+          "cells": 51,
+          "status": "ALL51CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
+          "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\lymph_node\\spatial\\Step 4_joint_analysis.ipynb",
+          "reader": "V058",
+          "stored_text_outputs": "NOT_READ",
+          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+        },
+        {
+          "path": "scope-seq-liver/open_data_liver.ipynb",
+          "bytes": 4900571,
+          "blob": "6f2f7eb6589c8e6c192371f8697bf33b8495de05",
+          "sha256": "537e3d80da9fcdf97adb6303ae03ff34cb43366dfa7479356fbe578f656d244f",
+          "cells": 83,
+          "status": "ALL83CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
+          "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\scope-seq-liver\\open_data_liver.ipynb",
+          "reader": "V058",
+          "stored_text_outputs": "NOT_READ",
+          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+        },
+        {
+          "path": "simulations/DE investigation.ipynb",
+          "bytes": 356345,
+          "blob": "63a93b9bd34fc48c4f222de3a711249d5420719e",
+          "sha256": "310db277f6533ec91801179b97cbbe8509158f6363f5cf51d7ffcd21edcf46a5",
+          "cells": 37,
+          "status": "ALL37CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
+          "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\simulations\\DE investigation.ipynb",
+          "reader": "V058",
+          "stored_text_outputs": "NOT_READ",
+          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+        },
+        {
+          "path": "tumor/deconvolution/DestVI-Tumor.ipynb",
+          "bytes": 10720488,
+          "blob": "17b74626fe6ab3efddd0c5851cf3acbb745dd48b",
+          "sha256": "180ec4e82e5046a1f10caa6f70484ab6c79175fbabd8e7767eae0addeae8dd78",
+          "cells": 126,
+          "status": "ALL126CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
+          "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\tumor\\deconvolution\\DestVI-Tumor.ipynb",
+          "reader": "V058",
+          "stored_text_outputs": "NOT_READ",
+          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+        },
+        {
+          "path": "tumor/sc/step1:annotating-scRNA-seq-data.ipynb",
+          "bytes": 1027805,
+          "blob": "179c5255ef95ed6269a7b12fde62449c627ce048",
+          "sha256": "748dce801cdf905093d00382b1921a81a2cb4c41ce5f0619847893aec2fc0cbc",
+          "cells": 39,
+          "status": "ALL39CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
+          "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\tumor\\sc\\step1_annotating-scRNA-seq-data.ipynb",
+          "reader": "V058",
+          "stored_text_outputs": "NOT_READ",
+          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+        },
+        {
+          "path": "tumor/spatial/step2:spatial-preprocessing.ipynb",
+          "bytes": 2931980,
+          "blob": "5aaa34792b46919a9195b908b696cfcbde1cc34b",
+          "sha256": "45f3bbc37c8c0920bc729f4ea0cd217a584606c9fce7a27af471ab4a5749ced2",
+          "cells": 46,
+          "status": "ALL46CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
+          "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\tumor\\spatial\\step2_spatial-preprocessing.ipynb",
+          "reader": "V058",
+          "stored_text_outputs": "NOT_READ",
+          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+        }
+      ],
+      "notebook_source_total_read": 16,
+      "construction_update": {
+        "path": "literature/direction_discovery_20261103/morphology_count_v048.md",
+        "scope": "H-only gate, coupled response gradient/residual split, exact regularized fitting-source activity update and deployment",
+        "check": "work/research_hub_20261016/hub058_joint_gradient_check.json",
+        "check_type": "INVENTED_ALGEBRA_NOT_REAL_EFFICACY",
+        "max_gradient_error": 2.376829733030661e-09
+      }
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Read remaining12original DestVI notebooks, including LN/Tumor deconvolution and preprocessing; inspect stored notebook outputs at explicit scope. Continue remaining original theory/company workflow sources and Euler/Navier imports; integrate V058 H-gated joint-state residual contrast with whole operation before experiments.",
+  "next": "Inspect original saved notebook text/figure outputs at exact scope; continue remaining primary theoretical/company materials and Euler/Navier import dependencies. H-gated joint-state and source-activity construction remains open; no model experiments.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "V058",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

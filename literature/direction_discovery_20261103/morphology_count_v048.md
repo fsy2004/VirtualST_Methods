@@ -750,3 +750,90 @@ H-conditioned moment-denoising transfer. CountsDiff's RNA imputation, validation
 labels and scVI evaluation representation are not deployment inputs to this H-only
 operation. The learning algorithm and whole-source synthesis remain open; no new
 model experiment is released by these derivations.
+
+
+### V055 categorical-state integration and observation scale / 2026-11-12
+
+The pinned HI-VAE comparison uses a most-probable categorical state and latent
+mean at inference. A source-inspired repair for our H-only molecular operation
+is a finite mixture sum over state s and integration within state:
+
+    mu_g(H) = sum_s pi_s(H) integral lambda_g(z,s,H) q(dz|s,H).
+
+Keep state probabilities in the saved H-only operator. For a two-state example
+with probabilities(.6,.4) and native means(0,10), the integrated point is4 while
+the modal-state point is0; conditional squared-risk excess is16. For softplus
+decoding, substituting a Gaussian latent mean also differs from integrating the
+convex decoder. This is an analytical comparison of inference operations, not
+a measured gain or an independent reproduction of the HI-VAE paper. The useful
+next design is finite state summation with shared within-state molecular response
+integration, fitted with patient-weighted native-risk and a compatible joint law.
+
+Preserve native observation scale throughout fitting and query: masked RNA may
+not enter a normalization denominator before masking, and an inverse transform
+must match its forward map. Under H-only deployment any exposure/scale entering
+the operator must be observable from lawful H/geometry or learned and integrated
+from fitting information, not recovered from held RNA totals. This joins the
+state-integration design to the actual capture observation contract.
+
+
+### V055 finite-step state-preserving categorical/count bridge
+
+The ReMDM baseline in the pinned CountsDiff repository fills every masked target
+before remasking. For a fixed clean category C, let alpha_t be the probability
+that the current token is visible. Suppose a visible token is remasked with
+probability sigma, and a masked token is revealed with probability rho. Matching
+the desired visible marginal alpha_s requires
+
+    alpha_s = alpha_t*(1-sigma) + (1-alpha_t)*rho,
+    rho = (alpha_s-(1-sigma)*alpha_t)/(1-alpha_t).
+
+For alpha_t<1 and increasing visibility alpha_s>=alpha_t, admissibility requires
+0<=sigma<=min(1,(1-alpha_s)/alpha_t), with the alpha_t=0 case rho=alpha_s.
+At a fully visible endpoint handle the deterministic endpoint directly. Filling
+all masks and remasking everything independently gives visibility1-sigma, so
+it matches the requested next level only when sigma=1-alpha_s. This is an exact
+one-step marginal calculation; it does not measure the baseline's empirical loss.
+
+A constructive shared-state bridge samples latent molecular state Z conditional
+on H and the current corrupted state, then samples clean categories/counts jointly
+conditional on Z and the observation. Apply the above categorical bridge or the
+previous binomial count bridge conditional on that clean state. Marginalizing
+this joint posterior preserves dependencies and the intended finite-step law
+when the assumed forward model and posterior are exact. Approximate posterior
+learning creates a separate error term. For multiple coordinates, using independent
+marginal category predictions generally discards shared-state covariance.
+
+This offers two coupled operations: a posterior bridge for coherent stochastic
+molecular profiles, and joint-state integration for the native-MSE point output.
+The learning problem must identify shared state using fitting-only information;
+H-only deployment marginalizes that state without test RNA or RNA-derived labels.
+Next integrate this transition with the existing positive-profile/state dictionary
+and patient-weighted native-risk objective after the remaining original learning.
+
+
+### V055 native moment and measure-weighted attention repairs
+
+With retained exposure L fixed by lawful conditioning C and c>0, squared error
+on U=log(1+cY/L) estimates E[U|C]. Inverting that mean yields
+(L/c)*(exp(E[U|C])-1), whereas native squared error requires
+(L/c)*(E[exp(U)|C]-1). Jensen gives a downward gap unless U is conditionally
+constant. With L=c=1 and Y equiprobably0or2, the inverse-log mean is sqrt(3)-1
+while the native mean is1. A useful correction is to learn the native conditional
+moment directly or integrate exp(U) under the fitted joint state, including
+exposure if it is latent. A variance-only lognormal correction is exact only
+under the corresponding conditional Gaussian assumption.
+
+For positive random-feature attention, zeroing an absent raw key does not remove
+it because phi(0)>0. Use measure weights a_i directly after feature mapping:
+
+    response(q) = phi(q)^T sum_i a_i phi(k_i) v_i
+                  / (phi(q)^T sum_i a_i phi(k_i)).
+
+Absent/padded atoms have a_i=0; splitting one atom into identical copies with
+weights summing to its old weight preserves numerator and denominator exactly.
+This aligns the computational context operation with the tissue measure already
+constructed in this document. Conditions on a positive denominator and finite
+feature approximation remain part of the actual operator contract. These are
+analytical repairs and design inputs; the complete learning integration remains
+open pending the requested full original-source learning.

@@ -5572,7 +5572,7 @@
       "id": "countsdiff2026_full_paper_partial_code",
       "reader": "V054",
       "date": "2026-11-11",
-      "status": "PMLR_FULL_TEXT_ALL_FIGURES_READ_CODE_17_OF_81_ACQUIRED_FILES_READ_NO_EXECUTION",
+      "status": "PMLR_FULL_TEXT_ALL11FIGURES_AND88SELECTED_SOURCE_CONFIG_NOTEBOOK_FILES_READ_NO_EXECUTION",
       "lineage": {
         "arxiv": "2604.03779v2, 2026-06-04, metadata verified",
         "publication": "PMLR306:114123-114161, ICML2026",
@@ -5648,8 +5648,8 @@
       "repo": "https://github.com/rsoatto/countsdiff",
       "commit": "8978cea09702419ed1fe2dd474d510c2b00618d4",
       "code_intake": "work/research_hub_20261016/nov08_deep/countsdiff/code_intake.json",
-      "acquired_files": 81,
-      "acquired_bytes": 698107,
+      "acquired_files": 88,
+      "acquired_bytes": 16415685,
       "files_full_read": [
         {
           "path": "README.md",
@@ -5774,6 +5774,645 @@
           "sha256": "8d514ea653726dbc21eacd148c8492701a20e29488dde18276f2d42a184461ed",
           "reader": "V055",
           "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "scripts/eval_inference.py",
+          "blob": "fc49333dde2ab561a305baf923bb9ab9c064c912",
+          "bytes": 13791,
+          "sha256": "95d636f38ef1d0a18169db96a03bf5f971f3b28b0aa505b2fb64730ece17f603",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "src/countsdiff/utils/tracking.py",
+          "blob": "389c053bbb79a576247b2470010f393425dff503",
+          "bytes": 12654,
+          "sha256": "fe5592085894f5592c5f8d85b2a7fddbcd6327efe0fce5e3f2cdfef500ad81b6",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "scripts/generate_multiple_imputation.py",
+          "blob": "2ec731035a89ad613d61fa5a4aaf5bfa441f3c04",
+          "bytes": 49624,
+          "sha256": "aaf7726643b84a6709e0bd09110abe577ed5eb3b797c2b7b6c47e6d6030fe5c1",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "scripts/build_paper_tables.py",
+          "blob": "16d0d9e19467e43777511d3dbc647ba7c5e016c4",
+          "bytes": 14211,
+          "sha256": "fffcecd3b5247366f7028e686bb3b2bb16dddbc1c13f2c68d2dc6ef0c156ba20",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/MAGIC/magic_wrapper.py",
+          "blob": "026b3107ebc0dc05e463395e9a07d9169cf87d29",
+          "bytes": 3274,
+          "sha256": "a83f3d97122be12b71518b25849eeaad4c8f168d3fb9618ef2a4fa1dda5953c0",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/ForestDiff/forestdiff.py",
+          "blob": "ad58a854ff6f46c0ef38345287bca53d13a18182",
+          "bytes": 2299,
+          "sha256": "61cf94e966805e2b116225f521a4481590bdfc508d2c4002be5ef5db5259fcb5",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/GAIN/gain_wrapper.py",
+          "blob": "ca7e9423d268c9ead727ca69e97e799614330821",
+          "bytes": 5232,
+          "sha256": "e49949e69a816b167ab69350f64e2da8f42dfe4d041199c14c9006605733d82e",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/HIVAE_pytorch/hivae.py",
+          "blob": "29f8ddcacdc748f3f898a7c6f5dc2096035c1b0b",
+          "bytes": 9231,
+          "sha256": "f6c423b251cfcce32c8ef97f09211993c3b5a3946c404637b5030e82b5ff738c",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/GAIN/gain.py",
+          "blob": "656c6e9b5c110cc3c7d02d394bb81389c1690add",
+          "bytes": 6067,
+          "sha256": "5d963be66a5a23a48b6ed5c1b1ce1e450865389a8c59c8e8e75c0e62d4fbb581",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/GAIN/utils.py",
+          "blob": "d4c09a16401bf37afb486c456d4ed30dc6799cb2",
+          "bytes": 5548,
+          "sha256": "efa572375133883ee16f75eea0055344455e189a7e177558900bc5ac8598c740",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/ReMDM/remdm.py",
+          "blob": "9d29062252fc973d7c0968b1c9537937f7fc7172",
+          "bytes": 33756,
+          "sha256": "dcc3fa31c5ecaf893f8be79b5163112edd5f3d320ab3f6dcd4fa0d8eb67c621a",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "scripts/train_remdm.py",
+          "blob": "884845a81a108a3d7f947d61acd260bc0f38d3c7",
+          "bytes": 2683,
+          "sha256": "b1ba7840271637f64c229b7bf8859b1bf6b77296959e8deb992946c5991c33dc",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "configs/celeba.yaml",
+          "blob": "5f6ebba1ce3fa1d24fe3fbd6fa586536dacfe40e",
+          "bytes": 1381,
+          "sha256": "065ae6589d1b5b8f87ed53352bea17623751a5ecc3a2a86354623ca0aeaee89f",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "configs/celeba_old.yaml",
+          "blob": "f8f5b5f9d808729e39f28ff056fcc55df7a534e7",
+          "bytes": 1328,
+          "sha256": "f1be9ccf105442421ddc732d633e07358f9bcb441bf6a8696fae50b9049ea779",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "configs/cifar10_binomial_jump.yaml",
+          "blob": "6070ef65ded8eb7e8b61047b3269273c52d8a0b6",
+          "bytes": 2318,
+          "sha256": "ca0bef26af7f21da0d6dcb120079b3a114a2caaa3b0bc36d6f0e80483eb3e38b",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "configs/cifar10_continuous_fi.yaml",
+          "blob": "8fc956383cb7a80084dee646161e34d78a18293e",
+          "bytes": 2020,
+          "sha256": "052d423a716718fb67ca663a2de6bd2376afb73108cb0c09817cf5b2e2f4aa2d",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "configs/cifar10_cosine.yaml",
+          "blob": "c75398a4026a83138027addbfcc0e85b63b3050c",
+          "bytes": 1947,
+          "sha256": "1845faeb7c8b5087dcf8819dd101706a6e5e31208e22f6e2261e55d6c5b4bfa0",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "configs/cifar10_jump.yaml",
+          "blob": "2533af22f4206f24b8a672d1fa42b9feb8856560",
+          "bytes": 2417,
+          "sha256": "1b754c8d5aa3377f71cfd796a315c75e413dc26aa68d21090c5ae779869b3479",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "configs/cifar10_legacy_blackout.yaml",
+          "blob": "a323484a20a9d5d8218b1e9f30ecbcfb13067f70",
+          "bytes": 1174,
+          "sha256": "5ac51abe5ca85e81f3b65bb4f04a9efabd3fb4deb860f8344f18820c3454478a",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "configs/cifar10_old.yaml",
+          "blob": "f764fd13738442946e49c92d00d0530be4ee518a",
+          "bytes": 2005,
+          "sha256": "d36d1b3445702c5fade9d4e2bc5d5e8f57e9db226f86d37f2a915b75800a0d9f",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "configs/cifar10_unconditional.yaml",
+          "blob": "e5302dda7fac8fddf33ad4426593c4da7dbd8b30",
+          "bytes": 1953,
+          "sha256": "5d714394ed93bf1654fa4711f9368f4671385208cadc78e8e88f68ce6c7c6afe",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/MAGIC/magic_eval.ipynb",
+          "blob": "72aa752647c6cd0546219bab629ce9e56b193cf8",
+          "bytes": 4565,
+          "sha256": "47f91ce6e3c34d08e807ec12769d4ec4c767278aebec918272551d55609aaffd",
+          "reader": "V055",
+          "read_status": "ALL_CELLS_AND_SAVED_TEXT_OUTPUTS_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/MAGIC/magic_tutorial.ipynb",
+          "blob": "94d4d6f39199621dea2dcfdfd3dfcaeab5afd519",
+          "bytes": 3314,
+          "sha256": "d6aea7b85d8eda20d56213c06cb5cb352d54dd6060697630349b9c4b225aea2e",
+          "reader": "V055",
+          "read_status": "ALL_CELLS_AND_SAVED_TEXT_OUTPUTS_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/scIDPMs/imputation_eval.ipynb",
+          "blob": "40132c540932a5d266b2db239afef73afe44a906",
+          "bytes": 10282,
+          "sha256": "a1d80820d23512e41479a83300e143e16f21d5ff712f9cd895e49709d29e70ed",
+          "reader": "V055",
+          "read_status": "ALL_CELLS_AND_SAVED_TEXT_OUTPUTS_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "src/countsdiff/data/masking.ipynb",
+          "blob": "f6aa6a14d826a550314ab01be9aa3a6974b11c01",
+          "bytes": 7903,
+          "sha256": "c6b090f8165d30b79c165613ed7d4e2bdd41877ffbbe1a16f3aab4cf70cb73ab",
+          "reader": "V055",
+          "read_status": "ALL_CELLS_AND_SAVED_TEXT_OUTPUTS_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "scripts/eval_inference_pool.py",
+          "blob": "6650de0f25c8ff489f2426f16d698386214d34bb",
+          "bytes": 29410,
+          "sha256": "68d3587fb6456c363b19ba71939c99f81eabb25452a72c1c9cf784b55f48f1ca",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "scripts/sweep_countsdiff_pool.py",
+          "blob": "c8b288af95677d3c846404993ebf998681d9df7d",
+          "bytes": 43965,
+          "sha256": "6c02b2d6d8f9cde5d1ee53364f035263c976aa8ea3da17eaae18bbfbbe811700",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "scripts/sweep_remdm_pool.py",
+          "blob": "a8f08658a11f15d4737c4b576a3c744923b3132a",
+          "bytes": 42087,
+          "sha256": "19be62e3dd0c88a4fb805c128fd51306e6b9aa64fc0f082ab54f72e94707dbfd",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/scIDPMs/data_utils.py",
+          "blob": "076dd3ce28a6deca32dd8088c67de774bb798327",
+          "bytes": 8350,
+          "sha256": "2be0000bdac5bb922df40874256faad0e1991fe6961f008112350aeb71151e4a",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/scIDPMs/scidpm_wrapper.py",
+          "blob": "c0addc4fd9ddbe201a0ce79ac840416b0c180ea9",
+          "bytes": 1956,
+          "sha256": "8160a5e065c3229a9b1e249e1984e73975d2ab23d8af0d62265ba90a059d7678",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/scIDPMs/impute_data.py",
+          "blob": "c02d81e0bc75b1f9dc23cf79330837085fca34e3",
+          "bytes": 2394,
+          "sha256": "35e5e6ca16f252bd87849c6d1408f21456440acec9cab36ed2397542990a86ce",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/scIDPMs/default.yaml",
+          "blob": "2ee337a04e726f88f1c98596ff63029eed9bfb27",
+          "bytes": 352,
+          "sha256": "75581f211d5ca6c27a17c69bd00e1c3a057ee694d08d8f6a97a8460701460246",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/scIDPMs/main_model_table.py",
+          "blob": "71181467ffe117bd50b8c0d2363bd1ca4d1f9338",
+          "bytes": 12004,
+          "sha256": "d87d85b11402c10469dd40737df6fcb5876e6ffdfb06ecd78fdec3e0ad8d63de",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/scIDPMs/scIDPMs.py",
+          "blob": "38217f35a630a3a82bc7b87f6e3640c3f5592630",
+          "bytes": 7339,
+          "sha256": "ddf8f98cbf74d16b8baeadc00184bc838143cb4c1515b82e7c45428d06ad938a",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/scIDPMs/train_model.py",
+          "blob": "77e3da9a93cabac8607921b0f141b513d54cbf18",
+          "bytes": 4062,
+          "sha256": "d41e11a4e1996093c85928725a4f622684dedbfe16919f02cf57d97a94fe5170",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/scIDPMs/utils_table.py",
+          "blob": "751809f5c1deea889389a4bd2d4cd0e6d4b5beb3",
+          "bytes": 9441,
+          "sha256": "ec386eec39f67a73c2f18fe2059362739379ddab53d159999730641dc7d06e4b",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/scGPT/run_scgpt_imputation.py",
+          "blob": "1f4d7addb5393f139b415a2c47419efe6c5ba917",
+          "bytes": 34074,
+          "sha256": "f6c2e82b5a09a3d470df996ade815f5e9d0460d1847936f96c387a82a4c04baa",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/scGPT/impute_scgpt.py",
+          "blob": "e2baf2231e502857936dd81faf2206c31a4bd285",
+          "bytes": 4194,
+          "sha256": "53ac45e736f93cb07cc8b0c0fc4f4ddb88e61b563ca8c26303d5804e9810ec1a",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/scGPT/train_scgpt.py",
+          "blob": "a631694cb61dbff469f3359a6fffbcc7cf072540",
+          "bytes": 5566,
+          "sha256": "77c2a623e5f10942ad975a55e8844b49d0ba2ca163fee8e6e7510c85d933b084",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/scGPT/README.md",
+          "blob": "a522be00d16c629e661655b7d3ae8b29714e34f0",
+          "bytes": 3352,
+          "sha256": "ca839d8a64351be1072b096f91390bda4fa12f0d7b130aa188e78ad715f803e8",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/scGPT/environment.yml",
+          "blob": "d7f3903216dfaeee49522477ed8c67c283c34875",
+          "bytes": 350,
+          "sha256": "b0f4684b8df332cc6df1e0c921a89be88c68892b86bbb6e7ece717c8ee3f9c7a",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/scGPT/scgpt_wrapper.py",
+          "blob": "700c494ae1344ae16f2aa4723e912ce08da9434d",
+          "bytes": 10540,
+          "sha256": "8ef3723d2cef9801060220d17ea410f02fe8e41be57220a50d248e23db8307c6",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/xTrimoGene/xtrimogene_model.py",
+          "blob": "e3f1175218591b6e5549ba92ee494d987c45e2dd",
+          "bytes": 17201,
+          "sha256": "80809c1445b847534b08404657e4205dc7b23a1a92947cfd8f30270f2b4d0695",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/xTrimoGene/xtrimogene_runner.py",
+          "blob": "dae4187da8748d136e2c7f020765b9d787f3b7ac",
+          "bytes": 18301,
+          "sha256": "dfe704fe064780d55856652fcf07a84b447891ba8933378191ea36cf72cc6c2b",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/xTrimoGene/train_xtrimogene.py",
+          "blob": "ff6c050c9247b2910786dcd3bb2977bd02bd9f33",
+          "bytes": 4807,
+          "sha256": "fd45a6dfa85d9e4a1b05248b3829f510f2f7630e14918a365f117c6d235312be",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/xTrimoGene/impute_xtrimogene.py",
+          "blob": "4dbae30b2d73c49899909b41dda4ac838872c1ed",
+          "bytes": 3179,
+          "sha256": "18cf5895dc7ba3518292de2404c65f1f5835c988a7e945a825a7a42f4af1f7de",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/xTrimoGene/xtrimogene_wrapper.py",
+          "blob": "4c5f6af7014522cd25c2a33eab084d4898c1afe2",
+          "bytes": 10114,
+          "sha256": "78827ee5aeee2891b9e2662d3e28315c699f95186dc5e4e062df3a71d933535a",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/xTrimoGene/README.md",
+          "blob": "8665f0e279126e747116b470f17ae22ac8cf382b",
+          "bytes": 502,
+          "sha256": "85a71c9d0f5303e88c6a0fb890d76659bde1ccc8b426de70a03a8e9908b27e58",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/xTrimoGene/environment.yml",
+          "blob": "d00b71a44e4b81ed550c86fb4f7430dd185f88da",
+          "bytes": 233,
+          "sha256": "46434de32e94839ab2c3e6bac25b49de8762b2fc598e8cbf49d65f4bf4a84593",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/ForestDiff/eval_forest.py",
+          "blob": "00d7bd873ce15753ad9701266b6eb0c0f934217a",
+          "bytes": 5156,
+          "sha256": "de091359d16c84f1c50636c9e187100f8a2ce07694106e119a4e626675eb36d0",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/GAIN/main_letter_spam.py",
+          "blob": "b9a37512d730872fcde42425dccbbf1b408ca370",
+          "bytes": 2743,
+          "sha256": "9cdf1e18a578215d9e47a1d6e46d062e8f8a536906230051ca332165bc054a4f",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/HIVAE_pytorch/__init__.py",
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/MAGIC/magic_eval.py",
+          "blob": "23bafd8b1cc75d6b94a3f1c056fce498b6a7a87c",
+          "bytes": 4988,
+          "sha256": "42781394ba5c5cb005bf126428934ba0283867c8b6e4799fa20651f6e58a6e9e",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/__init__.py",
+          "blob": "e4281dd7d682ec30bfddeccb3f50402f7ef55d11",
+          "bytes": 961,
+          "sha256": "d6f1be77d04ed290112c097f3460d18c41be746244a4f04b1bba57c3084d4ac4",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/scGPT/__init__.py",
+          "blob": "d0d45e435b6ce4b47a93c247820c89a5681c7177",
+          "bytes": 41,
+          "sha256": "dacc74d93b82b2a181188fb365d97b6d4c3ac6705aca332facb28182cc55b7bd",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "baselines/xTrimoGene/__init__.py",
+          "blob": "c86e7caaef86c91dbae996020dc8e867e2fb8aa2",
+          "bytes": 83,
+          "sha256": "9774ba704d93ee807305326384392b876bb62121671ba76d748bcef50f822968",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "requirements.txt",
+          "blob": "5b12bbf87c4898706e042cbd4d356b8a2c4fc8c4",
+          "bytes": 622,
+          "sha256": "772f0219ca714524141b438c80427ccbfcb7ad8828cd37791804f1223a12c4b3",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "scripts/download_data.sh",
+          "blob": "d1735d5b43ced4c9d35a71c8e7aa23091f7cad38",
+          "bytes": 1294,
+          "sha256": "a7cfd7a1444cbf6a7823070975f217887064c150e409990c1ac26134a11bebbc",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "src/countsdiff/__init__.py",
+          "blob": "652d07e71488dcfaec5c15d9edf29a78123affa3",
+          "bytes": 894,
+          "sha256": "aa2a823e21fbc6e837005693926b4d238d55d3a69c0915bb14c60aa2a07a6cea",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "src/countsdiff/cli.py",
+          "blob": "782afc416aee0a32ec51e0e55e11e4f5d6370947",
+          "bytes": 6448,
+          "sha256": "d482e56c8f304e0fceea08718565216f77ebc194fb9872d06e62f90907bd18dc",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "src/countsdiff/config/__init__.py",
+          "blob": "6a425e1d7eed57bdae0f48ca095f23ced42a1afa",
+          "bytes": 107,
+          "sha256": "90c762d492c6552371e084384ce9a945072beeb7070131d9c6847d3b61e2da22",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "src/countsdiff/data/__init__.py",
+          "blob": "3accbb9ae1f66da8d6a0eb30d01cfb5af45dcf66",
+          "bytes": 489,
+          "sha256": "bb23e81532c45e0340495ccfd062fdfdbcf3e847409895b134e780427682d244",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "src/countsdiff/data/utils.py",
+          "blob": "fc9024176a2232636f94ba3c7056919dc06dc85c",
+          "bytes": 4083,
+          "sha256": "17471cb63b4430a91c6ffbef1d6d69e6f81ad6d59721766f19c9981dbcfb258e",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "src/countsdiff/generation/__init__.py",
+          "blob": "4b6159ae06b93662e8f9499f603754ea4c27a66c",
+          "bytes": 132,
+          "sha256": "0e24be465dc7dcd85934dc86814518f4fae13cbf3152377e2adc274e032422b7",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "src/countsdiff/models/diffusion_old.py",
+          "blob": "92af243ec5627f029cac7720b7e09f99f5c56b1b",
+          "bytes": 9961,
+          "sha256": "613b4a24364108a5d3a08a4748136cf3c4cd57b94b0e931ec7b1ba03b2287d40",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "src/countsdiff/training/__init__.py",
+          "blob": "3df0ebcb9fed1f1ba5dcd81a8d3bf842b7673830",
+          "bytes": 370,
+          "sha256": "41d654b563b86399e41123ca0f7c7c5ecff07d8e5ed8697b6cc7d4c18c8b6309",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "src/countsdiff/utils/__init__.py",
+          "blob": "4c244ad2faba8485730320118613aef095425063",
+          "bytes": 433,
+          "sha256": "480a0aedfc54ee79233a716a4aee5215c184ca47685ec6a40e2421a88e1c6f23",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "src/countsdiff/utils/logging.py",
+          "blob": "1424d9fbd751a1da4dc71333e47a1138e10bf79e",
+          "bytes": 2960,
+          "sha256": "8c64223b5ceb54b98bbf9d5c9a484e006c0048e65abbe83c2b1b1b8ddcc0c92a",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "attrition_images.ipynb",
+          "blob": "b417f6b09cdbe7684e59cef4569bb37c530ad87b",
+          "bytes": 13781186,
+          "sha256": "4458a0894f880b4dff4a093664df7b2ba76b52f13de1f107539b856a8efe2cee",
+          "reader": "V055",
+          "read_status": "ALL_CELLS_SAVED_TEXT_AND_FIGURES_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "images_guided.ipynb",
+          "blob": "c30b8bb8dcaf249b68e036b283ebff9a88ca7f75",
+          "bytes": 1176366,
+          "sha256": "0a2aeda012533dce454352054f149330f169b0b684c3bfc6fc5d7f2e6506e6ce",
+          "reader": "V055",
+          "read_status": "ALL_CELLS_SAVED_TEXT_AND_FIGURES_READ_NO_EXECUTION",
+          "date": "2026-11-12"
+        },
+        {
+          "path": "simulated_data.ipynb",
+          "blob": "ace719288f84334e64593ab8c837e180365fe356",
+          "bytes": 733962,
+          "sha256": "b303e5fb24330b178e3834f1041a19332da20b1b981405b49c0b77fbb5226ff0",
+          "reader": "V055",
+          "read_status": "ALL_CELLS_SAVED_TEXT_AND_FIGURES_READ_NO_EXECUTION",
+          "date": "2026-11-12"
         }
       ],
       "code_execution": "NONE; no imports, installation, model or data download",
@@ -5809,17 +6448,66 @@
         "V055 metrics: RMSE pools masked entries; R2 and correlations average row scores; resampling draws cells with replacement. Energy distance flattens masked entries; scFID, MMD and sliced-W2 use full reconstructed profiles, including observed entries. These are different weightings and endpoints from patient-grouped native MSE.",
         "V055 generator: uses EMA; conditional generation with absent labels samples validation labels. Continuous n_steps is number of observation points (n_steps-1 transitions), discrete T gives T transitions. Imputation consumes target observed counts and unions valid/impute masks. Nonbatched Poisson-randomized branch leaves all_samples unassigned; source-level branch defect, not a reproduced result.",
         "V055 scFID training monitor compares first training cells against generated profiles with validation labels; evaluation helper uses actual versus reconstructed full profiles. Neither monitors held-patient image-only risk.",
-        "V055 saved-imputation evaluation explicitly averages draws first, intersects artificial mask with inverse zero-derived missingness mask, then resamples50000 fetus or20000 heart cells. Distributional metrics therefore evaluate averaged reconstructions, optionally rounded; they do not directly evaluate the single-draw joint law. EMA warm-start decay min(decay,(1+n)/(10+n)) and checkpoint semantics fully traced."
+        "V055 saved-imputation evaluation explicitly averages draws first, intersects artificial mask with inverse zero-derived missingness mask, then resamples50000 fetus or20000 heart cells. Distributional metrics therefore evaluate averaged reconstructions, optionally rounded; they do not directly evaluate the single-draw joint law. EMA warm-start decay min(decay,(1+n)/(10+n)) and checkpoint semantics fully traced.",
+        "V055 full generate_multiple_imputation: MAGIC/ForestDiff combine train and test cells; GAIN/HI-VAE fit transductively on masked test cells. Mean/conditional means use training valid-only counts; conditional mean also consumes test covariates. ReMDM condition order is special-cased. scGPT/xTrimoGene may retrain per imputation seed, so ensembles mix parameter variability with sampling variability; reused single checkpoint gives identical deterministic outputs.",
+        "V055 MAGIC wrapper computes library sizes and library normalization from complete input before applying retain_mask, so masked target counts affect retained input scaling and output rescaling. Square-root transformation is not explicitly squared on output. These are source-level information/unit discrepancies; no measured impact or author experiment identity asserted.",
+        "V055 HI-VAE wrapper learns relaxed categorical/Gaussian latent ELBO on test observations; impute uses argmax categorical state and Gaussian mean, then softplus decoder. This differs from a posterior-integrated count mean. Poisson caller shifts counts by1 and subtracts1 with clipping, changing the observation model.",
+        "V055 table builder chooses latest mtime among matching full-metric JSONs, excludes named broken/old result folders and restricts ForestDiff source folder; ranks within method categories by rounded displayed values. It reports bootstrap-resample std/sqrt(B), which estimates Monte Carlo precision of the bootstrap average, not the bootstrap estimator standard deviation. scFID/MMD use means of clipped log values. Preserve this exact statistical scope.",
+        "V055 pinned complete tree contains7 notebooks including13.8MB attrition_images; they remain unread/unacquired here. Attention implementation is absent as separate source file in this tree and must be resolved from operative diffusion imports.",
+        "V055 resolved attention: AttentionWrapper is inside already-read diffusion.py; no separate missing attention source. External diffusers version behavior is not independently reproduced.",
+        "V055 GAIN legacy TensorFlow sigmoid output and rounding differ from operative PyTorch wrapper linear output with no final rounding despite docstring. Preserve active caller identity.",
+        "V055 ReMDM implementation trains CE over all valid tokens, including unmasked tokens; count token classes are global fitting max+1. Sampling fills every masked valid unknown each step then remasks with sigma; it does not implement the general alpha_s/alpha_t reveal probability. Initial known positions are clean before first prediction despite comment saying forward-corrupted. This is the CountsDiff repository baseline implementation, not certification of the original ReMDM method.",
+        "V0554 notebooks fully read including saved textual outputs, no figures present in these4. masking notebook imports countdiff rather than countsdiff; global np.random.seed does not seed MNAR functions default_rng(). Saved outputs are historical artifacts, not replay verification. Remaining3 notebooks unread.",
+        "V055 all11 configs now read. JUMP config sets pred_target=x0 and Poisson randomization; binomial-JUMP instead sets no Poisson randomization but Poisson sampling. Several legacy configs use eval_start while trainer reads start_eval; config comments alone do not identify executed paper checkpoints.",
+        "V055 eval_inference_pool includes repaint dimensions in task expansion but omits them from base_name and run_one_task; those settings collide and are not passed to image generation. Optional shard seed uses process-dependent Python hash(base_name). CountsDiff scRNA sweep instead includes repaint/checkpoint and stable Adler32 offsets.",
+        "V055 full scRNA sweep uses randomly selected validation cells and fresh MCAR masks per setting/repeat. Shards independently sample from the same validation dataset, so concatenated shards are not guaranteed disjoint. Repeats average single-imputation metrics, distinct from metrics of averaged imputations in eval_saved_imputation; retain this distinction in comparison. No author sweep executed.",
+        "V055 ReMDM sweep expands repaint settings but never passes them to update_hyperparameters. None means leave unchanged, while the core only recognizes rescaled and otherwise uses zero sigma: max/max_capped do not realize their named schedules. Sweep R2 pools all masked entries, unlike row-mean R2 in shared final evaluation. Distinct files/consumers must not be treated as identical protocols.",
+        "V055 scIDPMs full8 source/config files: train-only per-gene maxima define (count+1)/(max+1), Gaussian300-step noise model predicts noise under random80percent target masking. Gene index is the sequence/time axis with K=1; feature attention is skipped and sinusoidal index supplies gene position. Returned data dictionary omits loaded covariate labels.",
+        "V055 scIDPMs train helper replaces the passed optimizer/scheduler, so loaded optimizer resume state is discarded. Validation calls model(val_batch) with default is_train=1, retaining random training-target selection and random t rather than calc_loss_valid; history plotting references missing val_loss key after fitting. Source defects alone do not identify the cause of the reported incomplete author training.",
+        "V055 scIDPMs genera averages latent continuous samples then applies abs(inverse scaling); evaluate uses sample median instead. Absolute-value inverse is not nonnegative clipping, and Gaussian noise loss is not patient-native MSE. Keep these model/estimand transformations explicit in transfer.",
+        "V055 scGPT wrapper and runner6 files fully read: scgpt0.2.4 external TransformerModel with continuous values, masked-profile library normalization, log1p MSE, validation-fixed random mask and expm1 output; scratch/pretrained differ in transferred weight subsets. Full covariate combination is supplied as batch label. Checkpoint metadata does not persist the actual mapping; inference rebuilds it from training HDF5. Record.tobytes mapping needs dtype-specific audit before semantic identity claims.",
+        "V055 xTrimoGene7 files fully read: scratch3M-style implementation, not claimed official weights reproduction; sparse positive-observed encoder/complete decoder, learned soft-bin embeddings, Performer encoder and Transformer decoder. Metadata conditions explicitly discarded. Distinct zero/nonzero target rates and80/10/10replacement modify training distribution. Validation changes masks by epoch; default9766warmup may exceed finite total optimizer steps, as source warns.",
+        "V055 xTrimoGene padding zeros raw q/k/v before positive random-feature mapping; phi(0) remains positive, so padded keys still contribute to denominator while zero values add no numerator. Correct linear-attention mask must multiply feature-mapped keys or weighted sums by visibility. This motivates measure-weighted integration for our existing contextual H operation; no numerical model execution.",
+        "V055 both scGPT/xTrimoGene invert predicted log-normalized means. Jensen implies this is generally below the corresponding native conditional mean, even with lawful retained-library normalization. Source-inspired native moment repair is appended in morphology_count_v048.md.",
+        "V055 all original81 selected source/config files now read, plus4 notebooks. ForestDiff standalone evaluator shuffles test rows but does not reorder supplied mask or covariates with those rows; top-level generator uses a different order-preserving path. MAGIC standalone evaluator selects k on test scFID and accumulates metric state without reset; results must be tied to the actual consumer.",
+        "V055 legacy diffusion forward signature accepts only x,t, unlike current trainer class_labels/xt calls; legacy SNP helpers and package __all__ exports retain historical seams. Requirements pin diffusers0.34.0; no installed-version behavior verified. Download script points to the large Zenodo data/checkpoint/results bundle; it was read, not executed.",
+        "V055 remaining3 notebooks fully read including21saved PNG figures. Attrition/image notebooks retain historical Neptune logs and named checkpoints; images show over-saturated/degenerate grids at high eta, but current source vs saved execution identity is not reconstructed. Cell5 has8 generation blocks but7saved figures, so per-block output alignment is incomplete.",
+        "V055 synthetic notebook generates NB via Gamma-Poisson with a shared lognormal size factor; genes are conditionally independent given size, not marginally independent. Actual alpha range gives theta2..20 despite earlier comments0.2..5. Historical metrics named Wasserstein are RBF MMD in checkpoint code; later plots explicitly distinguish marginalW1/jointSWD.",
+        "V055 synthetic notebook corrupt_binomial uses blackout schedule while sampler uses cosine and loss weights cosine; Gaussian sampler predicts x0 then independently draws next forward marginal rather than a standard DDPM posterior. Uniform posterior helper misses beta/C on matching-category diagonal and has tensor fill/scatter semantics requiring repair; no uniform training run is shown. Absorbing num_states=max_count excludes the maximum count category after clipping. These exact source differences prevent attributing stored comparison gaps solely to diffusion family.",
+        "V055 saved synthetic output shows CountsDiff underdispersion (e.g.dimension7 variance4.50 vs real16.09), but this is author stored output under unresolved execution/source matching, not our independent experiment. The joint posterior variance repair is independently analytical and not a proven explanation of that stored gap."
       ],
       "remaining": [
-        "Read pinned operative scripts and model attention/EMA/tracking dependencies, remaining configs and baseline evaluation/training paths; inspect tree.json for original notebooks. Then ERA2509.06503v3 and remaining requested originals; complete whole-operation reconstruction before new model experiments.",
-        "Read original notebooks and operative baseline dependencies as required; 81 source files acquired is not all code read. No author training or scientific reproduction completed.",
-        "Connect source-informed joint posterior construction and H-only conditional-mean endpoint to complete own operation; new model experiments deferred."
+        "Separate arXiv-v2 bytes not compared with read PMLR publication; external dependency implementation closure and independent scientific reproduction are not complete.",
+        "88 selected repository source/config/notebook files fully read; all7 notebooks and21 saved figures read. This does not certify every repository asset, external dependency or experimental execution.",
+        "Read ERA arXiv2509.06503v3 original78pages and official google-research/era operative code, with exact coverage/version/proofs/prompts; then remaining requested theoretical/company originals and whole-operation integration before new model experiments."
+      ],
+      "notebook_figures_read": [
+        "notebook_figures/attrition_images_cell5_out0.png",
+        "notebook_figures/attrition_images_cell5_out1.png",
+        "notebook_figures/attrition_images_cell5_out2.png",
+        "notebook_figures/attrition_images_cell5_out3.png",
+        "notebook_figures/attrition_images_cell5_out4.png",
+        "notebook_figures/attrition_images_cell5_out5.png",
+        "notebook_figures/attrition_images_cell5_out6.png",
+        "notebook_figures/attrition_images_cell6_out0.png",
+        "notebook_figures/attrition_images_cell7_out0.png",
+        "notebook_figures/attrition_images_cell8_out0.png",
+        "notebook_figures/images_guided_cell7_out0.png",
+        "notebook_figures/simulated_data_cell29_out0.png",
+        "notebook_figures/simulated_data_cell29_out1.png",
+        "notebook_figures/simulated_data_cell29_out2.png",
+        "notebook_figures/simulated_data_cell29_out3.png",
+        "notebook_figures/simulated_data_cell29_out4.png",
+        "notebook_figures/simulated_data_cell30_out0.png",
+        "notebook_figures/simulated_data_cell30_out1.png",
+        "notebook_figures/simulated_data_cell30_out2.png",
+        "notebook_figures/simulated_data_cell35_out0.png",
+        "notebook_figures/simulated_data_cell36_out0.png"
       ]
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Read pinned operative scripts and model attention/EMA/tracking dependencies, remaining configs and baseline evaluation/training paths; inspect tree.json for original notebooks. Then ERA2509.06503v3 and remaining requested originals; complete whole-operation reconstruction before new model experiments.",
+  "next": "Read ERA arXiv2509.06503v3 original78pages and official google-research/era operative code, with exact coverage/version/proofs/prompts; then remaining requested theoretical/company originals and whole-operation integration before new model experiments.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "01a1cb28-45e9-76a1-8921-d3523760ea61",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

@@ -3861,7 +3861,7 @@
       "path": "work/research_hub_20261016/nov08_deep/discovery/robin/nature_full.xml",
       "sha256": "aa4f5fc9bed5f73757a36fe17ad734821b5d4b015ff140895b657309ea8869ce",
       "bytes": 146584,
-      "status": "COMPLETE_XML_BODY_TEXT_ABSTRACT_METHODS_CAPTIONS_REFERENCES_READ_SUPPLEMENT_AND_PIXELS_PENDING",
+      "status": "MAIN_XML_ALL30FIGURES_MOESM1_2_4_FULL_READ_MOESM3_STRUCTURED_READ_NO_EXPERIMENT_REPLAY",
       "coverage": "All78392characters of XML body plus abstract/title/DOI, bounded segments without truncation. Same Robin study lineage; no new PDF page count.",
       "observations": [
         "Methods explicitly says original agent workflow was simplified into a deterministic notebook; current notebook is not exact campaign code.",
@@ -3869,15 +3869,395 @@
         "BixBench170questions38capsules:Finch had files and execution, base model had question text only. Contrast measures tool/data access bundle, not isolated same-information architecture.",
         "RPE-SC validation from one donor;4wells technical replicates, not4independent donors. Eight analysis trajectories reuse same data.",
         "Human workload estimates derive from surveys and551references per run, not controlled human wall-clock benchmarking.",
-        "New-source task reconstruction should couple feedback to actual state and use fixed matched-information controls, without importing experimental outcomes as query features."
+        "New-source task reconstruction should couple feedback to actual state and use fixed matched-information controls, without importing experimental outcomes as query features.",
+        "V057 read all25pages MOESM1 including every prompt/table/reference and all20supplement figures; all4reporting-summary pages/form pixels and all30peer-review/rebuttal pages. All4main+6extended figure images inspected. Source access gap closed via pinned Springer files.",
+        "Rebuttal attributes earlier7.5-versus1.75 discrepancy to a human prompt requesting absolute MFI instead of fold change; revised Finch1.89 is supported by mean1.8905539273 from SuppTable4 normalized values. This is author explanation plus table arithmetic, not rawFCS replay.",
+        "Reporting summary confirms one donor and technical wells. MainFig4 explicitly marks excluded dose-response outliers, while reporting summary states no exclusions; preserve this unresolved source inconsistency. S17 still prints negative ABCA1 log2FC alongside positive plotted markers after review had raised the sign issue.",
+        "MOESM3 has8sheets. SuppTable10 has170unique question IDs and35distinct capsule strings, not the38 stated in Methods;131bioinformatics/39statistics. Mean stored accuracy columns give22.7471percent Finch/1.5588percent LLM; rounded input values limit exact reconstruction. Correct-count cells mix text0/3 with Excel date serials46025/46056/46084 under builtin date format16, consistent with autoformatted1/3,2/3,3/3; do not treat serials as counts. Table source preserved.",
+        "The full review records initially comparable general-purpose coding-agent performance, later replaced under editor scope by an unmatched text-only base-model comparator. Successful biological iteration and a specialized-harness causal advantage are distinct claims. Preserve same-information strong controls for VirtualST rather than importing the size of that contrast."
       ],
-      "remaining": "MOESM1-4 including supplement20figures/prompt images/reporting summary/tables/peer review and figure pixels. SpringerCDN HEAD attempts TLS/DNS failed; Nature main redirect inaccessible; XML successful. Finch code intake next.",
+      "remaining": "90 long generated report/proposal cells in MOESM3 not exhaustively read; all8sheet structures and numeric fields parsed/checked. Original experiments and hosted full trajectories not reproduced.",
       "access_retry_20261111": {
         "nature_main": "web redirect to identity provider inaccessible",
         "pmc_main": "recaptcha page",
         "europepmc_supplementaryFiles_HEAD": "read timeout20s",
         "springer_MOESM2_HEAD": "TLS unexpected EOF",
         "supplement_read": false
+      },
+      "access_retry_20261112": {
+        "nature_main": "official web accessible",
+        "supplements": "MOESM1/2/4 successfully acquired via urllib; exact hashes in intake",
+        "intake": "work/research_hub_20261016/nov08_deep/discovery/robin/nature_supp_intake_v057.json"
+      },
+      "v057_supplement_progress": {
+        "MOESM1_text_pages_read": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "MOESM1_visual_pages_read": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "MOESM2_text_read": "all4pages text plus form pixels",
+        "MOESM4_text_pages_read": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "MOESM3": "All8sheets parsed; headers/numeric normalization and benchmark aggregates inspected; long generated-report cells not exhaustively read",
+        "reader": "V057",
+        "MOESM1_figures_read": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "MOESM2_visual_pages_read": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "v057_table_summary": [
+        {
+          "sheet": "Supp Table 3",
+          "dimension": "A1:E18",
+          "data_rows": 17,
+          "headers": {
+            "A": "Drug",
+            "B": "MFI",
+            "C": "Plate",
+            "D": "Background",
+            "E": "Normalized MFI"
+          },
+          "formulas": 0,
+          "long_text_cells": 0,
+          "unique_drugs": 6,
+          "replicate_counts": {
+            "3": 5,
+            "2": 1
+          },
+          "normalization": "MFI/background",
+          "max_rounding_difference": 4.749600712727897e-10,
+          "selected_means": {
+            "DMSO": 1.0,
+            "Y-27632": 1.6118035653333334
+          }
+        },
+        {
+          "sheet": "Supp Table 4",
+          "dimension": "A1:E63",
+          "data_rows": 62,
+          "headers": {
+            "A": "Drug",
+            "B": "MFI",
+            "C": "Plate",
+            "D": "Background",
+            "E": "Normalized MFI"
+          },
+          "formulas": 0,
+          "long_text_cells": 0,
+          "unique_drugs": 21,
+          "replicate_counts": {
+            "3": 20,
+            "2": 1
+          },
+          "normalization": "MFI/background",
+          "max_rounding_difference": 4.980561518763693e-10,
+          "selected_means": {
+            "DMSO": 1.0,
+            "KL001": 1.0119256866666666,
+            "Ripasudil": 1.8905539273333334,
+            "Y-27632": 1.6118035653333334
+          }
+        },
+        {
+          "sheet": "Supp Table 5",
+          "dimension": "A1:E250",
+          "data_rows": 249,
+          "headers": {
+            "A": "drug",
+            "B": "MFI",
+            "C": "plate",
+            "D": "background",
+            "E": "normalized MFI"
+          },
+          "formulas": 0,
+          "long_text_cells": 0,
+          "unique_drugs": 61,
+          "replicate_counts": {
+            "4": 58,
+            "7": 1,
+            "8": 1,
+            "2": 1
+          },
+          "normalization": "MFI/background",
+          "max_rounding_difference": 0.0004976235522127226,
+          "selected_means": {
+            "DMSO": 1.0,
+            "KL001": 1.4292500000000001,
+            "Ripasudil": 1.53675,
+            "Y-27632": 1.2685
+          }
+        },
+        {
+          "sheet": "Supp Table 6",
+          "dimension": "A1:I21",
+          "data_rows": 20,
+          "headers": {
+            "A": "unique_id",
+            "B": "hypothesis",
+            "C": "answer",
+            "D": "index",
+            "E": "strength_score",
+            "F": "rank",
+            "G": "Number of References",
+            "H": "Number of Validated References",
+            "I": "Notes"
+          },
+          "formulas": 0,
+          "long_text_cells": 20
+        },
+        {
+          "sheet": "Supp Table 7",
+          "dimension": "A1:J100",
+          "data_rows": 20,
+          "headers": {
+            "A": "unique_id",
+            "B": "hypothesis",
+            "C": "answer",
+            "D": "index",
+            "E": "strength_score",
+            "F": "rank",
+            "G": "Number of References",
+            "H": "Number of Validated References",
+            "I": "Notes"
+          },
+          "formulas": 0,
+          "long_text_cells": 20
+        },
+        {
+          "sheet": "Supp Table 8",
+          "dimension": "A1:I21",
+          "data_rows": 20,
+          "headers": {
+            "A": "unique_id",
+            "B": "hypothesis",
+            "C": "answer",
+            "D": "index",
+            "E": "strength_score",
+            "F": "rank",
+            "G": "Number of References",
+            "H": "Number of Validated References",
+            "I": "Notes"
+          },
+          "formulas": 0,
+          "long_text_cells": 20
+        },
+        {
+          "sheet": "Supp Table 9",
+          "dimension": "A1:H31",
+          "data_rows": 30,
+          "headers": {
+            "A": "Agent",
+            "B": "Assay proposal",
+            "C": "Number of Unique References",
+            "D": "Number of Real References",
+            "E": "Number of Hallucinations",
+            "F": "% Hallunicated References"
+          },
+          "formulas": 0,
+          "long_text_cells": 30
+        },
+        {
+          "sheet": "Supp Table 10",
+          "dimension": "A1:K171",
+          "data_rows": 170,
+          "headers": {
+            "A": "question_id",
+            "B": "capsule",
+            "C": "category",
+            "D": "original_category",
+            "E": "question",
+            "F": "expected_answer",
+            "G": "evaluation_method",
+            "H": "finch_correct",
+            "I": "finch_accuracy",
+            "J": "llm_correct",
+            "K": "llm_accuracy"
+          },
+          "formulas": 0,
+          "long_text_cells": 0,
+          "capsules": 35,
+          "category_counts": {
+            "Bioinformatics": 131,
+            "Statistics": 39
+          },
+          "finch_accuracy": 0.22747058823529412,
+          "llm_accuracy": 0.015588235294117648,
+          "per_category": {
+            "Statistics": {
+              "finch": 0.47846153846153844,
+              "llm": 0.0
+            },
+            "Bioinformatics": {
+              "finch": 0.15274809160305344,
+              "llm": 0.020229007633587787
+            }
+          }
+        }
+      ],
+      "v057_main_figure_pixels_read": {
+        "main": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "extended": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "intake": "work\\research_hub_20261016\\nov08_deep\\discovery\\robin\\nature_figures_intake_v057.json"
+      },
+      "v057_supplement_intake": [
+        {
+          "id": 1,
+          "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10652-y/MediaObjects/41586_2026_10652_MOESM1_ESM.pdf",
+          "path": "work\\research_hub_20261016\\nov08_deep\\discovery\\robin\\41586_2026_10652_MOESM1_ESM.pdf",
+          "bytes": 23989988,
+          "sha256": "8b8f0a24042c572e819a7d01c17b60495f9ebaebefd020fd486b2dd979a7790b",
+          "pages": 25,
+          "status": "ACQUIRED_NOT_READ"
+        },
+        {
+          "id": 2,
+          "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10652-y/MediaObjects/41586_2026_10652_MOESM2_ESM.pdf",
+          "path": "work\\research_hub_20261016\\nov08_deep\\discovery\\robin\\41586_2026_10652_MOESM2_ESM.pdf",
+          "bytes": 98191,
+          "sha256": "254c85f5e88b31c27afade3473b360bb3d7e770f16eb967e5f17a920ff17bf91",
+          "pages": 4,
+          "status": "ACQUIRED_NOT_READ"
+        },
+        {
+          "id": 4,
+          "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10652-y/MediaObjects/41586_2026_10652_MOESM4_ESM.pdf",
+          "path": "work\\research_hub_20261016\\nov08_deep\\discovery\\robin\\41586_2026_10652_MOESM4_ESM.pdf",
+          "bytes": 481607,
+          "sha256": "35d8b4d3269f9c6ae75cd6246986a34f70831da32c03687794a964c858ff2f6b",
+          "pages": 30,
+          "status": "ACQUIRED_NOT_READ"
+        }
+      ],
+      "v057_table_intake": {
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10652-y/MediaObjects/41586_2026_10652_MOESM3_ESM.xlsx",
+        "path": "work\\research_hub_20261016\\nov08_deep\\discovery\\robin\\41586_2026_10652_MOESM3_ESM.xlsx",
+        "bytes": 331196,
+        "sha256": "0939f9c24bcf4cbff9fdc8a0516940c2f9e7af6227f6caff873f530b22bf913f"
+      },
+      "v057_table_storage_issue": {
+        "column": "Supp Table10 H/J",
+        "examples": [
+          "H11",
+          "H15",
+          "H16",
+          "H19",
+          "H20"
+        ],
+        "raw_values": [
+          46025,
+          46056,
+          46084
+        ],
+        "numFmtId": 16,
+        "interpretation": "Date-formatted serials correspond to2026Jan3/Feb3/Mar3; intended1/3,2/3,3/3 is inferred from adjacent accuracy, not raw count values. Original unchanged."
       }
     },
     {
@@ -6743,7 +7123,7 @@
         "Geospatial717 full new_code: U-Net se_resnext50_32x4d ImageNet encoder, Dice/CE.6/.4, AdamW200epochs and7-view logit averaging; paper text/figure mentions ResNeXt101, so node index cannot by itself certify final reported architecture. HVflip duplicates180degree rotation; transformations not a uniform D4group average.",
         "GIFT851 full new_code:8preset sequential residual models, base/trend/seasonality/calendar interaction/residual decay, variant9. It does not contain the holidays feature described for final paper solution. Preserve representative-node version rather than calling it final published code. Median fitting fits MAE-type targets and does not establish molecular-count conditional means."
       ],
-      "next": "Continue ERA COVID study172492931 node1937 new_code0:13000 then remainder, geospatial717 and GIFT851 complete code; targeted parent transitions as needed. Reconcile remaining requested original learning before whole-operation reconstruction and new experiments.",
+      "next": "Representative COVID1937, geospatial717 and GIFT851 generated code already fully read (verified against generated_source_read); do not repeat the stale next cursor. Remaining original full trajectories/selected parent transitions and root README/LICENSE coverage reconciliation only as needed.",
       "generated_source_read": [
         {
           "path": "work/research_hub_20261016/nov08_deep/era/bbknn_node429_decoded.json",
@@ -7910,6 +8290,86 @@
           "sha256": "1cc699c73a1e666504a85bc58cb136ad98783dc682df45837653528dad3bba3f",
           "reader": "V057",
           "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/PacketInductionStage.lean",
+          "blob": "4bc56c25c9d6f8ca19f7077093065b18a2042efb",
+          "bytes": 6269,
+          "sha256": "53df0f83b1da36b802e329d44a1024a41248b32af606dcd155d252860e3a4272",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/BaseLiteralFirstPacket.lean",
+          "blob": "f4ed8e852fa0999c8089dcc3ab4e7cc5d387231a",
+          "bytes": 3625,
+          "sha256": "03a2b8d111f65b4a7b733a051edc48a97eed3eae8ba698b85a2c6d3d811bc91b",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/PacketStageInputs.lean",
+          "blob": "89d8a62348c1fe3c6e4c790e0f263f07bda8f1d9",
+          "bytes": 8434,
+          "sha256": "948e0ea5885e77f0e2af15a658e88cb1488ba0f825e31f4448463ef1bbdd77b0",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/PacketStageEstimates.lean",
+          "blob": "e1e9d0c8e75dbff65c8a64cc8850befe049435ab",
+          "bytes": 7951,
+          "sha256": "a23c367fa72eac5969158f0342c95ebe74f24e3b52e77062b84bb86111562917",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/PacketStagePhysicalBounds.lean",
+          "blob": "f459250d36a7c045f8635d751f3694e5d47d400f",
+          "bytes": 1421,
+          "sha256": "8d1828053a992249bde70f21d3ee07f2b78991bda0f5e440b2df3e4fe0065ffb",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/ParentGeometryChoiceLow.lean",
+          "blob": "f7e54eb5c4a8d4bbad12e5aa0f4e477e941cb464",
+          "bytes": 9547,
+          "sha256": "8b6f15ea2780f3f8039d798248373e1d57579f3597ed47cd15bd7200945bd4ad",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/ParentGeometryChoiceRenewal.lean",
+          "blob": "6a5644c76304f72a0f6e4d9e76c9c78566c0e686",
+          "bytes": 7543,
+          "sha256": "fc6889d4ecc5776b41a459e2e2a943e4852c1bce794099c58be659886babf854",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/ParentGeometryChoiceInitial.lean",
+          "blob": "7864b305658f90dee9b00884285e9a31df8b301b",
+          "bytes": 8072,
+          "sha256": "e210f128b38b0a73cc367c1cf9716047510871f7f80c79a66f34d13543edd9d2",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/RadialPotentialL2.lean",
+          "blob": "740ab162af9b77e54ec72339b0289dfe07eb36ad",
+          "bytes": 6426,
+          "sha256": "e434a950f160b0c970ca4f3eb82f890ca375d9cca7f008ac133b300b6afca218",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/WholeSpaceGaussianHigh.lean",
+          "blob": "b750bc2fdaee539dd140cc45f671582021a86763",
+          "bytes": 2787,
+          "sha256": "a1d42d513bef215c34707bb2e6f155ae307138484d6cb71e4404745b839fa492",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
         }
       ],
       "execution": "NONE",
@@ -7953,11 +8413,12 @@
         "V057 read all11 remaining acquired Euler files: compact initial decay, local Comparator-to-ordinary Sobolev conversion, common compact curl support, maximal-solution identification, finite lifespan, endpoint limsup, BKM integral, scalar/projected equivalence and nonzero initial datum. Their imported proof bodies still OPEN. No Lean/Comparator execution.",
         "V057 next12files fully read: varying-horizon packet contradiction, uniform transported compact curl, initial-H3 to pointwise-curl convergence, maximal field consistency, Gaussian-based whole-space logarithmic gradient and BKM reduction/extended integral, local comparison identification, finite-energy truncations and compact-curl spatial-jet recovery. These explicitly instantiate some previous abstract obligations; lower producer imports remain unread.",
         "V057 next12 full source reads: recursive concrete forward/joined packet succession, literal initial tail series, local Cauchy evolution, supremal lifespan, Gaussian logarithmic estimate and coordinate recovery, logarithmic Gronwall, actual continuation/stability, no-incoming-vorticity escape-volume bound, truncation interface and square-time smoothness. NoIncomingVorticity bounds positive-volume escaping endpoints by energy*T^2/(R-K0)^2, then continuity removes null exceptional support; it does not assume globally bounded original trajectories.",
-        "V057 next8 fully read: concrete base stage plus forward/joined same-correction successors preserve low bounds and renewed frame; actual activation gradient grows. FiniteEnergyTruncation explicitly constructs radial potential/curl cutoff with radius-independent energy cost; FlowEscapeBound derives displacement action via Cauchy-Schwarz, measure-preserving Fubini and Markov bound. Gaussian elliptic middle heat scales plus optimized cutoff produce logarithmic bound. Lower imported producers remain open."
+        "V057 next8 fully read: concrete base stage plus forward/joined same-correction successors preserve low bounds and renewed frame; actual activation gradient grows. FiniteEnergyTruncation explicitly constructs radial potential/curl cutoff with radius-independent energy cost; FlowEscapeBound derives displacement action via Cauchy-Schwarz, measure-preserving Fubini and Markov bound. Gaussian elliptic middle heat scales plus optimized cutoff produce logarithmic bound. Lower imported producers remain open.",
+        "V057 next10 full sources: Stage source-only invariant, literal seed packet, explicit history/forward inputs, finite cumulative pressure/initial/renewal costs, restricted physical bounds, same-selected-correction low bounds, center-derived frame renewal, literal high+mean initial trace, radial-homotopy L2 norm<=2 via t=r^2 Jacobian cancellation, Gaussian high-scale remainder. Same correction identity connects all downstream conclusions; imported core factories remain open."
       ],
       "next": "Continue pinned Euler formal source dependencies, refresh their import frontier, and integrate relative-error geometry into the whole H-only molecular response learner; complete remaining requested originals before new model experiments.",
       "formal_code_intake": "work\\research_hub_20261016\\nov08_deep\\openai_navier\\code_intake.json",
-      "formal_code_acquired_count": 108,
+      "formal_code_acquired_count": 118,
       "formal_dependency_status": "OPEN; direct imports acquired, lower transitive closure and proof bodies remain",
       "formal_code_partial": [],
       "dependency_frontier": "work\\research_hub_20261016\\nov08_deep\\openai_navier\\code_dependency_frontier.json",
@@ -8120,10 +8581,456 @@
           "Y": "mu0+B; all arithmetic Fraction; directly expand both child factor products and compare mu0+t^2 B and R0(1-t^2)^2"
         }
       }
+    },
+    {
+      "id": "net2net_original_v057",
+      "reader": "V057",
+      "date": "2026-11-12",
+      "paper": {
+        "id": "net2net",
+        "url": "https://arxiv.org/pdf/1511.05641v4",
+        "path": "work\\research_hub_20261016\\nov08_deep\\program_splitting\\net2net.pdf",
+        "bytes": 514031,
+        "sha256": "f7cf5feefff9dc1ce3dca735e0ce1f0adb6b70a637d094842792a96463d5f76d",
+        "pages": 12
+      },
+      "pages_text_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "execution": "NONE",
+      "status": "FULL_PAPER_READ",
+      "visual_pages_read": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "figures_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "observations": [
+        "Original function-preserving widening copies incoming units and divides outgoing weights by replication multiplicity; remapping must preserve normalization and concatenation dependencies. Deepening requires activation-compatible identity. Reported purpose is accelerated optimization, not automatic generalization or regularization. Largest architecture comparison lacks scratch-trained same-size control. Full12pages includes appendicesA/B."
+      ],
+      "code_status": "Original experiment implementation not located; third-party implementations not treated as author reproduction"
+    },
+    {
+      "id": "splitting2019_original_v057",
+      "reader": "V057",
+      "date": "2026-11-12",
+      "paper": {
+        "id": "splitting2019",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2019/file/3a01fc0853ebeba94fde4d1cc6fb842a-Paper.pdf",
+        "path": "work\\research_hub_20261016\\nov08_deep\\program_splitting\\splitting2019.pdf",
+        "bytes": 3589768,
+        "sha256": "d17491d2190f7ab215acfbe2114059bb4a4f776ddc9629f851f8029ab5f1887e",
+        "pages": 11
+      },
+      "pages_text_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "execution": "NONE",
+      "status": "FULL11MAIN_12SUPPLEMENT_ALL8FIGURES_AND18REPOFILES_READ_NO_EXECUTION",
+      "visual_pages_read": [
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "figures_read": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "supplement": {
+        "url": "https://papers.nips.cc/paper_files/paper/2019/file/3a01fc0853ebeba94fde4d1cc6fb842a-Supplemental.zip",
+        "bytes": 2212198,
+        "sha256": "648ba43068cb396f140eef503c5c19a1df6ad8c271dfd297431e982c96bd1b10",
+        "members": [
+          {
+            "member": "supply_nips_final.pdf",
+            "path": "work\\research_hub_20261016\\nov08_deep\\program_splitting\\supply_nips_final.pdf",
+            "bytes": 2417357,
+            "sha256": "53ad07399cf157102222d4b09d2174623951b55813575a1aa7cdd0dd80b6c965",
+            "pages": 12
+          }
+        ]
+      },
+      "supplement_pages_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "supplement_visual_pages_read": [
+        4,
+        7,
+        9,
+        12
+      ],
+      "supplement_figures_read": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "code_repo": "https://github.com/klightz/splitting",
+      "code_commit": "6458fd1bed24640e286f2370e62fe700d01986e5",
+      "code_read": [
+        {
+          "path": "LICENSE",
+          "blob": "2afba888f776efa6070671753cf88f11910b834d",
+          "bytes": 1066,
+          "sha256": "2f95d55304616369bc1891c7a1435830ff11320963de357c08bcaf73b2ad1987",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "README.md",
+          "blob": "2d738933ee55892819b63d7c52fad04986724400",
+          "bytes": 1269,
+          "sha256": "e94152e14f2c5ccdf2a5b6160fbc6b5f47dbd39f245a0e1a835bc33884518347",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "mbv1/compute_eigen.sh",
+          "blob": "fae227a564d805a5778576a18c784ef83679a0db",
+          "bytes": 191,
+          "sha256": "cae79b376e8be59e41086dbbc84801de92e78fe4c23aefac969f87d533b0ec85",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "mbv1/compute_flops.py",
+          "blob": "973b6badac0f06aa5261be7a4add6eeaf5dd4dee",
+          "bytes": 4264,
+          "sha256": "0e40518bd1c6383752fbb76624c499e418daef1b0ac6daf9175b6ee8b802b826",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "mbv1/config.py",
+          "blob": "1197d348b383f8c0ea6c688f34e880928f53cd61",
+          "bytes": 456,
+          "sha256": "b2016133d068e68cfc4d5b7144a93ccc7a1beff58eef8eddab90566a52879146",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "mbv1/dataloader.py",
+          "blob": "6dfa583a3489733ef9e978e3e4552286ca1c54b3",
+          "bytes": 4483,
+          "sha256": "1badfddac12fe772d4c2a94a051850b0ed2fdfc889919a20f3e3f0cac6e26d6f",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "mbv1/index_eigen.py",
+          "blob": "e65caba5910acb384e9caff320fb0e1b2cf21ddb",
+          "bytes": 1779,
+          "sha256": "cc89e6fb948270949bcc7dfe97e4bbddac8535016bf015b1d2649bdce91b5b5f",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "mbv1/main.py",
+          "blob": "f5afec6b3ac7989377b8c1e25530c19cea875088",
+          "bytes": 6844,
+          "sha256": "8ae406f47926fe6100afa915d859ebe4a0a9cac1cb49806d55648da067016035",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "mbv1/main_finetune.py",
+          "blob": "39a83778a808f3cfd91a49e2d425fd8d22aa10be",
+          "bytes": 9188,
+          "sha256": "d25b7e83b990b12e2df95e224ddf94c39ad33164f86b9a3be7509e5a602d0c80",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "mbv1/main_split.py",
+          "blob": "72eb89e8cd88ddae307480affebd151530410500",
+          "bytes": 10037,
+          "sha256": "90aadfbba5c8a9684cb6f47936454ef9a33f70fb7acb01bf29f17705582a7b03",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "mbv1/mobilenetv1.py",
+          "blob": "ce2a8a923923e13c7fbf390591c6f2a99200e924",
+          "bytes": 2859,
+          "sha256": "0ebc841eb5fa7b5522bd1902801b580377466284842211c375d2b01bf4912ec0",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "mbv1/plot_eigs.py",
+          "blob": "419fd981e1763b51ea4f8e3c43b4ca85dcba1ab9",
+          "bytes": 915,
+          "sha256": "be96ea4ce991ad14c574e598d95812d70c2b8396305794fd94d1f7c49c94d644",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "mbv1/sp_conv.py",
+          "blob": "fa37f336e739b06a03684fbf7d16d7d4ad722fea",
+          "bytes": 5759,
+          "sha256": "af5d089088897d3a3a346a2b137a8c4f36f3286fdf6cca7cb3c26f816892f20f",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "mbv1/sp_mbnet.py",
+          "blob": "25c5f93847bf6eb345653cdb2fe360a304db9d07",
+          "bytes": 3441,
+          "sha256": "d485777faa323eeef4ae385f7822def8dac680167d1bb5442a8ee7bf0f23009b",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "mbv1/summary.py",
+          "blob": "5ea77b48068490260caff2ad485e3e949d2e71a6",
+          "bytes": 3729,
+          "sha256": "4cb0ef55a904b6247b9af99bd45c9406266779ed52c6342ef507be0e1318b7f4",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "mbv1/test.py",
+          "blob": "eca12c92afe9bb9f72baf01b8ef92944250c90b8",
+          "bytes": 4940,
+          "sha256": "d5476ea80418005d1261216a4fa5309e91e29e746c8f5e0f57552f9b740ee380",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "mbv1/train.sh",
+          "blob": "035cf94a333d2cf6600e9b6f81377bf04294b132",
+          "bytes": 593,
+          "sha256": "a90f83540c4a47525648d3e4fed927aea12510f4be5bf98ef4a4d01f1c9db67f",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "mbv1/utils.py",
+          "blob": "944dbbf10e94b84cd8893bf9887cf6eb156bd897",
+          "bytes": 873,
+          "sha256": "c6040b128f18de92c93c563408cabc43679d43e90fa6dff23b781cd1dad693ba",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        }
+      ],
+      "observations": [
+        "Splitting is zero-mean offspring displacement; splitting matrix excludes the average-displacement Hessian term. Infinitesimal blockwise splitting effects add only to stated expansion order. W_infinity constrains every offspring displacement. All supplement proofs and experiments read.",
+        "Mainp4 Theorem2.3 final displayed decrease has an extra minus before negative lambda; supplementp2 derives the correct +epsilon^2 lambda_min/2. Supplementp4 A.3 replaces square-of-mean directional derivative by mean square as equality; these differ for cancelling offspring. Retain actual cross-particle formula; a bounded remainder may be obtained separately. This is a local derivation correction, not independent invalidation of the overall method.",
+        "Pinned code uses ReLU outputs with softplus surrogate second derivative on default path, frozen BN in split curvature, quantile-selected30percent without explicit negative cutoff, +/-0.01 update and copied/divided downstream weights. Hence main smooth-objective guarantees are not automatically literal guarantees for that default script. No author experiment rerun."
+      ],
+      "open_dependencies": [
+        "External PyTorch/torchvision runtime not executed",
+        "Author-linked Firefly and energy-aware extensions unread"
+      ]
+    },
+    {
+      "id": "firefly2020_original_v057",
+      "reader": "V057",
+      "date": "2026-11-12",
+      "paper": {
+        "id": "firefly2020",
+        "url": "https://proceedings.neurips.cc/paper/2020/file/fdbe012e2e11314b96402b32c0df26b7-Paper.pdf",
+        "path": "work\\research_hub_20261016\\nov08_deep\\program_splitting\\firefly2020.pdf",
+        "bytes": 6438004,
+        "sha256": "48a2cec0553693f240890b3ad0611db4bafe7d5b8c123053fe797faa1b9e4ee0",
+        "pages": 11
+      },
+      "pages_text_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "visual_pages_read": [
+        4,
+        6,
+        7,
+        8
+      ],
+      "figures_read": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "supplement": {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/fdbe012e2e11314b96402b32c0df26b7-Supplemental.zip",
+        "bytes": 2391714,
+        "sha256": "f8b73e35dac1bc3b21567da7c3fcbe3c881711306b721df743c8fe01252e13d8",
+        "members": [
+          {
+            "member": "Firefly_splitting_supply.pdf",
+            "path": "work\\research_hub_20261016\\nov08_deep\\program_splitting\\firefly_Firefly_splitting_supply.pdf",
+            "bytes": 2482596,
+            "sha256": "dfd6ce60ba4799ee0f9ecaffaf6f5d65a827fa77f389d8f5b0eaf75b04065c62",
+            "pages": 3
+          }
+        ],
+        "excluded_metadata": [
+          "__MACOSX/._Firefly_splitting_supply.pdf"
+        ]
+      },
+      "supplement_pages_read": [
+        1,
+        2,
+        3
+      ],
+      "supplement_visual_pages_read": [
+        2
+      ],
+      "supplement_figures_read": [
+        6
+      ],
+      "code_repo": "https://github.com/klightz/Firefly",
+      "code_commit": "ebb069d74476ee88020f4565119ca8062117d6fa",
+      "code_read": [
+        {
+          "path": "LICENSE",
+          "blob": "9032c2ded784239bb7f080474e674ef1c2c491b1",
+          "bytes": 1066,
+          "sha256": "f46ee1c7d27be83f11ee27d80021c91e6c264aa8c53d9d11e914d70065363b35",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "README.md",
+          "blob": "d07d1d96f30bd73e40b6d3e63dddf620fc118bd1",
+          "bytes": 762,
+          "sha256": "9ccdd9b4be70801123d8d7b733128bc304309936186b17f0f00fe3d34c9f7ab1",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "__init__.py",
+          "blob": "57228576d13a7b300c2ede708a533b9d8254c170",
+          "bytes": 18,
+          "sha256": "7a6f837148cee6e9aee2c3d897072826e11b0d68e9efc066b86ea1941a1d826e",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "config.py",
+          "blob": "69603ab979ec4e21d7128ed8fa5bb9051a560b15",
+          "bytes": 4035,
+          "sha256": "2fe1a2af4cc93d01d4480bfcc62dd5265b99993205a599cda4ea4b57022066a7",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "main.py",
+          "blob": "3d9105e79eb396c92174a5aa01cdb3bddc8de941",
+          "bytes": 8258,
+          "sha256": "61dd5fffea6e7a0690880b715ba7e201f1b8c11d7a0c01be19892a36641c4235",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "model.py",
+          "blob": "8a48468ffa13928c6bb3221c71ef37d54e1a821d",
+          "bytes": 12987,
+          "sha256": "6dde1ceeccc47fb21f4272f50a227d365fa418bac6f438a6737bbfa4e623e0ff",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "sp/__init__.py",
+          "blob": "866dace7d71c00da4b7e7bc6aaf0a34cbfe5766c",
+          "bytes": 131,
+          "sha256": "4fda58d480d01c4d1ccbede48499dbde981add503147e120069f8e7912d3d521",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "sp/conv.py",
+          "blob": "76e5cd90f10bfd2a937b3a78f6a805e93790e713",
+          "bytes": 27009,
+          "sha256": "38d24bb7d4956f158c1f8786811cb9b2eb8cc7ca4f5b650c1330c2809ae75577",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "sp/module.py",
+          "blob": "9cf625711b40bcc487435dc861b8c706dff0e9ee",
+          "bytes": 3487,
+          "sha256": "becd5f9f817367c5882044d1439600204ef0c8a57468a4152dfc6ec2b2d01f81",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "sp/net.py",
+          "blob": "a68dc5404cee2aa1e282e73d1504abdf5e72c6c5",
+          "bytes": 6818,
+          "sha256": "ebbe7dbfe50756bfafd215f524ca02c819c07ad9a5c29f6611b784f1b360d6c8",
+          "reader": "V057",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        }
+      ],
+      "status": "FULL11MAIN_3SUPPLEMENT_ALL6FIGURES_AND10REPOFILES_READ_NO_EXECUTION",
+      "execution": "NONE",
+      "observations": [
+        "Combines local splits, small-amplitude nonlocal neuron births and residual depth; unconstrained expansion followed by integrated-gradient-style screening under complexity budgets. Continual task-specific masks presume known task selection and do not directly supply H-only held-patient inference.",
+        "Grouped neuron/layer budget selection is not globally solved by sorting individual scores. Mainp4 indicator/rank-order expressions contain inconsistencies; use explicit nonzero cardinality and largest-magnitude top-k. Finite native-response interactions require direct scoring.",
+        "Pinned implementation spffn forces granularity1 and calls alpha1.0 despite loop variable; therefore scores are endpoint sensitivities rather than the stated multi-point integrated gradient. NASH comparison in main.py does not update best_acc after selecting bestmodel, so each positive-accuracy later candidate replaces it. Source-only findings; published outcomes were not reproduced. Public code covers width growth, not all paper CL/NAS/depth applications."
+      ],
+      "next": "Use complete function-neighborhood construction with positive molecular response and finite coupled native-risk fitting, then continue original theory/company queue."
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Continue pinned Euler formal source dependencies, refresh their import frontier, and integrate relative-error geometry into the whole H-only molecular response learner; complete remaining requested originals before new model experiments.",
+  "next": "Complete DestVI supplement/figure/code learning at source41587-022-01272-8; integrate distribution-preserving program expansion and jointly learned morphology-molecular contrasts. Remaining Euler/Navier production imports and other requested originals stay open; no new model experiments.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "01a1cfbb-9838-7b81-9aa0-4dec5c9de977",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

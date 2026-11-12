@@ -1063,3 +1063,223 @@ come from structured sharing, state-complexity selection, or a changed lawful H
 representation, and must survive that strong reference. No new model experiment
 is started. This construction supplies a usable direction/feasibility/step/saved
 response seam for the whole learner while full-source reconstruction continues.
+
+
+## V057 original splitting lineage and coupled finite refinement / 2026-11-12
+
+Originals now read: Net2Net, arXiv1511.05641v4, all12pages/6figures;
+Liu/Wu/Wang, NeurIPS2019 Splitting Steepest Descent, all11main+12supplement
+pages/8figures, and all18author repository files at6458fd1bed24640e286f2370e62fe700d01986e5.
+Exact source identities and coverage are in learning_progress_v048.json.
+Net2Net supplies function-preserving expansion. Splitting Steepest Descent
+already supplies symmetric offspring and second-order descent; our previous
+split is a constrained bilinear specialization of that lineage. Its potential
+use lies in complete molecular learning and native prediction, not renaming
+this known expansion principle.
+
+For theta=(w,profile) and sigma_ng(theta)=(S_n w) profile_g,
+let C=S^T(omega elementwise e). The source splitting matrix specializes to
+
+    K = -2 [[0,C],[C^T,0]].
+
+Choose offspring perturbations plus/minus t(2u,v) with equal averaging weights.
+Then (t^2/2) delta^T K delta=-4t^2 u^T C v=-2c t^2, exactly the leading
+term derived above. Positivity/simplex boundaries restrict the admissible
+splitting directions; an unconstrained minimum eigenvector need not be usable.
+The source's asymptotic splitting independence holds at second order. It does
+not license deleting finite-update interactions in the actual native risk.
+
+A complete joint finite update is available when distinct parent programs are
+split once each, their directions fixed, and S and mixture masses fixed. Write
+B_k=2(Su_k)v_k and z_k=t_k^2. Since each split preserves its parent's total
+participation, the simplex condition still holds jointly. The full response is
+
+    mu(z)=mu0+sum_k z_k B_k,       0<=z_k<=tau_k^2.
+
+Define b_k=<e,B_k>_omega and Q_kl=<B_k,B_l>_omega. The exact finite objective is
+
+    R(z)=R0-2 b^T z+z^T Q z,      Q positive semidefinite.
+
+Therefore the joint refinement over these proposed directions is a box-constrained
+convex quadratic problem. For Q_kk>0, an exact coordinate minimizer is
+
+    z_k=clip((b_k-sum_{l!=k}Q_kl z_l)/Q_kk,0,tau_k^2).
+
+A zero diagonal implies B_k=0 on the weighted observed entries and hence b_k=0;
+it cannot reduce this fitting risk. Finite cyclic coordinate minimization can
+stop using its actual projected stationarity residual/work cap and retain its
+last feasible state. Convergence or global optimality of an incomplete numerical
+solve is not assumed. The full response and objective are recomputed before
+acceptance. All cross terms are retained, so two individually attractive splits
+cannot silently count the same explainable residual twice. For example B1=B2
+makes risk depend only on z1+z2; independent line optima can overshoot, whereas
+the joint quadratic has precisely that shared direction.
+
+The saved child factors use sqrt(z_k), with paired signs fixed by each direction.
+Zero z_k leaves its parent unsplit. These saved factors reproduce the selected
+mu(z) on any lawful H with the same dictionary operation. For a fixed selected
+set, this supplies a complete finite optimization and deployment interface.
+Charging a fixed cost per added program turns selection into a separate discrete
+problem; compare actual risk reduction to that cost and record the selection
+rule. A continuous sparsity penalty lambda sum z_k is a different objective,
+not equivalent to a program-count penalty. Refit all surviving programs after
+selection so early splits do not permanently freeze earlier errors.
+
+Two source corrections reinforce exact evaluation. The main2019 theorem2.3
+prints a minus before negative lambda_min in its final decrease; the supplement
+correctly yields +epsilon^2 lambda_min/2. In supplementA.3 the squared mean
+E[a]^2 is replaced by E[a^2] as an equality. With sigma(theta)=theta,
+Phi(f)=f^2, rho=delta0 and offspring plus/minus epsilon, the former is0 and the
+latter epsilon^2. The correct first curvature term is Phi''(f)(E[a])^2;
+for the full vector response it is the norm of the averaged response derivative,
+not the average squared norm. Uniform derivative bounds can still bound the
+remainder. These explicit repairs preserve the useful splitting mechanism.
+
+The default author code uses ReLU forward values with a softplus curvature
+surrogate and selects a fixed quantile without an explicit negative-eigenvalue
+cutoff. Our operation instead has its exact bilinear count response, feasible
+finite step and complete weighted risk. This is an implementation/mathematical
+adaptation, not an established publication-level innovation or patient benefit.
+Next integrate this operation with the lawful H representation and shared-state
+inference already constructed; resolve which learned structure supports unseen
+patients and compare against the strongest direct same-information operation.
+
+
+## V057 positive response expansion beyond the fixed dictionary / 2026-11-12
+
+Firefly2020 main11pages/supplement3pages/all6figures and10public repository
+files at ebb069d74476ee88020f4565119ca8062117d6fa are now fully read.
+Its constructive addition is to search both local offspring and genuinely new
+functional directions, with small amplitudes preserving proximity to the old
+predictor. Here is a finite positive-response realization that addresses our
+fixed-dictionary limitation and remains compatible with the joint split above.
+
+Let f_j(H)>=0 be complete proposed H-only native-response branches, trained
+and selected only on fitting-patient information. They may use distinct lawful
+measure-equivariant morphology representations. Let mu0(H) be the existing
+response and B_k(H) its fixed feasible paired-split directions. Choose
+alpha_j>=0, lambda=1-sum_j alpha_j>=0, and amplitudes satisfying
+
+    0<=z_k<=lambda*tau_k^2,
+    mu(H)=lambda*mu0(H)+sum_j alpha_j*f_j(H)+sum_k z_k*B_k(H).
+
+For lambda>0 this is exactly
+
+    mu(H)=lambda*[mu0(H)+sum_k (z_k/lambda)*B_k(H)]
+          +sum_j alpha_j*f_j(H).
+
+The bracket is the feasible old-program split predictor with
+t_k=sqrt(z_k/lambda), so positivity follows for every H satisfying the saved
+representation contract, not only on fitting observations. When lambda=0,
+the inequalities force z=0 and only the new positive branches remain. This
+boundary has a direct model interpretation; no division is needed there.
+The simplex/polytope constraints are linear in (alpha,z). Since
+
+    mu=mu0+sum_j alpha_j*(f_j-mu0)+sum_k z_k B_k,
+
+the complete masked patient-weighted native risk is one convex quadratic in
+(alpha,z), with the full Gram matrix of those response directions. This
+joint step balances replacement, old-program refinement and new representation
+without separately subtracting intensity and repairing negative counts later.
+It is a constrained mixture/expansion operation, related to boosting and
+function-preserving growth; mixture algebra alone is not a novel biological
+mechanism. The candidate branches must supply the actual new task capability.
+
+Persist branch parameters and their image preprocessing/dictionary/state laws,
+alpha, lambda, and the selected old split factors. At query time evaluate each
+branch from H and saved fitting state, then combine the nonnegative responses.
+No target RNA, target patient ID learned lookup, or task-selection oracle enters
+the operation. A genuinely H-dependent mixture gate changes the fitting problem;
+its nonlinear parameters require their own full response update. A component
+mean must still be E[W Theta] when its molecular state is joint, rather than a
+product of separate posterior means. The finite convex step assumes these
+component response operators are fixed during that step, then permits later
+whole-branch refitting with actual native-objective comparison.
+
+This creates an explicit whole-learner alternation: learn lawful morphology and
+joint molecular branches; propose local program splits and nonlocal morphology
+responses; solve their coupled finite native-response problem; charge declared
+complexity; consolidate/refit accepted structure; persist the identical H-only
+query operation. It cannot yet claim a better learned branch or a patient gain.
+A strong comparator must receive the same candidate feature/response information
+and comparable optimization opportunity. Same-S direct regression remains the
+control for local splits; when representation changes, comparing only against
+that older restricted dictionary would misattribute the source of improvement.
+
+Source-guided repairs affect concrete operations. Greedy individual score sorting
+is not generally exact with simultaneous layer and neuron-count constraints:
+with one layer and two neurons allowed, a layer offering score10 loses to a
+second layer offering9+9 although greedy selects10 first. Use an explicit
+feasible selection rule and compare the resulting complete objective, or solve
+the small grouped discrete problem when justified. Also the public Firefly width
+path scores alpha=1 with granularity forced to1; it does not implement the
+advertised multipoint integrated gradient literally. Its NASH loop never updates
+best_acc, so a later positive-accuracy candidate overwrites an earlier better
+one. These specific source facts inform a faithful strong comparator and exact
+response evaluation; they do not negate the useful expansion principle or prove
+which code generated the published figures. No author or VirtualST model run
+was started during this reading and derivation.
+
+
+## V057 distribution-preserving molecular expansion and coupled contrast / 2026-11-12
+
+The preceding finite response expansion must respect the original molecular law.
+Net2Net preserves a deterministic function; duplicating uncertain programs with
+fresh independent draws does not automatically preserve our predictive count law.
+This is the same distinction that motivated the original token-duplication repair.
+
+Let Z=(W,Theta,e,scope,...) be one joint fitted molecular state and let its
+conditional Poisson intensity be Lambda_ng(Z,H)=e_dg[S(H)W Theta]_ng.
+Define a split by a deterministic pushforward T of this same state: replace a
+parent column w by w/2,w/2 and its profile theta by theta,theta, while retaining
+the same source activity and all other variables. Then
+
+    Lambda(TZ,H)=Lambda(Z,H) for every state Z and lawful H.
+
+Consequently integrating any conditional count-event probability against the
+pushforward of the original joint state law gives exactly the original joint
+predictive distribution. This preserves every finite-dimensional count moment,
+not just its mean. Drawing two independent child profiles with the parent's
+marginal law instead changes covariance: for a scalar random rate Theta,
+(w/2)Theta1+(w/2)Theta2 has variance w^2 Var(Theta)/2, whereas w Theta has
+variance w^2 Var(Theta). No additional observation justifies this halving.
+The offspring map at zero amplitude therefore retains dependence explicitly.
+
+To introduce a useful new contrast, let the split use jointly specified
+U(Z),V(Z), or additional paired contrast variables with a declared conditional
+law. At each Z form w/2+tU,w/2-tU and theta+tV,theta-tV. Statewise positivity
+and simplex constraints are the same as above. The exact new conditional mean is
+
+    E[mu_t(H)] = E[mu_0(H)] + 2t^2 S(H) E[U V].
+
+Independent centered U and V make E[UV]=0: such noise can alter uncertainty
+without improving the squared-error Bayes action. The task-relevant construction
+is a learned coupled image-participation/molecular-profile contrast, not mere
+independent jitter or duplicated random factors. For fixed finite joint states
+Z_m with masses pi_m, B=2S sum_m pi_m U_m V_m; all positivity bounds must hold
+for each retained state. The previous coupled quadratic then uses this averaged
+B before taking its norm, preserving cross-state contributions. One common t
+has a feasible limit given by the minimum statewise bound; if that limit is
+zero, that proposed common-direction operation is unavailable. A state-specific
+amplitude is a different declared parameterization with its own full response.
+
+This defines a coherent predictive mixture after expansion, but it is a changed
+model law. Optimizing its directions or masses against native risk does not
+make them posterior draws from the original Dirichlet/Gamma model. Two valid
+routes remain distinct: (i) specify and fit a new joint contrast prior/likelihood,
+with its actual posterior inference; or (ii) learn a finite positive predictive
+mixture directly under the native-risk objective while retaining the original
+posterior as its initial state distribution. The latter has a complete finite
+response update above; the former needs a new posterior transition or integration
+rule. Neither route silently replaces the initial posterior by independent child
+priors. New-source activity is still marginalized under the declared lawful
+source model, and target RNA is never a query input.
+
+For point prediction, save C=sum_m pi_m W_m Theta_m for each accepted branch
+and the branch/image operators; then S_query C remains the exact finite-mixture
+mean. Persist full joint states only when claiming or querying the corresponding
+count distribution/covariance. Their storage is a separate capability from mean
+prediction. This repair closes a concrete learning-to-deployment seam and tells
+us which contrast must be learned to affect the target. Useful contrast learning,
+source generalization and the full original-reading queue remain active; no new
+model fit or efficacy claim follows from the pushforward identity.

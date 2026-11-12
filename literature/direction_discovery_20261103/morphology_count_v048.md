@@ -837,3 +837,42 @@ constructed in this document. Conditions on a positive denominator and finite
 feature approximation remain part of the actual operator contract. These are
 analytical repairs and design inputs; the complete learning integration remains
 open pending the requested full original-source learning.
+
+
+## V055 ERA transfer: whole-operation context and valid summation / 2026-11-12
+
+Pinned ERA source012c2d3957a3a6a249af2bbeeae53bbbd2182558, study173409392
+node775 uses a shared per-neuron response fed by local temporal convolution,
+summary/delta features, a dense global state and neuron-ID embeddings. Its global
+Dense acts on a fixed neuron axis, so transfer to variable tissue support requires
+a changed operator: weighted contextual H measure integration and shared molecular
+state, with identity learned from observable morphology rather than held-patient
+IDs. Local and global evidence enter the same native response; an arbitrary tile
+ordering must not act as neuron identity. Preserve original fixed-neuron task
+and MAE endpoint as source context, not evidence for our native-MSE operation.
+
+The numerical integration study178143400 node1014 supplies a concrete repair
+obligation. Its Euler loop starts from segment integrals a_n and repeatedly
+replaces neighboring terms by their average, then returns the first final term.
+For exact a_n=(-r)^n,0<r<1, that diagonal equals((1-r)/2)^m after mlevels and
+tends to0, while sum_n a_n=1/(1+r)>0. The discrepancy exists even with exact
+segment integration; apparent diagonal convergence does not estimate sum error.
+It is a counterexample to this extracted fallback operation, not a reproduction
+of the full benchmark or proof of which branch supplied its reported successes.
+
+For an alternating series sum_n(-1)^n b_n, the valid Euler transformation uses
+Delta b_n=b_n-b_(n+1) and sums Delta^k b_0/2^(k+1), under conditions justifying
+the transformation. For b_n=r^n this is a geometric series with ratio(1-r)/2;
+Kterms leave exact remainder((1-r)/2)^K/(1+r). General convergence and tail
+error need their own assumptions; geometric interval growth alone does not
+guarantee alternating or monotone segment terms. Alternatively accelerate the
+sequence of partial sums with a justified sequence transformation. Deterministic
+segment error bounds combine by a sum of absolute bounds, not root-sum-squares
+unless a separate probabilistic independence model is supplied.
+
+For our positive posterior numerator/normalizer integrals, use a quadrature
+matched to that positive measure and propagate numerator/denominator errors
+through the existing ratio-response bounds. Do not import an oscillatory-series
+heuristic into positive latent-state integration. ERA contributes the practice
+of substantive operator replacement and retention of prior branches; exact
+mathematical contracts determine which operation is useful to our problem.

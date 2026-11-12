@@ -638,3 +638,115 @@ At l=0 the inputs satisfy D_0=D exactly; at l>=1, |y_j^l|<=D^(2^l)+1
 <=2*D^(2^l)<=D_l, which justifies every local multiplier's input range. These
 are analytical repairs of the displayed construction, not a new implementation
 or certification of all complexity claims in that paper.
+
+
+## V054 CountsDiff transfer: joint posterior bridge and mean endpoint / 2026-11-11
+
+Source: CountsDiff, published PMLR306:114123-114161 (39 pages), pinned author
+code8978cea09702419ed1fe2dd474d510c2b00618d4. Exact reading and source bytes are
+in learning_progress_v048.json. The following is our analytical transfer;
+no new model experiment or empirical gain is claimed.
+
+Let K=x0-xt be the nonnegative missing-count vector conditional on xt and lawful
+conditioning H. With fixed attrition sigma and beta_g=(p_s-(1-sigma_g)p_t)/(1-p_t),
+the fixed-x0 bridge samples B_g|K ~ Binomial(K_g,beta_g) and deaths from observed
+xt. Integrating the joint posterior gives
+
+    E[B_g | xt,H] = beta_g m_g,
+    Var(B_g | xt,H) = beta_g(1-beta_g)m_g + beta_g^2 Var(K_g | xt,H),
+    Cov(B_g,B_h | xt,H) = beta_g beta_h Cov(K_g,K_h | xt,H), g != h.
+
+The covariance expression assumes conditionally independent binomial thinning
+across genes. Replacing K_g by independent stochastic rounding of m_g retains
+its expectation but replaces its variance by frac(m_g)(1-frac(m_g)) and removes
+joint covariance. If K is0or2 equiprobably, xt=0 and beta=1, the exact terminal
+law is0or2 while rounded mean gives1 deterministically. This is a finite-step
+posterior plug-in discrepancy; exact infinitesimal reverse rates can depend only
+on the conditional mean and are not refuted by this example.
+
+A constructive replacement is to draw a shared molecular/program state and its
+joint K posterior before thinning. For the current molecular mixture, preserve
+shared W and theta inside the response average E[W theta], including state-induced
+gene covariance, then apply the count bridge conditionally. Sampling K independently
+from its marginal means is a different operation. For squared-error deployment,
+use the integrated conditional response as the point estimate; posterior draws
+serve distributional endpoints. A full fitted joint posterior and native-risk
+learning rule remain to be integrated after the requested original learning.
+
+The weighted Poisson denoising objective w(t)*(a-y log(a)) has conditional optimum
+E[y|xt,t,H] for positive time-only w and unrestricted positive a (boundary optimum0
+when the conditional mean is0). This supplies an explicit moment-learning route,
+but the paper's B.5 weight identity alone does not establish process-likelihood
+equivalence: q=1-exp(p(1)-p) changes endpoints and the corrupted-state law.
+A valid time reparameterization transforms the schedule, state distribution and
+model time together. Preserve that distinction in any count-bridge objective.
+
+The original imputation loop accesses observed target RNA. Our deployment must
+instead integrate from H and learned fitting-only state. RNA-derived cell types,
+observed target counts and transductive preprocessing are not free conditions for
+the H-only operator. Strong comparisons should separate joint posterior sampling,
+its Rao-Blackwell mean, direct native-risk prediction, and the same-information
+conditional-mean denoising transfer. Their actual fitting remains open.
+
+
+## V055 source-aligned weighted moments and joint-state endpoint / 2026-11-11
+
+CountsDiff trainer, preprocessing, masks, metrics and generator are now fully read
+at the pinned commit (17/81 acquired files total, including subsequent saved-evaluation/EMA reads). Exact hashes and source-level
+observations are in learning_progress_v048.json. No author code was executed.
+
+Let C=(H,x_t,t,observed-mask) and K=Y-x_t. A weighted Poisson moment objective
+E[A_g*(a_g(C)-K_g log a_g(C))] has unrestricted optimum
+
+    a_g*(C) = E[A_g K_g | C] / E[A_g | C],
+
+whenever the denominator is positive; zero numerator gives the boundary optimum.
+Thus time-only positive weights cancel conditionally, but outcome-dependent masks
+or per-cell valid-count normalization need not cancel unless conditioned upon or
+conditionally independent of K. The author's zero-derived mask changes the learned
+population: if Y is0or2 equiprobably and only positive Y is marked valid, at a
+fully thinned state a=2 minimizes that masked objective, whereas E[Y]=1 minimizes
+native MSE including observed zeros. This analytical example isolates selection,
+not an empirical attribution of the paper's reported outcomes.
+
+For our operation, partition original patients before learned preprocessing;
+retain native observed zeros and distinguish assay unmeasured entries. Use fixed
+within-patient weights and equal patient weights matching the declared endpoint.
+A finite H-only mean risk is
+
+    R(mu) = (1/P) sum_p sum_(r,g) omega_prg (Y_prg-mu_prg(H_p))^2,
+    sum_(r,g) omega_prg = 1 for each fitting patient p.
+
+Any nuisance fitting, representation or molecular state uses only fitting data.
+Evaluation preserves its frozen weighting and masks. The actual measurement mask
+can define the observed-target estimand; recovering truly unmeasured expression
+requires additional assumptions, not a relabeling of zero as missing.
+
+For shared state Z=(W,theta,activity), retain a joint H-conditioned law q_phi(Z|H)
+and native observation mean lambda_g(Z,H). The point operation is
+
+    mu_g(H) = integral lambda_g(Z,H) q_phi(dZ|H),
+
+with shared-state integration. Under conditionally independent Poisson observations,
+Cov(Y_g,Y_h|H)=Cov_q(lambda_g,lambda_h) for g!=h and
+Var(Y_g|H)=E_q[lambda_g]+Var_q(lambda_g). A posterior sampler supplies this joint
+structure; the deterministic/integrated response supplies the MSE endpoint.
+For independent approximate posterior draws with mean mu_q and covariance Sigma_q,
+independent of the held target conditional on H and fitted parameters,
+
+    E[||Y-average_(m=1..M) Ydraw_m||^2 | H]
+      = tr Var(Y|H) + ||E[Y|H]-mu_q||^2 + tr(Sigma_q)/M.
+
+Integrating each observation draw to lambda removes E_q[diag(lambda)]/M from the
+Monte Carlo contribution; integrating state too removes the remaining state term.
+For correlated draws replace Sigma_q/M by the covariance of their average. This
+makes the gain mechanism precise: preserved joint state can improve learned
+conditional means, while extra sampling noise cannot improve expected MSE at a
+fixed fitted law. Finite quadrature bias and learning error still require control.
+
+Construct the fitting operation around this mean and joint observation law;
+compare its integrated mean against direct native-risk learning and a matched
+H-conditioned moment-denoising transfer. CountsDiff's RNA imputation, validation
+labels and scVI evaluation representation are not deployment inputs to this H-only
+operation. The learning algorithm and whole-source synthesis remain open; no new
+model experiment is released by these derivations.

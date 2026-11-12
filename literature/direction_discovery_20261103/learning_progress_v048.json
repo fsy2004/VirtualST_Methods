@@ -5567,11 +5567,260 @@
         48,
         51
       ]
+    },
+    {
+      "id": "countsdiff2026_full_paper_partial_code",
+      "reader": "V054",
+      "date": "2026-11-11",
+      "status": "PMLR_FULL_TEXT_ALL_FIGURES_READ_CODE_17_OF_81_ACQUIRED_FILES_READ_NO_EXECUTION",
+      "lineage": {
+        "arxiv": "2604.03779v2, 2026-06-04, metadata verified",
+        "publication": "PMLR306:114123-114161, ICML2026",
+        "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/soatto26a/soatto26a.pdf",
+        "publication_url": "https://proceedings.mlr.press/v306/soatto26a.html",
+        "version_limit": "Read the 39-page published PDF; separate v2 bytes not compared."
+      },
+      "paper": {
+        "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/soatto26a/soatto26a.pdf",
+        "date": "2026-11-11",
+        "bytes": 11112583,
+        "sha256": "d5de7afc00a16550ac91fc6e7d81ae53abfc0c99397b07358aae99e8cd6dfc89",
+        "repo_commit": "8978cea09702419ed1fe2dd474d510c2b00618d4",
+        "read_status": "FULL_TEXT_39_PAGES_AND_ALL_11_FIGURES_READ",
+        "pages_text_read": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        "visual_pages_checked": [
+          4,
+          6,
+          19,
+          20,
+          21,
+          22,
+          23,
+          29,
+          30,
+          31,
+          32,
+          34
+        ],
+        "remaining": "Page37 dense table render not viewed; table text read. Separate arXiv-v2 bytes not read or compared with PMLR publication."
+      },
+      "source_root": "work/research_hub_20261016/nov08_deep/countsdiff",
+      "repo": "https://github.com/rsoatto/countsdiff",
+      "commit": "8978cea09702419ed1fe2dd474d510c2b00618d4",
+      "code_intake": "work/research_hub_20261016/nov08_deep/countsdiff/code_intake.json",
+      "acquired_files": 81,
+      "acquired_bytes": 698107,
+      "files_full_read": [
+        {
+          "path": "README.md",
+          "blob": "faaca720817a93f22057343c34aab7a139cdbcf9",
+          "bytes": 3416,
+          "sha256": "87ce45a594e0d661f43717f2756063221f6b652a02fc1faa087d5bbb8a7e8519"
+        },
+        {
+          "path": "configs/scrna_fetus.yaml",
+          "blob": "cce3db325db41365935786e64d4ed64ec0c99cf4",
+          "bytes": 1846,
+          "sha256": "4a59a56f8d9d043d6c5da6870372284176e60e03ae95dad11394adc25ee22f4e"
+        },
+        {
+          "path": "configs/scrna_heart.yaml",
+          "blob": "ae981e14d0e53b0826a34834e0f38cf23dc6575e",
+          "bytes": 2217,
+          "sha256": "f335ef4c4065155ce94600cac8118a86c0f68f956e143948a86b07030eef50d2"
+        },
+        {
+          "path": "setup.py",
+          "blob": "2d80bdb16d1a1107310b906e7427741a2c803397",
+          "bytes": 2791,
+          "sha256": "352dd89fad476490a250914b3b8e254bde2144810b74a64d5a51714e99d44258"
+        },
+        {
+          "path": "src/countsdiff/generation/sampling.py",
+          "blob": "1da011ce11a6ad7b1d42e461e2a52e346e12240e",
+          "bytes": 27202,
+          "sha256": "83c5bd043dfcbe8d0c24ab9d6ac9195b2a0d1af13a5858f10cfd3f87745cd6ee"
+        },
+        {
+          "path": "src/countsdiff/models/diffusion.py",
+          "blob": "e5ea04bd7a9c92bf5a6ce83aaf72aa931403bdee",
+          "bytes": 9842,
+          "sha256": "4777d988f4d7b1ff4301402c12172a8497730a469b00077a218fd9c1e313ebc2"
+        },
+        {
+          "path": "src/countsdiff/training/trainer.py",
+          "blob": "707b0fe49d5317359cd534fdd290f3b6261bfed2",
+          "bytes": 51674,
+          "sha256": "e5cd8e8a146883f872b09cd41fb9fc82f93de339267bb4d178186ac4808115af",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "src/countsdiff/training/utils.py",
+          "blob": "6b07d81278fe9de9dd80a43a8b3ea8f14eb7e960",
+          "bytes": 9542,
+          "sha256": "a33fc7320a2293770b30eeaaca35d93f0361b1d0a588953f6103e8cc64ef566b",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "src/countsdiff/config/config.py",
+          "blob": "61b6349318ffc6fa0befd7f3118ffa4e8afdfdc1",
+          "bytes": 5636,
+          "sha256": "fccc4292f557bc9621c6f9381d1c0b14113e6e50db1daf5b5715c8dac0a92561",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "src/countsdiff/data/datasets.py",
+          "blob": "4eb335343bd15f61106a38365ae966afa4ac0e5a",
+          "bytes": 9633,
+          "sha256": "7c88c85096c3e6f6ca4bbf0b02d34d2aceaf6462074041b44bc6aa369655375f",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "src/countsdiff/data/process_scrna.py",
+          "blob": "8234ae650b8e256990c76d1ae08409d40071c247",
+          "bytes": 18426,
+          "sha256": "2a1884c2c4db8821095e6d065fd9f0f696647ee65504adca58384a83111691ce",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "src/countsdiff/data/generate_masks.py",
+          "blob": "064c2435ed10656a591dd6ba7b17c774270cea83",
+          "bytes": 4418,
+          "sha256": "5ef86ea4fa070001412c67aafd710fb4f4ebee640a2eb497b00484946d79b4d6",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "src/countsdiff/utils/metrics.py",
+          "blob": "9adda2e6b0587bd1a519453a62560cc5f46c8abd",
+          "bytes": 27293,
+          "sha256": "3fe48c8fedf96c769b49bc336d6e5578bf6fa5756c9c90d7e829d17a2832587d",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "src/countsdiff/generation/generator.py",
+          "blob": "1191bb2b490f09528b6242c62c17a6c51fad6ef8",
+          "bytes": 21376,
+          "sha256": "237cdd299db302069de1f432d6a16dbca2ea57eabbbfa3b580b5eb578046cb30",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "src/countsdiff/models/ema.py",
+          "blob": "9e0b9be6e50b176cfef9accb46af621c9eaf2362",
+          "bytes": 3480,
+          "sha256": "cf502ab6db698cdf7f4ca1e58a1cfe56c22500831852b11ea39ca58c1982720b",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "scripts/eval_saved_imputation.py",
+          "blob": "4c971c894ba325970ea01d3854573d51fb09df00",
+          "bytes": 5810,
+          "sha256": "498e8c1017619730031828fcabcb0e2b8d43ff1e81bdca444bda69ef9bab31e5",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "src/countsdiff/utils/checkpoints.py",
+          "blob": "a1b53f120fc0d5d0d64f6831afff55ee85900455",
+          "bytes": 3054,
+          "sha256": "8d514ea653726dbc21eacd148c8492701a20e29488dde18276f2d42a184461ed",
+          "reader": "V055",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        }
+      ],
+      "code_execution": "NONE; no imports, installation, model or data download",
+      "license": "setup.py MIT classifier declaration; no LICENSE text located in pinned tree; do not infer verified redistribution terms",
+      "paper_observations": [
+        "Pure-death binomial thinning uses hazard -p_prime/p; positive interior schedule is required. Arbitrary nonincreasing differentiable endpoint schedule does not by itself imply pointwise divergent hazard.",
+        "Positive time-weighted Poisson loss w(t)*(a-y*log(a)), y=x0-xt, has unrestricted conditional-mean optimum E[y|xt,t,c]. Finite model projection depends on weights; sample x0 is not deployment input.",
+        "B.5 schedule transformation q(t)=1-exp(p(1)-p(t)) has q_prime/(1-q)=p_prime, but changes state laws and endpoints. For p(t)=0.9-0.8t, q(0)=1-exp(-0.8) and q(1)=0 differ from p endpoints. Full-grid CDF reparameterization with unchanged endpoints therefore does not follow from the weight identity. Preserve proper-mean loss without asserting exact marginal NLL; exact time change must transform process states and model time too.",
+        "B.4 printed kappa sign requires checking against positive reverse rates; path KL does not automatically equal endpoint marginal NLL without boundary/path terms.",
+        "Fixed-x0 attrition bridge is binomial births/deaths with beta=(p_s-(1-sigma)*p_t)/(1-p_t), sigma<=min(1,(1-p_s)/p_t). Posterior-mean random rounding is a finite-step plug-in, distinct from exact conditional infinitesimal rates. See appended constructive derivation.",
+        "Adaptive state-dependent attrition is not justified by the constant-sigma proof. At p_t=.5,p_s=.75,x0=1, sigma(xt=1)=.5,sigma(xt=0)=0 yields final success probability .5, not .75. A changed balance equation is needed.",
+        "Appendix MAR independence condition stated for mask versus full truth is stronger than ordinary MAR; count zero remains an observed zero, not missing RNA.",
+        "Paper evaluation uses cell resampling, conditioning labels and imputation information, not patient-grouped H-only prediction. Gene selection timing and donor grouping still require code tracing.",
+        "Flattened one-dimensional Energy Distance does not measure full joint dependence; projected RMSE is W2-like despite W1 wording. scFID uses pretrained SCVI full profiles; overlap and information budgets need separate accounting.",
+        "MAGIC graph includes test samples; GAIN test normalization and incomplete scIDPM training are disclosed protocol differences to trace in code.",
+        "Five-sample CountsDiff RMSE is not best in all reported settings: fetus MCAR1.17 versus conditional mean1.12 and scGPT-scratch1.05; heart6.32 versus ReMDM6.05 and scGPT6.27. Distributional generation and squared-error conditional mean are distinct objectives.",
+        "LLM use disclosed for retrieval/debugging/figures/code porting/polishing; actual public prompt trajectories not supplied by this paper."
+      ],
+      "code_observations": [
+        "Time embedding uses (t*1000).long(); continuous external time is discretized for the model.",
+        "Attention model includes gene embeddings, time and condition tokens; validmask masks keys.",
+        "pred_target=rate returns softplus(pred); return_val=x0 returns softplus(xt+pred), different from xt+softplus(pred). Usage must be traced before calling this an operative defect.",
+        "Fetus configuration p_uncond=.2 despite a no-unconditional comment; fetus100k versus heart50k steps are source defaults, not execution attestation.",
+        "_random_round is floor plus Bernoulli fractional part. Reverse step independently samples binomial births from rounded predicted missing counts and binomial deaths from current counts.",
+        "Sigma rescale clamps at1 rather than sigma_max when eta>1; ordinary eta=.005 remains within bound. Explicit sigma tensors are accepted without bound validation. Poisson death option can exceed count, but current scRNA impute path uses binomial.",
+        "generate_samples normalizes state using trainer and log-blends conditional/unconditional predicted rates; image-specific clamp differs from scRNA.",
+        "generate_samples_jump requires x0 prediction plus Poisson randomization, uses rate lambda*(p_s-p_t)*x0pred and divides final state by lambda.",
+        "RePaint imputation re-corrupts observed original RNA at every reverse step and renoises windows between cycles. This cannot directly become H-only inference. validmask final multiplication differs between impute and generate.",
+        "V055 full trainer: scRNA loss averages valid genes within each cell then cells, with time weight; input is log1p(thinned native counts), target counts minus thinned counts. target_mask is ignored in training. EMA is updated before optimizer.step; seed is set in train after constructor setup_model, so initialization reproducibility depends on external seeding.",
+        "V055 return_val=x0 is live in image Poisson-randomization train/validation; this branch requires pred_target=x0. The rate-prediction softplus(xt+pred) expression is not reached by those trainer branches. Do not call it a measured scRNA defect.",
+        "V055 process_scrna: full-matrix CV gene selection and cell-type zero-derived missingness precede random cell train/val/test splitting. No donor grouping is implemented here. Fixed supplied gene list bypasses CV selection, not zero masking. Each split builds its own pandas categorical code map; missing categories can shift semantic code identity.",
+        "V055 masking: MNAR high/low selects per-column extremes with slack among valid entries; MAR10/25 masks shuffled row blocks and ordered gene prefixes, with one-row gaps at boundaries. These are synthetic mask mechanisms, not demonstrated assay missingness.",
+        "V055 metrics: RMSE pools masked entries; R2 and correlations average row scores; resampling draws cells with replacement. Energy distance flattens masked entries; scFID, MMD and sliced-W2 use full reconstructed profiles, including observed entries. These are different weightings and endpoints from patient-grouped native MSE.",
+        "V055 generator: uses EMA; conditional generation with absent labels samples validation labels. Continuous n_steps is number of observation points (n_steps-1 transitions), discrete T gives T transitions. Imputation consumes target observed counts and unions valid/impute masks. Nonbatched Poisson-randomized branch leaves all_samples unassigned; source-level branch defect, not a reproduced result.",
+        "V055 scFID training monitor compares first training cells against generated profiles with validation labels; evaluation helper uses actual versus reconstructed full profiles. Neither monitors held-patient image-only risk.",
+        "V055 saved-imputation evaluation explicitly averages draws first, intersects artificial mask with inverse zero-derived missingness mask, then resamples50000 fetus or20000 heart cells. Distributional metrics therefore evaluate averaged reconstructions, optionally rounded; they do not directly evaluate the single-draw joint law. EMA warm-start decay min(decay,(1+n)/(10+n)) and checkpoint semantics fully traced."
+      ],
+      "remaining": [
+        "Read pinned operative scripts and model attention/EMA/tracking dependencies, remaining configs and baseline evaluation/training paths; inspect tree.json for original notebooks. Then ERA2509.06503v3 and remaining requested originals; complete whole-operation reconstruction before new model experiments.",
+        "Read original notebooks and operative baseline dependencies as required; 81 source files acquired is not all code read. No author training or scientific reproduction completed.",
+        "Connect source-informed joint posterior construction and H-only conditional-mean endpoint to complete own operation; new model experiments deferred."
+      ]
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Continue full-source theory/company learning: obtain and read CountsDiff arXiv2604.03779v2 plus official operative code; then ERA2509.06503v3 and unresolved indexed originals. Preserve completed formal import closure and operator-theory appendix coverage. Substantive whole-operation reconstruction precedes new model experiments.",
+  "next": "Read pinned operative scripts and model attention/EMA/tracking dependencies, remaining configs and baseline evaluation/training paths; inspect tree.json for original notebooks. Then ERA2509.06503v3 and remaining requested originals; complete whole-operation reconstruction before new model experiments.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
-  "continuation_owner": "01a1bb9d-d57a-7222-968a-58b9412d649f",
+  "continuation_owner": "01a1cb28-45e9-76a1-8921-d3523760ea61",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"
 }

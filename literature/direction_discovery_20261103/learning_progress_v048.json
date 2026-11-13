@@ -9333,9 +9333,13 @@
         "Read results main notebook all saved text outputs and14PNG outputs read. Stored ct-short-list mean row has DestVI avg_spearman0.763376 and literal metric mse165.971081, Harmony0.342950/93.760156 and RCTD(4)0.637713/106.483889; source metric is RMSE and normalized expression scaled2e5. This illustrates metric-specific ranking only, not a reproduced result or our native-count endpoint. Figure label MAE is driven by median_l1.",
         "2026-11-13: Supplement results notebook all saved text and14PNGs read. More-types/missing-reference/missing-spatial/sparser branches retain metric-specific rankings; cell4 plots Pearson values with Spearman labels. Read actual computed keys, not axis text alone.",
         "Hierarchical notebook saved text/onePNG and DE notebook saved text/eightPNGs read. Hierarchical RF compares rawST counts with imputed cell-type response scaled by reference mean library. DE saved correlation0.9426725574876662 is a selected semisynthetic contrast, not patient-level validation. Permuted genes have nearzero displayed correlation; x-axis called Fano factor is mean/std in source, not variance/mean. Spatial-prior notebook contains no saved outputs.",
-        "Embryo exploration saved text/all21PNG outputs read: source reports10884selected cells and776RtC keys, then1284synthetic/reweighted spots after filtering. These are stored author outputs, not independently regenerated counts or confirmed collision-free keys."
+        "Embryo exploration saved text/all21PNG outputs read: source reports10884selected cells and776RtC keys, then1284synthetic/reweighted spots after filtering. These are stored author outputs, not independently regenerated counts or confirmed collision-free keys.",
+        "LN all53saved PNGs visually read2026-11-13, completing its saved text/PNG scope. Threshold/sPCA figures display composition-dependent selection and different reference/spatial projection ranges; not calibration evidence for H-only prediction.",
+        "LN cell56 and82 saved heatmaps show the same block arrangement with changed gene annotations, consistent with inspected hs reuse instead of hs_mono. This is an artifact-level observation, not a finding about the published figure pipeline.",
+        "LN cells95/100/103 show significance and overlap under25/50/100percent model-generated samples; source pairs these with30/60/120Gamma draws. The displayed N=10980 refers to generated observations, not independent donors.",
+        "Liver all saved text and27PNGs read2026-11-13. Saved cells66/67 give RCTD AUROC0.9102/0.8587 and AP0.3983/0.4467 versus DestVI0.8455/0.8342 and0.2485/0.3210 for source-defined endothelial/macrophage labels. This is an author-cached proxy-label comparison with the previously recorded preprocessing caveat, not our reproduction."
       ],
-      "next": "Inspect original saved notebook text/figure outputs at exact scope; continue remaining primary theoretical/company materials and Euler/Navier import dependencies. H-gated joint-state and source-activity construction remains open; no model experiments.",
+      "next": "Read saved text and PNG outputs for remaining4notebooks: nova Step1, LN spatial, tumor spatial, tumor deconvolution. Outputs already extracted under notebook_outputs/{nova1,ln_spatial,tumor_spatial,tumor}. Continue263direct formal dependencies and other requested originals. Integrate coupled profile-curvature learner; no model experiments.",
       "code_intake": "work\\research_hub_20261016\\nov08_deep\\destvi\\code_intake.json",
       "code_commit": "74c198ac78075a62380b6311a50da33b7e2506f4",
       "code_acquired": 27,
@@ -9667,8 +9671,10 @@
           "status": "ALL110CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
           "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\lymph_node\\deconvolution\\DestVI-LN.ipynb",
           "reader": "V058",
-          "stored_text_outputs": "NOT_READ",
-          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+          "stored_text_outputs": "ALL_SAVED_TEXT_OUTPUTS_READ",
+          "stored_figure_outputs": "ALL53PNG_OUTPUTS_VISUALLY_READ",
+          "output_inspected_date": "2026-11-13",
+          "output_images": "work/research_hub_20261016/nov08_deep/destvi/notebook_outputs/ln/images.json"
         },
         {
           "path": "lymph_node/nova/Step1: annotation nova-seq run with totalVI data.ipynb",
@@ -9691,8 +9697,10 @@
           "status": "ALL34CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
           "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\lymph_node\\nova\\Step2_ annotation curation and filtering for our nova data.ipynb",
           "reader": "V058",
-          "stored_text_outputs": "NOT_READ",
-          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+          "stored_text_outputs": "ALL_SAVED_TEXT_OUTPUTS_READ",
+          "stored_figure_outputs": "ALL10PNG_OUTPUTS_VISUALLY_READ",
+          "output_images": "work/research_hub_20261016/nov08_deep/destvi/notebook_outputs/nova2/images.json",
+          "output_inspected_date": "2026-11-13"
         },
         {
           "path": "lymph_node/nova/Step3: further clustering.ipynb",
@@ -9703,8 +9711,10 @@
           "status": "ALL16CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
           "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\lymph_node\\nova\\Step3_ further clustering.ipynb",
           "reader": "V058",
-          "stored_text_outputs": "NOT_READ",
-          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+          "stored_text_outputs": "ALL_SAVED_TEXT_OUTPUTS_READ",
+          "stored_figure_outputs": "ALL4PNG_OUTPUTS_VISUALLY_READ",
+          "output_images": "work/research_hub_20261016/nov08_deep/destvi/notebook_outputs/nova3/images.json",
+          "output_inspected_date": "2026-11-13"
         },
         {
           "path": "lymph_node/spatial/Step 4:joint_analysis.ipynb",
@@ -9727,8 +9737,9 @@
           "status": "ALL83CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
           "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\scope-seq-liver\\open_data_liver.ipynb",
           "reader": "V058",
-          "stored_text_outputs": "NOT_READ",
-          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+          "stored_text_outputs": "ALL_SAVED_TEXT_OUTPUTS_READ",
+          "stored_figure_outputs": "ALL27PNG_OUTPUTS_VISUALLY_READ",
+          "output_images": "work\\research_hub_20261016\\nov08_deep\\destvi\\notebook_outputs\\liver\\images.json"
         },
         {
           "path": "simulations/DE investigation.ipynb",
@@ -9765,8 +9776,10 @@
           "status": "ALL39CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
           "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\tumor\\sc\\step1_annotating-scRNA-seq-data.ipynb",
           "reader": "V058",
-          "stored_text_outputs": "NOT_READ",
-          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+          "stored_text_outputs": "ALL_SAVED_TEXT_OUTPUTS_READ",
+          "stored_figure_outputs": "ALL14PNG_OUTPUTS_VISUALLY_READ",
+          "output_images": "work/research_hub_20261016/nov08_deep/destvi/notebook_outputs/tumor_sc/images.json",
+          "output_inspected_date": "2026-11-13"
         },
         {
           "path": "tumor/spatial/step2:spatial-preprocessing.ipynb",
@@ -9811,11 +9824,39 @@
           "real_data_reads": 0,
           "model_fits": 0
         }
+      },
+      "profile_curvature_repair": {
+        "date": "2026-11-13",
+        "checker": "work/research_hub_20261016/hub058_profile_saddle_witness.py",
+        "checker_sha256": "66ba20fc59f647f61f9744fbf594478578917c2e6f1ef9edb26933f1c85ef1bf",
+        "result": {
+          "scope": "Exact rational invented two-source saddle; not a model experiment",
+          "mean_at_stationary": "1/10",
+          "counts_each": "2",
+          "activity_each": "120/101",
+          "profile_directional_gradient": "0 by exchange symmetry",
+          "profile_directional_hessian": "-6856000/1030301",
+          "profile_before": "722/101",
+          "profile_after": "1171058/164009",
+          "exact_gain": "137640/16564909",
+          "conditional_before": "722/101",
+          "conditional_after": "72994/10201",
+          "surrogate_rejects": true,
+          "exact_profile_improves": true,
+          "decimal_summary": {
+            "hessian": -6.6543660541919305,
+            "before": 7.148514851485149,
+            "after": 7.140205720417782,
+            "fixed_activity_after": 7.155572983040878
+          },
+          "real_data_reads": 0,
+          "model_fits": 0
+        }
       }
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Inspect original saved notebook text/figure outputs at exact scope; continue remaining primary theoretical/company materials and Euler/Navier import dependencies. H-gated joint-state and source-activity construction remains open; no model experiments.",
+  "next": "Read saved text and PNG outputs for remaining4notebooks: nova Step1, LN spatial, tumor spatial, tumor deconvolution. Outputs already extracted under notebook_outputs/{nova1,ln_spatial,tumor_spatial,tumor}. Continue263direct formal dependencies and other requested originals. Integrate coupled profile-curvature learner; no model experiments.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "V058",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

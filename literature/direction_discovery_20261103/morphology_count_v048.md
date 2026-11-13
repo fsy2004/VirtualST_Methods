@@ -1546,3 +1546,59 @@ summaries as optimization provenance. The strong same-information direct
 predictor must receive this identical profiled-source fitting opportunity.
 This integrates source activity with coupled native-response growth instead
 of treating the source correction as a post-hoc calibration stage.
+
+
+### V058 coupled source-response curvature escape / 2026-11-13
+
+Monotone fixed-activity majorization does not by itself resolve all stationary
+points of the full predictive learner. An exact constructed example exhibits
+the missing operation. Use two fitting sources with one scalar observation
+each, y1=y2=2, d1=d2=1, kappa1=kappa2=1. Let a lawful scalar H feature take
+values+1 and-1 on these two observations and use mu1(z)=0.1+z,
+mu2(z)=0.1-z with |z|<0.1. At z=0 both profiled activities are120/101.
+The profiled gradient in z is zero by exchange symmetry, but the second
+derivative is -6856000/1030301, approximately-6.65437. This is a restricted
+profile maximum and a saddle of the full joint (z,e1,e2) objective: both
+activity derivatives vanish and their conditional curvatures are positive.
+
+The conditional fixed-e quadratic minimizes at z=0 and rejects either signed
+move. At z=1/20 its value increases from7.1485148515 to7.1555729830. Exact
+reprofiling instead lowers the objective to7.1402057204, an exact improvement
+137640/16564909. This invented two-source witness proves an optimization trap
+for that restricted update, not a biological gain or a reason to expand data.
+Receipt/checker: work/research_hub_20261016/hub058_profile_saddle_witness.json/.py.
+
+For a fixed feasible response family x_b(z)=x_b0+D_b z in source block b,
+the reduced Hessian in amplitude coordinates is
+
+    H_z = sum_b [2 e_b^2 D_b^T diag(d_b) D_b
+                  - 2 c_b c_b^T/A_b],
+    c_b = D_b^T [d_b*(2e_b*x_b-y_b)].
+
+Only one rank-one correction is needed per nuisance-activity block. Hessian-
+vector products use the same Gram contractions and c_b already present in the
+profiled score; no dense observation-by-observation Hessian is needed. Shared
+source activity gives one block per source; gene-specific activity gives one
+per source-gene. Keep the actual declared mask and patient weights in each.
+
+Add a finite coupled-curvature proposal to the same complete learner. After
+conditional updates, inspect feasible directions of the current amplitude
+polytope using the profiled gradient and H_z. A negative eigenvector is a
+proposal, not automatically feasible at a positivity/simplex boundary. Select
+a direction u within the permitted tangent constraints; explicitly evaluate
+u^T H_z u and g^T u after any projection. For a direction with negative
+curvature and nonpositive first derivative, calculate the allowable step from
+the same full-state positivity/mixture bounds. Evaluate a prospectively bounded
+sequence of steps using the exact rational block score C-B^2/A, reprofile
+activity for each response, and accept only an actual improvement of the same
+penalized objective. On a fixed-structure slice the discrete structure cost
+is constant; differentiable penalties contribute their own derivatives.
+
+This is a joint activity-response update rather than a separate calibration.
+It repairs the witnessed alternating-optimization trap while preserving the
+H-only deployed mean. A finite search may still fail to find a useful direction;
+no global optimizer or completed fitting is claimed. A matched direct-response
+control receives the same profiling and curvature opportunity, so future gains
+cannot be credited to an optimizer advantage denied to the comparator. Keep
+conditional-stationary, profile-stationary and budget-limited states distinct
+when diagnosing future fits. No new model experiment was run here.

@@ -1,4 +1,4 @@
-# V058 current state / 2026-11-12 / PLAN21.64
+# V058 current state / 2026-11-12 / PLAN21.65
 
 V058 01a1cff8-8045-7503-9c44-3cf0da9a7cb3 owns the original journal512/epoch19/headee8bdc09ea05fe44d4b76e11ac8bea127fce4f0628b9e1bfc64583aadd257661, verified by ScientificGraph.read after actual FINAL_ACK. V057 and predecessors permanent ALLSTOP. Repository C:/Users/fsy/Desktop/VirtualST_Methods, branch main. Root57/app47; review55/45 complete; next60/50. Requested all roles gpt-6-astra/high; no runtime attestation.
 
@@ -17,3 +17,5 @@ Observed actual V057 compaction: full mandate/PLAN separately reread, D408 recon
 V058 progress: remaining13plain sources read (27/27 total), all16complete notebook source bodies and all5mainfigure pixels read;7workbook sheets structurally/numerically inspected. New H-gated joint-state native-risk gradients and residual-coupled positive split learning appended to canonical construction. No model run.
 
 V058 /2026-11-13: saved-output reading now complete for main/supplement results, hierarchical and DE simulations, embryo import/exploration; spatial-prior notebook has no saved outputs. Other notebook outputs remain open. Eliminated regularized source activity exactly: reduced objective C-B^2/A, explicit rank-one Hessian correction and tight fixed-activity quadratic majorizer. Invented gradient/Hessian errors<5e-10; no real data/model fits. Next continue exact original output/dependency coverage and whole-operation integration.
+
+V058 /2026-11-13 update: LN53/liver27/nova2-10/nova3-4/tumorSC14 saved PNGs and corresponding text read. Four remaining notebooks have extracted unread saved outputs. Exact two-source witness shows a fixed-activity stationary trap; profiled curvature with one rank-one correction per activity block supplies a feasible coupled-response escape scored by the exact reduced objective. No real model fit. Next: Read saved text and PNG outputs for remaining4notebooks: nova Step1, LN spatial, tumor spatial, tumor deconvolution. Outputs already extracted under notebook_outputs/{nova1,ln_spatial,tumor_spatial,tumor}. Continue263direct formal dependencies and other requested originals. Integrate coupled profile-curvature learner; no model experiments.

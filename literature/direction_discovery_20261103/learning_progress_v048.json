@@ -9305,7 +9305,7 @@
         99,
         101
       ],
-      "status": "27SOURCEFILES_16NOTEBOOK_SOURCE_BODIES_5MAINFIGURES_SUPPLEMENT_AND_WORKBOOK_SCOPED_READ",
+      "status": "SCOPED_PRIMARY_PAPER_SUPPLEMENT_FIGURES_27SOURCE_16NOTEBOOK_AND_SAVED_OUTPUT_READING_COMPLETE_NO_REPRODUCTION",
       "main_body": "Inherited V048 full main narrative/OnlineMethods and pinned mrdeconv/destvi code already read; do not restart",
       "observations": [
         "Notes1-9 and complete analysis reports read; all63image-containing pages plus math pages51/53/66/67/68 visually inspected. All31supplement figures covered. Main5figure pixels and supplementary workbook remain open.",
@@ -9337,9 +9337,12 @@
         "LN all53saved PNGs visually read2026-11-13, completing its saved text/PNG scope. Threshold/sPCA figures display composition-dependent selection and different reference/spatial projection ranges; not calibration evidence for H-only prediction.",
         "LN cell56 and82 saved heatmaps show the same block arrangement with changed gene annotations, consistent with inspected hs reuse instead of hs_mono. This is an artifact-level observation, not a finding about the published figure pipeline.",
         "LN cells95/100/103 show significance and overlap under25/50/100percent model-generated samples; source pairs these with30/60/120Gamma draws. The displayed N=10980 refers to generated observations, not independent donors.",
-        "Liver all saved text and27PNGs read2026-11-13. Saved cells66/67 give RCTD AUROC0.9102/0.8587 and AP0.3983/0.4467 versus DestVI0.8455/0.8342 and0.2485/0.3210 for source-defined endothelial/macrophage labels. This is an author-cached proxy-label comparison with the previously recorded preprocessing caveat, not our reproduction."
+        "Liver all saved text and27PNGs read2026-11-13. Saved cells66/67 give RCTD AUROC0.9102/0.8587 and AP0.3983/0.4467 versus DestVI0.8455/0.8342 and0.2485/0.3210 for source-defined endothelial/macrophage labels. This is an author-cached proxy-label comparison with the previously recorded preprocessing caveat, not our reproduction.",
+        "Tumor all saved text50PNGs and spatial-preprocessing text13PNGs read2026-11-13. The sole notebook error is tumor cell61 NameError(module_scores undefined), followed by an empty plotted axis. This confirms saved output includes interrupted exploratory execution; no clean replay is claimed.",
+        "Tumor saved imaging comparison panels show correlation0.87DC/0.75MonMac/0.91CD8/0.94NK using fourregions plus Tissue. Preserve this author-reported regional comparison with the previously recorded dependent aggregate and modified NK tissue count.",
+        "Across all16pinned notebooks, all251saved PNGs and stream/text-plain/error outputs are now read; interactive widget state and HTML alternative renderings were not replayed. Author inputs and models not acquired or executed."
       ],
-      "next": "Read saved text and PNG outputs for remaining4notebooks: nova Step1, LN spatial, tumor spatial, tumor deconvolution. Outputs already extracted under notebook_outputs/{nova1,ln_spatial,tumor_spatial,tumor}. Continue263direct formal dependencies and other requested originals. Integrate coupled profile-curvature learner; no model experiments.",
+      "next": "Continue remaining original theory/company learning and263direct Euler/Navier dependencies from129read files. Integrate profiled source-response learning and coupled molecular contrasts across the complete H-only operation before new model experiments.",
       "code_intake": "work\\research_hub_20261016\\nov08_deep\\destvi\\code_intake.json",
       "code_commit": "74c198ac78075a62380b6311a50da33b7e2506f4",
       "code_acquired": 27,
@@ -9685,8 +9688,10 @@
           "status": "ALL45CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
           "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\lymph_node\\nova\\Step1_ annotation nova-seq run with totalVI data.ipynb",
           "reader": "V058",
-          "stored_text_outputs": "NOT_READ",
-          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+          "stored_text_outputs": "ALL_SAVED_TEXT_OUTPUTS_READ",
+          "stored_figure_outputs": "ALL13PNG_OUTPUTS_VISUALLY_READ",
+          "output_inspected_date": "2026-11-13",
+          "output_images": "work/research_hub_20261016/nov08_deep/destvi/notebook_outputs/nova1/images.json"
         },
         {
           "path": "lymph_node/nova/Step2: annotation curation and filtering for our nova data.ipynb",
@@ -9725,8 +9730,10 @@
           "status": "ALL51CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
           "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\lymph_node\\spatial\\Step 4_joint_analysis.ipynb",
           "reader": "V058",
-          "stored_text_outputs": "NOT_READ",
-          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+          "stored_text_outputs": "ALL_SAVED_TEXT_OUTPUTS_READ",
+          "stored_figure_outputs": "ALL9PNG_OUTPUTS_VISUALLY_READ",
+          "output_inspected_date": "2026-11-13",
+          "output_images": "work/research_hub_20261016/nov08_deep/destvi/notebook_outputs/ln_spatial/images.json"
         },
         {
           "path": "scope-seq-liver/open_data_liver.ipynb",
@@ -9764,8 +9771,10 @@
           "status": "ALL126CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
           "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\tumor\\deconvolution\\DestVI-Tumor.ipynb",
           "reader": "V058",
-          "stored_text_outputs": "NOT_READ",
-          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+          "stored_text_outputs": "ALL_SAVED_TEXT_OUTPUTS_READ",
+          "stored_figure_outputs": "ALL50PNG_OUTPUTS_VISUALLY_READ",
+          "output_inspected_date": "2026-11-13",
+          "output_images": "work/research_hub_20261016/nov08_deep/destvi/notebook_outputs/tumor/images.json"
         },
         {
           "path": "tumor/sc/step1:annotating-scRNA-seq-data.ipynb",
@@ -9790,8 +9799,10 @@
           "status": "ALL46CODE_MARKDOWN_CELLS_READ_NO_EXECUTION",
           "local_path": "work\\research_hub_20261016\\nov08_deep\\destvi\\code\\tumor\\spatial\\step2_spatial-preprocessing.ipynb",
           "reader": "V058",
-          "stored_text_outputs": "NOT_READ",
-          "stored_figure_outputs": "NOT_VISUALLY_INSPECTED"
+          "stored_text_outputs": "ALL_SAVED_TEXT_OUTPUTS_READ",
+          "stored_figure_outputs": "ALL13PNG_OUTPUTS_VISUALLY_READ",
+          "output_inspected_date": "2026-11-13",
+          "output_images": "work/research_hub_20261016/nov08_deep/destvi/notebook_outputs/tumor_spatial/images.json"
         }
       ],
       "notebook_source_total_read": 16,
@@ -9852,11 +9863,19 @@
           "real_data_reads": 0,
           "model_fits": 0
         }
+      },
+      "notebook_output_scope": {
+        "notebooks": 16,
+        "pngs_visually_read": 251,
+        "error_outputs_read": 1,
+        "error_record": "work/research_hub_20261016/nov08_deep/destvi/notebook_outputs/error_outputs.json",
+        "scope": "All stream/text-plain outputs and PNGs; sole saved NameError read. HTML table alternative renderings and interactive widget state not separately replayed.",
+        "execution": "NONE"
       }
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Read saved text and PNG outputs for remaining4notebooks: nova Step1, LN spatial, tumor spatial, tumor deconvolution. Outputs already extracted under notebook_outputs/{nova1,ln_spatial,tumor_spatial,tumor}. Continue263direct formal dependencies and other requested originals. Integrate coupled profile-curvature learner; no model experiments.",
+  "next": "Continue remaining original theory/company learning and263direct Euler/Navier dependencies from129read files. Integrate profiled source-response learning and coupled molecular contrasts across the complete H-only operation before new model experiments.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "V058",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

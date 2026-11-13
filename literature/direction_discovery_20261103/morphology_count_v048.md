@@ -1476,3 +1476,73 @@ residual was1.78e-15. It used seed405, five invented rows, no real arrays and
 no model fit. Receipt: work/research_hub_20261016/hub058_joint_gradient_check.json.
 These validate the specified local algebra only. Full implementation and real
 source-transfer benefit remain subsequent research steps.
+
+
+## V058 profiled source activity and a tight quadratic update / 2026-11-13
+
+The earlier source-activity coordinate can be eliminated exactly from the
+predictive objective, which makes the learning operation and its geometry
+explicit. Within one fitting source-gene block write x_i=mu_ig, weights d_i,
+observed counts y_i and kappa>0. Define
+
+    A(x)=sum_i d_i x_i^2+kappa,
+    B(x)=sum_i d_i x_i y_i+kappa,
+    C=sum_i d_i y_i^2+kappa.
+
+Then L(x,e)=A e^2-2B e+C and e*(x)=B/A>0 for nonnegative x,y.
+The exact reduced objective is F(x)=C-B(x)^2/A(x). Sum this quantity over
+source-gene blocks (or use one sum over all genes for shared activity), then
+add the same declared model penalty. No activity posterior is asserted.
+The derivative follows the envelope identity:
+
+    grad_i F=2 d_i e*(e*x_i-y_i).
+
+With v_i=d_i(2e*x_i-y_i), its Hessian is
+
+    Hess F = 2 e*^2 diag(d) - 2 v v^T/A.
+
+The negative rank-one term is the response of the fitted nuisance variable.
+Consequently the reduced source objective need not be convex even though the
+conditional x objective is quadratic. For example, y=(2,0), d=(1,1), kappa=1,
+x=(0,0) gives e*=1 and Hess diag(-6,2). A nearby positive point retains a
+negative direction. The previous convex amplitude subproblem is therefore
+valid only with activity fixed during that subproblem; it must not be called
+an exact quadratic solution of F.
+
+A complete useful update is nevertheless available. At current x0 compute
+e0=e*(x0). For every feasible response x, F(x)<=L(x,e0), with equality at x0
+and equal first derivatives there. The fixed-activity constrained Gram
+quadratic is thus a tight upper-bound surrogate. If an accepted finite update
+satisfies L(x1,e0)+Omega1 <= L(x0,e0)+Omega0, exact reprofiling gives
+
+    F(x1)+Omega1 <= L(x1,e0)+Omega1
+                    <= F(x0)+Omega0.
+
+This is a monotone majorization-minimization operation for the specified
+penalized fitting objective. It requires neither a generic convexity claim
+nor an approximate nuisance optimizer. All common gate, positivity, mixture
+and coupled-split constraints from V057/V058 remain in the amplitude step.
+After a gate/factor/branch change, recompute the complete x and e*; an activity
+value estimated for a previous response is not the new optimum. Stop according
+to the declared finite optimization budget and response-objective change, not
+factor-coordinate movement. Conditional numerical improvement remains fitting
+evidence, not patient generalization.
+
+For fixed candidate response directions x=x0+D z, precompute within each
+source block a0=sum d*x0^2+kappa, a1=D^T diag(d)x0,
+A2=D^T diag(d)D, b0=sum d*x0*y+kappa and b1=D^T diag(d)y.
+Then A(z)=a0+2a1^Tz+z^TA2z and B(z)=b0+b1^Tz. Evaluate the exact profiled
+objective from these small sufficient contractions after each finite surrogate
+step without rereading individual count rows or materializing every branch
+prediction. The overlap support graph still identifies exact zero entries in
+A2, while the profiled rank-one coupling can connect otherwise disjoint
+response directions sharing one nuisance activity. Retain that coupling in
+exact scoring; independent block solves require genuinely separate nuisance
+and feasibility constraints.
+
+Persist only the accepted H-response/gate state for unseen-source point
+prediction (activity mean1); retain fitting-source e* and reduced-objective
+summaries as optimization provenance. The strong same-information direct
+predictor must receive this identical profiled-source fitting opportunity.
+This integrates source activity with coupled native-response growth instead
+of treating the source correction as a post-hoc calibration stage.

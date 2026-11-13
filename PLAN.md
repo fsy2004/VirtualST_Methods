@@ -1,4 +1,4 @@
-# VirtualST sole research plan / 21.63
+# VirtualST sole research plan / 21.64
 
 ## Latest direct learning priority / 2026-11-08
 Complete all previously requested theoretical-foundation reading and deeply learn original OpenAI, Claude/Anthropic and other-company AI innovation methods, workflows and public prompts in their usage context. Existing construction/evidence is retained; new model experiments are deferred while this full-source learning and reconstruction is outstanding. Recover exact artifact/section/proof/code/prompt coverage; source indexes and selected excerpts are not completion. Translate learning into substantive problem/algorithm reconstruction, not repeated small variations. This steering supersedes older immediate implementation tasks below; no new approval gate.
@@ -45,4 +45,6 @@ Actual V057 compaction observed after full reading of DestVI benchmark.py and be
 
 V058 progress: remaining13plain sources read (27/27 total), all16complete notebook source bodies and all5mainfigure pixels read;7workbook sheets structurally/numerically inspected. New H-gated joint-state native-risk gradients and residual-coupled positive split learning appended to canonical construction. No model run.
 
-V058 theory frontier:128pinned Euler/Navier source/build files fully read;262direct unread imports. Source-activity closed-form update and exact overlap-Gram construction integrated; invented gradient errors<=2.38e-9, no real model fits.
+V058 theory frontier:129pinned Euler/Navier source/build files fully read;263direct unread imports. Source-activity closed-form update and exact overlap-Gram construction integrated; invented gradient errors<=2.38e-9, no real model fits.
+
+V058 /2026-11-13: saved-output reading now complete for main/supplement results, hierarchical and DE simulations, embryo import/exploration; spatial-prior notebook has no saved outputs. Other notebook outputs remain open. Eliminated regularized source activity exactly: reduced objective C-B^2/A, explicit rank-one Hessian correction and tight fixed-activity quadratic majorizer. Invented gradient/Hessian errors<5e-10; no real data/model fits. Next continue exact original output/dependency coverage and whole-operation integration.

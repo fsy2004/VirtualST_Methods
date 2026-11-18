@@ -40,8 +40,8 @@ def fit_gate_moments(sections, kind="uniform", shrinkage=0.):
     """Exact bounded endpoint weights, equal outer weight for each contributing group."""
     if kind=="spatial_program_diversity":
         return fit_spatial_gate(sections,shrinkage)
-    if kind=="mass_balanced_spatial":
-        return fit_balanced_gate(sections,shrinkage)
+    if kind in {"mass_balanced_spatial","compartment_balanced_spatial"}:
+        return fit_balanced_gate(sections,shrinkage,kind)
     if kind not in {"uniform","program_diversity"} or shrinkage<0:
         raise ValueError("Gate needs a declared basis and nonnegative shrinkage")
     counts=Counter()
@@ -132,20 +132,25 @@ class CrossfitNativePredictor(nn.Module):
                                                         dtype=mean.weights.dtype).detach().clone())
 
     def forward(self,image,spot_masks,pixel_size_um,tissue=None,capture_efficiency=1.,
-                territories=None,gene_indices=None):
+                territories=None,gene_indices=None,budget_regions=None):
         args=(image,spot_masks,pixel_size_um,tissue,capture_efficiency,territories,gene_indices)
-        if self.fit_ancestry and self.fit_ancestry["kind"]=="mass_balanced_spatial":
+        kind=(self.fit_ancestry or {}).get("kind","uniform")
+        if kind in {"mass_balanced_spatial","compartment_balanced_spatial"}:
             if self.endpoints[0].item()==1.:
                 return self.mean(*args)
             if self.endpoints[3].item()==1.:
                 return self.burst(*args)
-            parts=spatial_columns(self.mean,self.burst,*args,include_total=True)
-            return torch.einsum("k,ksg->sg",self.endpoints,parts.balanced_fields())
+            regional=kind=="compartment_balanced_spatial"
+            parts=spatial_columns(self.mean,self.burst,*args,include_total=True,
+                                  compartment_balance=regional,budget_regions=budget_regions,
+                                  budget_region_source=self.fit_ancestry.get("budget_region_source","auto"))
+            atoms=parts.compartment_fields if regional else parts.balanced_fields()
+            return torch.einsum("k,ksg->sg",self.endpoints,atoms)
         if bool((self.endpoints==0).all()):
             return self.mean(*args)
         if bool((self.endpoints==1).all()):
             return self.burst(*args)
-        if self.fit_ancestry and self.fit_ancestry["kind"]=="spatial_program_diversity":
+        if kind=="spatial_program_diversity":
             return spatial_columns(self.mean,self.burst,*args).mix(self.endpoints)
         m,h=self.mean.predict_with_context(*args)
         b=self.burst(*args)
@@ -164,8 +169,16 @@ def fit_crossfit_gate(specimens, core_factory, *, gene_ids, folds=None,
     """
     groups=sorted({s["group_id"] for s in specimens})
     panel=tuple(gene_ids)
-    if kind not in {"uniform","program_diversity","spatial_program_diversity","mass_balanced_spatial"} or shrinkage<0:
+    spatial_kinds={"spatial_program_diversity","mass_balanced_spatial","compartment_balanced_spatial"}
+    if kind not in {"uniform","program_diversity"}|spatial_kinds or shrinkage<0:
         raise ValueError("Gate needs a declared basis and nonnegative shrinkage")
+    budget_source=None
+    if kind=="compartment_balanced_spatial":
+        rules={"explicit" if s.get("budget_regions") is not None else
+               "territory" if s.get("territories") is not None else "tissue" for s in specimens}
+        if len(rules)!=1:
+            raise ValueError("All fitting sections must follow one H budget-region rule")
+        budget_source=rules.pop()
     if len(groups)<2:
         raise ValueError("At least two distinct groups are needed for out-of-group predictions")
     folds=[[g] for g in groups] if folds is None else [list(chunk) for chunk in folds]
@@ -201,8 +214,10 @@ def fit_crossfit_gate(specimens, core_factory, *, gene_ids, folds=None,
                     continue
                 args=(s["image"],s["spot_masks"],s["pixel_size_um"],s["tissue"],
                       s.get("capture_efficiency",1.),s.get("territories"))
-                if kind in {"spatial_program_diversity","mass_balanced_spatial"}:
-                    parts=spatial_columns(mean,burst,*args,include_total=kind=="mass_balanced_spatial")
+                if kind in spatial_kinds:
+                    parts=spatial_columns(mean,burst,*args,include_total=kind!="spatial_program_diversity",
+                                          compartment_balance=kind=="compartment_balanced_spatial",
+                                          budget_regions=s.get("budget_regions"),budget_region_source=budget_source)
                     moments.append(spatial_section(s["group_id"],parts,s["counts"],s["observed_mask"]))
                 else:
                     m,h=mean.predict_with_context(*args)
@@ -210,10 +225,12 @@ def fit_crossfit_gate(specimens, core_factory, *, gene_ids, folds=None,
                     moments.append(section_moments(s["group_id"],h,m,b,s["counts"],s["observed_mask"]))
     gate=fit_gate_moments(moments,kind,shrinkage)
     gate["fixed_column_delete_group_influence"]=gate_influence(moments,gate)
-    if kind in {"spatial_program_diversity","mass_balanced_spatial"}:
+    if kind in spatial_kinds:
         controls=["uniform","program_diversity"]
-        if kind=="mass_balanced_spatial":
+        if kind in {"mass_balanced_spatial","compartment_balanced_spatial"}:
             controls.append("spatial_program_diversity")
+        if kind=="compartment_balanced_spatial":
+            controls.append("mass_balanced_spatial")
         gate["same_held_rows_controls"]={basis:fit_gate_moments(moments,basis,shrinkage)
                                           for basis in controls}
     mean,burst,final=train(specimens)
@@ -222,6 +239,8 @@ def fit_crossfit_gate(specimens, core_factory, *, gene_ids, folds=None,
                   fold_initializer_groups=[r["upstream_groups"] for r in records],
                   final_initializer_source=final["upstream_source"],
                   final_initializer_groups=final["upstream_groups"],kind=kind,shrinkage=shrinkage)
+    if budget_source is not None:
+        ancestry["budget_region_source"]=budget_source
     model=CrossfitNativePredictor(mean,burst,gate["coefficients"],ancestry).eval()
     return model,dict(folds=records,final_fit=final,gate=gate,sections=moments)
 

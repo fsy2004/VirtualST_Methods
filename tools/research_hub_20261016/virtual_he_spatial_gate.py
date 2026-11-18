@@ -3,10 +3,12 @@ from dataclasses import dataclass
 from itertools import combinations, product
 
 import numpy as np
+from scipy.sparse import coo_matrix
+from scipy.sparse.csgraph import connected_components
 import torch
 from torch import Tensor
 
-from tools.research_hub_20261016.virtual_he_capture import CaptureProjector
+from tools.research_hub_20261016.virtual_he_capture import CaptureProjector, PhysicalGrid
 from tools.research_hub_20261016.virtual_he_profile import program_diversity_field
 
 
@@ -37,41 +39,112 @@ def partition_capture(capture, context: Tensor, include_total=False):
     return weighted,count
 
 
+def _balanced_atoms(mean,burst,mean_totals,burst_totals,share,region=None):
+    """Totals and reference shares address complete regions; rows address capture pieces."""
+    m,b=mean.sum(0),burst.sum(0)
+    mt,bt=mean_totals.sum(0),burst_totals.sum(0)
+    def hybrid(raw,raw_total,weight):
+        total=torch.lerp(mt,bt,weight)
+        keep=torch.where(raw_total>total,total/torch.where(raw_total>0,raw_total,1.),1.)
+        fill=(total-raw_total).clamp_min(0)/torch.where(total>0,total,1.)
+        if region is not None:
+            keep,fill,weight=keep[region],fill[region],weight[region]
+        return keep*raw+fill*torch.lerp(m,b,weight)
+    high_burst=hybrid(mean[0]+burst[1],mean_totals[0]+burst_totals[1],share)
+    low_burst=hybrid(burst[0]+mean[1],burst_totals[0]+mean_totals[1],1-share)
+    return torch.stack((m,high_burst,low_burst,b))
+
+
+def tissue_components(tissue,labels=None):
+    """Four-connected components of equal H labels inside positive tissue support."""
+    support=tissue.detach().cpu().numpy()>0
+    if labels is not None:
+        regions=labels.detach().cpu().numpy()
+        if regions.shape!=support.shape or not np.issubdtype(regions.dtype,np.integer):
+            raise ValueError("Budget regions must be an integer map on the registered grid")
+    else:
+        regions=np.zeros_like(support,dtype=np.int8)
+    active=np.flatnonzero(support)
+    index=np.full(support.size,-1,dtype=np.int64)
+    index[active]=np.arange(len(active))
+    index=index.reshape(support.shape)
+    across=support[:,:-1]&support[:,1:]&(regions[:,:-1]==regions[:,1:])
+    down=support[:-1]&support[1:]&(regions[:-1]==regions[1:])
+    start=np.r_[index[:,:-1][across],index[:-1][down]]
+    end=np.r_[index[:,1:][across],index[1:][down]]
+    adjacency=coo_matrix((np.ones(len(start),dtype=np.uint8),(start,end)),shape=(len(active),len(active)))
+    count,component=connected_components(adjacency,directed=False)
+    result=np.full(support.size,-1,dtype=np.int64)
+    result[active]=component
+    return torch.as_tensor(result.reshape(support.shape),device=tissue.device),count
+
+
+@dataclass
+class RegionalCapture:
+    capture: CaptureProjector
+    spot: Tensor
+    region: Tensor
+    regions: int
+    spots: int
+    context: Tensor
+
+    def collapse(self,values):
+        # values [atom or partition, observed spot-region pair, gene].
+        out=values.new_zeros(values.shape[0],self.spots,values.shape[-1])
+        return out.index_add(1,self.spot,values)
+
+
+def regional_capture(capture,context,density,support,spacing,labels):
+    component,count=tissue_components(support,labels)
+    if isinstance(capture,Tensor):
+        if capture.shape[1:]!=support.shape:
+            raise ValueError("Capture and budget regions must share a registered grid")
+        capture=CaptureProjector.from_dense_masks(PhysicalGrid(*support.shape,spacing),capture)
+    if capture.grid.shape!=support.shape or capture.grid.pixel_size_um!=spacing:
+        raise ValueError("Capture and budget regions must share physical registration")
+    pixels=capture.pixel_index.to(context.device)
+    spots=capture.spot_index.to(context.device)
+    fractions=capture.fractions.to(context)
+    ids=component.flatten()
+    valid=(ids[pixels]>=0)&(fractions!=0)
+    pixels,spots,fractions=pixels[valid],spots[valid],fractions[valid]
+    pairs,inverse=(spots*count+ids[pixels]).unique(sorted=True,return_inverse=True)
+    pair_spots=pairs//count if count else pairs
+    pair_regions=pairs%count if count else pairs
+    tissue_pixels=(ids>=0).nonzero().flatten()
+    region_ids=ids[tissue_pixels]
+    # Append complete-region footprints. Normalization thus uses the same
+    # full context even for a single requested spot or a sparse gene subset.
+    assigned=CaptureProjector.from_memberships(capture.grid,
+        torch.cat((inverse,len(pairs)+region_ids)),torch.cat((pixels,tissue_pixels)),
+        torch.cat((fractions,context.new_ones(len(tissue_pixels)))),len(pairs)+count)
+    packed,_=partition_capture(assigned,context)
+    mass=density.flatten()[tissue_pixels]
+    total=mass.new_zeros(count).index_add(0,region_ids,mass)
+    weighted=mass.new_zeros(count).index_add(0,region_ids,mass*context.flatten()[tissue_pixels])
+    average=weighted/torch.where(total>0,total,1.)
+    return RegionalCapture(packed,pair_spots,pair_regions,count,capture.num_spots,average[:,None])
+
+
 @dataclass
 class PartitionedCounts:
-    mean: Tensor    # [2,spots,genes], ordered from low to high context
+    mean: Tensor
     burst: Tensor
     image_context: Tensor
     mean_totals: Tensor | None = None
     burst_totals: Tensor | None = None
+    compartment_fields: Tensor | None = None
 
-    def mix(self, endpoints):
-        weights=endpoints.to(self.mean).reshape(2,1,1)
-        return torch.lerp(self.mean,self.burst,weights).sum(0)
+    def mix(self,endpoints):
+        return torch.lerp(self.mean,self.burst,endpoints.to(self.mean).reshape(2,1,1)).sum(0)
 
     def balanced_fields(self):
-        """Measured projections of four nonnegative fields with specified whole-grid gene totals."""
-        m,b=self.mean.sum(0),self.burst.sum(0)
-        mt,bt=self.mean_totals.sum(0),self.burst_totals.sum(0)
-        def hybrid(low_arm,high_arm,low_total,high_total,share):
-            raw=low_arm+high_arm
-            raw_total=low_total+high_total
-            reference=torch.lerp(m,b,share)
-            total=torch.lerp(mt,bt,share)
-            # Keep all assigned mass up to the gene budget. Distribute a
-            # shortfall according to the reference gene's spatial profile.
-            keep=torch.where(raw_total>total,total/torch.where(raw_total>0,raw_total,1.),1.)
-            fill=(total-raw_total).clamp_min(0)/torch.where(total>0,total,1.)
-            return keep*raw+fill*reference
-        high_burst=hybrid(self.mean[0],self.burst[1],self.mean_totals[0],self.burst_totals[1],
-                          self.image_context)
-        low_burst=hybrid(self.burst[0],self.mean[1],self.burst_totals[0],self.mean_totals[1],
-                         1-self.image_context)
-        return torch.stack((m,high_burst,low_burst,b))
+        return _balanced_atoms(self.mean,self.burst,self.mean_totals,self.burst_totals,self.image_context)
 
 
 def spatial_columns(mean,burst,image,capture,spacing,tissue=None,efficiency=1.,
-                    territories=None,gene_indices=None,include_total=False):
+                    territories=None,gene_indices=None,include_total=False,
+                    compartment_balance=False,budget_regions=None,budget_region_source="auto"):
     # The fitted reference defines one coordinate for both arms. This extra
     # histology-only pass avoids re-running the molecular dynamics per partition.
     base=mean.core
@@ -83,10 +156,32 @@ def spatial_columns(mean,burst,image,capture,spacing,tissue=None,efficiency=1.,
     density=fields["source_density"]
     total=density.sum()
     image_context=(local*density).sum()/torch.where(total>0,total,torch.ones_like(total))
-    packed,spots=partition_capture(capture,local,include_total)
+    if compartment_balance:
+        if budget_region_source=="explicit" and budget_regions is None:
+            raise ValueError("This field mixture requires its registered H-derived budget regions")
+        if budget_region_source=="territory" and territories is None:
+            raise ValueError("This field mixture requires its registered H territories")
+        if budget_region_source=="tissue":
+            labels=None
+        elif budget_region_source=="territory":
+            labels=territories
+        else:
+            labels=territories if budget_regions is None else budget_regions
+        regions=regional_capture(capture,local,density,support,spacing,labels)
+        packed=regions.capture
+        spots=packed.num_spots//2
+    else:
+        packed,spots=partition_capture(capture,local,include_total)
     args=(image,packed,spacing,tissue,efficiency,territories,gene_indices)
     low_high_mean=mean(*args).unflatten(0,(2,spots))
     low_high_burst=burst(*args).unflatten(0,(2,spots))
+    if compartment_balance:
+        end=len(regions.spot)
+        mr,br=low_high_mean[:,:end],low_high_burst[:,:end]
+        mt,bt=low_high_mean[:,end:],low_high_burst[:,end:]
+        atoms=_balanced_atoms(mr,br,mt,bt,regions.context,regions.region)
+        return PartitionedCounts(regions.collapse(mr),regions.collapse(br),image_context,
+                                 mt.sum(1),bt.sum(1),regions.collapse(atoms))
     if include_total:
         return PartitionedCounts(low_high_mean[:,:-1],low_high_burst[:,:-1],image_context,
                                  low_high_mean[:,-1],low_high_burst[:,-1])
@@ -114,6 +209,11 @@ def spatial_section(group, columns, observed_counts, observed_mask):
         directions=(fields[1:]-fields[:1])[:,mask].T
         block=torch.cat((directions,residual[:,None]),1).detach().cpu().numpy()
         stats["balanced_qr"]=np.linalg.qr(block,mode="r").tolist()
+    if columns.compartment_fields is not None:
+        fields=columns.compartment_fields.double()
+        directions=(fields[1:]-fields[:1])[:,mask].T
+        block=torch.cat((directions,residual[:,None]),1).detach().cpu().numpy()
+        stats["compartment_qr"]=np.linalg.qr(block,mode="r").tolist()
     return stats
 
 
@@ -186,7 +286,7 @@ def fit_spatial_gate(sections, shrinkage=0.):
                 observed_entries=counts)
 
 
-def fit_balanced_gate(sections, shrinkage=0.):
+def fit_balanced_gate(sections, shrinkage=0., kind="mass_balanced_spatial"):
     """A simplex fit to the two complete arms and the two budgeted hybrids."""
     counts={}
     for section in sections:
@@ -195,7 +295,8 @@ def fit_balanced_gate(sections, shrinkage=0.):
             counts[group]=counts.get(group,0)+section["entries"]
     if not counts or shrinkage<0:
         raise ValueError("A balanced gate needs observed held-group entries and nonnegative shrinkage")
-    rows=[(s["group"],np.asarray(s["balanced_qr"],dtype=float)) for s in sections if s["entries"]]
+    factor="compartment_qr" if kind=="compartment_balanced_spatial" else "balanced_qr"
+    rows=[(s["group"],np.asarray(s[factor],dtype=float)) for s in sections if s["entries"]]
     system=np.vstack([r/np.sqrt(len(counts)*counts[g]) for g,r in rows])
     # m is the affine origin. Columns encode the three remaining corners.
     x=np.column_stack((np.zeros(len(system)),system[:,:3]))
@@ -232,7 +333,7 @@ def fit_balanced_gate(sections, shrinkage=0.):
         risks[group]+=(err**2).sum(0)/counts[group]
     def label(v):
         return dict(zip(("mean","burst","stack"),map(float,v)))
-    return dict(kind="mass_balanced_spatial",coefficients=coeff.tolist(),shrinkage=shrinkage,
+    return dict(kind=kind,coefficients=coeff.tolist(),shrinkage=shrinkage,
                 group_risks={g:label(v) for g,v in risks.items()},
                 gate_fitting_risk=label(np.mean(list(risks.values()),axis=0)),
                 contrast_energy=energy,design_gram=(x.T@x).tolist(),observed_entries=counts)

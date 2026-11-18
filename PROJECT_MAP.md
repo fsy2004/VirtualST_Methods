@@ -4,7 +4,7 @@
 
 | Location | Purpose and boundary | Status |
 |---|---|---|
-| `tools/research_hub_20261016/virtual_he_spatial_gate.py`, `literature/direction_discovery_20261103/spatial_gate_20261118.md` | Spatial molecular-field mixtures and complete-grid gene budgets | `manifests/spatial_gate_construction_20261118.json` |
+| `tools/research_hub_20261016/virtual_he_spatial_gate.py`, `literature/direction_discovery_20261103/spatial_gate_20261118.md` | Spatial molecular-field mixtures and whole-grid or connected-compartment gene budgets | `manifests/spatial_gate_construction_20261118.json`, `manifests/compartment_budget_construction_20261118.json` |
 | `tools/research_hub_20261016/virtual_he_crossfit_gate.py`, `literature/direction_discovery_20261103/crossfit_gate_20261118.md` | Group-held-out learning, H-only deployment and source-shift evidence | `manifests/crossfit_gate_construction_20261118.json` |
 | `tools/research_hub_20261016/virtual_he_profile.py`, `literature/direction_discovery_20261103/profiled_native_learning_20261118.md` | Fit shared source/capacity and native response, save both learned predictors | `manifests/profiled_native_construction_20261118.json` |
 | `tools/research_hub_20261016/virtual_he_bursts.py`, `literature/direction_discovery_20261103/promoter_switching_20261118.md` | Markov promoter switching and capacity-matched native counts | Constructed integration, controls and evidence in `manifests/promoter_burst_construction_20261118.json` |

@@ -100,3 +100,59 @@ The saved format records the selected kind in fit ancestry. Older uniform and
 whole-image predictors keep their existing operation. Dense, sparse, fractional
 and combined footprints agree with single-pixel projection; reload and gene
 subsets preserve the result. [Parameter and result receipt](../../manifests/spatial_gate_construction_20261118.json)
+
+## Budgets within registered H compartments (PLAN 21.76)
+
+A whole-grid gene total leaves freedom to compensate excess mass on one island
+with missing mass on another. The compartment family applies the same four
+nonnegative field constructions within each H-defined region before the
+contributions from separate regions pass into a common capture window.
+Each region uses its own reference and raw per-gene totals, and its own
+source-density-weighted program diversity for the target budget. The four
+simplex coefficients remain common across the image and across new patients.
+The independence claim concerns the budget operation given the arm fields.
+Full H feature extraction, global orientation and biological signal propagation
+can separately couple predictions across spatial locations.
+
+Regions are four-connected components of equal integer labels inside registered
+tissue support. Reusing one label on disconnected islands therefore produces
+separate budgets. The fitting operation records whether the partition came
+from explicit H-derived `budget_regions`, existing H territories, or connected
+tissue support alone. All fitting sections follow one rule. A new query using
+an active explicit regional mixture must supply its registered map.
+
+Intersecting a spot with multiple regions creates sparse (spot, region) pieces.
+Only occupied pairs are represented. Each region additionally contributes one
+full-region footprint for computing its gene totals. The low/high context
+pieces and complete-region rows are processed together in each molecular
+forward pass. After the per-gene adjustment, the pieces are summed into the
+original spot IDs. Repeated subpixel memberships, missing rows and partial
+coverage remain additive. The largest extra count matrices scale with the
+number of observed spot-region pairs plus regions times queried genes; the
+implementation does not allocate all spot-region combinations.
+
+In a constructed two-island section the original arms both have 10 molecules
+on each island. A whole-image hybrid returned 18 and 2, whereas the
+compartment hybrid returned 10 and 10. Increasing only the remote burst
+field fourfold changed the first island's whole-grid adjusted prediction
+from 18 to 21.42857; with its own budget the first island stayed at 10.
+In a second integer target, [24,12,9,23], reoptimizing each family on the
+same held rows yielded MSE 12.7381 for the uniform gate, 9.76194 for the
+unrestricted spatial gate, 10.12834 for whole-grid balancing and zero for the
+compartment family. A counterexample generated with compensation across the
+two islands gave whole-grid risk zero and compartment risk 16. The latter
+quantifies a real restriction of this model class on constructed fields.
+[Inputs and all comparator outcomes](../../manifests/compartment_budget_construction_20261118.json)
+
+```python
+model, report = fit_crossfit_gate(sections, core_factory, gene_ids=panel,
+    kind="compartment_balanced_spatial", profile_options=options)
+counts = model.predict(image, capture, spacing, tissue=tissue,
+                       territories=h_domains, budget_regions=h_budget_labels)
+```
+
+The next molecular construction permits limited exchange between contacting
+regions while keeping disconnected islands independent. Face length and
+H-supported permeability can determine access. Signed per-gene budget
+excess/deficit determines the allowed transfer. This extends the family in
+the losing regime and requires a matched strict-region control.

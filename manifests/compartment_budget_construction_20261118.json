@@ -1,0 +1,217 @@
+{
+  "status": "CONSTRUCTED_ONLY",
+  "real_fits": 0,
+  "inputs": {
+    "mean": [
+      9.0,
+      1.0,
+      0.0,
+      1.0,
+      9.0
+    ],
+    "burst": [
+      1.0,
+      9.0,
+      0.0,
+      9.0,
+      1.0
+    ],
+    "tissue": [
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "shared_external_label": 7,
+    "local_h": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "capture": [
+      [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.3,
+        0.0,
+        0.0,
+        0.0,
+        0.7
+      ]
+    ]
+  },
+  "components": [
+    0,
+    0,
+    -1,
+    1,
+    1
+  ],
+  "original": {
+    "whole": [
+      18.0,
+      2.0,
+      20.0,
+      3.3999999999999995
+    ],
+    "regional": [
+      10.0,
+      10.0,
+      20.0,
+      5.0
+    ]
+  },
+  "remote_burst_mass_times_four": {
+    "whole": [
+      21.42857142857143,
+      13.571428571428571,
+      35.0,
+      7.574285714285715
+    ],
+    "regional": [
+      10.0,
+      25.0,
+      35.0,
+      7.9399999999999995
+    ]
+  },
+  "first_island_alone": {
+    "whole": 10.0,
+    "regional": 10.0
+  },
+  "fitting_cases": {
+    "regional_target": {
+      "uniform": {
+        "risk": 0.0,
+        "weights": [
+          0.4999999999999999,
+          0.4999999999999999
+        ]
+      },
+      "program_diversity": {
+        "risk": 0.0,
+        "weights": [
+          0.4999999999999999,
+          0.4999999999999999
+        ]
+      },
+      "spatial_program_diversity": {
+        "risk": 0.0,
+        "weights": [
+          0.49999999999999994,
+          0.49999999999999994
+        ]
+      },
+      "mass_balanced_spatial": {
+        "risk": 0.0,
+        "weights": [
+          0.5,
+          0.0,
+          0.0,
+          0.5
+        ]
+      },
+      "compartment_balanced_spatial": {
+        "risk": 0.0,
+        "weights": [
+          0.5,
+          0.0,
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "global_target": {
+      "uniform": {
+        "risk": 16.0,
+        "weights": [
+          0.4999999999999999,
+          0.4999999999999999
+        ]
+      },
+      "program_diversity": {
+        "risk": 16.0,
+        "weights": [
+          0.4999999999999999,
+          0.4999999999999999
+        ]
+      },
+      "spatial_program_diversity": {
+        "risk": 3.1554436208840472e-30,
+        "weights": [
+          0.0,
+          0.9999999999999996
+        ]
+      },
+      "mass_balanced_spatial": {
+        "risk": 2.366582715663035e-30,
+        "weights": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "compartment_balanced_spatial": {
+        "risk": 16.0,
+        "weights": [
+          0.5,
+          0.0,
+          0.0,
+          0.5
+        ]
+      }
+    }
+  },
+  "distinct_regional_target": {
+    "mean": [
+      32.0,
+      20.0,
+      0.0,
+      4.0,
+      32.0
+    ],
+    "burst": [
+      4.0,
+      16.0,
+      0.0,
+      16.0,
+      12.0
+    ],
+    "target": [
+      24.0,
+      12.0,
+      9.0,
+      23.0
+    ],
+    "risk": {
+      "uniform": 12.738095238095234,
+      "program_diversity": 12.738095238095234,
+      "spatial_program_diversity": 9.761936339522531,
+      "mass_balanced_spatial": 10.12834041524862,
+      "compartment_balanced_spatial": 0.0
+    }
+  }
+}

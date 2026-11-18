@@ -168,6 +168,14 @@ def fit_physical_columns(columns, weighted_target, lower, upper, *, rounds=6,
     return result
 
 
+def program_diversity_field(state):
+    """Normalized program diversity on the full registered H grid."""
+    programs = state.shape[0]
+    if programs == 1:
+        return torch.zeros_like(state[0])
+    return ((1-state.square().sum(0))/(1-1/programs)).clamp(0,1)
+
+
 def _native_pair(core, shape, image, masks, spacing, tissue, efficiency, territories,
                  mode, gene_indices=None, with_context=False):
     out = core.predict(image,masks,spacing,tissue=tissue,capture_efficiency=efficiency,
@@ -176,13 +184,9 @@ def _native_pair(core, shape, image, masks, spacing, tissue, efficiency, territo
     counts = out["burst_reference_counts"], out["counts"]
     if with_context:
         state,density = out["program_state"],out["source_density"]
-        programs=state.shape[0]
-        if programs==1:
-            diversity=density.new_zeros(())
-        else:
-            total=density.sum()
-            local=(1-state.square().sum(0))/(1-1/programs)
-            diversity=((local*density).sum()/torch.where(total>0,total,torch.ones_like(total))).clamp(0,1)
+        total=density.sum()
+        local=program_diversity_field(state)
+        diversity=((local*density).sum()/torch.where(total>0,total,torch.ones_like(total))).clamp(0,1)
         return counts[0],counts[1],diversity
     return counts
 

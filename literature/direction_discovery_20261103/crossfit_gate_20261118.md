@@ -96,3 +96,5 @@ invented group. A fresh process reproduced the H-only saved prediction exactly.
 An independent interior-gate check exercised subset queries and persistence at
 distinct model scales. There were no real fits.
 [Constructed evidence](../../manifests/crossfit_gate_construction_20261118.json)
+
+[Spatial gate construction](spatial_gate_20261118.md) learns weights inside a section before physical capture.

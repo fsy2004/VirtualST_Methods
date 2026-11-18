@@ -9,6 +9,8 @@ from torch import nn
 
 from tools.research_hub_20261016.virtual_he_profile import (
     fit_profiled_pair, profiled_payload, predictor_from_profiled_payload)
+from tools.research_hub_20261016.virtual_he_spatial_gate import (
+    spatial_columns, spatial_section, fit_spatial_gate, fit_balanced_gate)
 
 
 @dataclass
@@ -36,6 +38,10 @@ def section_moments(group, context, mean, burst, counts, observed):
 
 def fit_gate_moments(sections, kind="uniform", shrinkage=0.):
     """Exact bounded endpoint weights, equal outer weight for each contributing group."""
+    if kind=="spatial_program_diversity":
+        return fit_spatial_gate(sections,shrinkage)
+    if kind=="mass_balanced_spatial":
+        return fit_balanced_gate(sections,shrinkage)
     if kind not in {"uniform","program_diversity"} or shrinkage<0:
         raise ValueError("Gate needs a declared basis and nonnegative shrinkage")
     counts=Counter()
@@ -95,11 +101,14 @@ def gate_influence(sections, gate):
     if len(counts)<2:
         return []
     full=np.asarray(gate["coefficients"])
-    gram=np.zeros((2,2))
-    for s in sections:
-        if s["entries"]:
-            basis=np.array([1-s["context"],s["context"]])
-            gram+=np.outer(basis,basis)*s["contrast_ss"]/(len(counts)*counts[s["group"]])
+    if "design_gram" in gate:
+        gram=np.asarray(gate["design_gram"])
+    else:
+        gram=np.zeros((2,2))
+        for s in sections:
+            if s["entries"]:
+                basis=np.array([1-s["context"],s["context"]])
+                gram+=np.outer(basis,basis)*s["contrast_ss"]/(len(counts)*counts[s["group"]])
     impact=[]
     for omitted in counts:
         reduced=fit_gate_moments([s for s in sections if s["group"]!=omitted],
@@ -119,15 +128,25 @@ class CrossfitNativePredictor(nn.Module):
         self.mean=mean
         self.burst=burst
         self.fit_ancestry=fit_ancestry
-        self.register_buffer("endpoints",mean.weights.new_tensor(coefficients))
+        self.register_buffer("endpoints",torch.as_tensor(coefficients,device=mean.weights.device,
+                                                        dtype=mean.weights.dtype).detach().clone())
 
     def forward(self,image,spot_masks,pixel_size_um,tissue=None,capture_efficiency=1.,
                 territories=None,gene_indices=None):
         args=(image,spot_masks,pixel_size_um,tissue,capture_efficiency,territories,gene_indices)
+        if self.fit_ancestry and self.fit_ancestry["kind"]=="mass_balanced_spatial":
+            if self.endpoints[0].item()==1.:
+                return self.mean(*args)
+            if self.endpoints[3].item()==1.:
+                return self.burst(*args)
+            parts=spatial_columns(self.mean,self.burst,*args,include_total=True)
+            return torch.einsum("k,ksg->sg",self.endpoints,parts.balanced_fields())
         if bool((self.endpoints==0).all()):
             return self.mean(*args)
         if bool((self.endpoints==1).all()):
             return self.burst(*args)
+        if self.fit_ancestry and self.fit_ancestry["kind"]=="spatial_program_diversity":
+            return spatial_columns(self.mean,self.burst,*args).mix(self.endpoints)
         m,h=self.mean.predict_with_context(*args)
         b=self.burst(*args)
         return torch.lerp(m,b,torch.lerp(self.endpoints[0],self.endpoints[1],h))
@@ -145,7 +164,7 @@ def fit_crossfit_gate(specimens, core_factory, *, gene_ids, folds=None,
     """
     groups=sorted({s["group_id"] for s in specimens})
     panel=tuple(gene_ids)
-    if kind not in {"uniform","program_diversity"} or shrinkage<0:
+    if kind not in {"uniform","program_diversity","spatial_program_diversity","mass_balanced_spatial"} or shrinkage<0:
         raise ValueError("Gate needs a declared basis and nonnegative shrinkage")
     if len(groups)<2:
         raise ValueError("At least two distinct groups are needed for out-of-group predictions")
@@ -182,11 +201,21 @@ def fit_crossfit_gate(specimens, core_factory, *, gene_ids, folds=None,
                     continue
                 args=(s["image"],s["spot_masks"],s["pixel_size_um"],s["tissue"],
                       s.get("capture_efficiency",1.),s.get("territories"))
-                m,h=mean.predict_with_context(*args)
-                b=burst(*args)
-                moments.append(section_moments(s["group_id"],h,m,b,s["counts"],s["observed_mask"]))
+                if kind in {"spatial_program_diversity","mass_balanced_spatial"}:
+                    parts=spatial_columns(mean,burst,*args,include_total=kind=="mass_balanced_spatial")
+                    moments.append(spatial_section(s["group_id"],parts,s["counts"],s["observed_mask"]))
+                else:
+                    m,h=mean.predict_with_context(*args)
+                    b=burst(*args)
+                    moments.append(section_moments(s["group_id"],h,m,b,s["counts"],s["observed_mask"]))
     gate=fit_gate_moments(moments,kind,shrinkage)
     gate["fixed_column_delete_group_influence"]=gate_influence(moments,gate)
+    if kind in {"spatial_program_diversity","mass_balanced_spatial"}:
+        controls=["uniform","program_diversity"]
+        if kind=="mass_balanced_spatial":
+            controls.append("spatial_program_diversity")
+        gate["same_held_rows_controls"]={basis:fit_gate_moments(moments,basis,shrinkage)
+                                          for basis in controls}
     mean,burst,final=train(specimens)
     ancestry=dict(gene_ids=list(panel),training_groups=groups,folds=folds,
                   fold_initializer_sources=[r["upstream_source"] for r in records],

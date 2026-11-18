@@ -8482,6 +8482,30 @@
           "sha256": "57f10d517728db077b524c789a889c9b7a47757f34c0b6a1b1e639c301d4683b",
           "reader": "V059",
           "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/LocalizedTransport.lean",
+          "blob": "d9bc4e759387c8db35131aae30a59498450ee158",
+          "bytes": 4095,
+          "sha256": "a1d95e1e9a57544cb9652fd3993cf2ec9fecf7b4894f00a9882dc4821dd1a4f7",
+          "reader": "V059",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/SpatialSupportScaling.lean",
+          "blob": "3928fa2e0a900e02549f3ac9b29be25b9ab75508",
+          "bytes": 2663,
+          "sha256": "1bb563ae029fc2ff1a928508c6ead1e5a6836772b10fd618f0812d7547aeed3b",
+          "reader": "V059",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/PaperLocalization.lean",
+          "blob": "30d305c05a13c1089527ae2ec4a948b1905bcc1a",
+          "bytes": 2453,
+          "sha256": "1df4662fcefc50be90b58518785302dc8c734acbecc97232a67b9083e23f8df0",
+          "reader": "V059",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
         }
       ],
       "execution": "NONE",
@@ -8534,8 +8558,8 @@
       ],
       "next": "Continue pinned Euler formal source dependencies, refresh their import frontier, and integrate relative-error geometry into the whole H-only molecular response learner; complete remaining requested originals before new model experiments.",
       "formal_code_intake": "work\\research_hub_20261016\\nov08_deep\\openai_navier\\code_intake.json",
-      "formal_code_acquired_count": 132,
-      "formal_dependency_status": "OPEN. 132 full pinned files, 260 unread direct in-repository dependencies. Mathlib and transitive closure remain separate.",
+      "formal_code_acquired_count": 135,
+      "formal_dependency_status": "OPEN. 135 full pinned files, 257 unread direct in-repository dependencies. Mathlib and transitive closure remain separate.",
       "formal_code_partial": [],
       "dependency_frontier": "work\\research_hub_20261016\\nov08_deep\\openai_navier\\code_dependency_frontier.json",
       "euler_paper": {
@@ -8707,6 +8731,17 @@
         "status": "Full text read, original Git blobs verified, no Lean execution",
         "operation": "Use the patient-weighted norm of a change in the learned count function to measure gate deletion influence. A discrete triangle inequality gives the corresponding fitting-risk perturbation bound. The 3D spatial scaling identity is domain-specific.",
         "new_direct_unread": 260
+      },
+      "v059_localization_dependency_read": {
+        "paths": [
+          "NavierStokes/R3/LocalizedTransport.lean",
+          "NavierStokes/R3/SpatialSupportScaling.lean",
+          "NavierStokes/PaperLocalization.lean"
+        ],
+        "commit": "f9e8bc5b38b6e212696e8a30e3e91517af887bbd",
+        "status": "Full text read, blob hashes checked on pinned commit, no Lean execution",
+        "operation": "Localizing a quantity exchanges transport for differences of the spatial weight. Our discrete capture/mixture product identity exposes when a local gate changes whole-tissue gene totals and motivates measuring the local contrast outside the whole-image gate span.",
+        "new_direct_unread": 257
       }
     },
     {
@@ -9910,7 +9945,7 @@
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Continue original theory/company learning and 260 direct Euler/Navier dependencies from 132 read files. Integrate quantitative error and functional-risk geometry into molecular prediction before real fitting.",
+  "next": "Continue original theory/company learning and 257 direct Euler/Navier dependencies from 135 read files. Integrate spatial localization and molecular risk geometry before real fitting.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "V058",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

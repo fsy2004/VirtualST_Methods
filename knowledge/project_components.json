@@ -4,6 +4,29 @@
   "authority": "D396 two-outcome work breakdown; preserved D389/D391 evidence and unexecuted D392/D395 source",
   "active": [
     {
+      "id": "construction:he_history_localization",
+      "path": "literature/direction_discovery_20261103/molecular_architectures_20261118.md",
+      "source": "tools/research_hub_20261016/virtual_he_transcriptome.py",
+      "status": "OPEN_CONSTRUCTION_NO_REAL_FIT",
+      "purpose": "Produce native spot count means from H-supported molecular history and finite destination capacity",
+      "inputs": [
+        "Registered H&E RGB, physical scale, capture geometry",
+        "Training only: native counts, observed mask and patient identifiers"
+      ],
+      "outputs": [
+        "Expected spot counts on the saved gene panel",
+        "Resident/mobile and sign-conditional molecular fields"
+      ],
+      "dependencies": [
+        "virtual_he_morphology.py",
+        "virtual_he_anatomy.py",
+        "virtual_he_compartments.py",
+        "virtual_he_transport.py",
+        "virtual_he_capture.py",
+        "molecular_localization_20261118.py"
+      ]
+    },
+    {
       "id": "construction:shared_morphology_inference",
       "path": "literature/direction_discovery_20261103/morphology_count_v048.md",
       "source": "tools/research_hub_20261016/morphology_count_v048.py",

@@ -1,0 +1,339 @@
+"""H&E -> shared molecular programs -> surviving RNA -> native capture counts.
+
+Construction only; no fitted biological kinetics or demonstrated efficacy.
+The finite history is a spatially inferred pseudo-history with fixed unit horizon.
+Its rate parameters are relative rates, not identified laboratory half-lives.
+All inference inputs are H image, registered tissue/capture masks, physical scale,
+and externally fixed capture efficiency. RNA belongs exclusively to fit_counts.
+"""
+from __future__ import annotations
+
+from dataclasses import asdict, dataclass, replace
+import math
+
+import torch
+from torch import Tensor, nn
+from torch.nn import functional as F
+
+from tools.research_hub_20261016.virtual_he_morphology import HistologyFields
+from tools.research_hub_20261016.virtual_he_transport import route_program_mass
+from tools.research_hub_20261016.virtual_he_compartments import resident_mobile_step, tissue_step
+from tools.research_hub_20261016.molecular_localization_20261118 import grouped_masked_count_mse
+
+
+@dataclass(frozen=True)
+class VirtualTranscriptomeConfig:
+    genes: int
+    programs: int = 4
+    channels: int = 16
+    scales_um: tuple[float, ...] = (2., 6., 16.)
+    history_steps: int = 8
+    history_horizon: float = 1.
+    history_distance_um: float = 12.
+    max_offset_um: float = 8.
+    history_max_step_pixels: float = .5
+    anatomy_cue: bool = False
+    default_mode: str = "joint"
+    orientation_mode: str = "h_weighted"
+
+
+def exact_birth_death_step(mass: Tensor, birth: Tensor, decay: Tensor,
+                          duration: float) -> Tensor:
+    """Exact constant-coefficient positive ODE step dM/dt=b-d*M (d>0)."""
+    survival = torch.exp(-decay * duration)
+    return mass * survival + birth * (-torch.expm1(-decay * duration)) / decay
+
+
+def _sample(field: Tensor, coordinates: Tensor) -> Tensor:
+    """Bilinear field sampling, coordinates [H,W,2] in pixel x/y units."""
+    h, w = field.shape[-2:]
+    scale = field.new_tensor((w, h))
+    grid = 2 * (coordinates + .5) / scale - 1
+    return F.grid_sample(field[None], grid[None], mode="bilinear",
+                         padding_mode="border", align_corners=False)[0]
+
+
+class VirtualHETranscriptome(nn.Module):
+    """Shared-state program production, lifetime filtering and capacity routing.
+
+    Shared H-state drives birth b, release k, resident decay d_R and mobile
+    decay d_M. Positive first-order implicit kinetics solve R'=b-(d_R+k)R, M'=kR-d_M*M.
+    Resident R stays at its origin; only mobile M requests transport. Rejected
+    mobile mass stays at its own origin and is counted exactly once.
+
+    One GLOBAL orientation variable s in {-1,+1}, with an H-only weight,
+    controls every history path and every localization axis in each image.
+    Each complete hypothesis undergoes nonlinear shared-capacity competition;
+    final fields are averaged afterwards. This is a coherent two-hypothesis
+    image/connected-ROI mixture, not integration over independent pixelwise signs.
+    Pooled H logits are multiplied by geometric confidence, giving a balanced
+    prior as geometry vanishes. orientation_mode="symmetric" fixes weights at 1/2.
+    A connected ROI may be one gland; an image containing unrelated orientation
+    ambiguities needs multiple ROIs or a richer joint orientation model.
+    Local independently ambiguous axes require a richer joint orientation model.
+
+    A finite panel defines modeled RNA; unmodeled transcripts are not inferred.
+    Birth, source density and capture scaling are not separately identified by
+    counts alone. Capture efficiency is external and never learned here.
+    """
+
+    def __init__(self, config: VirtualTranscriptomeConfig):
+        super().__init__()
+        if min(config.genes, config.programs, config.channels, config.history_steps) < 1:
+            raise ValueError("Gene/program/channel counts and history steps must be positive")
+        if config.history_horizon <= 0 or config.history_distance_um < 0 or config.max_offset_um < 0:
+            raise ValueError("Positive horizon and nonnegative distances are required")
+        if not 0 < config.history_max_step_pixels <= .5:
+            raise ValueError("history_max_step_pixels must lie in (0,.5]")
+        if config.default_mode not in {"local", "history", "localization", "joint"}:
+            raise ValueError("Unknown saved default mode")
+        if config.orientation_mode not in {"h_weighted", "symmetric"}:
+            raise ValueError("orientation_mode must be h_weighted or symmetric")
+        self.config = config
+        c, p = config.channels, config.programs
+        self.histology = HistologyFields(c, scales_um=config.scales_um,
+                                        anatomy_cue=config.anatomy_cue)
+        self.program_map = nn.Conv2d(c, p, 1)
+        self.activity_map = nn.Conv2d(c, 1, 1)
+        self.orientation_map = nn.Conv2d(c, 1, 1)
+        self.decay_map = nn.Conv2d(p, p, 1)
+        self.release_map = nn.Conv2d(p, p, 1)
+        self.mobile_decay_map = nn.Conv2d(p, p, 1)
+        self.capacity_map = nn.Conv2d(c, 1, 1)
+        self.offset_logits = nn.Parameter(torch.linspace(-.7, .7, p))
+        self.gene_logits = nn.Parameter(torch.randn(p, config.genes) * .02)
+
+    def _compartment_pools(self, birth: Tensor, resident_decay: Tensor,
+                           mobile_decay: Tensor, release: Tensor, polarity: Tensor,
+                           permeability: Tensor, tissue: Tensor, pixel_size_um: float,
+                           use_history: bool) -> tuple[Tensor, Tensor]:
+        """Return resident/mobile [2,P,H,W] under global signs (-1,+1)."""
+        cfg = self.config
+        # Use the same integration resolution in operation-removal modes.
+        steps = max(cfg.history_steps, math.ceil(cfg.history_distance_um /
+                    (pixel_size_um * cfg.history_max_step_pixels)))
+        if not use_history:
+            resident, mobile = torch.zeros_like(birth), torch.zeros_like(birth)
+            for _ in range(steps):
+                resident, mobile = resident_mobile_step(
+                    resident, mobile, birth, resident_decay, mobile_decay, release,
+                    cfg.history_horizon / steps)
+            return torch.stack((resident, resident)), torch.stack((mobile, mobile))
+        h, w = tissue.shape
+        y, x = torch.meshgrid(torch.arange(h, device=birth.device, dtype=birth.dtype),
+                              torch.arange(w, device=birth.device, dtype=birth.dtype), indexing="ij")
+        origin = torch.stack((x, y), -1)
+        # |polarity| and permeability are <=1, so this bounds every step's
+        # Euclidean displacement; the tissue supercover also forbids corner leaks.
+        step_pixels = cfg.history_distance_um / (steps * pixel_size_um)
+        dt = cfg.history_horizon / steps
+        resident_out, mobile_out = [], []
+        coefficients_field = torch.cat((birth * tissue, resident_decay, mobile_decay, release))
+        for sign in (-1., 1.):
+            position = origin
+            coefficients = []
+            for _ in range(steps):
+                velocity = (_sample(polarity, position)
+                            * _sample(permeability[None], position)).permute(1, 2, 0)
+                proposed = position + sign * step_pixels * velocity
+                endpoint = tissue_step(position, proposed, tissue)
+                midpoint = (position + endpoint) * .5
+                coefficients.append(_sample(coefficients_field, midpoint).chunk(4))
+                position = endpoint
+            resident, mobile = torch.zeros_like(birth), torch.zeros_like(birth)
+            for source, dr, dm, k in reversed(coefficients):
+                resident, mobile = resident_mobile_step(resident, mobile, source, dr, dm, k, dt)
+            resident_out.append(resident)
+            mobile_out.append(mobile)
+        return torch.stack(resident_out), torch.stack(mobile_out)
+
+    def predict(self, image: Tensor, spot_masks: Tensor, pixel_size_um: float,
+                tissue: Tensor | None = None, capture_efficiency: float = 1.,
+                mode: str | None = None, gene_indices=None,
+                tissue_policy: str = "observed", optical_density_threshold: float = .05,
+                counts_only: bool = True):
+        """H-only convenience API; masks describe capture geometry, never RNA.
+
+        If tissue is omitted, 'observed' uses the entire image field. The 'od'
+        option uses mean optical density > threshold on [0,1] RGB, a declared
+        operational stain/background rule. This rule is not cell segmentation.
+        An explicit tissue support supersedes the automatic policy.
+        """
+        if tissue is None:
+            if tissue_policy == "observed":
+                tissue = torch.ones(image.shape[:2], dtype=torch.bool, device=image.device)
+            elif tissue_policy == "od":
+                tissue = -image.clamp_min(torch.finfo(image.dtype).eps).log().mean(-1) > optical_density_threshold
+            else:
+                raise ValueError("tissue_policy must be observed or od")
+        return self(image, tissue, spot_masks, pixel_size_um, capture_efficiency,
+                    mode=mode, gene_indices=gene_indices, counts_only=counts_only)
+
+    def forward(self, image: Tensor, tissue: Tensor, spot_masks: Tensor,
+                pixel_size_um: float, capture_efficiency: float = 1.,
+                mode: str | None = None, gene_indices=None,
+                counts_only: bool = False) -> dict[str, Tensor]:
+        """Predict native counts; query masks/genes never alter molecular context.
+
+        Modes share weights: local; history; localization; joint. These are
+        operation removals, not separately fitted performance comparisons.
+        Mask entries are fractional physical pixel coverage; no row normalization.
+        Overlapping query windows provide marginal expectations, not independent
+        training observations. Capture efficiency is a fixed scalar in (0,1].
+        spot_masks also accepts a registered sparse CaptureProjector. With
+        counts_only=True, capture projects P-program fields before gene mixing
+        and no HWG gene tensor is allocated; this is the training default.
+        """
+        mode = self.config.default_mode if mode is None else mode
+        if mode not in {"local", "history", "localization", "joint"}:
+            raise ValueError("mode must be local, history, localization or joint")
+        if pixel_size_um <= 0 or not 0 < capture_efficiency <= 1:
+            raise ValueError("Positive pixel size and capture efficiency in (0,1] required")
+        param = self.gene_logits
+        image = image.to(device=param.device, dtype=param.dtype)
+        tissue = tissue.to(device=param.device, dtype=param.dtype)
+        dense_capture = isinstance(spot_masks, Tensor)
+        if dense_capture:
+            spot_masks = spot_masks.to(device=param.device, dtype=param.dtype)
+            capture_shape = spot_masks.shape[1:]
+        else:
+            capture_shape = spot_masks.grid.shape
+            if spot_masks.grid.pixel_size_um != pixel_size_um:
+                raise ValueError("Capture grid and H image must use the same physical pixel size")
+        if image.shape != (*tissue.shape, 3) or capture_shape != tissue.shape:
+            raise ValueError("Registered HWC RGB, HW tissue and capture grid required")
+        fields = self.histology(image, tissue, pixel_size_um)
+        features = fields["features"][None]
+        state = self.program_map(features).softmax(1)
+        confidence = torch.linalg.vector_norm(fields["polarity"], dim=0)
+        pooled_logit = (self.orientation_map(features)[0, 0] * confidence * tissue).sum() / tissue.sum().clamp_min(1)
+        positive_weight = (pooled_logit.sigmoid() if self.config.orientation_mode == "h_weighted"
+                           else pooled_logit.new_tensor(.5))
+        orientation_weights = torch.stack((1 - positive_weight, positive_weight))
+        mixture_weights = orientation_weights[:, None, None, None]
+        birth = (F.softplus(self.activity_map(features)) * state)[0]
+        decay = F.softplus(self.decay_map(state))[0]
+        mobile_decay = F.softplus(self.mobile_decay_map(state))[0]
+        release = F.softplus(self.release_map(state))[0]
+        resident, mobile = self._compartment_pools(
+            birth, decay, mobile_decay, release, fields["polarity"],
+            fields["permeability"], tissue, pixel_size_um,
+            mode in {"history", "joint"})
+        source_units = fields["source_density"] * pixel_size_um**2
+        resident, mobile = resident * source_units, mobile * source_units
+        directional = resident + mobile
+        budgets = (mixture_weights * directional).sum(0)
+        capacity_density = F.softplus(self.capacity_map(features))[0, 0]
+        offsets = self.config.max_offset_um * self.offset_logits.tanh()
+        hypotheses = []
+        for index, sign in enumerate((-1., 1.)):
+            if mode in {"localization", "joint"}:
+                transported = route_program_mass(
+                    mobile[index], torch.ones_like(mobile[index]), offsets,
+                    sign * fields["polarity"], fields["permeability"],
+                    capacity_density, tissue.bool(), pixel_size_um)
+                hypotheses.append({"field": resident[index] + transported["field"],
+                                   "retained": resident[index] + transported["retained"],
+                                   "deposited": transported["deposited"]})
+            else:
+                hypotheses.append({"field": directional[index], "retained": directional[index],
+                                   "deposited": torch.zeros_like(mobile[index])})
+        # Nonlinear capacity acts WITHIN each global orientation hypothesis.
+        # Averaging molecular budgets before this step is a different predictor.
+        routed = {key: (mixture_weights * torch.stack([value[key] for value in hypotheses])).sum(0)
+                  for key in ("field", "retained", "deposited")}
+        hypothesis_fields = torch.stack([value["field"] for value in hypotheses])
+        fractions = (mixture_weights * mobile).sum(0) / budgets.clamp_min(torch.finfo(param.dtype).tiny)
+        # The full panel normalizer and all program capacity competition precede
+        # gene selection. A subset is an exact projection of the same predictor.
+        composition = self.gene_logits.softmax(-1)
+        if gene_indices is not None:
+            indices = torch.as_tensor(gene_indices, dtype=torch.long, device=param.device)
+            composition = composition.index_select(1, indices)
+        # Project programs before multiplying genes: no HWG expansion in training.
+        if dense_capture:
+            captured_programs = torch.einsum("shw,kphw->ksp", spot_masks, hypothesis_fields)
+        else:
+            captured_programs = torch.stack([spot_masks.project(field) for field in hypothesis_fields])
+        hypothesis_counts = capture_efficiency * (captured_programs @ composition)
+        result = {"counts": (orientation_weights[:, None, None] * hypothesis_counts).sum(0),
+                "orientation_weights": orientation_weights, "orientation_logit": pooled_logit,
+                "orientation_confidence": confidence,
+                "program_field": routed["field"], "birth_budgets": budgets,
+                "retained": routed["retained"], "deposited": routed["deposited"],
+                "program_state": state[0], "birth_rate": birth, "decay_rate": decay,
+                "directional_budgets": directional,
+                "resident_pools": resident, "mobile_pools": mobile,
+                "release_rate": release, "mobile_decay_rate": mobile_decay,
+                "hypothesis_program_fields": hypothesis_fields,
+                "hypothesis_counts": hypothesis_counts,
+                "polarity": fields["polarity"], "source_density": fields["source_density"],
+                "permeability": fields["permeability"], "fractions": fractions,
+                "capacity_density": capacity_density, "offsets_um": offsets,
+                "gene_composition": composition}
+        if not counts_only:
+            result["gene_field"] = torch.einsum("phw,pg->hwg", routed["field"], composition)
+        return result
+
+
+
+def training_objective(model: VirtualHETranscriptome, specimens: list[dict],
+                       mode: str | None = None) -> Tensor:
+    """Training-only native MSE, pooled entries within equally weighted patients."""
+    predictions = [model(s["image"], s["tissue"], s["spot_masks"], s["pixel_size_um"],
+                         s.get("capture_efficiency", 1.), mode=mode, counts_only=True)["counts"] for s in specimens]
+    return grouped_masked_count_mse(predictions, [s["counts"] for s in specimens],
+                                    [s["observed_mask"] for s in specimens],
+                                    [s["group_id"] for s in specimens])
+
+
+def fit_counts(model: VirtualHETranscriptome, specimens: list[dict], steps: int = 100,
+               learning_rate: float = 1e-3, mode: str | None = None) -> list[float]:
+    """Explicit fitting seam; never called by prediction or module import.
+
+    Caller owns donor splits, panel selection and finite resource allocation.
+    This function supplies no validation selection or prospective experiment.
+    """
+    for s in specimens:
+        capture = s["spot_masks"]
+        coverage = capture.sum(0) if isinstance(capture, Tensor) else capture.coverage()
+        if bool((coverage > 1 + 1e-6).any()):
+            raise ValueError("Fitting requires disjoint acquired capture masks")
+    if mode is not None:
+        model.config = replace(model.config, default_mode=mode)
+    model.train()
+    optimizer = torch.optim.Adam(model.parameters(), lr=learning_rate)
+    losses = []
+    for _ in range(steps):
+        optimizer.zero_grad()
+        loss = training_objective(model, specimens, mode)
+        loss.backward()
+        optimizer.step()
+        losses.append(float(loss.detach()))
+    return losses
+
+
+def save_predictor(model: VirtualHETranscriptome, destination, metadata: dict,
+                   mode: str | None = None):
+    """Persist weights, default mode, orientation rule, panel and fit ancestry.
+
+    fit_counts records its explicit mode in model.config. For an external fitting
+    loop, set config.default_mode before fitting or supply mode here when freezing.
+    Reloaded forward/predict calls with no mode override use that saved mode.
+    """
+    required = {"gene_ids", "pixel_size_um", "stain_convention", "fitting_group_ids"}
+    if not required <= metadata.keys() or len(metadata["gene_ids"]) != model.config.genes:
+        raise ValueError("Provide ordered saved-panel genes, pixel size, stain and fitting groups")
+    saved_config = model.config if mode is None else replace(model.config, default_mode=mode)
+    torch.save({"config": asdict(saved_config), "state_dict": model.state_dict(),
+                "metadata": metadata}, destination)
+
+
+def load_predictor(source):
+    """Reload predictor without training RNA, source-specific state or optimizer."""
+    payload = torch.load(source, map_location="cpu", weights_only=True)
+    model = VirtualHETranscriptome(VirtualTranscriptomeConfig(**payload["config"]))
+    dtype = next(iter(payload["state_dict"].values())).dtype
+    model.to(dtype=dtype).load_state_dict(payload["state_dict"])
+    model.eval()
+    return model, payload["metadata"]

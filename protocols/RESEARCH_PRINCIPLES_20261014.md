@@ -11,6 +11,8 @@ Direct user instruction: defensive programming, defensive output and defensive t
 
 Direct user reinforcement / 2026-11-08, V052: continue along the full mainline after each small milestone. Keep the sole PLAN, scientific construction, project navigation and applicable principles current as evidence and decisions change. A completed reading item, local repair or commit leads directly to the next authorized action; it is not a stopping condition for the research mandate. Preserve the existing full-source-learning priority and resource boundaries.
 
+Direct user reinforcement / 2026-11-18: build the H-only model in code and allow several operations to interact. Learn across disciplines, including virtual measurement, graphics, imaging physics and numerical methods. Record the original operation, the change required by the molecular task, and its effect on the forward pass. Move into concentrated real fitting at the separately established project stage. Distill repeat corrections into the applicable skill and preserve the model's freedom to choose its reasoning path.
+
 # Research principles and continuation contract
 
 2026-10-14, D160. Direct user steering supersedes routine presentation workflows. This supplements USER_RESEARCH_PROMPT.md without rewriting its historical authority.

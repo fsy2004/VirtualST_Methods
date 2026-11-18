@@ -1,29 +1,29 @@
 {
   "schema": "virtualst.explicit_model_policy.v2",
-  "date": "2026-11-08",
-  "authority": "Latest direct user: fix ALL roles to gpt-6-astra/high; supersedes all low routing",
+  "date": "2026-11-18",
+  "authority": "Direct user instruction on 2026-11-18 applies GPT-6.2 Astra with xhigh reasoning to all roles.",
   "routine": {
-    "model": "gpt-6-astra",
-    "reasoning_effort": "high"
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "xhigh"
   },
   "algorithm_model_paradigm_and_code": {
-    "model": "gpt-6-astra",
-    "reasoning_effort": "high"
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "xhigh"
   },
   "scientific_thinking_and_failure_mechanisms": {
-    "model": "gpt-6-astra",
-    "reasoning_effort": "high"
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "xhigh"
   },
   "verification": {
-    "model": "gpt-6-astra",
-    "reasoning_effort": "high"
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "xhigh"
   },
   "optional_visual_document_work": {
-    "model": "gpt-6-astra",
-    "reasoning_effort": "high"
+    "model": "gpt-6.2-astra",
+    "reasoning_effort": "xhigh"
   },
   "allowed_models": [
-    "gpt-6-astra"
+    "gpt-6.2-astra"
   ],
   "fork_turns": "none",
   "automatic_fallback_allowed": false,

@@ -104,7 +104,10 @@ def _premise(node):
 LEGACY_MODEL_ROUTING={'implementation':('gpt-6.1-sol','high'),'scientific_thinking':('gpt-6-astra','low')}
 ASTRA_MODEL_POLICY='ASTRA_LOW_ALL_ROLES_20261102'
 ASTRA_HIGH_MODEL_POLICY='ASTRA_HIGH_ALL_ROLES_20261108'
-MODEL_POLICY_ROUTING={ASTRA_MODEL_POLICY:('gpt-6-astra','low'),ASTRA_HIGH_MODEL_POLICY:('gpt-6-astra','high')}
+ASTRA_62_XHIGH_MODEL_POLICY='ASTRA_62_XHIGH_ALL_ROLES_20261118'
+MODEL_POLICY_ROUTING={ASTRA_MODEL_POLICY:('gpt-6-astra','low'),
+                      ASTRA_HIGH_MODEL_POLICY:('gpt-6-astra','high'),
+                      ASTRA_62_XHIGH_MODEL_POLICY:('gpt-6.2-astra','xhigh')}
 
 
 def _owner_matches_policy(state,node):
@@ -400,7 +403,7 @@ class ScientificGraph:
             authority=json.loads(Path(p['authority_pin']['path']).read_text(encoding='utf-8-sig'))
             roles=('routine','algorithm_model_paradigm_and_code','scientific_thinking_and_failure_mechanisms','verification','optional_visual_document_work')
             expected=MODEL_POLICY_ROUTING.get(p.get('policy_id'))
-            if expected is None or authority.get('allowed_models')!=['gpt-6-astra'] or authority.get('automatic_fallback_allowed') is not False or any((authority.get(k,{}).get('model'),authority.get(k,{}).get('reasoning_effort'))!=expected for k in roles):raise GraphError('explicit versioned all-role Astra authority required')
+            if expected is None or authority.get('allowed_models')!=[expected[0]] or authority.get('automatic_fallback_allowed') is not False or any((authority.get(k,{}).get('model'),authority.get(k,{}).get('reasoning_effort'))!=expected for k in roles):raise GraphError('explicit versioned all-role Astra authority required')
         elif op=='EDGE':
             edge=p['edge'];state=self.read()
             if edge.get('kind') not in DEPENDENCIES|FEEDBACK or not edge.get('id') or any(edge.get(k) not in state['current'] for k in ('producer','consumer')):raise GraphError('typed existing-node edge')

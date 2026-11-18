@@ -255,13 +255,24 @@ class ProfiledNativePredictor(nn.Module):
     def predict_pools(self,image,spot_masks,pixel_size_um,tissue=None,capture_efficiency=1.,
                       territories=None,gene_indices=None):
         """[3,spots,genes]: visible resident, surviving origin-mobile, deposited."""
+        return self.predict_arrival_pools(image,spot_masks,pixel_size_um,tissue,capture_efficiency,
+                                          territories,gene_indices)[0]
+
+    def predict_arrival_pools(self,image,spot_masks,pixel_size_um,tissue=None,capture_efficiency=1.,
+                              territories=None,gene_indices=None,*,ages=(),stages=1):
+        """Return native pools plus [age, free/bound, spot, gene] deposited counts."""
         out=self.core.predict(image,spot_masks,pixel_size_um,tissue=tissue,
             capture_efficiency=capture_efficiency,territories=territories,mode=self.mode,
-            gene_indices=gene_indices,physical_shape=self.physical_shape,pool_readout=True)
+            gene_indices=gene_indices,physical_shape=self.physical_shape,pool_readout=True,
+            arrival_ages=ages,arrival_stages=stages)
         resident,mean_free,mean_deposit,burst_free,burst_deposit=out["pool_counts"].unbind(0)
-        return torch.stack((self.weights.sum()*resident,
+        pools=torch.stack((self.weights.sum()*resident,
                             self.weights[0]*mean_free+self.weights[1]*burst_free,
                             self.weights[0]*mean_deposit+self.weights[1]*burst_deposit))
+        arrivals=out.get("arrival_counts")
+        if arrivals is not None:
+            arrivals=self.weights[0]*arrivals[:,0]+self.weights[1]*arrivals[:,1]
+        return pools,arrivals
 
     def predict_with_context(self, image, spot_masks, pixel_size_um, tissue=None,
                              capture_efficiency=1., territories=None, gene_indices=None):

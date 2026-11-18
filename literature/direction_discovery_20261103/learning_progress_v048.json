@@ -8522,6 +8522,30 @@
           "sha256": "5da3ae993c92622861c6b82013b0b8512e54bbf58d869ca66d23759f74b90793",
           "reader": "V059",
           "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/ComparatorTimeShift.lean",
+          "blob": "339c72f0a73aa8d0ae34606b97a340d087ba081d",
+          "bytes": 2259,
+          "sha256": "51445d8c91d9572f00de1bed24c9b19ffd87aa5596a8c09e14006c02304bfa0f",
+          "reader": "V059",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/EvolutionTimeShift.lean",
+          "blob": "10897805b4b43c65828033d1085acc23d8f6480a",
+          "bytes": 2989,
+          "sha256": "2882e7304a7e79e1914ee55c44a1b886b7b1b7aa31c0ff584cf7dd62072b7ba1",
+          "reader": "V059",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "NavierStokes/R3/TemporalTestUniqueness.lean",
+          "blob": "55bb19cd4fea202ad109390d02caf63ed386c82d",
+          "bytes": 2163,
+          "sha256": "8da8ce6d03d609ee8d20a60b3995103d5414da96eb0a62bdcf2b386fbc931051",
+          "reader": "V059",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
         }
       ],
       "execution": "NONE",
@@ -8574,8 +8598,8 @@
       ],
       "next": "Continue pinned Euler formal source dependencies, refresh their import frontier, and integrate relative-error geometry into the whole H-only molecular response learner; complete remaining requested originals before new model experiments.",
       "formal_code_intake": "work\\research_hub_20261016\\nov08_deep\\openai_navier\\code_intake.json",
-      "formal_code_acquired_count": 137,
-      "formal_dependency_status": "OPEN. 137 full pinned files and 258 unread direct in-repository dependencies.",
+      "formal_code_acquired_count": 140,
+      "formal_dependency_status": "OPEN. 140 full pinned files and 256 unread direct in-repository dependencies.",
       "formal_code_partial": [],
       "dependency_frontier": "work\\research_hub_20261016\\nov08_deep\\openai_navier\\code_dependency_frontier.json",
       "euler_paper": {
@@ -8766,6 +8790,15 @@
         ],
         "status": "Complete text and pinned blob checks; no Lean execution",
         "observations": "Forward persistence of zero curl along a true particle path uses symmetric initial strain and the frame Wronskian. The reverse-time result uses agreement of the modified velocity along the path. These are statements about those Euler hypotheses; no RNA conservation result follows from them."
+      },
+      "v059_time_shift_read": {
+        "paths": [
+          "Euler/ComparatorTimeShift.lean",
+          "Euler/EvolutionTimeShift.lean",
+          "NavierStokes/R3/TemporalTestUniqueness.lean"
+        ],
+        "status": "Full text read, checked blobs, no Lean execution",
+        "observations": "Time translation of a comparator carries its initial field to the state at the shift. The closed-interval evolution restart embeds the shorter interval and requires its full endpoint to lie inside the original. Pointwise recovery on an open interval uses all compact smooth temporal probes and continuity; a finite set of capture measurements has a different information content."
       }
     },
     {
@@ -9969,7 +10002,7 @@
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Continue original theory/company learning and 258 direct Euler/Navier dependencies from 137 read files. Continue molecular prediction construction before real fitting.",
+  "next": "Continue original theory/company learning and 256 direct Euler/Navier dependencies from 140 read files. Advance chronologically consistent molecular prediction before real fitting.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "V058",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

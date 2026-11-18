@@ -98,3 +98,5 @@ velocity fields under their Euler hypotheses. Their role is formal source
 coverage. They are independent of the discrete RNA budget identities above.
 The ledger records 137 full files and 258 unread direct in-repository imports.
 No Lean proof replay or real count fitting occurred in this stage.
+
+[Destination residence](destination_residence_20261118.md) learns a kinetic availability law and retained controls.

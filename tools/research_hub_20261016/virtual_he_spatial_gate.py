@@ -143,6 +143,7 @@ class PartitionedCounts:
     contact_fields: Tensor | None = None
     protected_atoms: Tensor | None = None
     eligible_atoms: Tensor | None = None
+    arrival_profiles: dict | None = None
 
     def mix(self,endpoints):
         return torch.lerp(self.mean,self.burst,endpoints.to(self.mean).reshape(2,1,1)).sum(0)
@@ -157,12 +158,16 @@ class PartitionedCounts:
 
 def pool_balancing(regions, mean_pools, burst_pools, arrival_availability, contact_length_um):
     """Project protected and eligible pools independently at the same physical interface."""
-    n=len(regions.spot)
     def classify(pools):
         resident,free,arrived=pools.unbind(0)
         return resident+(1-arrival_availability)*arrived,free+arrival_availability*arrived
     protected_mean,eligible_mean=classify(mean_pools)
     protected_burst,eligible_burst=classify(burst_pools)
+    return _classified_atoms(regions,protected_mean,eligible_mean,protected_burst,eligible_burst,contact_length_um)
+
+
+def _classified_atoms(regions,protected_mean,eligible_mean,protected_burst,eligible_burst,contact_length_um):
+    n=len(regions.spot)
     def atoms(m,b,interfaces):
         values=_balanced_atoms(m[:,:n],b[:,:n],m[:,n:],b[:,n:],
                               regions.context,regions.region,interfaces,contact_length_um)
@@ -179,7 +184,8 @@ def pool_balancing(regions, mean_pools, burst_pools, arrival_availability, conta
 def spatial_columns(mean,burst,image,capture,spacing,tissue=None,efficiency=1.,
                     territories=None,gene_indices=None,include_total=False,
                     compartment_balance=False,budget_regions=None,budget_region_source="auto",
-                    contact_length_um=None,arrival_availability=None):
+                    contact_length_um=None,arrival_availability=None,arrival_ages=(),arrival_stages=1,
+                    comparison_fractions=(),compare_exponential=False):
     # The fitted reference defines one coordinate for both arms. This extra
     # histology-only pass avoids re-running the molecular dynamics per partition.
     base=mean.core
@@ -210,16 +216,35 @@ def spatial_columns(mean,burst,image,capture,spacing,tissue=None,efficiency=1.,
         packed,spots=partition_capture(capture,local,include_total)
     args=(image,packed,spacing,tissue,efficiency,territories,gene_indices)
     protected=eligible=None
+    profiles=None
     if arrival_availability is None:
         low_high_mean=mean(*args).unflatten(0,(2,spots))
         low_high_burst=burst(*args).unflatten(0,(2,spots))
     else:
-        mean_pools=mean.predict_pools(*args).unflatten(1,(2,spots))
-        burst_pools=burst.predict_pools(*args).unflatten(1,(2,spots))
+        cases=[("age",float(age),arrival_stages) for age in arrival_ages]
+        if compare_exponential and arrival_stages!=1:
+            cases.extend(("exponential",float(age),1) for age in arrival_ages)
+        ages=tuple(age for _,age,_ in cases)
+        stages=tuple(n for _,_,n in cases)
+        mean_pools,mean_arrivals=mean.predict_arrival_pools(*args,ages=ages,stages=stages)
+        burst_pools,burst_arrivals=burst.predict_arrival_pools(*args,ages=ages,stages=stages)
+        mean_pools=mean_pools.unflatten(1,(2,spots))
+        burst_pools=burst_pools.unflatten(1,(2,spots))
         low_high_mean=mean_pools.sum(0)
         low_high_burst=burst_pools.sum(0)
         protected,eligible=pool_balancing(regions,mean_pools,burst_pools,
                                           arrival_availability,contact_length_um)
+        if arrival_ages:
+            profiles={}
+            for (law,age,_),ma,ba in zip(cases,mean_arrivals,burst_arrivals):
+                ma_free,ma_bound=ma.unflatten(1,(2,spots))
+                ba_free,ba_bound=ba.unflatten(1,(2,spots))
+                profiles[(law,age)]=_classified_atoms(regions,
+                    mean_pools[0]+ma_bound,mean_pools[1]+ma_free,
+                    burst_pools[0]+ba_bound,burst_pools[1]+ba_free,contact_length_um)
+            for fraction in comparison_fractions:
+                profiles[("constant",float(fraction))]=pool_balancing(regions,mean_pools,burst_pools,
+                                                                      fraction,contact_length_um)
     if compartment_balance:
         end=len(regions.spot)
         mr,br=low_high_mean[:,:end],low_high_burst[:,:end]
@@ -232,7 +257,7 @@ def spatial_columns(mean,burst,image,capture,spacing,tissue=None,efficiency=1.,
                                                      regions.interfaces,contact_length_um))
             contact=torch.cat((strict[:3],relaxed[1:3],strict[3:]))
         return PartitionedCounts(regions.collapse(mr),regions.collapse(br),image_context,
-                                 mt.sum(1),bt.sum(1),strict,contact,protected,eligible)
+                                 mt.sum(1),bt.sum(1),strict,contact,protected,eligible,profiles)
     if include_total:
         return PartitionedCounts(low_high_mean[:,:-1],low_high_burst[:,:-1],image_context,
                                  low_high_mean[:,-1],low_high_burst[:,-1])
@@ -276,6 +301,19 @@ def spatial_section(group, columns, observed_counts, observed_mask):
             directions=(atoms[1:].double()-atoms[:1].double())[:,mask].T
             block=torch.cat((directions,residual[:,None]),1).detach().cpu().numpy()
             stats[name]=np.linalg.qr(block,mode="r").tolist()
+    if columns.arrival_profiles is not None:
+        # A single joint QR retains cross-age inner products, including when
+        # a leave-group-out perturbation changes the selected age.
+        contrasts=[(columns.burst.double().sum(0)-columns.mean.double().sum(0))[mask][:,None]]
+        for protected,eligible in columns.arrival_profiles.values():
+            fields=(protected+eligible).double()
+            contrasts.append((fields[1:-1]-mean.double())[:,mask].T)
+        # Retain the mean column as well so a competing law may re-fit its
+        # overall production amplitude when diagnosing residence-time aliases.
+        base=columns.mean.double().sum(0)[mask]
+        block=torch.cat((*contrasts,base[:,None],residual[:,None]),1).detach().cpu().numpy()
+        stats["arrival_qr"]=np.linalg.qr(block,mode="r").tolist()
+        stats["arrival_keys"]=list(columns.arrival_profiles)
     return stats
 
 
@@ -348,7 +386,7 @@ def fit_spatial_gate(sections, shrinkage=0.):
                 observed_entries=counts)
 
 
-def fit_balanced_gate(sections, shrinkage=0., kind="mass_balanced_spatial"):
+def fit_balanced_gate(sections, shrinkage=0., kind="mass_balanced_spatial",penalty_scale=None):
     """A simplex fit to the two complete arms and the two budgeted hybrids."""
     counts={}
     for section in sections:
@@ -373,6 +411,8 @@ def fit_balanced_gate(sections, shrinkage=0., kind="mass_balanced_spatial"):
     coeff[0],coeff[-1]=1-choice,choice
     reg=np.zeros((corners-2,corners))
     hybrid_energy=float((x[:,1:-1]**2).sum())
+    if penalty_scale is not None:
+        hybrid_energy=penalty_scale
     reg[:,1:-1]=np.eye(corners-2)*np.sqrt(shrinkage*hybrid_energy)
     design=np.vstack((x,reg))
     rhs=np.r_[target,np.zeros(corners-2)]
@@ -402,4 +442,100 @@ def fit_balanced_gate(sections, shrinkage=0., kind="mass_balanced_spatial"):
     return dict(kind=kind,coefficients=coeff.tolist(),shrinkage=shrinkage,
                 group_risks={g:label(v) for g,v in risks.items()},
                 gate_fitting_risk=label(np.mean(list(risks.values()),axis=0)),
-                contrast_energy=energy,design_gram=(x.T@x).tolist(),observed_entries=counts)
+                contrast_energy=energy,design_gram=(x.T@x).tolist(),observed_entries=counts,
+                penalty=float(shrinkage*hybrid_energy*np.square(coeff[1:-1]).sum()))
+
+
+def fit_arrival_gate(sections, shrinkage=0.):
+    """Profile the simplex at every declared age and scalar availability on common rows."""
+    active=[s for s in sections if s["entries"]]
+    if not active:
+        raise ValueError("Arrival calibration needs observed held-group entries")
+    keys=[tuple(key) for key in active[0]["arrival_keys"]]
+    counts={}
+    for s in active:
+        if [tuple(key) for key in s["arrival_keys"]]!=keys:
+            raise ValueError("Arrival grids must agree across held sections")
+        counts[s["group"]]=counts.get(s["group"],0)+s["entries"]
+    rows=[np.asarray(s["arrival_qr"]) for s in active]
+    joint=np.vstack([r/np.sqrt(len(counts)*counts[s["group"]]) for r,s in zip(rows,active)])
+    penalty_scale=float((joint[:,1:-2]**2).sum()/len(keys))
+    fits=[]
+    for i,(law,value) in enumerate(keys):
+        idx=[*range(1+4*i,5+4*i),0,-1]
+        local=[{"group":s["group"],"entries":s["entries"],"mobile_contact_qr":r[:,idx]}
+               for s,r in zip(active,rows)]
+        fit=fit_balanced_gate(local,shrinkage,"mobile_contact_spatial",penalty_scale)
+        fit.update(law=law,value=value,score=fit["gate_fitting_risk"]["stack"]+fit["penalty"])
+        fits.append(fit)
+    score_resolution=64*np.finfo(float).eps*float((joint**2).sum())
+    def minima(law):
+        ids=[i for i,key in enumerate(keys) if key[0]==law]
+        best_score=min(fits[i]["score"] for i in ids)
+        return [i for i in ids if fits[i]["score"]-best_score<=score_resolution]
+    age_minima=minima("age")
+    selected=age_minima[0]
+    best=dict(fits[selected])
+    w=np.asarray(best["coefficients"])
+    vector=np.zeros(1+4*len(keys))
+    vector[0]=w[-1]
+    vector[1+4*selected:5+4*selected]=w[1:-1]
+    constant=fits[minima("constant")[0]]
+    best.update(kind="arrival_kinetic_spatial",selected_age=best["value"],
+        age_ties_at_roundoff=[keys[i][1] for i in age_minima],score_resolution=score_resolution,
+        profiled_scores=[{k:f[k] for k in ("law","value","score","gate_fitting_risk","coefficients")} for f in fits],
+        matched_constant={k:constant[k] for k in ("value","score","coefficients","gate_fitting_risk")},
+        influence_coefficients=vector.tolist(),design_gram=(joint[:,:-2].T@joint[:,:-2]).tolist())
+    if any(key[0]=="exponential" for key in keys):
+        control=fits[minima("exponential")[0]]
+        best["matched_exponential"]={k:control[k] for k in ("value","score","coefficients","gate_fitting_risk")}
+    return best
+
+
+def diagnose_arrival_alias(sections, gate):
+    """Can a refitted competitor reproduce the selected count function on these H rows?
+
+    A free nonnegative amplitude times a simplex spans the cone of its six
+    count columns. Repeat the fit separately inside each group to test which
+    differences remain after allowing group-specific release/calibration.
+    """
+    active=[s for s in sections if s["entries"]]
+    keys=[tuple(key) for key in active[0]["arrival_keys"]]
+    counts=gate["observed_entries"]
+    selected=np.asarray(gate["influence_coefficients"])
+    blocks=[np.asarray(s["arrival_qr"],dtype=float)/np.sqrt(counts[s["group"]]) for s in active]
+
+    def conic_error(block, index):
+        base=block[:,-2]
+        target=base+block[:,:-2]@selected
+        contrast=block[:,[0,*range(1+4*index,5+4*index)]]
+        matrix=np.column_stack((base,base[:,None]+contrast))
+        left,singular,right=np.linalg.svd(matrix,full_matrices=False)
+        rank=int(np.sum(singular>np.finfo(float).eps*max(matrix.shape)*singular[0]))
+        rhs=left[:,:rank].T@target
+        floor=float(np.square(target-left[:,:rank]@rhs).sum())
+        design=singular[:rank,None]*right[:rank]
+        best=float(rhs@rhs)
+        for size in range(1,min(rank,6)+1):
+            for face in combinations(range(6),size):
+                subset=design[:,face]
+                w,_,dim,_=np.linalg.lstsq(subset,rhs,rcond=None)
+                if dim==size and np.all(w>=0):
+                    best=min(best,float(np.square(rhs-subset@w).sum()))
+        return floor+best,floor
+
+    def best_law(block,law):
+        candidates=[(conic_error(block,i),value) for i,(name,value) in enumerate(keys) if name==law]
+        (risk,_),value=min(candidates,key=lambda item:item[0][0])
+        return dict(profiled_value=value,cone_mse=risk,
+                    unrestricted_span_floor=min(errors[1] for errors,_ in candidates))
+    result={}
+    for law in ("constant","exponential"):
+        if not any(k[0]==law for k in keys):
+            continue
+        pooled=best_law(np.vstack(blocks)/np.sqrt(len(counts)),law)
+        groupwise={g:best_law(np.vstack([b for b,s in zip(blocks,active) if s["group"]==g]),law)
+                   for g in counts}
+        result[law]=dict(pooled=pooled,per_group=groupwise,
+                         group_specific_cone_mse=float(np.mean([x["cone_mse"] for x in groupwise.values()])))
+    return result

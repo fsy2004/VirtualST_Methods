@@ -22,7 +22,8 @@ from tools.research_hub_20261016.virtual_he_territories import route_territory_m
 from tools.research_hub_20261016.virtual_he_gene_kinetics import kinetic_factorization, split_birth_and_rates
 from tools.research_hub_20261016.virtual_he_bursts import HistologyPromoters
 from tools.research_hub_20261016.virtual_he_capture import CaptureEdgeVariation
-from tools.research_hub_20261016.virtual_he_compartments import resident_mobile_step, lifecycle_step, tissue_step
+from tools.research_hub_20261016.virtual_he_compartments import (
+    resident_mobile_step, lifecycle_step, tissue_step, arrival_state_fractions)
 from tools.research_hub_20261016.molecular_localization_20261118 import grouped_masked_count_mse
 
 
@@ -261,7 +262,8 @@ class VirtualHETranscriptome(nn.Module):
                 tissue_policy: str = "observed", optical_density_threshold: float = .05,
                 counts_only: bool = True, territories: Tensor | None = None,
                 trace_birth_phases: bool = False, burst_reference: str | None = None,
-                physical_shape: Tensor | None = None, pool_readout: bool = False):
+                physical_shape: Tensor | None = None, pool_readout: bool = False,
+                arrival_ages=(), arrival_stages=1):
         """H-only convenience API; masks describe capture geometry, never RNA.
 
         If tissue is omitted, 'observed' uses the entire image field. The 'od'
@@ -289,14 +291,16 @@ class VirtualHETranscriptome(nn.Module):
         return self(image, tissue, spot_masks, pixel_size_um, capture_efficiency,
                     mode=mode, gene_indices=gene_indices, counts_only=counts_only, territories=territories,
                     trace_birth_phases=trace_birth_phases, burst_reference=burst_reference,
-                    physical_shape=physical_shape,pool_readout=pool_readout)
+                    physical_shape=physical_shape,pool_readout=pool_readout,
+                    arrival_ages=arrival_ages,arrival_stages=arrival_stages)
 
     def forward(self, image: Tensor, tissue: Tensor, spot_masks: Tensor,
                 pixel_size_um: float, capture_efficiency: float = 1.,
                 mode: str | None = None, gene_indices=None,
                 counts_only: bool = False, territories: Tensor | None = None,
                 trace_birth_phases: bool = False, burst_reference: str | None = None,
-                physical_shape: Tensor | None = None, pool_readout: bool = False) -> dict[str, Tensor]:
+                physical_shape: Tensor | None = None, pool_readout: bool = False,
+                arrival_ages=(), arrival_stages=1) -> dict[str, Tensor]:
         """Predict native counts; query masks/genes never alter molecular context.
 
         Modes share weights: local; history; localization; joint. These are
@@ -309,6 +313,8 @@ class VirtualHETranscriptome(nn.Module):
         and no HWG gene tensor is allocated; this is the training default.
         """
         mode = self.config.default_mode if mode is None else mode
+        if arrival_ages and (not pool_readout or self.config.kinetics_model!="lifecycle"):
+            raise ValueError("Destination binding requires lifecycle kinetics and pool readout")
         if mode not in {"local", "history", "localization", "joint"}:
             raise ValueError("mode must be local, history, localization or joint")
         if pixel_size_um <= 0 or not 0 < capture_efficiency <= 1:
@@ -560,6 +566,24 @@ class VirtualHETranscriptome(nn.Module):
             else:
                 projected=spot_masks.project(pools.flatten(0,1)).unflatten(1,pools.shape[:2]).transpose(0,1)
             result["pool_counts"]=capture_efficiency*(projected@composition)
+            if arrival_ages:
+                _,binding,unbinding,_,bound_loss=lifecycle_rates
+                deposits=pools[[2,4]]  # mean and burst, already surviving transit
+                cohorts=[]
+                stages_by_age=((arrival_stages,)*len(arrival_ages) if isinstance(arrival_stages,int)
+                               else tuple(arrival_stages))
+                if len(stages_by_age)!=len(arrival_ages):
+                    raise ValueError("Each arrival age needs its declared Erlang stage count")
+                for age,stages in zip(arrival_ages,stages_by_age):
+                    available=arrival_state_fractions(binding,unbinding,mobile_decay,bound_loss,
+                                                     age,stages)
+                    labeled=deposits[:,None]*available[None]
+                    if dense_capture:
+                        collected=torch.einsum("shw,lkphw->lksp",spot_masks,labeled)
+                    else:
+                        collected=spot_masks.project(labeled.flatten(0,2)).unflatten(1,labeled.shape[:3]).permute(1,2,0,3)
+                    cohorts.append(capture_efficiency*(collected@composition))
+                result["arrival_counts"]=torch.stack(cohorts)
         result.update(marginal_diagnostics)
         if promoter is not None:
             result["promoter_on_probability"] = promoter.on_probability

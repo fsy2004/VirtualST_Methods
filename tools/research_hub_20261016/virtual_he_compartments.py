@@ -5,6 +5,27 @@ import torch
 from torch import Tensor
 
 
+def arrival_state_fractions(binding: Tensor, unbinding: Tensor, free_loss: Tensor,
+                           bound_loss: Tensor, mean_age: float, stages: int = 1) -> Tensor:
+    """Free/bound probabilities among surviving deposits at an independent Erlang age.
+
+    All deposits start free. One exponential observation stage gives the
+    resolvent (I-dt*Q)^-1 of the killed two-state chain. Repeating it gives
+    the Erlang law. Its positive scalar determinant cancels upon conditioning.
+    Keep both fractions directly so the rare state survives rounding.
+    """
+    if type(stages) is not int or stages < 1 or not 0 <= mean_age < float("inf"):
+        raise ValueError("Arrival age requires a finite nonnegative mean and positive integer stages")
+    dt = mean_age/stages
+    free, bound = torch.ones_like(binding), torch.zeros_like(binding)
+    for _ in range(stages):
+        next_free = (1 + dt*(bound_loss+unbinding))*free + dt*unbinding*bound
+        next_bound = dt*binding*free + (1 + dt*(free_loss+binding))*bound
+        surviving = next_free + next_bound
+        free, bound = next_free/surviving, next_bound/surviving
+    return torch.stack((free,bound))
+
+
 def lifecycle_step(pools: Tensor, birth: Tensor, decay: Tensor,
                    maturation: Tensor, export: Tensor, binding: Tensor,
                    unbinding: Tensor, duration: float) -> Tensor:

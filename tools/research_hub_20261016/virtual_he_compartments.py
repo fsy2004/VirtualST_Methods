@@ -5,6 +5,29 @@ import torch
 from torch import Tensor
 
 
+def lifecycle_step(pools: Tensor, birth: Tensor, decay: Tensor,
+                   maturation: Tensor, export: Tensor, binding: Tensor,
+                   unbinding: Tensor, duration: float) -> Tensor:
+    """Positive implicit U -> N -> F <-> B molecular lifecycle step.
+
+    pools/decay: [4,...] precursor, mature nuclear, free cytosolic, bound.
+    Rates are nonnegative in relative history-time units. Bound is a coarse
+    anchoring state, not an identified organelle or protein. Transfer cancels
+    exactly in sum(new-old)=dt*(birth-sum(decay*new)). Only F is routable.
+    """
+    u,n,f,b = pools.unbind(0)
+    du,dn,df,db = decay.unbind(0)
+    dt = duration
+    u = (u+dt*birth)/(1+dt*(du+maturation))
+    n = (n+dt*maturation*u)/(1+dt*(dn+export))
+    rhs_f = f+dt*export*n
+    # Expanded positive determinant avoids cancellation of binding*unbinding.
+    det = (1+dt*df)*(1+dt*db) + dt*binding*(1+dt*db) + dt*unbinding*(1+dt*df)
+    f_new = ((1+dt*(db+unbinding))*rhs_f + dt*unbinding*b)/det
+    b_new = ((1+dt*(df+binding))*b + dt*binding*rhs_f)/det
+    return torch.stack((u,n,f_new,b_new))
+
+
 def resident_mobile_step(resident: Tensor, mobile: Tensor, birth: Tensor,
                          resident_decay: Tensor, mobile_decay: Tensor,
                          release: Tensor, duration: float) -> tuple[Tensor, Tensor]:

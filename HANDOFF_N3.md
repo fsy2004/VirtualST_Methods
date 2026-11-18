@@ -1,4 +1,4 @@
-# V059 current state / 2026-11-18 / PLAN21.66
+# V059 current state / 2026-11-18 / PLAN21.67
 
 V059 01a1ee73-29f1-7160-b4ac-c43a236454cb owns the original journal513/epoch20/head0533a1c62d1d6e91eae8255e0846561cfdf8817e3b4d686c060e3c449deb6fc7, verified by ScientificGraph.read after actual FINAL_ACK. V058 and predecessors permanent ALLSTOP. Repository C:/Users/fsy/Desktop/VirtualST_Methods, branch main. Root58/app48; review55/45 complete; next60/50. Requested all roles gpt-6-astra/high; no runtime attestation.
 
@@ -8,9 +8,9 @@ Euler57/57pages and both figures now read; official discovery article fully read
 
 The active code is tools/research_hub_20261016/virtual_he_transcriptome.py. It fuses ordered H-derived program production, resident/mobile kinetics, conservative capacity-limited localization and a sparse physical spot projector. The four operation modes are local, history, localization and joint. Registered H, physical scale and capture geometry suffice at inference. Six independent proposals, two worked alternatives, cross-field transfers and a runnable usage example are in literature/direction_discovery_20261103/molecular_architectures_20261118.md. Only constructed inputs were executed.
 
-Territory-specific independent H-only direction probabilities now feed exact local destination marginalization, sharing capacity across all incoming programs and returning rejected amounts to their origins. All four modes, fitting inputs and saved predictor reload support the H-derived partition. The global-sign control remains available. Three constructed checks pass, including full enumeration value/gradient agreement; real efficacy remains untested.
+The integrated H-only predictor now supports precursor maturation, nuclear export, free/bound exchange and compartment loss before territory-specific shared-capacity routing. Exact and bounded Laplace marginalization coexist; 128-panel quadrature removes joint-sign enumeration. Seven constructed tests pass, including independent matrix and enumeration oracles, molecular/spatial balance, equal-total spatial change and saved reload. Evidence: manifests/molecular_lifecycle_construction_20261118.json. No real fit.
 
-Develop a scalable Laplace-factorized destination expectation against the exact local oracle, including finite quadrature error and source-return accounting; continue original cross-domain learning. Real fits remain deferred.
+Construct gene-resolved kinetic classes and shared regulation from original cis/RBP/turnover mechanisms without HWG storage expansion; retain matched controls and refine quadrature where its reported error is large. Real fits remain deferred.
 
 Preserve6V047/54fits, all negative;05/06optimization incomplete; fixedS2.1421836851276583. OriginalA1/B1/D1,72fitting/256genes/36evaluation/seed405. ServerOFFLINE; no installs/newdata/weights/encoder extraction/patient/panel/seed expansion. C1/E1/F1/G2/H1 sealed; old queues frozen. Parked7/unrelated source unchanged and unstaged. Owned-private synchronization remains authorized. V059 scientific source f1937f6 is verified on private main with identical commit/tree; receipt: work/research_hub_20261016/hub059_private_sync.json.
 

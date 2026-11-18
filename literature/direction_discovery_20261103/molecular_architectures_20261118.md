@@ -376,3 +376,121 @@ claim. It changes summation over neighboring signs into products per quadrature
 node. It is not yet implemented: finite-node accuracy, gradients, and capacity/
 source-return accounting must be compared with the exact oracle before using it.
 The exact local algorithm remains the callable construction and comparator.
+
+## V059 molecular integration / 2026-11-18
+
+Direct user steering: continue construction, integrate multiple directions, and
+start more often from molecular mechanisms. The callable integration combines
+H-derived history, molecular processing and reversible anchoring, territory
+orientation, nonlinear shared destination competition, and physical capture.
+
+### Molecular operation and original-source transfer
+
+Muller et al., PLOS Computational Biology 2024, doi:10.1371/journal.pcbi.1012059,
+models nuclear synthesis/removal and cytosolic loss from fractionated labeling
+time series. Read the original two-compartment section, fitting Methods and the
+complete `negloss_nuc`/`negloss_cyt` functions in author repository
+`IMSBCompBio/mRNAdynamics`, `helper_functions.R` blob
+f636dfba62e0cb52c3615c1d8fc7ecd508a0b8ba. Their fitted nuclear removal combines
+export and nuclear degradation. Their stationary labeling experiment and reported
+rates are not our training inputs. Source:
+https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1012059
+No full-paper/supplement/repository completion or author replay is claimed.
+
+Arceo et al., PLOS Computational Biology 2022, doi:10.1371/journal.pcbi.1010413,
+provides a second original direction: binding competence and spatial proximity
+jointly determine localization. Read the simplified discrete-state Results and
+Methods narrative, including sticky/near versus nonsticky/far transitions.
+Equation images, supplements and author code remain unread. Our reversible bound
+state is a coarse adaptation, not a reproduction of their mitochondrial model.
+Source: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010413
+TEMPOmap and Nanodynamo are additional leads; publisher fetches failed and search
+snippets do not close their Methods-reading obligation.
+
+Implemented source-associated states are precursor U, mature nuclear N, free F,
+and bound B. For each H-derived program along each signed pseudo-history:
+
+    U' = birth - (maturation + dU) U
+    N' = maturation U - (export + dN) N
+    F' = export N - (binding + dF) F + unbinding B
+    B' = binding F - (unbinding + dB) B
+
+The triangular U,N solves and coupled 2x2 F,B backward-Euler solve are positive.
+Internal transfers cancel: sum(new-old)=dt*(birth-sum(decay*new)). The expanded
+positive determinant handles equal rates and zero transfers without rate-difference
+divisions. H program state jointly predicts rates; the same fields are sampled
+along the same path before integration. Only F enters outgoing requests. N and B
+remain at their sources; U contributes to readout through fixed
+`precursor_visibility` (default zero, a mature-RNA observation choice).
+The complete four-pool state is returned separately. Assay visibility must be set
+from the actual assay before fitting. Rates use normalized history time and are
+not identified molecular half-lives. States are effective source-associated pools,
+not segmented organelles. Intracellular studies do not establish RNA trafficking
+across cells in this tissue-scale count model.
+
+### Scalable joint direction marginalization
+
+`marginalization="laplace"` evaluates the preceding Laplace product, with work
+O(Q*(E+K)) per destination for Q panels, E edges and K territories. A positive
+mixture of exponentials is log-convex: its log second derivative is the tilted
+variance of demand. Its midpoint log-tangent integrates below the integrand;
+endpoint trapezoids integrate above a convex integrand. The tail is bounded by
+f(T)/lambda_min, with lambda_min=C+D_t(s)+sum_(u!=t) min_r D_u(r).
+Normalized integration uses scale C+sum_u min_r D_u(r) and a fixed geometric mesh
+ending at 24. Zero capacity gives zero acceptance. This is an enclosure in exact
+arithmetic; floating-point evaluation is tested, not interval arithmetic.
+
+The lower integral under-accepts within the reported bound and returns unaccepted
+mass to its source. It retains nonnegative source amounts and capacity bounds.
+`accepted_mass_error_bound` sums upper-minus-lower accepted edge amounts. For
+disjoint capture masks of coverage <=1 and row-normalized gene composition, total
+count L1 error is <=2*efficiency*this bound. Overlapping masks additionally require
+their maximum summed coverage multiplier. Temporary quadrature storage is
+O(Q*(E+K)) for the current destination. The exact local and global-sign controls
+remain available.
+
+### Constructed evidence and changed predictions
+
+`manifests/molecular_lifecycle_construction_20261118.json` records actual pulse
+parameters/results. Unit production over relative time [0,1], followed by a chase
+to time 2, yields the same mature total 0.73770544 under fast processing and slow
+nuclear export, but mobile amounts 0.71961515 and 0.08574582. Their spatial
+deposition differs. Slow maturation reduces mature readout to 0.10204481;
+anchoring with slower bound loss yields mature total 0.84244726 and mobile amount
+0.02387501. These are constructed distinctions between processing, retention,
+amplitude and routing, not biological efficacy results.
+
+At the recorded three-territory witness, exact accepted mass is 0.5656186426,
+Laplace lower prediction 0.5656183245, actual absolute difference 3.18e-7 and
+reported bound 1.83e-4 with 128 panels. A 32-territory calculation is checked
+without enumerating 2^32 assignments. Seven tests pass: independent linear-system
+solution, molecular balance, spatial change at equal mature totals, value/gradient
+comparison, conservation/capacity, four modes, gene-query consistency and reload.
+A saturated-sign NaN gradient was reproduced and repaired by evaluating log
+probability on positive entries; endpoint sigmoid gradients remain finite.
+
+```python
+cfg = VirtualTranscriptomeConfig(
+    genes=len(gene_ids), kinetics_model="lifecycle", precursor_visibility=0.,
+    orientation_scope="territory", marginalization="laplace", laplace_panels=128)
+model = VirtualHETranscriptome(cfg)
+result = model.predict(image, capture, pixel_size_um, tissue,
+                       territories=h_derived_integer_partition)
+```
+
+### Multi-direction integration frontier
+
+| Direction | Shared quantity and changed computation | Status / next operation |
+|---|---|---|
+| Processing, export, compartment loss | U,N,F,B determine abundance and mobile supply | Integrated; two-pool control retained |
+| Anchoring and stability | Bound/free exchange changes availability and persistence | Integrated effective state |
+| History and local orientation | Same H state supplies rates, drive and direction probabilities | Integrated; global-sign control retained |
+| Capture and competition | Mobile programs jointly request finite destinations before readout | Exact and bounded Laplace operations integrated |
+| Cis-regulation/RBP/turnover | Gene identity modifies rate/anchoring classes, beyond final gene weights | Next: shared gene-rate-class mixture and matched unconstrained control |
+| Paracrine regulation | Separate secreted signal changes recipient transcription | Open alternative; original Methods required; RNA is not relabeled as ligand |
+| Burst correlations | Shared latent drives alter nonlinear destination expectations | Open; linear kinetics alone gives no mean advantage over mean drive |
+
+Next: construct gene-resolved kinetic classes and shared regulation without HWG
+storage expansion, starting from original cis/RBP/turnover mechanisms. Refine
+quadrature where its reported error is large. Real fitting remains held; earlier
+full-source reading obligations and both scientific goals remain active.

@@ -18,7 +18,7 @@ from torch.nn import functional as F
 from tools.research_hub_20261016.virtual_he_morphology import HistologyFields
 from tools.research_hub_20261016.virtual_he_transport import route_program_mass
 from tools.research_hub_20261016.virtual_he_territories import route_territory_mass
-from tools.research_hub_20261016.virtual_he_compartments import resident_mobile_step, tissue_step
+from tools.research_hub_20261016.virtual_he_compartments import resident_mobile_step, lifecycle_step, tissue_step
 from tools.research_hub_20261016.molecular_localization_20261118 import grouped_masked_count_mse
 
 
@@ -37,6 +37,10 @@ class VirtualTranscriptomeConfig:
     default_mode: str = "joint"
     orientation_mode: str = "h_weighted"
     orientation_scope: str = "global"
+    kinetics_model: str = "two_pool"
+    marginalization: str = "exact"
+    laplace_panels: int = 128
+    precursor_visibility: float = 0.
 
 
 def exact_birth_death_step(mass: Tensor, birth: Tensor, decay: Tensor,
@@ -96,6 +100,14 @@ class VirtualHETranscriptome(nn.Module):
             raise ValueError("orientation_mode must be h_weighted or symmetric")
         if config.orientation_scope not in {"global", "territory"}:
             raise ValueError("orientation_scope must be global or territory")
+        if config.kinetics_model not in {"two_pool", "lifecycle"}:
+            raise ValueError("kinetics_model must be two_pool or lifecycle")
+        if config.marginalization not in {"exact", "laplace"}:
+            raise ValueError("marginalization must be exact or laplace")
+        if config.laplace_panels < 1:
+            raise ValueError("laplace_panels must be positive")
+        if not 0 <= config.precursor_visibility <= 1:
+            raise ValueError("Fixed precursor assay visibility must be in [0,1]")
         self.config = config
         c, p = config.channels, config.programs
         self.histology = HistologyFields(c, scales_um=config.scales_um,
@@ -106,6 +118,8 @@ class VirtualHETranscriptome(nn.Module):
         self.decay_map = nn.Conv2d(p, p, 1)
         self.release_map = nn.Conv2d(p, p, 1)
         self.mobile_decay_map = nn.Conv2d(p, p, 1)
+        if config.kinetics_model == "lifecycle":
+            self.lifecycle_map = nn.Conv2d(p, 5*p, 1)
         self.capacity_map = nn.Conv2d(c, 1, 1)
         self.offset_logits = nn.Parameter(torch.linspace(-.7, .7, p))
         self.gene_logits = nn.Parameter(torch.randn(p, config.genes) * .02)
@@ -113,19 +127,33 @@ class VirtualHETranscriptome(nn.Module):
     def _compartment_pools(self, birth: Tensor, resident_decay: Tensor,
                            mobile_decay: Tensor, release: Tensor, polarity: Tensor,
                            permeability: Tensor, tissue: Tensor, pixel_size_um: float,
-                           use_history: bool) -> tuple[Tensor, Tensor]:
-        """Return resident/mobile [2,P,H,W] under global signs (-1,+1)."""
+                           use_history: bool, lifecycle_rates=None):
+        """Return visible resident/mobile and optional [2,4,P,H,W] lifecycle."""
         cfg = self.config
         # Use the same integration resolution in operation-removal modes.
         steps = max(cfg.history_steps, math.ceil(cfg.history_distance_um /
                     (pixel_size_um * cfg.history_max_step_pixels)))
+        def advance(pools, values):
+            source, dr, dm, k = values[:4]
+            if lifecycle_rates is None:
+                r,m = resident_mobile_step(*pools, source, dr, dm, k, cfg.history_horizon / steps)
+                return torch.stack((r,m))
+            maturation, binding, unbinding, du, db = values[4:]
+            return lifecycle_step(pools, source, torch.stack((du,dr,dm,db)),
+                                  maturation,k,binding,unbinding,cfg.history_horizon/steps)
+        base_values = (birth*tissue, resident_decay, mobile_decay, release)
+        values = base_values if lifecycle_rates is None else base_values + tuple(lifecycle_rates)
+        def initial():
+            return birth.new_zeros((2 if lifecycle_rates is None else 4, *birth.shape))
+        def readout(pools):
+            if lifecycle_rates is None:
+                return pools[:,0], pools[:,1], None
+            return (cfg.precursor_visibility*pools[:,0]+pools[:,1]+pools[:,3],
+                    pools[:,2], pools)
         if not use_history:
-            resident, mobile = torch.zeros_like(birth), torch.zeros_like(birth)
-            for _ in range(steps):
-                resident, mobile = resident_mobile_step(
-                    resident, mobile, birth, resident_decay, mobile_decay, release,
-                    cfg.history_horizon / steps)
-            return torch.stack((resident, resident)), torch.stack((mobile, mobile))
+            pools = initial()
+            for _ in range(steps): pools = advance(pools, values)
+            return readout(torch.stack((pools,pools)))
         h, w = tissue.shape
         y, x = torch.meshgrid(torch.arange(h, device=birth.device, dtype=birth.dtype),
                               torch.arange(w, device=birth.device, dtype=birth.dtype), indexing="ij")
@@ -133,9 +161,8 @@ class VirtualHETranscriptome(nn.Module):
         # |polarity| and permeability are <=1, so this bounds every step's
         # Euclidean displacement; the tissue supercover also forbids corner leaks.
         step_pixels = cfg.history_distance_um / (steps * pixel_size_um)
-        dt = cfg.history_horizon / steps
-        resident_out, mobile_out = [], []
-        coefficients_field = torch.cat((birth * tissue, resident_decay, mobile_decay, release))
+        pool_out = []
+        coefficients_field = torch.cat(values)
         for sign in (-1., 1.):
             position = origin
             coefficients = []
@@ -145,14 +172,13 @@ class VirtualHETranscriptome(nn.Module):
                 proposed = position + sign * step_pixels * velocity
                 endpoint = tissue_step(position, proposed, tissue)
                 midpoint = (position + endpoint) * .5
-                coefficients.append(_sample(coefficients_field, midpoint).chunk(4))
+                coefficients.append(_sample(coefficients_field, midpoint).chunk(len(values)))
                 position = endpoint
-            resident, mobile = torch.zeros_like(birth), torch.zeros_like(birth)
-            for source, dr, dm, k in reversed(coefficients):
-                resident, mobile = resident_mobile_step(resident, mobile, source, dr, dm, k, dt)
-            resident_out.append(resident)
-            mobile_out.append(mobile)
-        return torch.stack(resident_out), torch.stack(mobile_out)
+            pools = initial()
+            for coefficients_step in reversed(coefficients):
+                pools = advance(pools, coefficients_step)
+            pool_out.append(pools)
+        return readout(torch.stack(pool_out))
 
     def predict(self, image: Tensor, spot_masks: Tensor, pixel_size_um: float,
                 tissue: Tensor | None = None, capture_efficiency: float = 1.,
@@ -222,10 +248,12 @@ class VirtualHETranscriptome(nn.Module):
         decay = F.softplus(self.decay_map(state))[0]
         mobile_decay = F.softplus(self.mobile_decay_map(state))[0]
         release = F.softplus(self.release_map(state))[0]
-        resident, mobile = self._compartment_pools(
+        lifecycle_rates = (F.softplus(self.lifecycle_map(state))[0].chunk(5)
+                           if self.config.kinetics_model == "lifecycle" else None)
+        resident, mobile, lifecycle_pools = self._compartment_pools(
             birth, decay, mobile_decay, release, fields["polarity"],
             fields["permeability"], tissue, pixel_size_um,
-            mode in {"history", "joint"})
+            mode in {"history", "joint"}, lifecycle_rates)
         source_units = fields["source_density"] * pixel_size_um**2
         resident, mobile = resident * source_units, mobile * source_units
         directional = resident + mobile
@@ -233,6 +261,7 @@ class VirtualHETranscriptome(nn.Module):
         capacity_density = F.softplus(self.capacity_map(features))[0, 0]
         offsets = self.config.max_offset_um * self.offset_logits.tanh()
         territory_probability = None
+        marginal_diagnostics = {}
         if self.config.orientation_scope == "territory":
             if territories is None or territories.shape != tissue.shape:
                 raise ValueError("Territory mode requires an H-derived HW integer partition")
@@ -251,7 +280,9 @@ class VirtualHETranscriptome(nn.Module):
             if mode in {"localization", "joint"}:
                 routed = route_territory_mass(mobile, territories, territory_probability,
                     offsets, fields["polarity"], fields["permeability"],
-                    capacity_density, tissue.bool(), pixel_size_um)
+                    capacity_density, tissue.bool(), pixel_size_um,
+                    method=self.config.marginalization, panels=self.config.laplace_panels,
+                    diagnostics=marginal_diagnostics)
                 routed = {key: value + (mean_resident if key != "deposited" else 0)
                           for key, value in routed.items()}
             else:
@@ -307,6 +338,9 @@ class VirtualHETranscriptome(nn.Module):
                 "permeability": fields["permeability"], "fractions": fractions,
                 "capacity_density": capacity_density, "offsets_um": offsets,
                 "gene_composition": composition}
+        result.update(marginal_diagnostics)
+        if lifecycle_pools is not None:
+            result["lifecycle_pools"] = lifecycle_pools * source_units
         if territory_probability is not None:
             result["territory_positive_probability"] = territory_probability
         if not counts_only:

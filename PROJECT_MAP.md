@@ -4,7 +4,7 @@
 
 | Location | Purpose and boundary | Status |
 |---|---|---|
-| `tools/research_hub_20261016/virtual_he_territories.py`, `tests/test_virtual_he_territories.py` | Exact local orientation marginalization; integrated by virtual_he_transcriptome.py; H-derived partition, sign pools, shared capacity -> expected field | Constructed oracle/gradient/conservation/reload checks pass; real fits deferred |
+| `tools/research_hub_20261016/virtual_he_territories.py`, `tests/test_virtual_he_territories.py` | Exact/Laplace orientation marginalization with molecular lifecycle; integrated by virtual_he_transcriptome.py; H partition and kinetic pools -> captured count means | Seven constructed checks plus tests/test_virtual_he_lifecycle.py and manifests/molecular_lifecycle_construction_20261118.json; real fits deferred |
 | `literature/direction_discovery_20261103/morphology_count_v048.md`, `reading_coverage_v048.json`, `learning_progress_v048.json` | Current full mechanism, actual constructed evidence and entire reading-continuation index | OPEN_CONSTRUCTION, full literature/real efficacy pending |
 | `literature/direction_discovery_20261103/synthesis.md`, `synthesis.json` | Current original-method comparisons andconstructivealternatives | OPEN_CONSTRUCTION; no novelty/efficacy/runclaim |
 | `archive/plan_history/PLAN_21_44_before_nov03_reconcile.md` | Exact prior active-plan snapshot | Historical only; PLAN.md is sole active plan |

@@ -11,6 +11,61 @@ from torch import Tensor
 from tools.research_hub_20261016.virtual_he_transport import _path_bottleneck
 
 
+def laplace_acceptance(request: Tensor, territory: Tensor, sign: Tensor,
+                       positive_probability: Tensor, capacity: Tensor, panels=128):
+    """Return lower/upper bounds for expected accepted edges, in exact arithmetic.
+
+    A positive mixture of exponentials is log-convex: midpoint log-tangents
+    integrate below it; endpoint trapezoids integrate above it. Add an explicit
+    exponential tail bound to the upper result. The lower prediction preserves
+    capacity and nonnegative source refunds. Work O(panels*(edges+territories)).
+    No division by a territory factor and no enumeration of joint signs.
+    """
+    ids, inverse = territory.unique(return_inverse=True)
+    k = len(ids)
+    demand = request.new_zeros(2*k).scatter_add(0, 2*inverse+sign, request).reshape(k,2)
+    probability = torch.stack((1-positive_probability[ids],positive_probability[ids]),1)
+    scale = capacity + demand.min(1).values.sum()
+    if float(scale.detach()) == 0:
+        # C=0 gives zero acceptance for every configuration.
+        return request*0, request*0
+    # A geometric mesh resolves fast early decay and the slow exponential tail.
+    edge = torch.expm1(torch.linspace(0, torch.log(request.new_tensor(25.)),
+                                     panels+1, device=request.device, dtype=request.dtype))
+    width = edge[1:]-edge[:-1]; mid=(edge[1:]+edge[:-1])*.5
+    def factors(u):
+        # Sigmoid can saturate exactly at 0/1: log(0)'s infinite derivative
+        # otherwise creates NaN when multiplied by the zero sigmoid derivative.
+        positive = probability > 0
+        log_probability = torch.where(positive, probability, torch.ones_like(probability)).log()
+        log_probability = torch.where(positive, log_probability, -torch.inf)
+        log_tilted = log_probability[None] - u[:,None,None]*demand[None]/scale
+        log_factor = torch.logsumexp(log_tilted,-1)
+        slope = (log_tilted.softmax(-1)*demand).sum(-1)/scale
+        return log_factor, slope
+    def excluding(values):
+        zero = values.new_zeros((len(values),1))
+        prefix = torch.cat((zero,values.cumsum(1)[:,:-1]),1)
+        suffix = torch.cat((values.flip(1).cumsum(1).flip(1)[:,1:],zero),1)
+        return prefix+suffix
+    lm, sm = factors(mid)
+    own = demand[inverse,sign]
+    log_mid = -mid[:,None]*(capacity+own)/scale + excluding(lm)[:,inverse]
+    slope = (capacity+own)[None]/scale + excluding(sm)[:,inverse]
+    # Integrate the exponential tangent without subtracting close exponentials.
+    lower_integral = (torch.exp(log_mid+slope*width[:,None]/2)
+                      * (-torch.expm1(-slope*width[:,None]))/slope).sum(0)
+    le,_ = factors(edge)
+    log_end = -edge[:,None]*(capacity+own)/scale + excluding(le)[:,inverse]
+    endpoint = log_end.exp()
+    upper_integral = ((endpoint[:-1]+endpoint[1:])*width[:,None]/2).sum(0)
+    min_other = demand.min(1).values.sum()-demand.min(1).values[inverse]
+    tail_rate = (capacity+own+min_other)/scale
+    upper_integral = upper_integral + endpoint[-1]/tail_rate
+    multiplier = probability[inverse,sign]*request*capacity/scale
+    return multiplier*lower_integral, multiplier*upper_integral
+
+
 def marginal_acceptance(request: Tensor, territory: Tensor, sign: Tensor,
                         positive_probability: Tensor, capacity: Tensor) -> Tensor:
     """Expected accepted edge amounts for ONE destination.
@@ -36,7 +91,8 @@ def marginal_acceptance(request: Tensor, territory: Tensor, sign: Tensor,
 def route_territory_mass(mobile: Tensor, territories: Tensor, probability: Tensor,
                          offsets_um: Tensor, polarity: Tensor, permeability: Tensor,
                          capacity_density: Tensor, tissue: Tensor,
-                         pixel_size_um: float) -> dict[str, Tensor]:
+                         pixel_size_um: float, *, method="exact", panels=128,
+                         diagnostics=None) -> dict[str, Tensor]:
     """Route sign-specific [2,P,H,W] mobile pools with exact source refunds.
 
     territories is a fixed H-derived integer HW partition, IDs 0..T-1, including
@@ -75,14 +131,22 @@ def route_territory_mass(mobile: Tensor, territories: Tensor, probability: Tenso
     order = dst.argsort()
     q, dst, src, labels, signs = [v[order] for v in (q, dst, src, labels, signs)]
     _, sizes = dst.unique_consecutive(return_counts=True)
-    accepted, start = [], 0
+    accepted, errors, start = [], [], 0
     for size in sizes.tolist():
         stop = start + size
-        accepted.append(marginal_acceptance(q[start:stop], labels[start:stop],
-                        signs[start:stop], probability,
-                        capacity_density.flatten()[dst[start]] * pixel_size_um**2))
+        args = (q[start:stop],labels[start:stop],signs[start:stop],probability,
+                capacity_density.flatten()[dst[start]]*pixel_size_um**2)
+        if method == "exact":
+            accepted.append(marginal_acceptance(*args))
+        elif method == "laplace":
+            lower,upper = laplace_acceptance(*args,panels=panels)
+            accepted.append(lower); errors.append((upper-lower).sum())
+        else:
+            raise ValueError("method must be exact or laplace")
         start = stop
     a = torch.cat(accepted) if accepted else q
+    if diagnostics is not None:
+        diagnostics['accepted_mass_error_bound'] = torch.stack(errors).sum() if errors else mobile.new_zeros(())
     p = probability[territories][None]
     mean_mobile = (1-p)*mobile[0] + p*mobile[1]
     retained = mean_mobile.flatten().scatter_add(0, src, -a).reshape_as(mean_mobile)

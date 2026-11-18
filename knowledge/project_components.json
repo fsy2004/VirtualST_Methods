@@ -11,6 +11,7 @@
       "purpose": "Produce native spot count means from H-supported molecular history and finite destination capacity",
       "inputs": [
         "Registered H&E RGB, physical scale, capture geometry",
+        "Territory mode: registered H-derived integer partition, no RNA-derived labels",
         "Training only: native counts, observed mask and patient identifiers"
       ],
       "outputs": [
@@ -23,7 +24,8 @@
         "virtual_he_compartments.py",
         "virtual_he_transport.py",
         "virtual_he_capture.py",
-        "molecular_localization_20261118.py"
+        "molecular_localization_20261118.py",
+        "virtual_he_territories.py"
       ]
     },
     {

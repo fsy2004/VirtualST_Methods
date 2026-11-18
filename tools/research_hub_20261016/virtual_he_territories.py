@@ -1,0 +1,91 @@
+"""Exact local marginalization of independent H-defined territory directions.
+
+Each origin inherits its territory's sign for its entire history and outgoing
+path. Incoming requests from all territories/programs share destination capacity.
+Only signs incident to one destination are enumerated, never the whole slide.
+Work is exponential in local competing territories, not total territories.
+"""
+from itertools import product
+import torch
+from torch import Tensor
+from tools.research_hub_20261016.virtual_he_transport import _path_bottleneck
+
+
+def marginal_acceptance(request: Tensor, territory: Tensor, sign: Tensor,
+                        positive_probability: Tensor, capacity: Tensor) -> Tensor:
+    """Expected accepted edge amounts for ONE destination.
+
+    Edge requests include both sign alternatives; only the matching alternative
+    is active in each configuration. Zero-valued geometric edges are retained
+    so their one-sided interpolation derivatives participate.
+    """
+    ids, inverse = territory.unique(return_inverse=True)
+    p = positive_probability[ids]
+    expected = torch.zeros_like(request)
+    for bits in product((0, 1), repeat=len(ids)):
+        z = torch.tensor(bits, device=request.device)
+        weight = torch.where(z.bool(), p, 1-p).prod()
+        active = request * (sign == z[inverse])
+        denominator = capacity + active.sum()
+        acceptance = capacity / torch.where(denominator > 0, denominator,
+                                             torch.ones_like(denominator))
+        expected = expected + weight * active * acceptance
+    return expected
+
+
+def route_territory_mass(mobile: Tensor, territories: Tensor, probability: Tensor,
+                         offsets_um: Tensor, polarity: Tensor, permeability: Tensor,
+                         capacity_density: Tensor, tissue: Tensor,
+                         pixel_size_um: float) -> dict[str, Tensor]:
+    """Route sign-specific [2,P,H,W] mobile pools with exact source refunds.
+
+    territories is a fixed H-derived integer HW partition, IDs 0..T-1, including
+    background. probability[T] is H-only. No RNA-derived partition is admitted.
+    Memory O(PHW); local enumeration streams configurations. Geometry topology
+    is piecewise constant, as in the global-sign transport control.
+    """
+    _, programs, height, width = mobile.shape
+    n = height * width
+    y, x = torch.meshgrid(torch.arange(height, device=mobile.device),
+                          torch.arange(width, device=mobile.device), indexing='ij')
+    x0, y0 = x.flatten()[None, None], y.flatten()[None, None]
+    px, py = polarity.reshape(2, n)
+    requests, destinations, origins, labels, signs = [], [], [], [], []
+    source = torch.arange(programs*n, device=mobile.device).reshape(programs, 1, n)
+    for s, direction in enumerate((-1., 1.)):
+        dx = direction * offsets_um[:, None] / pixel_size_um
+        tx, ty = x0[:, 0] + dx*px, y0[:, 0] + dx*py
+        left, top = tx.floor(), ty.floor()
+        fx, fy = tx-left, ty-top
+        cx = torch.stack((left, left+1, left, left+1), 1).long()
+        cy = torch.stack((top, top, top+1, top+1), 1).long()
+        weights = torch.stack(((1-fx)*(1-fy), fx*(1-fy), (1-fx)*fy, fx*fy), 1)
+        bottleneck, inside = _path_bottleneck(x0, y0, cx, cy, permeability, tissue)
+        transmission = permeability.flatten()[bottleneck] * tissue.flatten()[bottleneck] * inside
+        q = mobile[s].reshape(programs, 1, n) * weights * transmission
+        # Topological exclusions have no live request or derivative.
+        valid = inside & tissue.flatten()[bottleneck]
+        requests.append(q[valid])
+        destinations.append((cy*width+cx)[valid])
+        origins.append(source.expand_as(q)[valid])
+        labels.append(territories.flatten()[None, None].expand_as(q)[valid])
+        signs.append(torch.full_like(cx, s)[valid])
+    q, dst, src, labels, signs = [torch.cat(v) for v in
+                                 (requests, destinations, origins, labels, signs)]
+    order = dst.argsort()
+    q, dst, src, labels, signs = [v[order] for v in (q, dst, src, labels, signs)]
+    _, sizes = dst.unique_consecutive(return_counts=True)
+    accepted, start = [], 0
+    for size in sizes.tolist():
+        stop = start + size
+        accepted.append(marginal_acceptance(q[start:stop], labels[start:stop],
+                        signs[start:stop], probability,
+                        capacity_density.flatten()[dst[start]] * pixel_size_um**2))
+        start = stop
+    a = torch.cat(accepted) if accepted else q
+    p = probability[territories][None]
+    mean_mobile = (1-p)*mobile[0] + p*mobile[1]
+    retained = mean_mobile.flatten().scatter_add(0, src, -a).reshape_as(mean_mobile)
+    target = torch.div(src, n, rounding_mode='floor')*n + dst
+    deposited = torch.zeros_like(mean_mobile).flatten().scatter_add(0, target, a).reshape_as(mean_mobile)
+    return dict(field=retained+deposited, retained=retained, deposited=deposited)

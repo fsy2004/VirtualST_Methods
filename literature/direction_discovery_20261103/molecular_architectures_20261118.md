@@ -302,3 +302,77 @@ All discriminators above are proposed designs, not approved/released experiments
 ## Source-reading receipt and remaining uncertainty
 
 Constructed the six operations and selected A/B before browsing. Read original-source indexed text for Goering localization experiments, iStar's superpixel weak supervision, COMMOT's collective transport/downstream operation, and STARCH's HMRF/HMM plus alternating Viterbi/ICM updates. Read the authors' scVelo dynamical tutorial directly, including input layers and rate/latent-time update description. Some publisher and PMC full-page requests returned anti-bot challenges; the eLife PDF exceeded the browser limit. Baysor, Padovan-Merhar, CalicoST and RNA-velocity records were verified at primary abstract/method-summary level. No exhaustive novelty claim or complete full-Methods audit is made. These reading limits leave, especially for A, the question of an existing histology predictor with the same source-owned gene-selective transport operation unresolved. That precise parent operation should be checked before claiming originality.
+
+
+## V059: independent territory directions with shared destination competition
+
+Implemented in `virtual_he_territories.py` and integrated into
+`VirtualHETranscriptome` through `orientation_scope="territory"`.
+The fixed integer partition is derived from H or H annotations, never RNA.
+Its IDs cover the image and run from zero without gaps. Each origin keeps its
+territory sign throughout history integration and transport; a path crossing
+another territory samples its H fields without adopting that territory's sign.
+This source-attached history convention makes both sign-specific pools reusable.
+
+For destination j let N(j) be the territories with geometrically incident edges.
+For each edge e from territory t, q_e(z_t) is the request after its path bottleneck.
+With independent H-only Bernoulli probabilities p_t, compute
+
+    E[a_e] = sum_{z_N(j)} prod_t p_t^z_t (1-p_t)^(1-z_t)
+             q_e(z_t) C_j / (C_j + sum_f q_f(z_owner(f))).
+
+Directions outside N(j) sum to one. The computation streams local configurations
+and aggregates each accepted edge both at its destination and against its exact
+source. Expected retention is expected source mobile mass minus expected accepted
+outflow; resident mass is added at its origin. Thus conservation holds per program,
+nonnegative retention follows from each configuration, and total incoming deposition
+is bounded by C_j. Expected counts follow by the unchanged linear physical projector
+and gene composition. Loss remains equally patient-weighted masked native MSE.
+Saved config and parameters preserve the choice; a new H query supplies its partition.
+
+Original-method transfer: Kschischang, Frey and Loeliger, IEEE TIT 47 (2001),
+498-519, doi:10.1109/18.910572. Read web text through the start of Section II-A
+and requested page 500-501 screenshots on 2026-11-18; this is partial source reading,
+not completion of the paper. Source: https://www.isiweb.ee.ethz.ch/papers/arch/aloe-2001-1.pdf
+The distributive-law elimination of irrelevant variables transfers from graphical
+inference to each physical acceptance factor. We do not run loopy belief propagation:
+the H sign prior factorizes, and each acceptance is marginalized exactly. Correlated
+territory priors would require their joint local marginals and are a different model.
+
+A two-territory witness has independent probability 1/2 of each requesting one unit
+at a common destination of capacity one. Deposition is (0 + 1/2 + 1/2 + 2/3)/4 = 5/12.
+The coupled global-sign control gives 1/3; averaging demand first gives 1/2. These
+are distinct predictions for constructed inputs, not measured biological gains.
+Full global-configuration enumeration independently matches local outputs and
+parameter gradients. Tests also check source conservation, destination capacity,
+nonnegative retention, all four operation modes, the single-territory global-control
+identity, gene/query projection, orientation gradients, and saved-only reload.
+Command: `python -m unittest discover -s tests -p test_virtual_he_territories.py -v`.
+Result: 3 tests pass. No real fitting or server computation was executed.
+
+Usage (in addition to the preceding image/capture setup):
+
+```python
+cfg = VirtualTranscriptomeConfig(genes=len(gene_ids), orientation_scope="territory")
+model = VirtualHETranscriptome(cfg)
+result = model.predict(image, capture, pixel_size_um, tissue,
+                       territories=h_derived_integer_partition)
+```
+
+The implementation stores O(PHW) outgoing geometry and streams 2^|N(j)| local
+configurations. It avoids exponential cost in all slide territories, but crowded
+neighborhoods remain expensive. Zero interpolation-weight edges remain present so
+piecewise geometry derivatives are preserved.
+
+The next scalable construction is a one-dimensional Laplace factorization. For an
+edge active under sign s of territory t, let D_u(s) sum every incoming request from
+territory u. Then
+
+    E[a_e] = p_t(s) q_e(s) C * integral_0^infinity
+      exp(-(C+D_t(s))*v) prod_(u!=t) sum_r p_u(r) exp(-D_u(r)*v) dv.
+
+This is our derived representation of the existing acceptance law, not a novelty
+claim. It changes summation over neighboring signs into products per quadrature
+node. It is not yet implemented: finite-node accuracy, gradients, and capacity/
+source-return accounting must be compared with the exact oracle before using it.
+The exact local algorithm remains the callable construction and comparator.

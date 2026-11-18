@@ -17,6 +17,7 @@ from torch.nn import functional as F
 
 from tools.research_hub_20261016.virtual_he_morphology import HistologyFields
 from tools.research_hub_20261016.virtual_he_transport import route_program_mass
+from tools.research_hub_20261016.virtual_he_territories import route_territory_mass
 from tools.research_hub_20261016.virtual_he_compartments import resident_mobile_step, tissue_step
 from tools.research_hub_20261016.molecular_localization_20261118 import grouped_masked_count_mse
 
@@ -35,6 +36,7 @@ class VirtualTranscriptomeConfig:
     anatomy_cue: bool = False
     default_mode: str = "joint"
     orientation_mode: str = "h_weighted"
+    orientation_scope: str = "global"
 
 
 def exact_birth_death_step(mass: Tensor, birth: Tensor, decay: Tensor,
@@ -70,7 +72,10 @@ class VirtualHETranscriptome(nn.Module):
     prior as geometry vanishes. orientation_mode="symmetric" fixes weights at 1/2.
     A connected ROI may be one gland; an image containing unrelated orientation
     ambiguities needs multiple ROIs or a richer joint orientation model.
-    Local independently ambiguous axes require a richer joint orientation model.
+    orientation_scope="territory" instead takes an H-derived partition and
+    independent H-weighted signs, with exact local capacity marginalization.
+    Each origin keeps its sign throughout its path; other territory signs do not
+    rotate a traversing path. Hypothesis fields then contain the marginal mean.
 
     A finite panel defines modeled RNA; unmodeled transcripts are not inferred.
     Birth, source density and capture scaling are not separately identified by
@@ -89,6 +94,8 @@ class VirtualHETranscriptome(nn.Module):
             raise ValueError("Unknown saved default mode")
         if config.orientation_mode not in {"h_weighted", "symmetric"}:
             raise ValueError("orientation_mode must be h_weighted or symmetric")
+        if config.orientation_scope not in {"global", "territory"}:
+            raise ValueError("orientation_scope must be global or territory")
         self.config = config
         c, p = config.channels, config.programs
         self.histology = HistologyFields(c, scales_um=config.scales_um,
@@ -151,7 +158,7 @@ class VirtualHETranscriptome(nn.Module):
                 tissue: Tensor | None = None, capture_efficiency: float = 1.,
                 mode: str | None = None, gene_indices=None,
                 tissue_policy: str = "observed", optical_density_threshold: float = .05,
-                counts_only: bool = True):
+                counts_only: bool = True, territories: Tensor | None = None):
         """H-only convenience API; masks describe capture geometry, never RNA.
 
         If tissue is omitted, 'observed' uses the entire image field. The 'od'
@@ -167,12 +174,12 @@ class VirtualHETranscriptome(nn.Module):
             else:
                 raise ValueError("tissue_policy must be observed or od")
         return self(image, tissue, spot_masks, pixel_size_um, capture_efficiency,
-                    mode=mode, gene_indices=gene_indices, counts_only=counts_only)
+                    mode=mode, gene_indices=gene_indices, counts_only=counts_only, territories=territories)
 
     def forward(self, image: Tensor, tissue: Tensor, spot_masks: Tensor,
                 pixel_size_um: float, capture_efficiency: float = 1.,
                 mode: str | None = None, gene_indices=None,
-                counts_only: bool = False) -> dict[str, Tensor]:
+                counts_only: bool = False, territories: Tensor | None = None) -> dict[str, Tensor]:
         """Predict native counts; query masks/genes never alter molecular context.
 
         Modes share weights: local; history; localization; joint. These are
@@ -225,24 +232,53 @@ class VirtualHETranscriptome(nn.Module):
         budgets = (mixture_weights * directional).sum(0)
         capacity_density = F.softplus(self.capacity_map(features))[0, 0]
         offsets = self.config.max_offset_um * self.offset_logits.tanh()
-        hypotheses = []
-        for index, sign in enumerate((-1., 1.)):
+        territory_probability = None
+        if self.config.orientation_scope == "territory":
+            if territories is None or territories.shape != tissue.shape:
+                raise ValueError("Territory mode requires an H-derived HW integer partition")
+            territories = territories.to(device=param.device, dtype=torch.long)
+            ids = territories.unique()
+            if not torch.equal(ids, torch.arange(len(ids), device=ids.device)):
+                raise ValueError("Territory IDs must be contiguous from zero")
+            logits = self.orientation_map(features)[0, 0] * confidence * tissue
+            total = logits.new_zeros(len(ids)).scatter_add(0, territories.flatten(), logits.flatten())
+            area = logits.new_zeros(len(ids)).scatter_add(0, territories.flatten(), tissue.flatten())
+            territory_probability = ((total / area.clamp_min(1)).sigmoid()
+                if self.config.orientation_mode == "h_weighted" else total*0 + .5)
+            pixel_weight = territory_probability[territories][None]
+            budgets = (1-pixel_weight)*directional[0] + pixel_weight*directional[1]
+            mean_resident = (1-pixel_weight)*resident[0] + pixel_weight*resident[1]
             if mode in {"localization", "joint"}:
-                transported = route_program_mass(
-                    mobile[index], torch.ones_like(mobile[index]), offsets,
-                    sign * fields["polarity"], fields["permeability"],
+                routed = route_territory_mass(mobile, territories, territory_probability,
+                    offsets, fields["polarity"], fields["permeability"],
                     capacity_density, tissue.bool(), pixel_size_um)
-                hypotheses.append({"field": resident[index] + transported["field"],
-                                   "retained": resident[index] + transported["retained"],
-                                   "deposited": transported["deposited"]})
+                routed = {key: value + (mean_resident if key != "deposited" else 0)
+                          for key, value in routed.items()}
             else:
-                hypotheses.append({"field": directional[index], "retained": directional[index],
-                                   "deposited": torch.zeros_like(mobile[index])})
-        # Nonlinear capacity acts WITHIN each global orientation hypothesis.
-        # Averaging molecular budgets before this step is a different predictor.
-        routed = {key: (mixture_weights * torch.stack([value[key] for value in hypotheses])).sum(0)
-                  for key in ("field", "retained", "deposited")}
-        hypothesis_fields = torch.stack([value["field"] for value in hypotheses])
+                routed = dict(field=budgets, retained=budgets, deposited=torch.zeros_like(budgets))
+            # One already-marginalized field, not a single latent hypothesis.
+            hypothesis_fields = routed["field"][None]
+            orientation_weights = param.new_ones(1)
+            mixture_weights = torch.stack((1-pixel_weight, pixel_weight))
+        else:
+            hypotheses = []
+            for index, sign in enumerate((-1., 1.)):
+                if mode in {"localization", "joint"}:
+                    transported = route_program_mass(
+                        mobile[index], torch.ones_like(mobile[index]), offsets,
+                        sign * fields["polarity"], fields["permeability"],
+                        capacity_density, tissue.bool(), pixel_size_um)
+                    hypotheses.append({"field": resident[index] + transported["field"],
+                                       "retained": resident[index] + transported["retained"],
+                                       "deposited": transported["deposited"]})
+                else:
+                    hypotheses.append({"field": directional[index], "retained": directional[index],
+                                       "deposited": torch.zeros_like(mobile[index])})
+            # Nonlinear capacity acts WITHIN each global orientation hypothesis.
+            # Averaging molecular budgets before this step is a different predictor.
+            routed = {key: (mixture_weights * torch.stack([value[key] for value in hypotheses])).sum(0)
+                      for key in ("field", "retained", "deposited")}
+            hypothesis_fields = torch.stack([value["field"] for value in hypotheses])
         fractions = (mixture_weights * mobile).sum(0) / budgets.clamp_min(torch.finfo(param.dtype).tiny)
         # The full panel normalizer and all program capacity competition precede
         # gene selection. A subset is an exact projection of the same predictor.
@@ -271,6 +307,8 @@ class VirtualHETranscriptome(nn.Module):
                 "permeability": fields["permeability"], "fractions": fractions,
                 "capacity_density": capacity_density, "offsets_um": offsets,
                 "gene_composition": composition}
+        if territory_probability is not None:
+            result["territory_positive_probability"] = territory_probability
         if not counts_only:
             result["gene_field"] = torch.einsum("phw,pg->hwg", routed["field"], composition)
         return result
@@ -281,7 +319,8 @@ def training_objective(model: VirtualHETranscriptome, specimens: list[dict],
                        mode: str | None = None) -> Tensor:
     """Training-only native MSE, pooled entries within equally weighted patients."""
     predictions = [model(s["image"], s["tissue"], s["spot_masks"], s["pixel_size_um"],
-                         s.get("capture_efficiency", 1.), mode=mode, counts_only=True)["counts"] for s in specimens]
+                         s.get("capture_efficiency", 1.), mode=mode, counts_only=True,
+                         territories=s.get("territories"))["counts"] for s in specimens]
     return grouped_masked_count_mse(predictions, [s["counts"] for s in specimens],
                                     [s["observed_mask"] for s in specimens],
                                     [s["group_id"] for s in specimens])

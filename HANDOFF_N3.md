@@ -1,6 +1,6 @@
-# V058 current state / 2026-11-12 / PLAN21.65
+# V059 current state / 2026-11-18 / PLAN21.66
 
-V058 01a1cff8-8045-7503-9c44-3cf0da9a7cb3 owns the original journal512/epoch19/headee8bdc09ea05fe44d4b76e11ac8bea127fce4f0628b9e1bfc64583aadd257661, verified by ScientificGraph.read after actual FINAL_ACK. V057 and predecessors permanent ALLSTOP. Repository C:/Users/fsy/Desktop/VirtualST_Methods, branch main. Root57/app47; review55/45 complete; next60/50. Requested all roles gpt-6-astra/high; no runtime attestation.
+V059 01a1ee73-29f1-7160-b4ac-c43a236454cb owns the original journal513/epoch20/head0533a1c62d1d6e91eae8255e0846561cfdf8817e3b4d686c060e3c449deb6fc7, verified by ScientificGraph.read after actual FINAL_ACK. V058 and predecessors permanent ALLSTOP. Repository C:/Users/fsy/Desktop/VirtualST_Methods, branch main. Root58/app48; review55/45 complete; next60/50. Requested all roles gpt-6-astra/high; no runtime attestation.
 
 D408 and full mandate/PLAN restored. Both equal goals ACTIVE_UNPROVEN: a useful substantive H-only mechanism AND >=20% patient-grouped native-count MSE gain over strongest distinct matched-information reference, followed by independent confirmation, manuscript and reproducibility. Continue through small milestones. Full-source learning and whole-operation reconstruction precede new model experiments.
 
@@ -8,11 +8,13 @@ Euler57/57pages and both figures now read; official discovery article fully read
 
 The active code is tools/research_hub_20261016/virtual_he_transcriptome.py. It fuses ordered H-derived program production, resident/mobile kinetics, conservative capacity-limited localization and a sparse physical spot projector. The four operation modes are local, history, localization and joint. Registered H, physical scale and capture geometry suffice at inference. Six independent proposals, two worked alternatives, cross-field transfers and a runnable usage example are in literature/direction_discovery_20261103/molecular_architectures_20261118.md. Only constructed inputs were executed.
 
-Build H-supported territory-specific orientation hypotheses with joint competition at shared destinations. Derive a multi-territory counterexample and implement its count readout while retaining the global-sign model as the direct comparator. Continue broad original-source learning as it changes the algorithm. Real fits remain deferred.
+Territory-specific independent H-only direction probabilities now feed exact local destination marginalization, sharing capacity across all incoming programs and returning rejected amounts to their origins. All four modes, fitting inputs and saved predictor reload support the H-derived partition. The global-sign control remains available. Three constructed checks pass, including full enumeration value/gradient agreement; real efficacy remains untested.
+
+Develop a scalable Laplace-factorized destination expectation against the exact local oracle, including finite quadrature error and source-return accounting; continue original cross-domain learning. Real fits remain deferred.
 
 Preserve6V047/54fits, all negative;05/06optimization incomplete; fixedS2.1421836851276583. OriginalA1/B1/D1,72fitting/256genes/36evaluation/seed405. ServerOFFLINE; no installs/newdata/weights/encoder extraction/patient/panel/seed expansion. C1/E1/F1/G2/H1 sealed; old queues frozen. Parked7/unrelated source unchanged and unstaged. Owned-private synchronization remains authorized; HEAD60ed42eafe805c046e8c86b42cc80a99b35d5c49 pushed and API-verified; V058 core changes synced at6d22caa; later notebook/source-activity learning pending next scoped sync.
 
-Takeover: work/research_hub_20261016/hub058_takeover_verified.json. Receipt: manifests/nov12_graph_owner_transfer_v057_v058.json. Detailed inherited evidence: hub057_handoff.md and canonical ledger. This continuation is not a new compaction event.
+Takeover: work/research_hub_20261016/hub059_takeover_verified.json. Receipt: manifests/nov18_graph_owner_transfer_v058_v059.json. Detailed inherited evidence: hub058_handoff.md and canonical ledger. This continuation is not a new compaction event.
 
 Observed actual V057 compaction: full mandate/PLAN separately reread, D408 reconfirmed. DestVI102pages/all63figure pages plus math pixels and14of27source files read; no model experiment or author-code replay. V058 takeover verified at512/epoch19; this creation adds no compaction event.
 

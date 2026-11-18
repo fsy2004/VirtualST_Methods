@@ -1,4 +1,4 @@
-# V059 current state / 2026-11-18 / PLAN21.76
+# V059 current state / 2026-11-18 / PLAN21.77
 
 V059 01a1ee73-29f1-7160-b4ac-c43a236454cb owns the original journal at epoch20 (transfer event513, current policy event514, head cae9b0abb7bd80117895e7fca37cb47fb11461b5955919f5333f1de0ac0c2c58), verified by ScientificGraph.read after actual FINAL_ACK. V058 and predecessors permanent ALLSTOP. Repository C:/Users/fsy/Desktop/VirtualST_Methods, branch main. Root58/app48; review55/45 complete; next60/50. Requested all roles gpt-6.2-astra/xhigh; no runtime attestation.
 
@@ -8,9 +8,9 @@ Euler57/57pages and both figures now read; official discovery article fully read
 
 The active code is tools/research_hub_20261016/virtual_he_transcriptome.py. It couples H-derived tissue signaling and transcription with gene-specific RNA kinetics, spatial redistribution and physical capture. The four operation modes are local, history, localization and joint. Registered H, physical scale and capture geometry suffice at inference. Six independent proposals, two worked alternatives, cross-field transfers and a runnable usage example are in literature/direction_discovery_20261103/molecular_architectures_20261118.md. Only constructed inputs were executed.
 
-Compartment-balanced spatial prediction now partitions each capture into intersecting H regions and preserves each region's predicted gene budget. The held-patient learner compares all prior gates on identical rows. Disconnected-island, boundary-crossing, crop, zero-support and saved-query checks passed. See manifests/compartment_budget_construction_20261118.json. Formal-source coverage is 135 files read and 257 direct imports outstanding.
+Finite H-interface exchange now uses physical contact length, tissue area, permeability and simultaneous per-gene donor/recipient limits. The grouped learner includes both strict and contact hybrids, with source-reversal and disconnected-region outcomes retained. Fifty-two constructed checks passed. Evidence: manifests/contact_exchange_construction_20261118.json. Real fits remain deferred.
 
-Construct finite exchange of predicted gene budgets across physically contacting H compartments. Transfer only between admissible donors and recipients, limit by available mass and demand, preserve disconnected-island independence and capture additivity, then compare with strict-region and whole-grid controls under permeable and blocked interfaces. Continue original-source learning. Real fitting remains deferred.
+Separate resident and mobile fields of each reoptimized molecular predictor and condition regional exchange on eligible surviving mobile RNA. Derive and test when joint counts distinguish availability from total abundance at the same H interface. Retain total-budget, strict-region and whole-image controls, and continue original molecular and cross-field source learning. Real fitting remains deferred.
 
 Preserve6V047/54fits, all negative;05/06optimization incomplete; fixedS2.1421836851276583. OriginalA1/B1/D1,72fitting/256genes/36evaluation/seed405. ServerOFFLINE; no installs/newdata/weights/encoder extraction/patient/panel/seed expansion. C1/E1/F1/G2/H1 sealed; old queues frozen. Parked7/unrelated source unchanged and unstaged. Owned-private synchronization remains authorized. V059 scientific source f1937f6 is verified on private main with identical commit/tree; receipt: work/research_hub_20261016/hub059_private_sync.json.
 

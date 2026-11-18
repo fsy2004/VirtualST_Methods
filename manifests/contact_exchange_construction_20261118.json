@@ -1,0 +1,191 @@
+{
+  "status": "CONSTRUCTED_ONLY",
+  "tests": "python -m unittest discover -s tests -p test_virtual_he_*.py -v",
+  "real_fits": 0,
+  "interface_case": {
+    "mean": [
+      9,
+      1,
+      1,
+      9
+    ],
+    "burst": [
+      1,
+      9,
+      9,
+      1
+    ],
+    "h": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "regions": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "spacing_um": 1,
+    "reach_um": 2,
+    "outputs": {
+      "blocked": [
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ],
+      "open": [
+        9.0,
+        9.0,
+        1.0,
+        1.0
+      ],
+      "half": [
+        7.0,
+        7.0,
+        3.0,
+        3.0
+      ]
+    }
+  },
+  "same_rows_controls": {
+    "uniform": {
+      "weights": [
+        0.4999999999999999,
+        0.4999999999999999
+      ],
+      "gate_fit_risk": 8.0,
+      "reversed_permeability_risk": 8.0
+    },
+    "program_diversity": {
+      "weights": [
+        0.4999999999999999,
+        0.4999999999999999
+      ],
+      "gate_fit_risk": 8.0,
+      "reversed_permeability_risk": 8.0
+    },
+    "spatial_program_diversity": {
+      "weights": [
+        0.24999999999999983,
+        0.7499999999999997
+      ],
+      "gate_fit_risk": 3.999999999999999,
+      "reversed_permeability_risk": 4.0
+    },
+    "mass_balanced_spatial": {
+      "weights": [
+        0.0,
+        0.75,
+        0.25000000000000006,
+        0.0
+      ],
+      "gate_fit_risk": 3.9999999999999987,
+      "reversed_permeability_risk": 4.0
+    },
+    "compartment_balanced_spatial": {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "gate_fit_risk": 8.0,
+      "reversed_permeability_risk": 8.0
+    },
+    "contact_balanced_spatial": {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "gate_fit_risk": 0.0,
+      "reversed_permeability_risk": 16.0
+    }
+  },
+  "competition": {
+    "target": [
+      [
+        5.0,
+        1.0
+      ],
+      [
+        2.0,
+        9.0
+      ],
+      [
+        5.0,
+        1.0
+      ]
+    ],
+    "requested": [
+      [
+        1.0,
+        7.0
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        1.0,
+        5.0
+      ]
+    ],
+    "new_totals": [
+      [
+        2.0,
+        5.800000000000001
+      ],
+      [
+        8.0,
+        1.0
+      ],
+      [
+        2.0,
+        4.2
+      ]
+    ],
+    "directed_contacts": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "flows": [
+      [
+        3.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.2
+      ],
+      [
+        0.0,
+        4.800000000000001
+      ],
+      [
+        3.0,
+        0.0
+      ]
+    ]
+  }
+}

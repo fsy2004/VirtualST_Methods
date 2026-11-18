@@ -12,9 +12,10 @@ from tools.research_hub_20261016.virtual_he_spatial_gate import (
 from tools.research_hub_20261016.virtual_he_transcriptome import VirtualHETranscriptome,VirtualTranscriptomeConfig
 
 
-def regional_witness(capture,context,support,mean,burst,labels=None,density=None):
+def regional_witness(capture,context,support,mean,burst,labels=None,density=None,
+                     permeability=None,reach=1.,spacing=1.):
     density=support.double() if density is None else density
-    regions=regional_capture(capture,context,density,support,1.,labels)
+    regions=regional_capture(capture,context,density,support,spacing,labels,permeability)
     r=len(regions.spot)
     def split(field):
         cells=regions.capture.project(field).reshape(2,r+regions.regions,-1)
@@ -22,8 +23,13 @@ def regional_witness(capture,context,support,mean,burst,labels=None,density=None
     m,mt=split(mean)
     b,bt=split(burst)
     local=_balanced_atoms(m,b,mt,bt,regions.context,regions.region)
+    strict=regions.collapse(local)
+    contact=None
+    if regions.interfaces is not None:
+        cross=regions.collapse(_balanced_atoms(m,b,mt,bt,regions.context,regions.region,regions.interfaces,reach))
+        contact=torch.cat((strict[:3],cross[1:3],strict[3:]))
     return PartitionedCounts(regions.collapse(m),regions.collapse(b),
-           (context*density).sum()/density.sum(),mt.sum(1),bt.sum(1),regions.collapse(local))
+           (context*density).sum()/density.sum(),mt.sum(1),bt.sum(1),strict,contact)
 
 
 class RegionalBudgetChecks(unittest.TestCase):

@@ -156,3 +156,5 @@ regions while keeping disconnected islands independent. Face length and
 H-supported permeability can determine access. Signed per-gene budget
 excess/deficit determines the allowed transfer. This extends the family in
 the losing regime and requires a matched strict-region control.
+
+[Finite contact exchange](interface_budget_20261118.md) implements and compares that extension.

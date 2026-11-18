@@ -9,6 +9,7 @@ import torch
 from torch import Tensor
 
 from tools.research_hub_20261016.virtual_he_capture import CaptureProjector, PhysicalGrid
+from tools.research_hub_20261016.virtual_he_interfaces import RegionInterfaces
 from tools.research_hub_20261016.virtual_he_profile import program_diversity_field
 
 
@@ -39,14 +40,16 @@ def partition_capture(capture, context: Tensor, include_total=False):
     return weighted,count
 
 
-def _balanced_atoms(mean,burst,mean_totals,burst_totals,share,region=None):
+def _balanced_atoms(mean,burst,mean_totals,burst_totals,share,region=None,interfaces=None,reach_um=0.):
     """Totals and reference shares address complete regions; rows address capture pieces."""
     m,b=mean.sum(0),burst.sum(0)
     mt,bt=mean_totals.sum(0),burst_totals.sum(0)
     def hybrid(raw,raw_total,weight):
-        total=torch.lerp(mt,bt,weight)
+        reference_total=torch.lerp(mt,bt,weight)
+        total=(reference_total if interfaces is None else
+               interfaces.exchange(reference_total,raw_total,reach_um)[0])
         keep=torch.where(raw_total>total,total/torch.where(raw_total>0,raw_total,1.),1.)
-        fill=(total-raw_total).clamp_min(0)/torch.where(total>0,total,1.)
+        fill=(total-raw_total).clamp_min(0)/torch.where(reference_total>0,reference_total,1.)
         if region is not None:
             keep,fill,weight=keep[region],fill[region],weight[region]
         return keep*raw+fill*torch.lerp(m,b,weight)
@@ -87,6 +90,7 @@ class RegionalCapture:
     regions: int
     spots: int
     context: Tensor
+    interfaces: RegionInterfaces | None = None
 
     def collapse(self,values):
         # values [atom or partition, observed spot-region pair, gene].
@@ -94,7 +98,7 @@ class RegionalCapture:
         return out.index_add(1,self.spot,values)
 
 
-def regional_capture(capture,context,density,support,spacing,labels):
+def regional_capture(capture,context,density,support,spacing,labels,permeability=None):
     component,count=tissue_components(support,labels)
     if isinstance(capture,Tensor):
         if capture.shape[1:]!=support.shape:
@@ -123,7 +127,9 @@ def regional_capture(capture,context,density,support,spacing,labels):
     total=mass.new_zeros(count).index_add(0,region_ids,mass)
     weighted=mass.new_zeros(count).index_add(0,region_ids,mass*context.flatten()[tissue_pixels])
     average=weighted/torch.where(total>0,total,1.)
-    return RegionalCapture(packed,pair_spots,pair_regions,count,capture.num_spots,average[:,None])
+    interfaces=(None if permeability is None else
+                RegionInterfaces.from_grid(component,count,support,permeability,spacing))
+    return RegionalCapture(packed,pair_spots,pair_regions,count,capture.num_spots,average[:,None],interfaces)
 
 
 @dataclass
@@ -134,6 +140,7 @@ class PartitionedCounts:
     mean_totals: Tensor | None = None
     burst_totals: Tensor | None = None
     compartment_fields: Tensor | None = None
+    contact_fields: Tensor | None = None
 
     def mix(self,endpoints):
         return torch.lerp(self.mean,self.burst,endpoints.to(self.mean).reshape(2,1,1)).sum(0)
@@ -144,7 +151,8 @@ class PartitionedCounts:
 
 def spatial_columns(mean,burst,image,capture,spacing,tissue=None,efficiency=1.,
                     territories=None,gene_indices=None,include_total=False,
-                    compartment_balance=False,budget_regions=None,budget_region_source="auto"):
+                    compartment_balance=False,budget_regions=None,budget_region_source="auto",
+                    contact_length_um=None):
     # The fitted reference defines one coordinate for both arms. This extra
     # histology-only pass avoids re-running the molecular dynamics per partition.
     base=mean.core
@@ -167,7 +175,8 @@ def spatial_columns(mean,burst,image,capture,spacing,tissue=None,efficiency=1.,
             labels=territories
         else:
             labels=territories if budget_regions is None else budget_regions
-        regions=regional_capture(capture,local,density,support,spacing,labels)
+        regions=regional_capture(capture,local,density,support,spacing,labels,
+                                 fields["permeability"] if contact_length_um is not None else None)
         packed=regions.capture
         spots=packed.num_spots//2
     else:
@@ -180,8 +189,14 @@ def spatial_columns(mean,burst,image,capture,spacing,tissue=None,efficiency=1.,
         mr,br=low_high_mean[:,:end],low_high_burst[:,:end]
         mt,bt=low_high_mean[:,end:],low_high_burst[:,end:]
         atoms=_balanced_atoms(mr,br,mt,bt,regions.context,regions.region)
+        strict=regions.collapse(atoms)
+        contact=None
+        if regions.interfaces is not None:
+            relaxed=regions.collapse(_balanced_atoms(mr,br,mt,bt,regions.context,regions.region,
+                                                     regions.interfaces,contact_length_um))
+            contact=torch.cat((strict[:3],relaxed[1:3],strict[3:]))
         return PartitionedCounts(regions.collapse(mr),regions.collapse(br),image_context,
-                                 mt.sum(1),bt.sum(1),regions.collapse(atoms))
+                                 mt.sum(1),bt.sum(1),strict,contact)
     if include_total:
         return PartitionedCounts(low_high_mean[:,:-1],low_high_burst[:,:-1],image_context,
                                  low_high_mean[:,-1],low_high_burst[:,-1])
@@ -214,6 +229,11 @@ def spatial_section(group, columns, observed_counts, observed_mask):
         directions=(fields[1:]-fields[:1])[:,mask].T
         block=torch.cat((directions,residual[:,None]),1).detach().cpu().numpy()
         stats["compartment_qr"]=np.linalg.qr(block,mode="r").tolist()
+    if columns.contact_fields is not None:
+        fields=columns.contact_fields.double()
+        directions=(fields[1:]-fields[:1])[:,mask].T
+        block=torch.cat((directions,residual[:,None]),1).detach().cpu().numpy()
+        stats["contact_qr"]=np.linalg.qr(block,mode="r").tolist()
     return stats
 
 
@@ -295,31 +315,34 @@ def fit_balanced_gate(sections, shrinkage=0., kind="mass_balanced_spatial"):
             counts[group]=counts.get(group,0)+section["entries"]
     if not counts or shrinkage<0:
         raise ValueError("A balanced gate needs observed held-group entries and nonnegative shrinkage")
-    factor="compartment_qr" if kind=="compartment_balanced_spatial" else "balanced_qr"
+    factor={"mass_balanced_spatial":"balanced_qr","compartment_balanced_spatial":"compartment_qr",
+            "contact_balanced_spatial":"contact_qr"}[kind]
     rows=[(s["group"],np.asarray(s[factor],dtype=float)) for s in sections if s["entries"]]
     system=np.vstack([r/np.sqrt(len(counts)*counts[g]) for g,r in rows])
-    # m is the affine origin. Columns encode the three remaining corners.
-    x=np.column_stack((np.zeros(len(system)),system[:,:3]))
-    target=system[:,3]
-    uniform=x[:,3]
+    # m is the affine origin. The final corner is always the unmodified burst arm.
+    x=np.column_stack((np.zeros(len(system)),system[:,:-1]))
+    corners=x.shape[1]
+    target=system[:,-1]
+    uniform=x[:,-1]
     energy=float(uniform@uniform)
     choice=float(np.clip(uniform@target/energy,0,1)) if energy else 0.
-    coeff=np.array([1-choice,0.,0.,choice])
-    reg=np.zeros((2,4))
-    hybrid_energy=float((x[:,1:3]**2).sum())
-    reg[0,1]=reg[1,2]=np.sqrt(shrinkage*hybrid_energy)
+    coeff=np.zeros(corners)
+    coeff[0],coeff[-1]=1-choice,choice
+    reg=np.zeros((corners-2,corners))
+    hybrid_energy=float((x[:,1:-1]**2).sum())
+    reg[:,1:-1]=np.eye(corners-2)*np.sqrt(shrinkage*hybrid_energy)
     design=np.vstack((x,reg))
-    rhs=np.r_[target,0.,0.]
+    rhs=np.r_[target,np.zeros(corners-2)]
     left,singular,right=np.linalg.svd(design,full_matrices=False)
     rank=int(np.sum(singular>np.finfo(float).eps*max(design.shape)*singular[0]))
     design=singular[:rank,None]*right[:rank]
     rhs=left[:,:rank].T@rhs
     best=np.linalg.norm(rhs-design@coeff)
-    for size in range(1,5):
-        for face in combinations(range(4),size):
+    for size in range(1,corners+1):
+        for face in combinations(range(corners),size):
             base=design[:,face[0]]
             other=list(face[1:])
-            trial=np.zeros(4)
+            trial=np.zeros(corners)
             if other:
                 trial[other]=np.linalg.lstsq(design[:,other]-base[:,None],rhs-base,rcond=None)[0]
             trial[face[0]]=1-trial.sum()
@@ -327,9 +350,9 @@ def fit_balanced_gate(sections, shrinkage=0., kind="mass_balanced_spatial"):
             if np.all(trial>=0) and score<best-np.finfo(float).eps*8*(np.linalg.norm(rhs)+singular[0]):
                 coeff,best=trial,score
     risks={g:np.zeros(3) for g in counts}
-    variants=np.column_stack((np.zeros(3),np.array([0.,0.,1.]),coeff[1:]))
+    variants=np.column_stack((np.zeros(corners-1),np.eye(corners-1)[-1],coeff[1:]))
     for group,r in rows:
-        err=r[:,:3]@variants-r[:,3,None]
+        err=r[:,:-1]@variants-r[:,-1,None]
         risks[group]+=(err**2).sum(0)/counts[group]
     def label(v):
         return dict(zip(("mean","burst","stack"),map(float,v)))

@@ -12,6 +12,9 @@ from tools.research_hub_20261016.virtual_he_profile import (
 from tools.research_hub_20261016.virtual_he_spatial_gate import (
     spatial_columns, spatial_section, fit_spatial_gate, fit_balanced_gate)
 
+REGIONAL_GATES={"compartment_balanced_spatial","contact_balanced_spatial"}
+BALANCED_GATES=REGIONAL_GATES|{"mass_balanced_spatial"}
+SPATIAL_GATES=BALANCED_GATES|{"spatial_program_diversity"}
 
 @dataclass
 class FoldCore:
@@ -40,7 +43,7 @@ def fit_gate_moments(sections, kind="uniform", shrinkage=0.):
     """Exact bounded endpoint weights, equal outer weight for each contributing group."""
     if kind=="spatial_program_diversity":
         return fit_spatial_gate(sections,shrinkage)
-    if kind in {"mass_balanced_spatial","compartment_balanced_spatial"}:
+    if kind in BALANCED_GATES:
         return fit_balanced_gate(sections,shrinkage,kind)
     if kind not in {"uniform","program_diversity"} or shrinkage<0:
         raise ValueError("Gate needs a declared basis and nonnegative shrinkage")
@@ -135,16 +138,18 @@ class CrossfitNativePredictor(nn.Module):
                 territories=None,gene_indices=None,budget_regions=None):
         args=(image,spot_masks,pixel_size_um,tissue,capture_efficiency,territories,gene_indices)
         kind=(self.fit_ancestry or {}).get("kind","uniform")
-        if kind in {"mass_balanced_spatial","compartment_balanced_spatial"}:
+        if kind in BALANCED_GATES:
             if self.endpoints[0].item()==1.:
                 return self.mean(*args)
-            if self.endpoints[3].item()==1.:
+            if self.endpoints[-1].item()==1.:
                 return self.burst(*args)
-            regional=kind=="compartment_balanced_spatial"
+            regional=kind in REGIONAL_GATES
             parts=spatial_columns(self.mean,self.burst,*args,include_total=True,
                                   compartment_balance=regional,budget_regions=budget_regions,
-                                  budget_region_source=self.fit_ancestry.get("budget_region_source","auto"))
-            atoms=parts.compartment_fields if regional else parts.balanced_fields()
+                                  budget_region_source=self.fit_ancestry.get("budget_region_source","auto"),
+                                  contact_length_um=self.fit_ancestry.get("contact_length_um"))
+            atoms=(parts.contact_fields if kind=="contact_balanced_spatial" else
+                   parts.compartment_fields if regional else parts.balanced_fields())
             return torch.einsum("k,ksg->sg",self.endpoints,atoms)
         if bool((self.endpoints==0).all()):
             return self.mean(*args)
@@ -160,7 +165,7 @@ class CrossfitNativePredictor(nn.Module):
 
 
 def fit_crossfit_gate(specimens, core_factory, *, gene_ids, folds=None,
-                      kind="uniform", shrinkage=0., profile_options=None):
+                      kind="uniform", shrinkage=0., profile_options=None,contact_length_um=1.):
     """Refit upstream state and both candidate models using only each fold's fitting rows.
 
     Factory receives fitting specimens and declares the ancestry of all target-
@@ -169,11 +174,12 @@ def fit_crossfit_gate(specimens, core_factory, *, gene_ids, folds=None,
     """
     groups=sorted({s["group_id"] for s in specimens})
     panel=tuple(gene_ids)
-    spatial_kinds={"spatial_program_diversity","mass_balanced_spatial","compartment_balanced_spatial"}
-    if kind not in {"uniform","program_diversity"}|spatial_kinds or shrinkage<0:
+    if kind not in {"uniform","program_diversity"}|SPATIAL_GATES or shrinkage<0:
         raise ValueError("Gate needs a declared basis and nonnegative shrinkage")
     budget_source=None
-    if kind=="compartment_balanced_spatial":
+    if kind=="contact_balanced_spatial" and not (np.isfinite(contact_length_um) and contact_length_um>=0):
+        raise ValueError("Contact reach must be finite and nonnegative")
+    if kind in REGIONAL_GATES:
         rules={"explicit" if s.get("budget_regions") is not None else
                "territory" if s.get("territories") is not None else "tissue" for s in specimens}
         if len(rules)!=1:
@@ -214,10 +220,11 @@ def fit_crossfit_gate(specimens, core_factory, *, gene_ids, folds=None,
                     continue
                 args=(s["image"],s["spot_masks"],s["pixel_size_um"],s["tissue"],
                       s.get("capture_efficiency",1.),s.get("territories"))
-                if kind in spatial_kinds:
+                if kind in SPATIAL_GATES:
                     parts=spatial_columns(mean,burst,*args,include_total=kind!="spatial_program_diversity",
-                                          compartment_balance=kind=="compartment_balanced_spatial",
-                                          budget_regions=s.get("budget_regions"),budget_region_source=budget_source)
+                                          compartment_balance=kind in REGIONAL_GATES,
+                                          budget_regions=s.get("budget_regions"),budget_region_source=budget_source,
+                                          contact_length_um=contact_length_um if kind=="contact_balanced_spatial" else None)
                     moments.append(spatial_section(s["group_id"],parts,s["counts"],s["observed_mask"]))
                 else:
                     m,h=mean.predict_with_context(*args)
@@ -225,12 +232,14 @@ def fit_crossfit_gate(specimens, core_factory, *, gene_ids, folds=None,
                     moments.append(section_moments(s["group_id"],h,m,b,s["counts"],s["observed_mask"]))
     gate=fit_gate_moments(moments,kind,shrinkage)
     gate["fixed_column_delete_group_influence"]=gate_influence(moments,gate)
-    if kind in spatial_kinds:
+    if kind in SPATIAL_GATES:
         controls=["uniform","program_diversity"]
-        if kind in {"mass_balanced_spatial","compartment_balanced_spatial"}:
+        if kind in BALANCED_GATES:
             controls.append("spatial_program_diversity")
-        if kind=="compartment_balanced_spatial":
+        if kind in REGIONAL_GATES:
             controls.append("mass_balanced_spatial")
+        if kind=="contact_balanced_spatial":
+            controls.append("compartment_balanced_spatial")
         gate["same_held_rows_controls"]={basis:fit_gate_moments(moments,basis,shrinkage)
                                           for basis in controls}
     mean,burst,final=train(specimens)
@@ -241,6 +250,8 @@ def fit_crossfit_gate(specimens, core_factory, *, gene_ids, folds=None,
                   final_initializer_groups=final["upstream_groups"],kind=kind,shrinkage=shrinkage)
     if budget_source is not None:
         ancestry["budget_region_source"]=budget_source
+    if kind=="contact_balanced_spatial":
+        ancestry["contact_length_um"]=float(contact_length_um)
     model=CrossfitNativePredictor(mean,burst,gate["coefficients"],ancestry).eval()
     return model,dict(folds=records,final_fit=final,gate=gate,sections=moments)
 

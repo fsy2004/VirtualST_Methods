@@ -16,6 +16,7 @@ from torch import Tensor, nn
 from torch.nn import functional as F
 
 from tools.research_hub_20261016.virtual_he_morphology import HistologyFields
+from tools.research_hub_20261016.virtual_he_signaling import HistologySignaling
 from tools.research_hub_20261016.virtual_he_transport import route_program_mass
 from tools.research_hub_20261016.virtual_he_territories import route_territory_mass
 from tools.research_hub_20261016.virtual_he_gene_kinetics import kinetic_factorization, split_birth_and_rates
@@ -45,6 +46,10 @@ class VirtualTranscriptomeConfig:
     kinetic_classes: int = 1
     regulatory_contexts: int = 2
     transit_speed_um: float | None = None
+    signaling: str = "direct"
+    signal_channels: int = 2
+    signal_length_um: float = 2.
+    signal_steps: int = 48
 
 
 def exact_birth_death_step(mass: Tensor, birth: Tensor, decay: Tensor,
@@ -119,6 +124,12 @@ class VirtualHETranscriptome(nn.Module):
         if config.transit_speed_um is not None and config.transit_speed_um <= 0:
             raise ValueError("Transit speed must be positive in um per relative history time")
         self.config = config
+        if config.signaling not in {"direct", "local_receptor", "diffusion_readout", "paracrine",
+                                    "shared_receptor", "graph_context"}:
+            raise ValueError("Unknown transcription signaling mode")
+        if config.signaling != "direct" and (config.signal_channels < 1 or config.signal_steps < 1
+                                             or config.signal_length_um <= 0):
+            raise ValueError("Positive signal channels, iterations and length required")
         c, p = config.channels, config.programs
         self.histology = HistologyFields(c, scales_um=config.scales_um,
                                         anatomy_cue=config.anatomy_cue)
@@ -141,6 +152,9 @@ class VirtualHETranscriptome(nn.Module):
                 self.kinetic_rate_logits[1].copy_(torch.linspace(-.2,.2,r))
             self.regulatory_context_map = nn.Conv2d(c,j,1)
             self.class_context_response = nn.Parameter(torch.zeros(8,r,j))
+        if config.signaling != "direct":
+            self.signaling = HistologySignaling(c, config.signal_channels, p, config.signal_length_um,
+                                                shared_receptor=config.signaling == "shared_receptor")
 
     def _compartment_pools(self, birth: Tensor, resident_decay: Tensor,
                            mobile_decay: Tensor, release: Tensor, polarity: Tensor,
@@ -263,6 +277,11 @@ class VirtualHETranscriptome(nn.Module):
         orientation_weights = torch.stack((1 - positive_weight, positive_weight))
         mixture_weights = orientation_weights[:, None, None, None]
         birth = (F.softplus(self.activity_map(features)) * state)[0]
+        signal_outputs = {}
+        if self.config.signaling != "direct":
+            signal_outputs = self.signaling(features, tissue, fields["permeability"], pixel_size_um,
+                                           self.config.signal_steps, self.config.signaling)
+            birth = birth * signal_outputs["transcription_gain"]
         decay = F.softplus(self.decay_map(state))[0]
         mobile_decay = F.softplus(self.mobile_decay_map(state))[0]
         release = F.softplus(self.release_map(state))[0]
@@ -379,6 +398,7 @@ class VirtualHETranscriptome(nn.Module):
             result["kinetic_channel_program"] = torch.arange(self.config.programs, device=param.device).repeat_interleave(self.config.kinetic_classes)
             result["kinetic_channel_class"] = torch.arange(self.config.kinetic_classes, device=param.device).repeat(self.config.programs)
         result.update(marginal_diagnostics)
+        result.update(signal_outputs)
         if lifecycle_pools is not None:
             result["lifecycle_pools"] = lifecycle_pools * source_units
         if territory_probability is not None:

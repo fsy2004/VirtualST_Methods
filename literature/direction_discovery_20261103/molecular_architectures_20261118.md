@@ -587,3 +587,93 @@ propagation and receptor-limited response, retaining the current direct H-contex
 map as its control. Read original ligand/receptor and transport Methods first;
 signal-mediated transcription must remain separate from RNA redistribution.
 Continue the broader original-source queue and postpone real fitting.
+
+## Extracellular signal uptake regulates RNA birth (PLAN 21.69)
+
+The implementation of proposal C is in `virtual_he_signaling.py`. Given registered
+H features, each channel predicts a nonnegative secretion density and each
+recipient predicts a receptor capacity. Both vanish outside tissue. Program birth
+is multiplied by exp(tanh(W times occupied receptors)) before gene-class allocation
+and history integration. This supports activation and repression, including a
+change in total production for a single program. The previously constructed RNA
+life cycle, transit and capture then act on the changed production. New signal
+parameters are fitted through the same observed-entry, patient-grouped count loss.
+
+The diffusion model follows two specific operations from the original iScience
+Methods. Equations 1 and 2 use extracellular diffusion, a closed outer boundary
+and surface secretion/uptake. The authors describe a saturable uptake function
+and solve the 3D field on a mesh. Here the section is a 2D face-connected mesh.
+Effective source and capacity are predicted from H features at each pixel. A
+second source, the COMMOT paper's collective transport formulation, constrains
+delivery by both sender and receiver availability. This motivates the shared-site
+control problem below. COMMOT uses observed molecular inputs and pairwise transport
+couplings. Our forward map uses an extracellular field to generate recipient RNA.
+Reading scope was the iScience mathematical model and numerics and the COMMOT
+transport formulation. No source replay, supplementary review or novelty ranking
+is recorded for these articles.
+
+- [Diffusion-limited cytokine signaling in T cell populations, Methods](https://www.cell.com/article/S2589004224013592/pdf)
+- [Cang et al., COMMOT, original formulation](https://par.nsf.gov/servlets/purl/10428478)
+
+### Field and finite solve
+
+At a pixel i, channel k satisfies the discrete balance
+
+    c_ki + sum_j w_kij (c_ki - c_kj) + u_ki = source_ki
+    w_kij = (length_k / pixel_size)^2 min(permeability_i, permeability_j).
+
+Clearance and half-saturation each define a unit. The learned length equals sqrt(diffusivity/clearance).
+For independent receptors u_k = R_k c_k/(1+c_k). For one shared receptor
+family u_k = R c_k/(1+sum_l c_l), which bounds total local uptake by R.
+Each iteration freezes neighboring fields and competing concentrations, solves
+the local scalar quadratic exactly and uses the nonnegative root. The zero
+initial field yields a monotone lower solution. Per iteration work and storage
+for field values are linear in channels times pixels. Training through T iterations
+retains intermediate values for backpropagation. The default budget is 48.
+
+The solve returns its residual. With independent receptors, unit clearance,
+monotone uptake and the discrete maximum principle bound concentration error
+in each channel by its maximum absolute residual. For shared sites, the uptake
+Jacobian has nonpositive off-diagonal entries and nonnegative column sums.
+Together with symmetric conductance this gives a unit column-dominance margin
+for the integrated Jacobian of the balance equation. Thus the joint concentration
+L1 error is bounded by the residual L1 norm. The bound concerns the exact
+discrete steady state in exact arithmetic. Evaluate it at each physical
+resolution since 48 iterations can be inadequate when length/spacing is large.
+
+### Equal-information controls and use
+
+- `direct` uses the existing image-driven transcription program.
+- `local_receptor` computes the same nonlinear response without spatial exchange.
+- `diffusion_readout` permits tissue diffusion with receptor readout but removes
+  receptor consumption from the balance.
+- `graph_context` learns signed features and receiver mixing gates on the same
+  tissue edges. Its parameter shapes, channel count, length parameter and number
+  of propagation iterations match the independent-site `paracrine` arm.
+- `shared_receptor` makes multiple channels compete for one receptor pool.
+  These latent quantities model effective tissue responses. H-only inference
+  supplies neither named ligand measurements nor molecular pathway identities.
+
+To combine the operators, construct a VirtualTranscriptomeConfig with
+`kinetics_model="lifecycle", kinetic_classes=2, orientation_scope="territory",
+marginalization="laplace", signaling="shared_receptor"` and call `predict` with
+the H image, pixel spacing, capture geometry and H-derived territory partition.
+Existing saved configurations default to `direct`.
+
+The [constructed receipt](../../manifests/paracrine_construction_20261118.json)
+records the three-pixel source/consumer/receiver example and raw-image predictions.
+A middle consumer reduced distal occupied receptor from 0.139853 to 0.106556.
+An impermeable middle pixel eliminated the distal response. With the first
+source fixed, adding a second competing signal reduced the first receptor
+response from 0.381966 to 0.190983. Independent dense Newton and analytic
+solutions checked concentration and error bounds. In a separate raw-image
+example the recipient's maximum count change was 3.86e-5 with the paracrine
+arm, zero with direct input and 1.95e-6 with graph context. Those magnitudes
+depend on constructed weights and do not rank predictive accuracy.
+
+Sixteen focused tests pass, including gradients from the native loss, saved H-only
+reload, gene subsets and RNA mass accounting under joint multi-territory capture.
+Patient-level gain and pathway identity remain open. The next molecular question
+is whether delayed receptor adaptation creates a history-dependent RNA response
+to identical terminal signal levels. The fixed-receptor model provides its
+same-information control. Real fitting remains deferred.

@@ -169,11 +169,22 @@ def fit_physical_columns(columns, weighted_target, lower, upper, *, rounds=6,
 
 
 def _native_pair(core, shape, image, masks, spacing, tissue, efficiency, territories,
-                 mode, gene_indices=None):
+                 mode, gene_indices=None, with_context=False):
     out = core.predict(image,masks,spacing,tissue=tissue,capture_efficiency=efficiency,
                        territories=territories,mode=mode,gene_indices=gene_indices,
                        physical_shape=shape,burst_reference="matched_mean")
-    return out["burst_reference_counts"], out["counts"]
+    counts = out["burst_reference_counts"], out["counts"]
+    if with_context:
+        state,density = out["program_state"],out["source_density"]
+        programs=state.shape[0]
+        if programs==1:
+            diversity=density.new_zeros(())
+        else:
+            total=density.sum()
+            local=(1-state.square().sum(0))/(1-1/programs)
+            diversity=((local*density).sum()/torch.where(total>0,total,torch.ones_like(total))).clamp(0,1)
+        return counts[0],counts[1],diversity
+    return counts
 
 
 class NativeTrainingRows:
@@ -236,6 +247,12 @@ class ProfiledNativePredictor(nn.Module):
         return self.weights[0]*mean + self.weights[1]*burst
 
     predict = forward
+
+    def predict_with_context(self, image, spot_masks, pixel_size_um, tissue=None,
+                             capture_efficiency=1., territories=None, gene_indices=None):
+        mean,burst,context=_native_pair(self.core,self.physical_shape,image,spot_masks,pixel_size_um,
+            tissue,capture_efficiency,territories,self.mode,gene_indices,with_context=True)
+        return self.weights[0]*mean+self.weights[1]*burst,context
 
 
 @torch.no_grad()
@@ -359,20 +376,28 @@ def _refine_core_pair(core, rows, mode, report, rounds, radius, bound):
     return predictors[0],predictors[1],report
 
 
+def profiled_payload(predictor):
+    return dict(schema="virtualst.profiled_native.v1",config=asdict(predictor.core.config),
+                core=predictor.core.state_dict(),shape=predictor.physical_shape,
+                weights=predictor.weights,mode=predictor.mode)
+
+
 def save_profiled_predictor(predictor, destination, metadata):
     required={"gene_ids","pixel_size_um","stain_convention","fitting_group_ids"}
     if not required<=metadata.keys() or len(metadata["gene_ids"])!=predictor.core.config.genes:
         raise ValueError("Ordered saved panel, scale, stain and fitting groups are required")
-    torch.save(dict(schema="virtualst.profiled_native.v1", config=asdict(predictor.core.config),
-                    core=predictor.core.state_dict(),shape=predictor.physical_shape,
-                    weights=predictor.weights,mode=predictor.mode,metadata=metadata),destination)
+    torch.save(dict(**profiled_payload(predictor),metadata=metadata),destination)
 
 
-def load_profiled_predictor(source):
-    payload=torch.load(source,map_location="cpu",weights_only=True)
+def predictor_from_profiled_payload(payload):
     if payload["schema"]!="virtualst.profiled_native.v1":
         raise ValueError("Unsupported profiled predictor format")
     core=VirtualHETranscriptome(VirtualTranscriptomeConfig(**payload["config"]))
     core.to(dtype=payload["core"]["gene_logits"].dtype).load_state_dict(payload["core"])
     return ProfiledNativePredictor(core.requires_grad_(False),payload["shape"].tolist(),payload["weights"].tolist(),
-                                   payload["mode"]).eval(),payload["metadata"]
+                                   payload["mode"]).eval()
+
+
+def load_profiled_predictor(source):
+    payload=torch.load(source,map_location="cpu",weights_only=True)
+    return predictor_from_profiled_payload(payload),payload["metadata"]

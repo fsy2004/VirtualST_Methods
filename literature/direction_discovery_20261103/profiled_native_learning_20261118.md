@@ -110,3 +110,5 @@ and 10.6650819. Most error reduction in this fixture came from the shared
 model's relearning. These are training values. They supply no estimate of
 improvement on an unseen patient. The complete construction suite passed 36
 tests. [Numerical records](../../manifests/profiled_native_construction_20261118.json)
+
+[Patient-held-out gate learning](crossfit_gate_20261118.md) combines the separately accepted predictors using cross-fitted predictions.

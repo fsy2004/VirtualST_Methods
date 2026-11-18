@@ -1,0 +1,412 @@
+{
+  "status": "CONSTRUCTED_ONLY",
+  "real_fits": 0,
+  "seed": 519,
+  "context_shift": {
+    "uniform_0.0": {
+      "coefficients": [
+        0.5,
+        0.5
+      ],
+      "gate_training": {
+        "mean": 34.0,
+        "burst": 34.0,
+        "stack": 9.0
+      },
+      "fresh_constructed_risk": {
+        "stable": 9.0,
+        "reversed": 9.0
+      },
+      "leave_one_group": [
+        {
+          "omitted_group": "low",
+          "coefficients": [
+            0.7999999999999999,
+            0.7999999999999999
+          ],
+          "fixed_column_rms_prediction_change": 2.9999999999999996,
+          "fixed_column_mse_change_bound": 26.999999999999993
+        },
+        {
+          "omitted_group": "high",
+          "coefficients": [
+            0.2,
+            0.2
+          ],
+          "fixed_column_rms_prediction_change": 3.0,
+          "fixed_column_mse_change_bound": 27.0
+        }
+      ]
+    },
+    "program_diversity_0.0": {
+      "coefficients": [
+        0.0,
+        1.0
+      ],
+      "gate_training": {
+        "mean": 34.0,
+        "burst": 34.0,
+        "stack": 7.549516567451064e-15
+      },
+      "fresh_constructed_risk": {
+        "stable": 0.0,
+        "reversed": 36.0
+      },
+      "leave_one_group": [
+        {
+          "omitted_group": "low",
+          "coefficients": [
+            0.7999999999999999,
+            0.7999999999999999
+          ],
+          "fixed_column_rms_prediction_change": 4.242640687119285,
+          "fixed_column_mse_change_bound": 18.000000737268735
+        },
+        {
+          "omitted_group": "high",
+          "coefficients": [
+            0.2,
+            0.2
+          ],
+          "fixed_column_rms_prediction_change": 4.242640687119286,
+          "fixed_column_mse_change_bound": 18.000000737268742
+        }
+      ]
+    },
+    "program_diversity_1.0": {
+      "coefficients": [
+        0.45871559633027525,
+        0.5412844036697247
+      ],
+      "gate_training": {
+        "mean": 34.0,
+        "burst": 34.0,
+        "stack": 7.575119939399039
+      },
+      "fresh_constructed_risk": {
+        "stable": 7.57511993939904,
+        "reversed": 10.547597003619224
+      },
+      "leave_one_group": [
+        {
+          "omitted_group": "low",
+          "coefficients": [
+            0.7999999999999999,
+            0.7999999999999999
+          ],
+          "fixed_column_rms_prediction_change": 3.0102090411646047,
+          "fixed_column_mse_change_bound": 25.63131649626842
+        },
+        {
+          "omitted_group": "high",
+          "coefficients": [
+            0.2,
+            0.2
+          ],
+          "fixed_column_rms_prediction_change": 3.010209041164605,
+          "fixed_column_mse_change_bound": 25.631316496268425
+        }
+      ]
+    }
+  },
+  "full_native_pair": {
+    "training_groups": [
+      "A",
+      "A",
+      "B",
+      "C"
+    ],
+    "fresh_invented_group": "D",
+    "fresh_counts": [
+      [
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        3.0
+      ]
+    ],
+    "fresh_gate_context": 0.7380174086470845,
+    "fresh_unseen_group_risk": {
+      "mean": 1.233432183550017,
+      "burst": 1.233432183550017,
+      "stack": 1.233432183550017
+    },
+    "fit_report": {
+      "folds": [
+        {
+          "training_groups": [
+            "B",
+            "C"
+          ],
+          "upstream_groups": [
+            "B",
+            "C"
+          ],
+          "upstream_source": "constructed-fold-mean",
+          "mean_fit": {
+            "shape": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "weights": [
+              3.724330737595539,
+              0.0
+            ],
+            "risk": 1.1229579313012048,
+            "initial_profiled_risk": 1.1229579313012048
+          },
+          "burst_fit": {
+            "shape": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "weights": [
+              3.724330737595539,
+              0.0
+            ],
+            "risk": 1.1229579313012048,
+            "initial_profiled_risk": 1.1229579313012048
+          },
+          "unique_shapes": 1,
+          "held_groups": [
+            "A"
+          ]
+        },
+        {
+          "training_groups": [
+            "A",
+            "C"
+          ],
+          "upstream_groups": [
+            "A",
+            "C"
+          ],
+          "upstream_source": "constructed-fold-mean",
+          "mean_fit": {
+            "shape": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "weights": [
+              3.6152137749372835,
+              0.0
+            ],
+            "risk": 2.5421582730662857,
+            "initial_profiled_risk": 2.5421582730662857
+          },
+          "burst_fit": {
+            "shape": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "weights": [
+              3.6152137749372835,
+              0.0
+            ],
+            "risk": 2.5421582730662857,
+            "initial_profiled_risk": 2.5421582730662857
+          },
+          "unique_shapes": 1,
+          "held_groups": [
+            "B"
+          ]
+        },
+        {
+          "training_groups": [
+            "A",
+            "B"
+          ],
+          "upstream_groups": [
+            "A",
+            "B"
+          ],
+          "upstream_source": "constructed-fold-mean",
+          "mean_fit": {
+            "shape": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "weights": [
+              3.357760982910294,
+              0.0
+            ],
+            "risk": 1.5734624339558436,
+            "initial_profiled_risk": 1.5734624339558436
+          },
+          "burst_fit": {
+            "shape": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "weights": [
+              3.357760982910294,
+              0.0
+            ],
+            "risk": 1.5734624339558436,
+            "initial_profiled_risk": 1.5734624339558436
+          },
+          "unique_shapes": 1,
+          "held_groups": [
+            "C"
+          ]
+        }
+      ],
+      "final_fit": {
+        "training_groups": [
+          "A",
+          "B",
+          "C"
+        ],
+        "upstream_groups": [
+          "A",
+          "B",
+          "C"
+        ],
+        "upstream_source": "constructed-fold-mean",
+        "mean_fit": {
+          "shape": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weights": [
+            3.6083185266106925,
+            0.0
+          ],
+          "risk": 2.0078023960070412,
+          "initial_profiled_risk": 2.0078023960070412
+        },
+        "burst_fit": {
+          "shape": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "weights": [
+            3.6083185266106925,
+            0.0
+          ],
+          "risk": 2.0078023960070412,
+          "initial_profiled_risk": 2.0078023960070412
+        },
+        "unique_shapes": 1
+      },
+      "gate": {
+        "kind": "program_diversity",
+        "coefficients": [
+          0.0,
+          0.0
+        ],
+        "shrinkage": 0.0,
+        "group_risks": {
+          "A": {
+            "mean": 5.09537416178904,
+            "burst": 5.09537416178904,
+            "stack": 5.09537416178904
+          },
+          "B": {
+            "mean": 0.960834514750834,
+            "burst": 0.960834514750834,
+            "stack": 0.960834514750834
+          },
+          "C": {
+            "mean": 3.8892471218096336,
+            "burst": 3.8892471218096336,
+            "stack": 3.8892471218096336
+          }
+        },
+        "gate_fitting_risk": {
+          "mean": 3.3151519327831687,
+          "burst": 3.3151519327831687,
+          "stack": 3.3151519327831687
+        },
+        "contrast_energy": 0.0,
+        "observed_entries": {
+          "A": 6,
+          "B": 3,
+          "C": 3
+        },
+        "fixed_column_delete_group_influence": [
+          {
+            "omitted_group": "A",
+            "coefficients": [
+              0.0,
+              0.0
+            ],
+            "fixed_column_rms_prediction_change": 0.0,
+            "fixed_column_mse_change_bound": 0.0
+          },
+          {
+            "omitted_group": "B",
+            "coefficients": [
+              0.0,
+              0.0
+            ],
+            "fixed_column_rms_prediction_change": 0.0,
+            "fixed_column_mse_change_bound": 0.0
+          },
+          {
+            "omitted_group": "C",
+            "coefficients": [
+              0.0,
+              0.0
+            ],
+            "fixed_column_rms_prediction_change": 0.0,
+            "fixed_column_mse_change_bound": 0.0
+          }
+        ]
+      },
+      "sections": [
+        {
+          "group": "A",
+          "context": 0.7356321504124098,
+          "entries": 3,
+          "mean_prediction_sum": 15.457214983186562,
+          "burst_prediction_sum": 15.457214983186562,
+          "residual_ss": 21.185586916228367,
+          "alignment": 0.0,
+          "contrast_ss": 0.0
+        },
+        {
+          "group": "A",
+          "context": 0.7351634865600465,
+          "entries": 3,
+          "mean_prediction_sum": 15.503482781327865,
+          "burst_prediction_sum": 15.503482781327865,
+          "residual_ss": 9.386658054505872,
+          "alignment": 0.0,
+          "contrast_ss": 0.0
+        },
+        {
+          "group": "B",
+          "context": 0.7373061084705812,
+          "entries": 3,
+          "mean_prediction_sum": 13.236439954884663,
+          "burst_prediction_sum": 13.236439954884663,
+          "residual_ss": 2.882503544252502,
+          "alignment": 0.0,
+          "contrast_ss": 0.0
+        },
+        {
+          "group": "C",
+          "context": 0.7353819456643088,
+          "entries": 3,
+          "mean_prediction_sum": 11.790841421464382,
+          "burst_prediction_sum": 11.790841421464382,
+          "residual_ss": 11.6677413654289,
+          "alignment": 0.0,
+          "contrast_ss": 0.0
+        }
+      ]
+    },
+    "fresh_process_reload_max_abs": 0.0
+  }
+}

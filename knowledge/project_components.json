@@ -4,6 +4,25 @@
   "authority": "D396 two-outcome work breakdown; preserved D389/D391 evidence and unexecuted D392/D395 source",
   "active": [
     {
+      "id": "learning:grouped_native_mixture",
+      "path": "literature/direction_discovery_20261103/crossfit_gate_20261118.md",
+      "source": "tools/research_hub_20261016/virtual_he_crossfit_gate.py",
+      "status": "CONSTRUCTED_NO_REAL_FIT",
+      "purpose": "Learn source/capacity, mechanism mixture and group-held-out combination",
+      "inputs": [
+        "Registered H, scale and capture geometry",
+        "Fitting only: observed native counts, group labels, fold-specific initializer and ordered panel"
+      ],
+      "outputs": [
+        "Saved positive count predictor",
+        "Profiled fitting risk, fold ancestry, native gate influence"
+      ],
+      "dependencies": [
+        "virtual_he_profile.py",
+        "virtual_he_transcriptome.py"
+      ]
+    },
+    {
       "id": "construction:he_history_localization",
       "path": "literature/direction_discovery_20261103/molecular_architectures_20261118.md",
       "source": "tools/research_hub_20261016/virtual_he_transcriptome.py",

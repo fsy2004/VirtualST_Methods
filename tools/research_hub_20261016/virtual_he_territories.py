@@ -92,11 +92,13 @@ def route_territory_mass(mobile: Tensor, territories: Tensor, probability: Tenso
                          offsets_um: Tensor, polarity: Tensor, permeability: Tensor,
                          capacity_density: Tensor, tissue: Tensor,
                          pixel_size_um: float, *, method="exact", panels=128,
-                         diagnostics=None) -> dict[str, Tensor]:
+                         diagnostics=None, transit_survival=None) -> dict[str, Tensor]:
     """Route sign-specific [2,P,H,W] mobile pools with exact source refunds.
 
     territories is a fixed H-derived integer HW partition, IDs 0..T-1, including
     background. probability[T] is H-only. No RNA-derived partition is admitted.
+    Optional transit_survival applies after path feasibility and before shared
+    capacity. Returned lost mass is expected molecular loss, never source refund.
     Memory O(PHW); local enumeration streams configurations. Geometry topology
     is piecewise constant, as in the global-sign transport control.
     """
@@ -106,7 +108,7 @@ def route_territory_mass(mobile: Tensor, territories: Tensor, probability: Tenso
                           torch.arange(width, device=mobile.device), indexing='ij')
     x0, y0 = x.flatten()[None, None], y.flatten()[None, None]
     px, py = polarity.reshape(2, n)
-    requests, destinations, origins, labels, signs = [], [], [], [], []
+    requests, destinations, origins, labels, signs, losses = [], [], [], [], [], []
     source = torch.arange(programs*n, device=mobile.device).reshape(programs, 1, n)
     for s, direction in enumerate((-1., 1.)):
         dx = direction * offsets_um[:, None] / pixel_size_um
@@ -118,16 +120,23 @@ def route_territory_mass(mobile: Tensor, territories: Tensor, probability: Tenso
         weights = torch.stack(((1-fx)*(1-fy), fx*(1-fy), (1-fx)*fy, fx*fy), 1)
         bottleneck, inside = _path_bottleneck(x0, y0, cx, cy, permeability, tissue)
         transmission = permeability.flatten()[bottleneck] * tissue.flatten()[bottleneck] * inside
-        q = mobile[s].reshape(programs, 1, n) * weights * transmission
+        departing = mobile[s].reshape(programs, 1, n) * weights * transmission
+        survival = 1. if transit_survival is None else transit_survival.reshape(programs,1,n)
+        q = departing * survival
+        loss = departing * (1-survival)
         # Topological exclusions have no live request or derivative.
         valid = inside & tissue.flatten()[bottleneck]
         requests.append(q[valid])
+        losses.append(loss[valid])
         destinations.append((cy*width+cx)[valid])
         origins.append(source.expand_as(q)[valid])
         labels.append(territories.flatten()[None, None].expand_as(q)[valid])
         signs.append(torch.full_like(cx, s)[valid])
     q, dst, src, labels, signs = [torch.cat(v) for v in
                                  (requests, destinations, origins, labels, signs)]
+    loss = torch.cat(losses)
+    sign_probability = torch.where(signs.bool(), probability[labels], 1-probability[labels])
+    lost = torch.zeros_like(mobile[0]).flatten().scatter_add(0,src,loss*sign_probability).reshape_as(mobile[0])
     order = dst.argsort()
     q, dst, src, labels, signs = [v[order] for v in (q, dst, src, labels, signs)]
     _, sizes = dst.unique_consecutive(return_counts=True)
@@ -149,7 +158,7 @@ def route_territory_mass(mobile: Tensor, territories: Tensor, probability: Tenso
         diagnostics['accepted_mass_error_bound'] = torch.stack(errors).sum() if errors else mobile.new_zeros(())
     p = probability[territories][None]
     mean_mobile = (1-p)*mobile[0] + p*mobile[1]
-    retained = mean_mobile.flatten().scatter_add(0, src, -a).reshape_as(mean_mobile)
+    retained = mean_mobile.flatten().scatter_add(0, src, -a).reshape_as(mean_mobile) - lost
     target = torch.div(src, n, rounding_mode='floor')*n + dst
     deposited = torch.zeros_like(mean_mobile).flatten().scatter_add(0, target, a).reshape_as(mean_mobile)
-    return dict(field=retained+deposited, retained=retained, deposited=deposited)
+    return dict(field=retained+deposited, retained=retained, deposited=deposited, lost=lost)

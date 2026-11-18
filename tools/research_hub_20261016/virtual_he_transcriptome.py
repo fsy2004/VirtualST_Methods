@@ -18,6 +18,7 @@ from torch.nn import functional as F
 from tools.research_hub_20261016.virtual_he_morphology import HistologyFields
 from tools.research_hub_20261016.virtual_he_transport import route_program_mass
 from tools.research_hub_20261016.virtual_he_territories import route_territory_mass
+from tools.research_hub_20261016.virtual_he_gene_kinetics import kinetic_factorization, split_birth_and_rates
 from tools.research_hub_20261016.virtual_he_compartments import resident_mobile_step, lifecycle_step, tissue_step
 from tools.research_hub_20261016.molecular_localization_20261118 import grouped_masked_count_mse
 
@@ -41,6 +42,9 @@ class VirtualTranscriptomeConfig:
     marginalization: str = "exact"
     laplace_panels: int = 128
     precursor_visibility: float = 0.
+    kinetic_classes: int = 1
+    regulatory_contexts: int = 2
+    transit_speed_um: float | None = None
 
 
 def exact_birth_death_step(mass: Tensor, birth: Tensor, decay: Tensor,
@@ -108,6 +112,12 @@ class VirtualHETranscriptome(nn.Module):
             raise ValueError("laplace_panels must be positive")
         if not 0 <= config.precursor_visibility <= 1:
             raise ValueError("Fixed precursor assay visibility must be in [0,1]")
+        if config.kinetic_classes < 1 or config.regulatory_contexts < 1:
+            raise ValueError("Positive kinetic classes and context dimensions required")
+        if config.kinetic_classes > 1 and config.kinetics_model != "lifecycle":
+            raise ValueError("Gene kinetic classes require lifecycle kinetics")
+        if config.transit_speed_um is not None and config.transit_speed_um <= 0:
+            raise ValueError("Transit speed must be positive in um per relative history time")
         self.config = config
         c, p = config.channels, config.programs
         self.histology = HistologyFields(c, scales_um=config.scales_um,
@@ -123,6 +133,14 @@ class VirtualHETranscriptome(nn.Module):
         self.capacity_map = nn.Conv2d(c, 1, 1)
         self.offset_logits = nn.Parameter(torch.linspace(-.7, .7, p))
         self.gene_logits = nn.Parameter(torch.randn(p, config.genes) * .02)
+        if config.kinetic_classes > 1:
+            r,j = config.kinetic_classes, config.regulatory_contexts
+            self.gene_class_logits = nn.Parameter(torch.randn(config.genes,r)*.02)
+            self.kinetic_rate_logits = nn.Parameter(torch.zeros(8,r))
+            with torch.no_grad():
+                self.kinetic_rate_logits[1].copy_(torch.linspace(-.2,.2,r))
+            self.regulatory_context_map = nn.Conv2d(c,j,1)
+            self.class_context_response = nn.Parameter(torch.zeros(8,r,j))
 
     def _compartment_pools(self, birth: Tensor, resident_decay: Tensor,
                            mobile_decay: Tensor, release: Tensor, polarity: Tensor,
@@ -250,6 +268,18 @@ class VirtualHETranscriptome(nn.Module):
         release = F.softplus(self.release_map(state))[0]
         lifecycle_rates = (F.softplus(self.lifecycle_map(state))[0].chunk(5)
                            if self.config.kinetics_model == "lifecycle" else None)
+        composition = self.gene_logits.softmax(-1)
+        class_probability, class_fraction, regulatory_context = None, None, None
+        if self.config.kinetic_classes > 1:
+            class_probability = self.gene_class_logits.softmax(-1)
+            class_fraction, composition = kinetic_factorization(composition, class_probability)
+            regulatory_context = self.regulatory_context_map(features)[0].tanh()
+            modulation = (self.kinetic_rate_logits[:,:,None,None]
+                          + torch.einsum("krj,jhw->krhw",self.class_context_response,regulatory_context))
+            all_rates = torch.stack((decay,mobile_decay,release,*lifecycle_rates))
+            birth, all_rates = split_birth_and_rates(birth,all_rates,class_fraction,modulation)
+            decay,mobile_decay,release = all_rates[:3]
+            lifecycle_rates = tuple(all_rates[3:])
         resident, mobile, lifecycle_pools = self._compartment_pools(
             birth, decay, mobile_decay, release, fields["polarity"],
             fields["permeability"], tissue, pixel_size_um,
@@ -259,7 +289,11 @@ class VirtualHETranscriptome(nn.Module):
         directional = resident + mobile
         budgets = (mixture_weights * directional).sum(0)
         capacity_density = F.softplus(self.capacity_map(features))[0, 0]
-        offsets = self.config.max_offset_um * self.offset_logits.tanh()
+        offsets = (self.config.max_offset_um * self.offset_logits.tanh()).repeat_interleave(self.config.kinetic_classes)
+        transit_survival = None
+        if self.config.transit_speed_um is not None:
+            duration = offsets.abs()[:,None,None] * confidence / self.config.transit_speed_um
+            transit_survival = torch.exp(-mobile_decay * duration)
         territory_probability = None
         marginal_diagnostics = {}
         if self.config.orientation_scope == "territory":
@@ -282,11 +316,11 @@ class VirtualHETranscriptome(nn.Module):
                     offsets, fields["polarity"], fields["permeability"],
                     capacity_density, tissue.bool(), pixel_size_um,
                     method=self.config.marginalization, panels=self.config.laplace_panels,
-                    diagnostics=marginal_diagnostics)
-                routed = {key: value + (mean_resident if key != "deposited" else 0)
+                    diagnostics=marginal_diagnostics, transit_survival=transit_survival)
+                routed = {key: value + (mean_resident if key in {"field","retained"} else 0)
                           for key, value in routed.items()}
             else:
-                routed = dict(field=budgets, retained=budgets, deposited=torch.zeros_like(budgets))
+                routed = dict(field=budgets, retained=budgets, deposited=torch.zeros_like(budgets), lost=torch.zeros_like(budgets))
             # One already-marginalized field, not a single latent hypothesis.
             hypothesis_fields = routed["field"][None]
             orientation_weights = param.new_ones(1)
@@ -298,22 +332,21 @@ class VirtualHETranscriptome(nn.Module):
                     transported = route_program_mass(
                         mobile[index], torch.ones_like(mobile[index]), offsets,
                         sign * fields["polarity"], fields["permeability"],
-                        capacity_density, tissue.bool(), pixel_size_um)
+                        capacity_density, tissue.bool(), pixel_size_um, transit_survival=transit_survival)
                     hypotheses.append({"field": resident[index] + transported["field"],
                                        "retained": resident[index] + transported["retained"],
-                                       "deposited": transported["deposited"]})
+                                       "deposited": transported["deposited"], "lost": transported["lost"]})
                 else:
                     hypotheses.append({"field": directional[index], "retained": directional[index],
-                                       "deposited": torch.zeros_like(mobile[index])})
+                                       "deposited": torch.zeros_like(mobile[index]), "lost": torch.zeros_like(mobile[index])})
             # Nonlinear capacity acts WITHIN each global orientation hypothesis.
             # Averaging molecular budgets before this step is a different predictor.
             routed = {key: (mixture_weights * torch.stack([value[key] for value in hypotheses])).sum(0)
-                      for key in ("field", "retained", "deposited")}
+                      for key in ("field", "retained", "deposited", "lost")}
             hypothesis_fields = torch.stack([value["field"] for value in hypotheses])
         fractions = (mixture_weights * mobile).sum(0) / budgets.clamp_min(torch.finfo(param.dtype).tiny)
         # The full panel normalizer and all program capacity competition precede
         # gene selection. A subset is an exact projection of the same predictor.
-        composition = self.gene_logits.softmax(-1)
         if gene_indices is not None:
             indices = torch.as_tensor(gene_indices, dtype=torch.long, device=param.device)
             composition = composition.index_select(1, indices)
@@ -328,6 +361,7 @@ class VirtualHETranscriptome(nn.Module):
                 "orientation_confidence": confidence,
                 "program_field": routed["field"], "birth_budgets": budgets,
                 "retained": routed["retained"], "deposited": routed["deposited"],
+                "transport_loss": routed["lost"],
                 "program_state": state[0], "birth_rate": birth, "decay_rate": decay,
                 "directional_budgets": directional,
                 "resident_pools": resident, "mobile_pools": mobile,
@@ -338,6 +372,12 @@ class VirtualHETranscriptome(nn.Module):
                 "permeability": fields["permeability"], "fractions": fractions,
                 "capacity_density": capacity_density, "offsets_um": offsets,
                 "gene_composition": composition}
+        if class_probability is not None:
+            result["gene_class_probability"] = class_probability
+            result["program_class_birth_fraction"] = class_fraction
+            result["regulatory_context"] = regulatory_context
+            result["kinetic_channel_program"] = torch.arange(self.config.programs, device=param.device).repeat_interleave(self.config.kinetic_classes)
+            result["kinetic_channel_class"] = torch.arange(self.config.kinetic_classes, device=param.device).repeat(self.config.programs)
         result.update(marginal_diagnostics)
         if lifecycle_pools is not None:
             result["lifecycle_pools"] = lifecycle_pools * source_units

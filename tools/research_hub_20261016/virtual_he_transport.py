@@ -75,7 +75,8 @@ def route_program_mass(budgets: Tensor, fractions: Tensor, offsets_um: Tensor,
                        capacity_density: Tensor, tissue: Tensor,
                        pixel_size_um: float | Tensor, *,
                        group_size: int | None = None,
-                       capacity_rule: str = "saturable") -> dict[str, Tensor]:
+                       capacity_rule: str = "saturable",
+                       transit_survival: Tensor | None = None) -> dict[str, Tensor]:
     """Push [P,H,W] molecule budgets and return field/retained/deposited.
 
     Contract: budgets >=0; fractions, permeability in [0,1]; capacity_density
@@ -86,9 +87,10 @@ def route_program_mass(budgets: Tensor, fractions: Tensor, offsets_um: Tensor,
 
     For request q[p,i,j], D[j]=sum_(p,i) q[p,i,j], C[j]=density[j]*spacing^2,
     a[p,i,j]=q[p,i,j]*C[j]/(C[j]+D[j]) by default (zero when C=D=0).
-    Set capacity_rule='hard' for q*min(1,C/D). Then retained[p,i]=B[p,i]-sum_j a,
-    deposited[p,j]=sum_i a and field=retained+deposited. Thus every program
-    conserves its total budget; deposited summed over programs is <=C. Zero
+    Set capacity_rule='hard' for q*min(1,C/D). With optional transit_survival,
+    feasible outgoing requests lose their nonsurviving part before competition;
+    blocked requests never depart. Retained=B-sum(accepted)-sum(lost), and
+    field=retained+deposited. Every program conserves field+lost; incoming <=C. Zero
     offsets still permit same-pixel deposition (a bookkeeping split only).
 
     Work is O(P*H*W*(1+L)), L the longest in-grid Manhattan path. Storage is
@@ -109,7 +111,7 @@ def route_program_mass(budgets: Tensor, fractions: Tensor, offsets_um: Tensor,
     flat_budget = budgets.reshape(programs, pixels)
     export = (budgets * fractions).reshape(programs, pixels)
 
-    def requests(start: int, stop: int) -> tuple[Tensor, Tensor]:
+    def requests(start: int, stop: int) -> tuple[Tensor, Tensor, Tensor]:
         distance = offsets_um[start:stop, None] / spacing
         target_x = x0[:, 0] + distance * px
         target_y = y0[:, 0] + distance * py
@@ -124,12 +126,15 @@ def route_program_mass(budgets: Tensor, fractions: Tensor, offsets_um: Tensor,
                         * tissue.flatten()[bottleneck] * inside)
         indices = (corner_y.clamp(0, height - 1) * width
                    + corner_x.clamp(0, width - 1))
-        return indices, export[start:stop, None] * weights * transmission
+        departing = export[start:stop, None] * weights * transmission
+        survival = (1. if transit_survival is None else
+                    transit_survival.reshape(programs,pixels)[start:stop,None])
+        return indices, departing*survival, departing*(1-survival)
 
     # First pass combines every program/upstream source into a common demand.
     demand = budgets.new_zeros(pixels)
     for start in range(0, programs, group_size):
-        index, request = requests(start, min(start + group_size, programs))
+        index, request, loss = requests(start, min(start + group_size, programs))
         demand = demand.scatter_add(0, index.flatten(), request.flatten())
     capacity = capacity_density.flatten() * spacing.square()
     if capacity_rule == "saturable":
@@ -144,15 +149,16 @@ def route_program_mass(budgets: Tensor, fractions: Tensor, offsets_um: Tensor,
 
     # Recompute local geometry instead of retaining a dense edge bank. Acceptance
     # gradients still include competition from all upstream groups in pass one.
-    retained_groups, deposited_groups = [], []
+    retained_groups, deposited_groups, loss_groups = [], [], []
     for start in range(0, programs, group_size):
         stop = min(start + group_size, programs)
-        index, request = requests(start, stop)
+        index, request, loss = requests(start, stop)
         accepted = request * acceptance[index]
-        retained_groups.append(flat_budget[start:stop] - accepted.sum(1))
+        retained_groups.append(flat_budget[start:stop] - accepted.sum(1) - loss.sum(1))
+        loss_groups.append(loss.sum(1))
         deposited_groups.append(budgets.new_zeros(stop-start, pixels).scatter_add(
             1, index.reshape(stop-start, -1), accepted.reshape(stop-start, -1)))
     retained = torch.cat(retained_groups).reshape_as(budgets)
     deposited = torch.cat(deposited_groups).reshape_as(budgets)
     return {"field": retained + deposited, "retained": retained,
-            "deposited": deposited}
+            "deposited": deposited, "lost": torch.cat(loss_groups).reshape_as(budgets)}

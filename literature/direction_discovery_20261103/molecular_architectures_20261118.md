@@ -494,3 +494,96 @@ Next: construct gene-resolved kinetic classes and shared regulation without HWG
 storage expansion, starting from original cis/RBP/turnover mechanisms. Refine
 quadrature where its reported error is large. Real fitting remains held; earlier
 full-source reading obligations and both scientific goals remain active.
+
+## V059: gene kinetic classes, local regulation and transit loss
+
+Implemented `virtual_he_gene_kinetics.py`, integrated in the existing predictor.
+The biological starting point is both intrinsic transcript turnover and local
+regulation of the same transcript. Loedige et al., Molecular Cell 2023,
+doi:10.1016/j.molcel.2023.06.021, supplies perturbation evidence and a relevant
+measurement design. Read PDF pages 1,3-4 and Methods on pages 25-27 at the scope
+returned by the web reader: subcellular SLAM-seq, exponential half-life estimation,
+LARP1/CAF1 perturbation Results, ARE quantification and random-forest predictors.
+The paper separates gene sequence-associated stability from differences between
+compartments. Its measured RNA/m6A features are not H-only deployment inputs.
+Original PDF: https://edoc.mdc-berlin.de/id/eprint/23599/1/23599oa.pdf
+Other pages, figure pixels, supplements and HLEB author code remain open.
+The Goering/eLife80040 reader returned a browser challenge; that remains a lead.
+No full-source closure or independent biological reproduction is asserted.
+
+### Exact factorization before the nonlinear operation
+
+Let W[p,g] be the birth program's gene simplex and A[g,r] the saved gene-specific
+kinetic-class simplex. Define Z[p,r]=sum_g W[p,g]A[g,r] and
+V[p,r,g]=W[p,g]A[g,r]/Z[p,r]. Allocate birth b[p,x]Z[p,r] BEFORE kinetics.
+The class field follows the four-state lifecycle and shared capacity competition,
+then physical capture is multiplied by V. Thus sum_r Z[p,r]V[p,r,g]=W[p,g]:
+adding classes does not invent additional RNA birth mass. All P*R channels compete
+in one destination demand, never separate class-specific capacities.
+
+The eight rate fields use
+
+    rate[k,p,r,x] = base_rate[k,p,x] * exp(theta[k,r] + sum_j B[k,r,j] h[j,x]).
+
+Here h is a low-dimensional H-only context; B is class susceptibility. The rate
+order is nuclear loss, free loss, export, maturation, binding, unbinding, precursor
+loss and bound loss. Class membership is fixed across the query; context changes
+rates rather than changing transcript identity at each pixel. These latent
+coordinates are not assigned measured RBP or methylation names. Native fitting
+learns W,A,theta,B and the H maps jointly, with the existing patient-grouped loss.
+No new data, sequence download or extra-supervision claim is introduced.
+
+The spatial state costs O(P*R*H*W), while the decoder costs O(P*R*G). Count-only
+inference projects to spots before decoding, so it allocates no H*W*G state.
+Full-panel Z and competition precede gene selection. Checkpoint config/weights
+store class membership, rates and context maps. Returned channel-to-program and
+channel-to-class indices identify the expanded field rows.
+
+Setting every class modifier to zero collapses the split operation exactly to
+the single-class model, including nonlinear capacity and Laplace integration.
+This equivalence is tested in all four operation modes. The distinct high-capacity
+same-information comparison to retain for future fitting is an unconstrained
+P*R-program lifecycle model with free H birth/rate maps and gene decoder; the
+class model must earn a useful advantage over that alternative, not only over
+its collapsed removal control. No real comparison has been launched.
+
+### Survival during a feasible transfer
+
+Optional `transit_speed_um` fixes speed in micrometres per normalized history time.
+For the proposed continuous displacement, t=abs(offset)*norm(polarity)/speed and
+survival=exp(-free_loss*t). This uses the source hazard held constant during that
+effective journey. The amount passing geometric/path feasibility is departing
+mass q0. Only q=q0*survival enters shared destination demand. Loss is q0-q and
+capacity rejection returns surviving molecules to their original source.
+Blocked requests never depart and have zero transit loss. Both global and local
+orientation algorithms use this same order. Every channel obeys
+
+    sum(field) + sum(transport_loss) = sum(pretransport_visible_budget).
+
+This is an explicit one-attempt effective allocation with source return, not a
+simulation of return-trip dynamics. It adds relative travel age after history;
+speed and history require physical calibration before interpreting actual rates.
+The default None retains the previous no-transit-loss control.
+
+### Constructed evidence and next integration
+
+Eleven checks pass: the previous seven plus a full explicit P*R*G oracle through
+lifecycle, transit and shared capacity; collapse and saved-query/gradient checks;
+a two-context gene-ratio reversal; and blocked-departure versus transit-loss
+accounting. The explicit oracle verifies the compressed computation, rather than
+merely checking tensor shapes. In the ratio witness both genes have identical
+birth shares; opposite context effects on free decay reverse their relative
+abundances before the final readout. All evidence is constructed, with no real fit.
+
+```python
+cfg = VirtualTranscriptomeConfig(
+    genes=len(gene_ids), kinetics_model="lifecycle", kinetic_classes=3,
+    regulatory_contexts=2, orientation_scope="territory",
+    marginalization="laplace", transit_speed_um=2.)
+```
+
+Next: derive the regulatory field from explicit signal production, tissue
+propagation and receptor-limited response, retaining the current direct H-context
+map as its control. Read original ligand/receptor and transport Methods first;
+signal-mediated transcription must remain separate from RNA redistribution.
+Continue the broader original-source queue and postpone real fitting.

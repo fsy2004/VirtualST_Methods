@@ -1,4 +1,4 @@
-# V059 current state / 2026-11-18 / PLAN21.69
+# V059 current state / 2026-11-18 / PLAN21.70
 
 V059 01a1ee73-29f1-7160-b4ac-c43a236454cb owns the original journal at epoch20 (transfer event513, current policy event514, head cae9b0abb7bd80117895e7fca37cb47fb11461b5955919f5333f1de0ac0c2c58), verified by ScientificGraph.read after actual FINAL_ACK. V058 and predecessors permanent ALLSTOP. Repository C:/Users/fsy/Desktop/VirtualST_Methods, branch main. Root58/app48; review55/45 complete; next60/50. Requested all roles gpt-6.2-astra/xhigh; no runtime attestation.
 
@@ -8,9 +8,9 @@ Euler57/57pages and both figures now read; official discovery article fully read
 
 The active code is tools/research_hub_20261016/virtual_he_transcriptome.py. It couples H-derived tissue signaling and transcription with gene-specific RNA kinetics, spatial redistribution and physical capture. The four operation modes are local, history, localization and joint. Registered H, physical scale and capture geometry suffice at inference. Six independent proposals, two worked alternatives, cross-field transfers and a runnable usage example are in literature/direction_discovery_20261103/molecular_architectures_20261118.md. Only constructed inputs were executed.
 
-Extracellular signals predicted from H now diffuse through tissue edges and regulate recipient RNA birth via saturable receptor uptake. Independent and shared receptor models, a local receptor control, a passive readout and a matched graph-context predictor are integrated. Sixteen constructed checks pass. Numerical witnesses and native count outputs are in manifests/paracrine_construction_20261118.json.
+H-derived secretion history now drives delayed receptor adaptation, extracellular feedback and phase-aligned gene-class birth. Fixed receptors, readout-only adaptation and matched temporal graph context provide controls. The equal-dose response changes sign across receptor timescales. Evidence: manifests/receptor_history_construction_20261118.json.
 
-Construct receptor adaptation along the H-derived history and test equal terminal signal with different prior exposure. Use the fixed-receptor model and parameter-matched spatial context in the same observation pipeline. Real fits remain deferred.
+Trace the contribution of each birth phase to captured native counts under the actual joint competition, and resolve how mature RNA can preserve exposure order when terminal receptor readout cancels or reverses. Continue original-method learning and construction. Real fits remain deferred.
 
 Preserve6V047/54fits, all negative;05/06optimization incomplete; fixedS2.1421836851276583. OriginalA1/B1/D1,72fitting/256genes/36evaluation/seed405. ServerOFFLINE; no installs/newdata/weights/encoder extraction/patient/panel/seed expansion. C1/E1/F1/G2/H1 sealed; old queues frozen. Parked7/unrelated source unchanged and unstaged. Owned-private synchronization remains authorized. V059 scientific source f1937f6 is verified on private main with identical commit/tree; receipt: work/research_hub_20261016/hub059_private_sync.json.
 

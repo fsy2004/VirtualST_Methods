@@ -27,8 +27,11 @@ def _local_balance(available: Tensor, linear: Tensor, capacity: Tensor,
     root = torch.sqrt(coefficient.square() + 4 * linear * constant)
     # Use the rationalized root for nonnegative coefficients. Both evaluated
     # branches have positive denominators, including at zero production.
-    return torch.where(coefficient >= 0,
-                       2 * constant / (root + coefficient.abs()),
+    positive = coefficient >= 0
+    # Match the derivative of the selected rationalized expression at zero.
+    stable_coefficient = torch.where(positive, coefficient, -coefficient)
+    return torch.where(positive,
+                       2 * constant / (root + stable_coefficient),
                        (root - coefficient) / (2 * linear))
 
 
@@ -78,10 +81,98 @@ def signal_field(source: Tensor, receptor: Tensor, conductivity: Tensor,
             "signal_concentration_l1_error_bound": joint_error_bound}
 
 
+def _neighborhood_context(local, gate, graph, steps):
+    context = local
+    for _ in range(steps):
+        mixed = (local + graph.incoming(context)) / (1 + graph.degree)
+        context = torch.lerp(local, mixed, gate)
+    return context
+
+
+def receptor_history(source_phases, terminal_source, baseline, conductivity, length_um,
+                     pixel_size_um, steps, mechanism, history, duration,
+                     memory_rate, receptor_rate, feedback_gain):
+    """Advance receptor capacity and delayed occupancy in the registered tissue frame.
+
+    source_phases contains midpoint secretion on equal intervals. terminal_source
+    is a separate endpoint readout. Rates and duration use the RNA history clock.
+    """
+    if history not in {"fixed", "readout_only", "feedback"}:
+        raise ValueError("Unknown receptor history mode")
+    shared = mechanism == "shared_receptor"
+    feature_graph = (TissueNeighbors(conductivity, (length_um.reshape(-1,1,1)/pixel_size_um).square())
+                     if mechanism == "graph_context" else None)
+    dt = duration / len(source_phases)
+    memory = torch.zeros_like(baseline)
+    capacity = baseline
+    phase_responses, residual_bounds = [], []
+
+    def solve(source, surface):
+        sink_capacity = surface if history == "feedback" else baseline
+        if feature_graph is not None:
+            gate = sink_capacity / (1-baseline+sink_capacity)
+            return {"neighborhood_context": _neighborhood_context(source, gate, feature_graph, steps)}
+        return signal_field(source, sink_capacity, conductivity, length_um,
+                            pixel_size_um, steps, mechanism)
+
+    def occupied(solution, surface):
+        if feature_graph is not None:
+            return solution["neighborhood_context"]
+        field = solution["signal_concentration"]
+        total = field.sum(0, keepdim=True) if shared else field
+        return surface * (field / (1 + total))
+
+    def drive(occupancy):
+        if feature_graph is not None:
+            return occupancy.square()
+        total = occupancy.sum(0, keepdim=True) if shared else occupancy
+        return total / (1 + total)
+
+    if history != "fixed":
+        def weights(rate):
+            rate = torch.as_tensor(rate, dtype=baseline.dtype, device=baseline.device)
+            return -torch.expm1(-rate * dt / 2), -torch.expm1(-rate * dt)
+        memory_half, memory_full = weights(memory_rate)
+        receptor_half, receptor_full = weights(receptor_rate)
+
+    for source in source_phases:
+        first = solve(source, capacity)
+        if history == "fixed":
+            response = occupied(first, capacity)
+            middle = first
+        else:
+            # Exponential midpoint: a provisional half-step predicts the
+            # receptor that consumes and responds to the phase's midpoint field.
+            start_drive = drive(occupied(first, capacity))
+            half_memory = torch.lerp(memory, start_drive, memory_half)
+            half_capacity = torch.lerp(capacity, baseline * (feedback_gain * memory).exp(),
+                                       receptor_half)
+            middle = solve(source, half_capacity) if history == "feedback" else first
+            response = occupied(middle, half_capacity)
+            memory = torch.lerp(memory, drive(response), memory_full)
+            capacity = torch.lerp(capacity, baseline * (feedback_gain * half_memory).exp(),
+                                  receptor_full)
+        if feature_graph is None:
+            residual_bounds.append(torch.maximum(first["signal_concentration_l1_error_bound"],
+                                                 middle["signal_concentration_l1_error_bound"]))
+        phase_responses.append(response)
+    terminal = solve(terminal_source, capacity)
+    if feature_graph is not None:
+        terminal["context_memory"] = memory
+        terminal["phase_neighborhood_context"] = torch.stack(phase_responses)
+        return terminal
+    terminal["signal_response"] = occupied(terminal, capacity)
+    terminal["responsive_receptor"] = capacity
+    terminal["receptor_memory"] = memory
+    terminal["signal_phase_response"] = torch.stack(phase_responses)
+    terminal["signal_phase_solve_l1_bound"] = torch.stack(residual_bounds)
+    return terminal
+
+
 class HistologySignaling(nn.Module):
     """Scalar image features generate signals, receptors and transcription gain."""
     def __init__(self, channels: int, signals: int, programs: int, length_um: float,
-                 shared_receptor: bool):
+                 shared_receptor: bool, history="steady"):
         super().__init__()
         self.source_map = nn.Conv2d(channels, signals, 1)
         self.receptor_map = nn.Conv2d(channels, 1 if shared_receptor else signals, 1)
@@ -89,20 +180,49 @@ class HistologySignaling(nn.Module):
         self.length_um = length_um
         self.response_weights = nn.Parameter(torch.empty(programs, signals))
         nn.init.normal_(self.response_weights, std=0.1)
+        self.history = history
+        if history != "steady":
+            self.secretion_history = nn.Conv2d(channels, 2 * signals, 1)
+            receptor_channels = self.receptor_map.out_channels
+            if history != "fixed":
+                self.log_memory_rate = nn.Parameter(torch.zeros(receptor_channels, 1, 1))
+                self.log_receptor_rate = nn.Parameter(torch.zeros(receptor_channels, 1, 1))
+                self.feedback_logit = nn.Parameter(torch.full((receptor_channels, 1, 1), .15))
 
-    def forward(self, features, tissue, conductivity, pixel_size_um, steps, mechanism):
+    def forward(self, features, tissue, conductivity, pixel_size_um, steps, mechanism,
+                phases=4, duration=1.):
         source_logits = self.source_map(features)[0]
         receptor = torch.sigmoid(self.receptor_map(features)[0]) * tissue
         length = self.length_um * self.log_length_ratio.exp()
-        if mechanism == "graph_context":
+        if self.history != "steady":
+            # The two smooth contrasts vanish at terminal time. Secretion in
+            # each phase is image-derived and common to all RNA direction paths.
+            time = (torch.arange(phases, device=features.device, dtype=features.dtype)+.5) / phases
+            time = time[:, None, None, None]
+            early, pulse = self.secretion_history(features)[0].tanh().chunk(2)
+            logits = source_logits + (1-time) * early + 4*time*(1-time) * pulse
+            adapted = self.history != "fixed"
+            transform = torch.tanh if mechanism == "graph_context" else F.softplus
+            output = receptor_history(transform(logits)*tissue, transform(source_logits)*tissue,
+                                      receptor, conductivity*tissue.bool(), length, pixel_size_um,
+                                      steps, mechanism, self.history, duration,
+                                      self.log_memory_rate.exp() if adapted else None,
+                                      self.log_receptor_rate.exp() if adapted else None,
+                                      2*self.feedback_logit.tanh() if adapted else None)
+            if mechanism == "graph_context":
+                phase_response = output["phase_neighborhood_context"]
+                response = output["neighborhood_context"]
+            else:
+                phase_response = output["signal_phase_response"]
+                response = output["signal_response"]
+            log_gain = torch.einsum("pk,tkhw->tphw",self.response_weights,phase_response)
+            output["phase_transcription_gain"] = log_gain.tanh().exp()
+        elif mechanism == "graph_context":
             # Same parameter shapes, edge support and iteration budget as the
             # independent receptor model. Feature values may have either sign.
             local = source_logits.tanh() * tissue
             graph = TissueNeighbors(conductivity * tissue.bool(), (length[:,None,None]/pixel_size_um).square())
-            context = local
-            for _ in range(steps):
-                mixed = (local + graph.incoming(context)) / (1 + graph.degree)
-                context = torch.lerp(local, mixed, receptor)
+            context = _neighborhood_context(local, receptor, graph, steps)
             output = {"neighborhood_context": context}
             response = context
         else:

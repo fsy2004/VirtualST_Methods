@@ -677,3 +677,62 @@ Patient-level gain and pathway identity remain open. The next molecular question
 is whether delayed receptor adaptation creates a history-dependent RNA response
 to identical terminal signal levels. The fixed-receptor model provides its
 same-information control. Real fitting remains deferred.
+
+## Receptor adaptation and time-aligned transcription (PLAN 21.70)
+
+H predicts the final secretion logits and two bounded spatial coefficients of
+the temporal basis (1-t) and 4t(1-t), with t in [0,1]. The basis functions vanish
+at the endpoint. The inferred source history is anchored to the registered
+tissue section. Both RNA path directions therefore share the same extracellular
+field in each phase. Learning uses the patient-grouped native count loss.
+
+For responsive capacity R, baseline R0 and bound signal O, use a delay state
+M following dM/dt = a (O/(1+O) - M). A shared receptor receives total occupied
+signal over its channels. Capacity follows dR/dt = b (R0 exp(g M) - R), where
+a,b are positive and g is signed and bounded. A midpoint update solves the
+field with provisional capacity, then uses the midpoint response for transcription
+and the interval updates. Each relaxation step uses its closed-form exponential
+weight. RNA integration resolves an integer number of substeps in each phase.
+At each spatial path midpoint the algorithm samples the product of local birth
+and the chronologically corresponding transcription gain. Reversing a path
+changes the sampled tissue, while birth phases remain ordered from past to present.
+
+The source is the iScience model's receptor feedback equations 4-6 and delayed
+response construction. It supplies the fast extracellular/slow receptor coupling
+and sign-dependent regulation. Our exponential target and two H-conditioned
+temporal basis functions are modeling choices in normalized time. Source
+reading in this phase covered the receptor dynamics and delayed feedback
+formulation. Assays measuring ligand time courses or receptor abundance would
+be needed to assign a physical history to the latent quantities.
+[Original study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11639737/)
+
+Set `receptor_history="feedback"` with `signal_phases` and `signaling="paracrine"`
+or `"shared_receptor"`. Three same-input controls are executable. `"fixed"`
+advances the same secretion schedule at constant capacity. `"readout_only"`
+adapts the responding receptor while extracellular consumption uses R0.
+`signaling="graph_context"` with feedback uses a signed spatial feature,
+delayed feature energy and an adaptive neighbor mixing gate. It has identical
+parameter shapes, temporal basis, phase count and propagation iterations to
+the independent receptor model. Existing checkpoints default to steady signaling.
+
+The early/late pulse witness fixes integrated dose, terminal source, and (for
+readout-only adaptation) terminal concentration. At slow delay/receptor rates
+(1,1) the early-minus-late response was +0.015304. At (3,2) it nearly canceled
+(+0.000632), and at (8,8) it reversed (-0.252829). In all three settings mature
+RNA was higher for the early pulse under the recorded lifecycle. Endpoint
+occupancy and accumulated mature counts can therefore favor different exposure
+orders. In a three-site corridor, middle-site adaptation altered distant uptake
+from 0.158675 to 0.145813 only when the adapted receptor consumed extracellular
+signal. DOP853 provided the independent continuous-time reference. Maximum
+terminal state error dropped from 0.001301 at eight phases to 0.000090 at 32.
+These are normalized, constructed witnesses. Each phase's spatial residual
+certificate applies to its fixed supplied receptor state. Time integration error
+and unmeasured source history remain distinct.
+
+A separate analytic derivative exposed a pre-existing error at the scalar
+quadratic's exact branch tie. At source 2, unit clearance/capacity/half-saturation
+the implicit derivative is 0.853553; the old absolute-value subgradient gave
+0.353553. The rationalized expression now carries the selected branch derivative.
+The focused suite passed 22 tests, including chronological path sampling,
+positive/negative-order contrasts, gradients and predictor persistence.
+[Numerical receipt](../../manifests/receptor_history_construction_20261118.json)

@@ -1,0 +1,113 @@
+{
+  "status": "CONSTRUCTED_ONLY",
+  "real_fits": 0,
+  "tests_passed": 22,
+  "solver": "Finite exponential midpoint; independent DOP853 reference",
+  "time_units": "normalized, horizon 1",
+  "challenge": "Source 4 for half the horizon and 0 for the other half, terminal source 1, baseline R=0.7, feedback gain 1.6, local receptor, readout_only, 64 phases",
+  "lifecycle_readout": "birth=exp(tanh(occupied)), loss U/N/F/B=(.4,.4,.4,.2), maturation=3, export=2, binding=.5, unbinding=.2, unit capture mature N+F+B",
+  "pulse": [
+    {
+      "rates": [
+        1.0,
+        1.0
+      ],
+      "runs": [
+        {
+          "early": true,
+          "terminal_c": 0.7094810050208546,
+          "reference_receptor": 0.7757557536447939,
+          "terminal_receptor": 0.7757534468060409,
+          "terminal_response": 0.3219587310252843,
+          "mature_count": 0.7538954831725976
+        },
+        {
+          "early": false,
+          "terminal_c": 0.7094810050208546,
+          "reference_receptor": 0.7388809913574113,
+          "terminal_receptor": 0.7388778061698337,
+          "terminal_response": 0.3066543395155085,
+          "mature_count": 0.6794312362965185
+        }
+      ],
+      "early_minus_late_response": 0.01530439150977575
+    },
+    {
+      "rates": [
+        3.0,
+        2.0
+      ],
+      "runs": [
+        {
+          "early": true,
+          "terminal_c": 0.7094810050208546,
+          "reference_receptor": 0.8717491857381588,
+          "terminal_receptor": 0.8717252903198995,
+          "terminal_response": 0.3617896503452015,
+          "mature_count": 0.7697677811615092
+        },
+        {
+          "early": false,
+          "terminal_c": 0.7094810050208546,
+          "reference_receptor": 0.8702436499297903,
+          "terminal_receptor": 0.8702036226638754,
+          "terminal_response": 0.36115811697645805,
+          "mature_count": 0.6866072587502994
+        }
+      ],
+      "early_minus_late_response": 0.0006315333687434421
+    },
+    {
+      "rates": [
+        8.0,
+        8.0
+      ],
+      "runs": [
+        {
+          "early": true,
+          "terminal_c": 0.7094810050208546,
+          "reference_receptor": 0.7553121218618039,
+          "terminal_receptor": 0.7552963684985403,
+          "terminal_response": 0.31346848841084896,
+          "mature_count": 0.8418945838338013
+        },
+        {
+          "early": false,
+          "terminal_c": 0.7094810050208546,
+          "reference_receptor": 1.3653112240853882,
+          "terminal_receptor": 1.3644821263075126,
+          "terminal_response": 0.5662971085740943,
+          "mature_count": 0.7236220433710425
+        }
+      ],
+      "early_minus_late_response": -0.25282862016324537
+    }
+  ],
+  "feedback_time_refinement_max_abs_error": {
+    "8": 0.0013009855741137333,
+    "16": 0.0003480216882330023,
+    "32": 8.998879778054913e-05
+  },
+  "corridor": {
+    "fixed": {
+      "distal_occupied": 0.15867508023873933,
+      "middle_capacity": 1.0
+    },
+    "readout_only": {
+      "distal_occupied": 0.15867508023873933,
+      "middle_capacity": 1.3912814076389424
+    },
+    "feedback": {
+      "distal_occupied": 0.14581325598623793,
+      "middle_capacity": 1.3816936154751087
+    }
+  },
+  "branch_tie": {
+    "available": 2,
+    "linear": 1,
+    "capacity": 1,
+    "K": 1,
+    "old_derivative": 0.3535533905932738,
+    "correct_derivative": 0.8535533905932737
+  }
+}

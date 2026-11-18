@@ -50,6 +50,8 @@ class VirtualTranscriptomeConfig:
     signal_channels: int = 2
     signal_length_um: float = 2.
     signal_steps: int = 48
+    receptor_history: str = "steady"
+    signal_phases: int = 4
 
 
 def exact_birth_death_step(mass: Tensor, birth: Tensor, decay: Tensor,
@@ -130,6 +132,13 @@ class VirtualHETranscriptome(nn.Module):
         if config.signaling != "direct" and (config.signal_channels < 1 or config.signal_steps < 1
                                              or config.signal_length_um <= 0):
             raise ValueError("Positive signal channels, iterations and length required")
+        if config.receptor_history not in {"steady", "fixed", "readout_only", "feedback"}:
+            raise ValueError("Unknown receptor history")
+        if config.receptor_history != "steady" and (config.signaling not in
+                {"paracrine", "local_receptor", "shared_receptor", "graph_context"} or config.signal_phases < 1):
+            raise ValueError("Temporal signaling needs a receptor or graph context and positive phase count")
+        if config.receptor_history == "readout_only" and config.signaling == "graph_context":
+            raise ValueError("Readout-only adaptation requires separate uptake and occupied receptor states")
         c, p = config.channels, config.programs
         self.histology = HistologyFields(c, scales_um=config.scales_um,
                                         anatomy_cue=config.anatomy_cue)
@@ -154,17 +163,21 @@ class VirtualHETranscriptome(nn.Module):
             self.class_context_response = nn.Parameter(torch.zeros(8,r,j))
         if config.signaling != "direct":
             self.signaling = HistologySignaling(c, config.signal_channels, p, config.signal_length_um,
-                                                shared_receptor=config.signaling == "shared_receptor")
+                                                shared_receptor=config.signaling == "shared_receptor",
+                                                history=config.receptor_history)
 
     def _compartment_pools(self, birth: Tensor, resident_decay: Tensor,
                            mobile_decay: Tensor, release: Tensor, polarity: Tensor,
                            permeability: Tensor, tissue: Tensor, pixel_size_um: float,
-                           use_history: bool, lifecycle_rates=None):
+                           use_history: bool, lifecycle_rates=None, phase_gains=None):
         """Return visible resident/mobile and optional [2,4,P,H,W] lifecycle."""
         cfg = self.config
         # Use the same integration resolution in operation-removal modes.
         steps = max(cfg.history_steps, math.ceil(cfg.history_distance_um /
                     (pixel_size_um * cfg.history_max_step_pixels)))
+        phases = 1 if phase_gains is None else len(phase_gains)
+        steps_per_phase = math.ceil(steps / phases)
+        steps = phases * steps_per_phase
         def advance(pools, values):
             source, dr, dm, k = values[:4]
             if lifecycle_rates is None:
@@ -175,6 +188,10 @@ class VirtualHETranscriptome(nn.Module):
                                   maturation,k,binding,unbinding,cfg.history_horizon/steps)
         base_values = (birth*tissue, resident_decay, mobile_decay, release)
         values = base_values if lifecycle_rates is None else base_values + tuple(lifecycle_rates)
+        if phase_gains is not None:
+            # Birth and gain are multiplied on the tissue grid before either
+            # is sampled. Interpolating the two factors separately changes RNA.
+            phased_birth = base_values[0] * phase_gains.repeat_interleave(cfg.kinetic_classes, dim=1)
         def initial():
             return birth.new_zeros((2 if lifecycle_rates is None else 4, *birth.shape))
         def readout(pools):
@@ -184,7 +201,9 @@ class VirtualHETranscriptome(nn.Module):
                     pools[:,2], pools)
         if not use_history:
             pools = initial()
-            for _ in range(steps): pools = advance(pools, values)
+            for index in range(steps):
+                local = values if phase_gains is None else (phased_birth[index // steps_per_phase], *values[1:])
+                pools = advance(pools, local)
             return readout(torch.stack((pools,pools)))
         h, w = tissue.shape
         y, x = torch.meshgrid(torch.arange(h, device=birth.device, dtype=birth.dtype),
@@ -194,17 +213,23 @@ class VirtualHETranscriptome(nn.Module):
         # Euclidean displacement; the tissue supercover also forbids corner leaks.
         step_pixels = cfg.history_distance_um / (steps * pixel_size_um)
         pool_out = []
-        coefficients_field = torch.cat(values)
+        static_maps = torch.cat(values if phase_gains is None else values[1:])
         for sign in (-1., 1.):
             position = origin
             coefficients = []
-            for _ in range(steps):
+            for index in range(steps):
                 velocity = (_sample(polarity, position)
                             * _sample(permeability[None], position)).permute(1, 2, 0)
                 proposed = position + sign * step_pixels * velocity
                 endpoint = tissue_step(position, proposed, tissue)
                 midpoint = (position + endpoint) * .5
-                coefficients.append(_sample(coefficients_field, midpoint).chunk(len(values)))
+                if phase_gains is None:
+                    sampled = _sample(static_maps, midpoint).chunk(len(values))
+                else:
+                    phase = (steps - 1 - index) // steps_per_phase
+                    sampled = (_sample(phased_birth[phase], midpoint),
+                               *_sample(static_maps, midpoint).chunk(len(values)-1))
+                coefficients.append(sampled)
                 position = endpoint
             pools = initial()
             for coefficients_step in reversed(coefficients):
@@ -278,10 +303,14 @@ class VirtualHETranscriptome(nn.Module):
         mixture_weights = orientation_weights[:, None, None, None]
         birth = (F.softplus(self.activity_map(features)) * state)[0]
         signal_outputs = {}
+        phase_gains = None
         if self.config.signaling != "direct":
             signal_outputs = self.signaling(features, tissue, fields["permeability"], pixel_size_um,
-                                           self.config.signal_steps, self.config.signaling)
-            birth = birth * signal_outputs["transcription_gain"]
+                                           self.config.signal_steps, self.config.signaling,
+                                           self.config.signal_phases, self.config.history_horizon)
+            phase_gains = signal_outputs.get("phase_transcription_gain")
+            if phase_gains is None:
+                birth = birth * signal_outputs["transcription_gain"]
         decay = F.softplus(self.decay_map(state))[0]
         mobile_decay = F.softplus(self.mobile_decay_map(state))[0]
         release = F.softplus(self.release_map(state))[0]
@@ -302,7 +331,9 @@ class VirtualHETranscriptome(nn.Module):
         resident, mobile, lifecycle_pools = self._compartment_pools(
             birth, decay, mobile_decay, release, fields["polarity"],
             fields["permeability"], tissue, pixel_size_um,
-            mode in {"history", "joint"}, lifecycle_rates)
+            mode in {"history", "joint"}, lifecycle_rates, phase_gains)
+        if phase_gains is not None:
+            birth = birth * signal_outputs["transcription_gain"].repeat_interleave(self.config.kinetic_classes, dim=0)
         source_units = fields["source_density"] * pixel_size_um**2
         resident, mobile = resident * source_units, mobile * source_units
         directional = resident + mobile

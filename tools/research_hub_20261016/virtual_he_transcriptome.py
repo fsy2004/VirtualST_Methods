@@ -261,7 +261,7 @@ class VirtualHETranscriptome(nn.Module):
                 tissue_policy: str = "observed", optical_density_threshold: float = .05,
                 counts_only: bool = True, territories: Tensor | None = None,
                 trace_birth_phases: bool = False, burst_reference: str | None = None,
-                physical_shape: Tensor | None = None):
+                physical_shape: Tensor | None = None, pool_readout: bool = False):
         """H-only convenience API; masks describe capture geometry, never RNA.
 
         If tissue is omitted, 'observed' uses the entire image field. The 'od'
@@ -271,6 +271,9 @@ class VirtualHETranscriptome(nn.Module):
         trace_birth_phases returns nonnegative counts [phase,spot,gene] from
         the full shared allocation. Phase edges use normalized history time.
         Steady models use one tag per existing integration step.
+        pool_readout adds five captured components: common visible resident,
+        fixed-drive free and deposited, then burst-drive free and deposited.
+        Transit loss has already been removed from the four mobile components.
         burst_reference="matched_mean" compares with the same mean birth and
         capacity. "matched_capacity" reports a diagnostic after matching the
         destination's total accepted supply. Both return signed count contrasts
@@ -286,14 +289,14 @@ class VirtualHETranscriptome(nn.Module):
         return self(image, tissue, spot_masks, pixel_size_um, capture_efficiency,
                     mode=mode, gene_indices=gene_indices, counts_only=counts_only, territories=territories,
                     trace_birth_phases=trace_birth_phases, burst_reference=burst_reference,
-                    physical_shape=physical_shape)
+                    physical_shape=physical_shape,pool_readout=pool_readout)
 
     def forward(self, image: Tensor, tissue: Tensor, spot_masks: Tensor,
                 pixel_size_um: float, capture_efficiency: float = 1.,
                 mode: str | None = None, gene_indices=None,
                 counts_only: bool = False, territories: Tensor | None = None,
                 trace_birth_phases: bool = False, burst_reference: str | None = None,
-                physical_shape: Tensor | None = None) -> dict[str, Tensor]:
+                physical_shape: Tensor | None = None, pool_readout: bool = False) -> dict[str, Tensor]:
         """Predict native counts; query masks/genes never alter molecular context.
 
         Modes share weights: local; history; localization; joint. These are
@@ -443,7 +446,8 @@ class VirtualHETranscriptome(nn.Module):
                     capacity_density, tissue.bool(), pixel_size_um,
                     method=self.config.marginalization, panels=self.config.laplace_panels,
                     diagnostics=marginal_diagnostics, transit_survival=transit_survival,
-                    promoter=promoter,kinetic_classes=self.config.kinetic_classes,capture_contrast=variation,reference_kind=burst_reference)
+                    promoter=promoter,kinetic_classes=self.config.kinetic_classes,capture_contrast=variation,
+                    reference_kind=burst_reference,pool_readout=pool_readout)
                 routed = {key: value + (mean_resident if key in {"field","retained"} else 0)
                           for key, value in routed.items()}
             else:
@@ -461,13 +465,18 @@ class VirtualHETranscriptome(nn.Module):
                             mobile[index], torch.ones_like(mobile[index]), routing_offsets,
                             sign * fields["polarity"], fields["permeability"],
                             capacity_density, tissue.bool(), pixel_size_um, transit_survival=transit_survival)
+                        if pool_readout:
+                            pools=torch.stack((transported["retained"],transported["deposited"])*2)
+                            key="surviving_mobile_fields"
+                            marginal_diagnostics[key]=marginal_diagnostics.get(key,0.)+orientation_weights[index]*pools
                     else:
                         diagnostic = {}
                         transported = route_territory_mass(mobile,territories,tissue.new_full((len(ids),),index),
                             routing_offsets,fields["polarity"],fields["permeability"],capacity_density,
                             tissue.bool(),pixel_size_um,panels=self.config.laplace_panels,
                             diagnostics=diagnostic,transit_survival=transit_survival,
-                            promoter=promoter,kinetic_classes=self.config.kinetic_classes,capture_contrast=variation,reference_kind=burst_reference)
+                            promoter=promoter,kinetic_classes=self.config.kinetic_classes,capture_contrast=variation,
+                            reference_kind=burst_reference,pool_readout=pool_readout)
                         for key,value in diagnostic.items():
                             marginal_diagnostics[key] = marginal_diagnostics.get(key,0.) + orientation_weights[index]*value
                     hypotheses.append({"field": resident[index] + transported["field"],
@@ -537,6 +546,20 @@ class VirtualHETranscriptome(nn.Module):
                 control_counts = control_counts.detach()
             result["burst_contrast_counts"],result["burst_contrast_lower"],result["burst_contrast_upper"] = native.unbind(0)
             result["burst_reference_counts"] = control_counts
+        if pool_readout:
+            pools = marginal_diagnostics.pop("surviving_mobile_fields",None)
+            if pools is None:
+                untransported=(mixture_weights*mobile).sum(0)
+                pools=torch.stack((untransported,torch.zeros_like(untransported))*2)
+            elif resolve_cohorts:
+                pools=pools.unflatten(1,tracer_shape).sum(1)
+            resident_field=(mixture_weights*resident).sum(0)
+            pools=torch.cat((resident_field[None],pools))
+            if dense_capture:
+                projected=torch.einsum("shw,kphw->ksp",spot_masks,pools)
+            else:
+                projected=spot_masks.project(pools.flatten(0,1)).unflatten(1,pools.shape[:2]).transpose(0,1)
+            result["pool_counts"]=capture_efficiency*(projected@composition)
         result.update(marginal_diagnostics)
         if promoter is not None:
             result["promoter_on_probability"] = promoter.on_probability

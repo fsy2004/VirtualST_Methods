@@ -141,6 +141,8 @@ class PartitionedCounts:
     burst_totals: Tensor | None = None
     compartment_fields: Tensor | None = None
     contact_fields: Tensor | None = None
+    protected_atoms: Tensor | None = None
+    eligible_atoms: Tensor | None = None
 
     def mix(self,endpoints):
         return torch.lerp(self.mean,self.burst,endpoints.to(self.mean).reshape(2,1,1)).sum(0)
@@ -148,11 +150,36 @@ class PartitionedCounts:
     def balanced_fields(self):
         return _balanced_atoms(self.mean,self.burst,self.mean_totals,self.burst_totals,self.image_context)
 
+    def molecular_atoms(self,strict=False):
+        atoms=self.protected_atoms+self.eligible_atoms
+        return torch.cat((atoms[:3],atoms[-1:])) if strict and len(atoms)==6 else atoms
+
+
+def pool_balancing(regions, mean_pools, burst_pools, arrival_availability, contact_length_um):
+    """Project protected and eligible pools independently at the same physical interface."""
+    n=len(regions.spot)
+    def classify(pools):
+        resident,free,arrived=pools.unbind(0)
+        return resident+(1-arrival_availability)*arrived,free+arrival_availability*arrived
+    protected_mean,eligible_mean=classify(mean_pools)
+    protected_burst,eligible_burst=classify(burst_pools)
+    def atoms(m,b,interfaces):
+        values=_balanced_atoms(m[:,:n],b[:,:n],m[:,n:],b[:,n:],
+                              regions.context,regions.region,interfaces,contact_length_um)
+        return regions.collapse(values)
+    protected=atoms(protected_mean,protected_burst,None)
+    eligible=atoms(eligible_mean,eligible_burst,None)
+    if regions.interfaces is not None:
+        transferred=atoms(eligible_mean,eligible_burst,regions.interfaces)
+        protected=torch.cat((protected[:3],protected[1:3],protected[-1:]))
+        eligible=torch.cat((eligible[:3],transferred[1:3],eligible[-1:]))
+    return protected,eligible
+
 
 def spatial_columns(mean,burst,image,capture,spacing,tissue=None,efficiency=1.,
                     territories=None,gene_indices=None,include_total=False,
                     compartment_balance=False,budget_regions=None,budget_region_source="auto",
-                    contact_length_um=None):
+                    contact_length_um=None,arrival_availability=None):
     # The fitted reference defines one coordinate for both arms. This extra
     # histology-only pass avoids re-running the molecular dynamics per partition.
     base=mean.core
@@ -182,8 +209,17 @@ def spatial_columns(mean,burst,image,capture,spacing,tissue=None,efficiency=1.,
     else:
         packed,spots=partition_capture(capture,local,include_total)
     args=(image,packed,spacing,tissue,efficiency,territories,gene_indices)
-    low_high_mean=mean(*args).unflatten(0,(2,spots))
-    low_high_burst=burst(*args).unflatten(0,(2,spots))
+    protected=eligible=None
+    if arrival_availability is None:
+        low_high_mean=mean(*args).unflatten(0,(2,spots))
+        low_high_burst=burst(*args).unflatten(0,(2,spots))
+    else:
+        mean_pools=mean.predict_pools(*args).unflatten(1,(2,spots))
+        burst_pools=burst.predict_pools(*args).unflatten(1,(2,spots))
+        low_high_mean=mean_pools.sum(0)
+        low_high_burst=burst_pools.sum(0)
+        protected,eligible=pool_balancing(regions,mean_pools,burst_pools,
+                                          arrival_availability,contact_length_um)
     if compartment_balance:
         end=len(regions.spot)
         mr,br=low_high_mean[:,:end],low_high_burst[:,:end]
@@ -196,7 +232,7 @@ def spatial_columns(mean,burst,image,capture,spacing,tissue=None,efficiency=1.,
                                                      regions.interfaces,contact_length_um))
             contact=torch.cat((strict[:3],relaxed[1:3],strict[3:]))
         return PartitionedCounts(regions.collapse(mr),regions.collapse(br),image_context,
-                                 mt.sum(1),bt.sum(1),strict,contact)
+                                 mt.sum(1),bt.sum(1),strict,contact,protected,eligible)
     if include_total:
         return PartitionedCounts(low_high_mean[:,:-1],low_high_burst[:,:-1],image_context,
                                  low_high_mean[:,-1],low_high_burst[:,-1])
@@ -234,6 +270,12 @@ def spatial_section(group, columns, observed_counts, observed_mask):
         directions=(fields[1:]-fields[:1])[:,mask].T
         block=torch.cat((directions,residual[:,None]),1).detach().cpu().numpy()
         stats["contact_qr"]=np.linalg.qr(block,mode="r").tolist()
+    if columns.protected_atoms is not None:
+        for name,atoms in (("pool_strict_qr",columns.molecular_atoms(strict=True)),
+                           ("mobile_contact_qr",columns.molecular_atoms())):
+            directions=(atoms[1:].double()-atoms[:1].double())[:,mask].T
+            block=torch.cat((directions,residual[:,None]),1).detach().cpu().numpy()
+            stats[name]=np.linalg.qr(block,mode="r").tolist()
     return stats
 
 
@@ -316,7 +358,8 @@ def fit_balanced_gate(sections, shrinkage=0., kind="mass_balanced_spatial"):
     if not counts or shrinkage<0:
         raise ValueError("A balanced gate needs observed held-group entries and nonnegative shrinkage")
     factor={"mass_balanced_spatial":"balanced_qr","compartment_balanced_spatial":"compartment_qr",
-            "contact_balanced_spatial":"contact_qr"}[kind]
+            "contact_balanced_spatial":"contact_qr","pool_strict_spatial":"pool_strict_qr",
+            "mobile_contact_spatial":"mobile_contact_qr"}[kind]
     rows=[(s["group"],np.asarray(s[factor],dtype=float)) for s in sections if s["entries"]]
     system=np.vstack([r/np.sqrt(len(counts)*counts[g]) for g,r in rows])
     # m is the affine origin. The final corner is always the unmodified burst arm.

@@ -12,7 +12,9 @@ from tools.research_hub_20261016.virtual_he_profile import (
 from tools.research_hub_20261016.virtual_he_spatial_gate import (
     spatial_columns, spatial_section, fit_spatial_gate, fit_balanced_gate)
 
-REGIONAL_GATES={"compartment_balanced_spatial","contact_balanced_spatial"}
+POOL_GATES={"pool_strict_spatial","mobile_contact_spatial"}
+CONTACT_GATES={"contact_balanced_spatial","mobile_contact_spatial"}
+REGIONAL_GATES=CONTACT_GATES|POOL_GATES|{"compartment_balanced_spatial"}
 BALANCED_GATES=REGIONAL_GATES|{"mass_balanced_spatial"}
 SPATIAL_GATES=BALANCED_GATES|{"spatial_program_diversity"}
 
@@ -147,8 +149,10 @@ class CrossfitNativePredictor(nn.Module):
             parts=spatial_columns(self.mean,self.burst,*args,include_total=True,
                                   compartment_balance=regional,budget_regions=budget_regions,
                                   budget_region_source=self.fit_ancestry.get("budget_region_source","auto"),
-                                  contact_length_um=self.fit_ancestry.get("contact_length_um"))
-            atoms=(parts.contact_fields if kind=="contact_balanced_spatial" else
+                                  contact_length_um=self.fit_ancestry.get("contact_length_um"),
+                                  arrival_availability=self.fit_ancestry.get("arrival_availability"))
+            atoms=(parts.molecular_atoms(strict=kind=="pool_strict_spatial") if kind in POOL_GATES else
+                   parts.contact_fields if kind=="contact_balanced_spatial" else
                    parts.compartment_fields if regional else parts.balanced_fields())
             return torch.einsum("k,ksg->sg",self.endpoints,atoms)
         if bool((self.endpoints==0).all()):
@@ -163,9 +167,29 @@ class CrossfitNativePredictor(nn.Module):
 
     predict=forward
 
+    def predict_availability(self,image,spot_masks,pixel_size_um,tissue=None,capture_efficiency=1.,
+                             territories=None,gene_indices=None,budget_regions=None):
+        """Return the two nonnegative terms of the selected molecular gate [2,spots,genes]."""
+        ancestry=self.fit_ancestry or {}
+        if ancestry.get("kind") not in POOL_GATES:
+            raise ValueError("Availability readout needs a pool-resolved predictor")
+        if self.endpoints[0].item()==1. or self.endpoints[-1].item()==1.:
+            arm=self.mean if self.endpoints[0].item()==1. else self.burst
+            resident,free,arrived=arm.predict_pools(image,spot_masks,pixel_size_um,tissue,capture_efficiency,
+                                                  territories,gene_indices)
+            fraction=ancestry["arrival_availability"]
+            return torch.stack((resident+(1-fraction)*arrived,free+fraction*arrived))
+        parts=spatial_columns(self.mean,self.burst,image,spot_masks,pixel_size_um,tissue,capture_efficiency,
+            territories,gene_indices,compartment_balance=True,budget_regions=budget_regions,
+            budget_region_source=ancestry["budget_region_source"],contact_length_um=ancestry.get("contact_length_um"),
+            arrival_availability=ancestry["arrival_availability"])
+        return torch.stack([torch.einsum("k,ksg->sg",self.endpoints,atoms) for atoms in
+                            (parts.protected_atoms,parts.eligible_atoms)])
+
 
 def fit_crossfit_gate(specimens, core_factory, *, gene_ids, folds=None,
-                      kind="uniform", shrinkage=0., profile_options=None,contact_length_um=1.):
+                      kind="uniform", shrinkage=0., profile_options=None,contact_length_um=1.,
+                      arrival_availability=1.):
     """Refit upstream state and both candidate models using only each fold's fitting rows.
 
     Factory receives fitting specimens and declares the ancestry of all target-
@@ -177,8 +201,10 @@ def fit_crossfit_gate(specimens, core_factory, *, gene_ids, folds=None,
     if kind not in {"uniform","program_diversity"}|SPATIAL_GATES or shrinkage<0:
         raise ValueError("Gate needs a declared basis and nonnegative shrinkage")
     budget_source=None
-    if kind=="contact_balanced_spatial" and not (np.isfinite(contact_length_um) and contact_length_um>=0):
+    if kind in CONTACT_GATES and not (np.isfinite(contact_length_um) and contact_length_um>=0):
         raise ValueError("Contact reach must be finite and nonnegative")
+    if kind in POOL_GATES and not 0<=arrival_availability<=1:
+        raise ValueError("Post-deposition availability must be a fraction in [0,1]")
     if kind in REGIONAL_GATES:
         rules={"explicit" if s.get("budget_regions") is not None else
                "territory" if s.get("territories") is not None else "tissue" for s in specimens}
@@ -224,7 +250,8 @@ def fit_crossfit_gate(specimens, core_factory, *, gene_ids, folds=None,
                     parts=spatial_columns(mean,burst,*args,include_total=kind!="spatial_program_diversity",
                                           compartment_balance=kind in REGIONAL_GATES,
                                           budget_regions=s.get("budget_regions"),budget_region_source=budget_source,
-                                          contact_length_um=contact_length_um if kind=="contact_balanced_spatial" else None)
+                                          contact_length_um=contact_length_um if kind in CONTACT_GATES else None,
+                                          arrival_availability=arrival_availability if kind in POOL_GATES else None)
                     moments.append(spatial_section(s["group_id"],parts,s["counts"],s["observed_mask"]))
                 else:
                     m,h=mean.predict_with_context(*args)
@@ -238,8 +265,10 @@ def fit_crossfit_gate(specimens, core_factory, *, gene_ids, folds=None,
             controls.append("spatial_program_diversity")
         if kind in REGIONAL_GATES:
             controls.append("mass_balanced_spatial")
-        if kind=="contact_balanced_spatial":
+        if kind in CONTACT_GATES or kind in POOL_GATES:
             controls.append("compartment_balanced_spatial")
+        if kind=="mobile_contact_spatial":
+            controls.extend(("contact_balanced_spatial","pool_strict_spatial"))
         gate["same_held_rows_controls"]={basis:fit_gate_moments(moments,basis,shrinkage)
                                           for basis in controls}
     mean,burst,final=train(specimens)
@@ -250,8 +279,10 @@ def fit_crossfit_gate(specimens, core_factory, *, gene_ids, folds=None,
                   final_initializer_groups=final["upstream_groups"],kind=kind,shrinkage=shrinkage)
     if budget_source is not None:
         ancestry["budget_region_source"]=budget_source
-    if kind=="contact_balanced_spatial":
+    if kind in CONTACT_GATES:
         ancestry["contact_length_um"]=float(contact_length_um)
+    if kind in POOL_GATES:
+        ancestry["arrival_availability"]=float(arrival_availability)
     model=CrossfitNativePredictor(mean,burst,gate["coefficients"],ancestry).eval()
     return model,dict(folds=records,final_fit=final,gate=gate,sections=moments)
 

@@ -8506,6 +8506,22 @@
           "sha256": "1df4662fcefc50be90b58518785302dc8c734acbecc97232a67b9083e23f8df0",
           "reader": "V059",
           "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/PacketCurlTransport.lean",
+          "blob": "7d96c0f4c566e5d21059efb3018201dfbef1bd78",
+          "bytes": 3390,
+          "sha256": "b6d0e4d987226f6235819f5d43105c2dbf43277a358d091a000bb5dbf45e7b39",
+          "reader": "V059",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
+        },
+        {
+          "path": "Euler/ReversedVorticityTransport.lean",
+          "blob": "f8de8e763fd4143fd665e8e7c68577dc38dc9a99",
+          "bytes": 2297,
+          "sha256": "5da3ae993c92622861c6b82013b0b8512e54bbf58d869ca66d23759f74b90793",
+          "reader": "V059",
+          "read_status": "FULL_TEXT_READ_NO_EXECUTION"
         }
       ],
       "execution": "NONE",
@@ -8558,8 +8574,8 @@
       ],
       "next": "Continue pinned Euler formal source dependencies, refresh their import frontier, and integrate relative-error geometry into the whole H-only molecular response learner; complete remaining requested originals before new model experiments.",
       "formal_code_intake": "work\\research_hub_20261016\\nov08_deep\\openai_navier\\code_intake.json",
-      "formal_code_acquired_count": 135,
-      "formal_dependency_status": "OPEN. 135 full pinned files, 257 unread direct in-repository dependencies. Mathlib and transitive closure remain separate.",
+      "formal_code_acquired_count": 137,
+      "formal_dependency_status": "OPEN. 137 full pinned files and 258 unread direct in-repository dependencies.",
       "formal_code_partial": [],
       "dependency_frontier": "work\\research_hub_20261016\\nov08_deep\\openai_navier\\code_dependency_frontier.json",
       "euler_paper": {
@@ -8742,6 +8758,14 @@
         "status": "Full text read, blob hashes checked on pinned commit, no Lean execution",
         "operation": "Localizing a quantity exchanges transport for differences of the spatial weight. Our discrete capture/mixture product identity exposes when a local gate changes whole-tissue gene totals and motivates measuring the local contrast outside the whole-image gate span.",
         "new_direct_unread": 257
+      },
+      "v059_trajectory_read": {
+        "paths": [
+          "Euler/PacketCurlTransport.lean",
+          "Euler/ReversedVorticityTransport.lean"
+        ],
+        "status": "Complete text and pinned blob checks; no Lean execution",
+        "observations": "Forward persistence of zero curl along a true particle path uses symmetric initial strain and the frame Wronskian. The reverse-time result uses agreement of the modified velocity along the path. These are statements about those Euler hypotheses; no RNA conservation result follows from them."
       }
     },
     {
@@ -9945,7 +9969,7 @@
     }
   ],
   "completion": "NOT_COMPLETE",
-  "next": "Continue original theory/company learning and 257 direct Euler/Navier dependencies from 135 read files. Integrate spatial localization and molecular risk geometry before real fitting.",
+  "next": "Continue original theory/company learning and 258 direct Euler/Navier dependencies from 137 read files. Continue molecular prediction construction before real fitting.",
   "experiments": "NEW_MODEL_EXPERIMENTS_DEFERRED",
   "continuation_owner": "V058",
   "inherited_supplement": "work/research_hub_20261016/hub048_postcheckpoint_reading.json"

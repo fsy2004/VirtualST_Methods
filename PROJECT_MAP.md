@@ -4,6 +4,7 @@
 
 | Location | Purpose and boundary | Status |
 |---|---|---|
+| `literature/direction_discovery_20261103/mobile_budget_20261118.md`, `tests/test_virtual_he_mobile_budget.py` | Pool-resolved native counts and mobile-eligible interface exchange | `manifests/mobile_budget_construction_20261118.json` |
 | `tools/research_hub_20261016/virtual_he_interfaces.py`, `literature/direction_discovery_20261103/interface_budget_20261118.md` | Finite per-gene exchange on physical H contacts | `manifests/contact_exchange_construction_20261118.json` |
 | `tools/research_hub_20261016/virtual_he_spatial_gate.py`, `literature/direction_discovery_20261103/spatial_gate_20261118.md` | Spatial molecular-field mixtures and whole-grid or connected-compartment gene budgets | `manifests/spatial_gate_construction_20261118.json`, `manifests/compartment_budget_construction_20261118.json` |
 | `tools/research_hub_20261016/virtual_he_crossfit_gate.py`, `literature/direction_discovery_20261103/crossfit_gate_20261118.md` | Group-held-out learning, H-only deployment and source-shift evidence | `manifests/crossfit_gate_construction_20261118.json` |

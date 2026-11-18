@@ -252,6 +252,17 @@ class ProfiledNativePredictor(nn.Module):
 
     predict = forward
 
+    def predict_pools(self,image,spot_masks,pixel_size_um,tissue=None,capture_efficiency=1.,
+                      territories=None,gene_indices=None):
+        """[3,spots,genes]: visible resident, surviving origin-mobile, deposited."""
+        out=self.core.predict(image,spot_masks,pixel_size_um,tissue=tissue,
+            capture_efficiency=capture_efficiency,territories=territories,mode=self.mode,
+            gene_indices=gene_indices,physical_shape=self.physical_shape,pool_readout=True)
+        resident,mean_free,mean_deposit,burst_free,burst_deposit=out["pool_counts"].unbind(0)
+        return torch.stack((self.weights.sum()*resident,
+                            self.weights[0]*mean_free+self.weights[1]*burst_free,
+                            self.weights[0]*mean_deposit+self.weights[1]*burst_deposit))
+
     def predict_with_context(self, image, spot_masks, pixel_size_um, tissue=None,
                              capture_efficiency=1., territories=None, gene_indices=None):
         mean,burst,context=_native_pair(self.core,self.physical_shape,image,spot_masks,pixel_size_um,

@@ -82,3 +82,5 @@ The current budget operator acts on all visible counts of a gene. Resolve the
 resident and surviving mobile fields in each profiled arm, constrain contact
 exchange to the eligible mobile part, and test equal total expression with
 different mobile pools against the present total-budget control.
+
+[Mobile-eligible budgets](mobile_budget_20261118.md) implements this molecular extension.

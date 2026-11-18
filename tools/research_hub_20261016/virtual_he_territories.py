@@ -95,7 +95,8 @@ def route_territory_mass(mobile: Tensor, territories: Tensor, probability: Tenso
                          capacity_density: Tensor, tissue: Tensor,
                          pixel_size_um: float, *, method="exact", panels=128,
                          diagnostics=None, transit_survival=None, promoter=None,
-                         kinetic_classes=1, capture_contrast=None, reference_kind=None) -> dict[str, Tensor]:
+                         kinetic_classes=1, capture_contrast=None, reference_kind=None,
+                         pool_readout=False) -> dict[str, Tensor]:
     """Route sign-specific [2,P,H,W] mobile pools with exact source refunds.
 
     territories is a fixed H-derived integer HW partition, IDs 0..T-1, including
@@ -146,6 +147,8 @@ def route_territory_mass(mobile: Tensor, territories: Tensor, probability: Tenso
     accepted, errors, start = [], [], 0
     if capture_contrast is not None:
         mean_edges, mean_errors, burst_errors = [], [], []
+    if pool_readout:
+        fixed_accepted=[]
     for size in sizes.tolist():
         stop = start + size
         args = (q[start:stop],labels[start:stop],signs[start:stop],probability,
@@ -159,13 +162,16 @@ def route_territory_mass(mobile: Tensor, territories: Tensor, probability: Tenso
                     promoter,panels)
             accepted.append(lower)
             errors.append((upper-lower).sum())
+            if pool_readout or capture_contrast is not None:
+                if pool_readout or reference_kind!="matched_capacity":
+                    mean_low,mean_high = fixed_drive_acceptance(*args,panels)
+                if pool_readout:
+                    fixed_accepted.append(mean_low)
             if capture_contrast is not None:
                 if reference_kind == "matched_capacity":
                     def mean_rule(cap):
                         return fixed_drive_acceptance(*args[:-1],cap,panels)
                     mean_low,mean_high = capacity_matched_reference(*args,(lower,upper),mean_rule)
-                else:
-                    mean_low,mean_high = fixed_drive_acceptance(*args,panels)
                 mean_edges.append(mean_low)
                 mean_errors.append(mean_high-mean_low)
                 burst_errors.append(upper-lower)
@@ -191,4 +197,12 @@ def route_territory_mass(mobile: Tensor, territories: Tensor, probability: Tenso
     retained = mean_mobile.flatten().scatter_add(0, src, -a).reshape_as(mean_mobile) - lost
     target = torch.div(src, n, rounding_mode='floor')*n + dst
     deposited = torch.zeros_like(mean_mobile).flatten().scatter_add(0, target, a).reshape_as(mean_mobile)
+    if pool_readout:
+        if promoter is None:
+            fixed_mobile,fixed_deposit=retained,deposited
+        else:
+            accepted_mean=torch.cat(fixed_accepted) if fixed_accepted else q
+            fixed_mobile=mean_mobile.flatten().scatter_add(0,src,-accepted_mean).reshape_as(mean_mobile)-lost
+            fixed_deposit=torch.zeros_like(mean_mobile).flatten().scatter_add(0,target,accepted_mean).reshape_as(mean_mobile)
+        diagnostics["surviving_mobile_fields"]=torch.stack((fixed_mobile,fixed_deposit,retained,deposited))
     return dict(field=retained+deposited, retained=retained, deposited=deposited, lost=lost)

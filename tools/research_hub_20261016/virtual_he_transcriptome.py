@@ -169,17 +169,22 @@ class VirtualHETranscriptome(nn.Module):
     def _compartment_pools(self, birth: Tensor, resident_decay: Tensor,
                            mobile_decay: Tensor, release: Tensor, polarity: Tensor,
                            permeability: Tensor, tissue: Tensor, pixel_size_um: float,
-                           use_history: bool, lifecycle_rates=None, phase_gains=None):
+                           use_history: bool, lifecycle_rates=None, phase_gains=None,
+                           trace_birth_phases=False):
         """Return visible resident/mobile and optional [2,4,P,H,W] lifecycle."""
         cfg = self.config
         # Use the same integration resolution in operation-removal modes.
         steps = max(cfg.history_steps, math.ceil(cfg.history_distance_um /
                     (pixel_size_um * cfg.history_max_step_pixels)))
-        phases = 1 if phase_gains is None else len(phase_gains)
+        phases = len(phase_gains) if phase_gains is not None else (steps if trace_birth_phases else 1)
         steps_per_phase = math.ceil(steps / phases)
         steps = phases * steps_per_phase
-        def advance(pools, values):
+        if trace_birth_phases:
+            labels = torch.arange(phases,device=birth.device).reshape(-1,1,1,1)
+        def advance(pools, values, phase):
             source, dr, dm, k = values[:4]
+            if trace_birth_phases:
+                source = source * (labels == phase)
             if lifecycle_rates is None:
                 r,m = resident_mobile_step(*pools, source, dr, dm, k, cfg.history_horizon / steps)
                 return torch.stack((r,m))
@@ -193,7 +198,8 @@ class VirtualHETranscriptome(nn.Module):
             # is sampled. Interpolating the two factors separately changes RNA.
             phased_birth = base_values[0] * phase_gains.repeat_interleave(cfg.kinetic_classes, dim=1)
         def initial():
-            return birth.new_zeros((2 if lifecycle_rates is None else 4, *birth.shape))
+            tracer_axis = (phases,) if trace_birth_phases else ()
+            return birth.new_zeros((2 if lifecycle_rates is None else 4, *tracer_axis, *birth.shape))
         def readout(pools):
             if lifecycle_rates is None:
                 return pools[:,0], pools[:,1], None
@@ -203,7 +209,7 @@ class VirtualHETranscriptome(nn.Module):
             pools = initial()
             for index in range(steps):
                 local = values if phase_gains is None else (phased_birth[index // steps_per_phase], *values[1:])
-                pools = advance(pools, local)
+                pools = advance(pools, local, index // steps_per_phase)
             return readout(torch.stack((pools,pools)))
         h, w = tissue.shape
         y, x = torch.meshgrid(torch.arange(h, device=birth.device, dtype=birth.dtype),
@@ -232,8 +238,8 @@ class VirtualHETranscriptome(nn.Module):
                 coefficients.append(sampled)
                 position = endpoint
             pools = initial()
-            for coefficients_step in reversed(coefficients):
-                pools = advance(pools, coefficients_step)
+            for index, coefficients_step in enumerate(reversed(coefficients)):
+                pools = advance(pools, coefficients_step, index // steps_per_phase)
             pool_out.append(pools)
         return readout(torch.stack(pool_out))
 
@@ -241,13 +247,17 @@ class VirtualHETranscriptome(nn.Module):
                 tissue: Tensor | None = None, capture_efficiency: float = 1.,
                 mode: str | None = None, gene_indices=None,
                 tissue_policy: str = "observed", optical_density_threshold: float = .05,
-                counts_only: bool = True, territories: Tensor | None = None):
+                counts_only: bool = True, territories: Tensor | None = None,
+                trace_birth_phases: bool = False):
         """H-only convenience API; masks describe capture geometry, never RNA.
 
         If tissue is omitted, 'observed' uses the entire image field. The 'od'
         option uses mean optical density > threshold on [0,1] RGB, a declared
         operational stain/background rule. This rule is not cell segmentation.
         An explicit tissue support supersedes the automatic policy.
+        trace_birth_phases returns nonnegative counts [phase,spot,gene] from
+        the full shared allocation. Phase edges use normalized history time.
+        Steady models use one tag per existing integration step.
         """
         if tissue is None:
             if tissue_policy == "observed":
@@ -257,12 +267,14 @@ class VirtualHETranscriptome(nn.Module):
             else:
                 raise ValueError("tissue_policy must be observed or od")
         return self(image, tissue, spot_masks, pixel_size_um, capture_efficiency,
-                    mode=mode, gene_indices=gene_indices, counts_only=counts_only, territories=territories)
+                    mode=mode, gene_indices=gene_indices, counts_only=counts_only, territories=territories,
+                    trace_birth_phases=trace_birth_phases)
 
     def forward(self, image: Tensor, tissue: Tensor, spot_masks: Tensor,
                 pixel_size_um: float, capture_efficiency: float = 1.,
                 mode: str | None = None, gene_indices=None,
-                counts_only: bool = False, territories: Tensor | None = None) -> dict[str, Tensor]:
+                counts_only: bool = False, territories: Tensor | None = None,
+                trace_birth_phases: bool = False) -> dict[str, Tensor]:
         """Predict native counts; query masks/genes never alter molecular context.
 
         Modes share weights: local; history; localization; joint. These are
@@ -331,10 +343,18 @@ class VirtualHETranscriptome(nn.Module):
         resident, mobile, lifecycle_pools = self._compartment_pools(
             birth, decay, mobile_decay, release, fields["polarity"],
             fields["permeability"], tissue, pixel_size_um,
-            mode in {"history", "joint"}, lifecycle_rates, phase_gains)
+            mode in {"history", "joint"}, lifecycle_rates, phase_gains, trace_birth_phases)
         if phase_gains is not None:
             birth = birth * signal_outputs["transcription_gain"].repeat_interleave(self.config.kinetic_classes, dim=0)
         source_units = fields["source_density"] * pixel_size_um**2
+        if trace_birth_phases:
+            # Give each birth cohort its own tracer channel. The destination
+            # acceptance factor is computed once from demand across all labels.
+            n_phases, n_channels = mobile.shape[1:3]
+            resident = resident.flatten(1,2)
+            mobile = mobile.flatten(1,2)
+            if lifecycle_pools is not None:
+                lifecycle_pools = lifecycle_pools.sum(2)
         resident, mobile = resident * source_units, mobile * source_units
         directional = resident + mobile
         budgets = (mixture_weights * directional).sum(0)
@@ -344,6 +364,9 @@ class VirtualHETranscriptome(nn.Module):
         if self.config.transit_speed_um is not None:
             duration = offsets.abs()[:,None,None] * confidence / self.config.transit_speed_um
             transit_survival = torch.exp(-mobile_decay * duration)
+        routing_offsets = offsets.repeat(n_phases) if trace_birth_phases else offsets
+        if trace_birth_phases and transit_survival is not None:
+            transit_survival = transit_survival.repeat(n_phases,1,1)
         territory_probability = None
         marginal_diagnostics = {}
         if self.config.orientation_scope == "territory":
@@ -363,7 +386,7 @@ class VirtualHETranscriptome(nn.Module):
             mean_resident = (1-pixel_weight)*resident[0] + pixel_weight*resident[1]
             if mode in {"localization", "joint"}:
                 routed = route_territory_mass(mobile, territories, territory_probability,
-                    offsets, fields["polarity"], fields["permeability"],
+                    routing_offsets, fields["polarity"], fields["permeability"],
                     capacity_density, tissue.bool(), pixel_size_um,
                     method=self.config.marginalization, panels=self.config.laplace_panels,
                     diagnostics=marginal_diagnostics, transit_survival=transit_survival)
@@ -380,7 +403,7 @@ class VirtualHETranscriptome(nn.Module):
             for index, sign in enumerate((-1., 1.)):
                 if mode in {"localization", "joint"}:
                     transported = route_program_mass(
-                        mobile[index], torch.ones_like(mobile[index]), offsets,
+                        mobile[index], torch.ones_like(mobile[index]), routing_offsets,
                         sign * fields["polarity"], fields["permeability"],
                         capacity_density, tissue.bool(), pixel_size_um, transit_survival=transit_survival)
                     hypotheses.append({"field": resident[index] + transported["field"],
@@ -394,6 +417,16 @@ class VirtualHETranscriptome(nn.Module):
             routed = {key: (mixture_weights * torch.stack([value[key] for value in hypotheses])).sum(0)
                       for key in ("field", "retained", "deposited", "lost")}
             hypothesis_fields = torch.stack([value["field"] for value in hypotheses])
+        if trace_birth_phases:
+            tracer_shape = (n_phases,n_channels)
+            phase_fields = routed["field"].unflatten(0,tracer_shape)
+            phase_loss = routed["lost"].unflatten(0,tracer_shape).sum((-2,-1))
+            routed = {key: value.unflatten(0,tracer_shape).sum(0) for key,value in routed.items()}
+            budgets = budgets.unflatten(0,tracer_shape).sum(0)
+            resident = resident.unflatten(1,tracer_shape).sum(1)
+            mobile = mobile.unflatten(1,tracer_shape).sum(1)
+            directional = resident+mobile
+            hypothesis_fields = hypothesis_fields.unflatten(1,tracer_shape).sum(1)
         fractions = (mixture_weights * mobile).sum(0) / budgets.clamp_min(torch.finfo(param.dtype).tiny)
         # The full panel normalizer and all program capacity competition precede
         # gene selection. A subset is an exact projection of the same predictor.
@@ -430,6 +463,15 @@ class VirtualHETranscriptome(nn.Module):
             result["kinetic_channel_class"] = torch.arange(self.config.kinetic_classes, device=param.device).repeat(self.config.programs)
         result.update(marginal_diagnostics)
         result.update(signal_outputs)
+        if trace_birth_phases:
+            if dense_capture:
+                captured_phases = torch.einsum("shw,tphw->tsp", spot_masks, phase_fields)
+            else:
+                captured_phases = spot_masks.project(phase_fields.flatten(0,1)).unflatten(1,tracer_shape).transpose(0,1)
+            result["birth_phase_counts"] = capture_efficiency * (captured_phases @ composition)
+            result["birth_phase_transport_loss"] = phase_loss
+            result["birth_phase_edges"] = torch.linspace(0, self.config.history_horizon, n_phases+1,
+                                                         device=param.device,dtype=param.dtype)
         if lifecycle_pools is not None:
             result["lifecycle_pools"] = lifecycle_pools * source_units
         if territory_probability is not None:

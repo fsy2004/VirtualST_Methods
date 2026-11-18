@@ -736,3 +736,46 @@ the implicit derivative is 0.853553; the old absolute-value subgradient gave
 The focused suite passed 22 tests, including chronological path sampling,
 positive/negative-order contrasts, gradients and predictor persistence.
 [Numerical receipt](../../manifests/receptor_history_construction_20261118.json)
+
+## Tracing mature counts to RNA birth time (PLAN 21.71)
+
+`model.predict(..., trace_birth_phases=True)` adds a passive label at birth.
+The four compartment transitions, decay, mobility and transit loss apply the
+same coefficients to all birth cohorts. Directional mobile pools retain their
+labels throughout a single shared capacity allocation. After averaging the
+orientation hypotheses and projecting onto physical capture windows, the result
+contains `birth_phase_counts[phase,spot,gene]` and normalized time edges.
+Phase-specific transit loss is also available by kinetic channel. Default
+inference retains its original state size. Opt-in tracing multiplies spatial
+pool and routing channel work by the number of phases. Count-only tracing uses
+the same program-to-gene projection after capture.
+
+For the same image and predictor, summing cohorts commutes with linear kinetics
+and capture. A nonlinear destination accepts each edge in proportion to its
+request using the total demand from every birth cohort. Because the acceptance
+coefficient is common, summing the tagged accepted amounts returns the original
+accepted amount. At each destination this holds inside each orientation
+configuration, hence also after exact or Laplace averaging. Under Laplace
+averaging all labels share the constructed quadrature rule. Sparse capture, gene
+subsets and gradients of the summed prediction were checked against the untagged
+predictor. An independent one-pixel decay calculation checked the individual
+phase values. Steady models use the existing integration grid for the tags.
+
+The transferable operation is source tagging from atmospheric transport.
+Wind et al., GMD 2020, Section 2, defines and advances local source fractions
+through split operators. We carry birth-time-specific molecule amounts through
+compartments and a common nonlinear acceptance decision. With two unit requests
+and one unit of capacity, each birth cohort contributes 1/3 to the target.
+Removing either request changes the target by 1/6 because the other can then
+occupy more capacity. This quantifies the distinction between tracking an origin
+and changing production. Reading covered the source-fraction definition and
+method narrative, with no author code execution.
+[Original source-tagging method](https://gmd.copernicus.org/articles/13/1623/2020/)
+
+In the fast-adaptation witness (rates 8 and 8), early and late pulses give
+terminal occupancy 0.313468 and 0.566297. The respective mature RNA due to
+first-half birth is 0.627881 and 0.326413. The second-half contributions are
+0.214014 and 0.397209. Earlier production contributes an additional 0.301468
+to final counts, overcoming a 0.183195 reduction from later production.
+The net difference is 0.118273 in these constructed units.
+[Birth-phase receipt](../../manifests/birth_phase_construction_20261118.json)

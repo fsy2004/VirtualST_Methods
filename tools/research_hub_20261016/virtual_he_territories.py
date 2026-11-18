@@ -9,6 +9,8 @@ from itertools import product
 import torch
 from torch import Tensor
 from tools.research_hub_20261016.virtual_he_transport import _path_bottleneck
+from tools.research_hub_20261016.virtual_he_bursts import (
+    burst_acceptance, capacity_matched_reference, fixed_drive_acceptance)
 
 
 def laplace_acceptance(request: Tensor, territory: Tensor, sign: Tensor,
@@ -92,7 +94,8 @@ def route_territory_mass(mobile: Tensor, territories: Tensor, probability: Tenso
                          offsets_um: Tensor, polarity: Tensor, permeability: Tensor,
                          capacity_density: Tensor, tissue: Tensor,
                          pixel_size_um: float, *, method="exact", panels=128,
-                         diagnostics=None, transit_survival=None) -> dict[str, Tensor]:
+                         diagnostics=None, transit_survival=None, promoter=None,
+                         kinetic_classes=1, capture_contrast=None, reference_kind=None) -> dict[str, Tensor]:
     """Route sign-specific [2,P,H,W] mobile pools with exact source refunds.
 
     territories is a fixed H-derived integer HW partition, IDs 0..T-1, including
@@ -141,11 +144,32 @@ def route_territory_mass(mobile: Tensor, territories: Tensor, probability: Tenso
     q, dst, src, labels, signs = [v[order] for v in (q, dst, src, labels, signs)]
     _, sizes = dst.unique_consecutive(return_counts=True)
     accepted, errors, start = [], [], 0
+    if capture_contrast is not None:
+        mean_edges, mean_errors, burst_errors = [], [], []
     for size in sizes.tolist():
         stop = start + size
         args = (q[start:stop],labels[start:stop],signs[start:stop],probability,
                 capacity_density.flatten()[dst[start]]*pixel_size_um**2)
-        if method == "exact":
+        if promoter is not None:
+            # src packs birth phase, program, kinetic class and pixel in this order.
+            group_index = src[start:stop] // (n*kinetic_classes)
+            n_programs = promoter.multiplier.shape[2]
+            lower,upper = burst_acceptance(q[start:stop],labels[start:stop],signs[start:stop],
+                    group_index // n_programs,group_index % n_programs,probability,args[-1],
+                    promoter,panels)
+            accepted.append(lower)
+            errors.append((upper-lower).sum())
+            if capture_contrast is not None:
+                if reference_kind == "matched_capacity":
+                    def mean_rule(cap):
+                        return fixed_drive_acceptance(*args[:-1],cap,panels)
+                    mean_low,mean_high = capacity_matched_reference(*args,(lower,upper),mean_rule)
+                else:
+                    mean_low,mean_high = fixed_drive_acceptance(*args,panels)
+                mean_edges.append(mean_low)
+                mean_errors.append(mean_high-mean_low)
+                burst_errors.append(upper-lower)
+        elif method == "exact":
             accepted.append(marginal_acceptance(*args))
         elif method == "laplace":
             lower,upper = laplace_acceptance(*args,panels=panels)
@@ -156,6 +180,12 @@ def route_territory_mass(mobile: Tensor, territories: Tensor, probability: Tenso
     a = torch.cat(accepted) if accepted else q
     if diagnostics is not None:
         diagnostics['accepted_mass_error_bound'] = torch.stack(errors).sum() if errors else mobile.new_zeros(())
+        if capture_contrast is not None:
+            channels = promoter.multiplier.shape[2]*kinetic_classes
+            def joined(parts):
+                return torch.cat(parts) if parts else q
+            diagnostics["capture_contrast_programs"] = capture_contrast.project(src%n,dst,
+                (src//n)%channels,channels,a-joined(mean_edges),joined(burst_errors),joined(mean_errors))
     p = probability[territories][None]
     mean_mobile = (1-p)*mobile[0] + p*mobile[1]
     retained = mean_mobile.flatten().scatter_add(0, src, -a).reshape_as(mean_mobile) - lost

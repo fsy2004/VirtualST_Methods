@@ -20,6 +20,8 @@ from tools.research_hub_20261016.virtual_he_signaling import HistologySignaling
 from tools.research_hub_20261016.virtual_he_transport import route_program_mass
 from tools.research_hub_20261016.virtual_he_territories import route_territory_mass
 from tools.research_hub_20261016.virtual_he_gene_kinetics import kinetic_factorization, split_birth_and_rates
+from tools.research_hub_20261016.virtual_he_bursts import HistologyPromoters
+from tools.research_hub_20261016.virtual_he_capture import CaptureEdgeVariation
 from tools.research_hub_20261016.virtual_he_compartments import resident_mobile_step, lifecycle_step, tissue_step
 from tools.research_hub_20261016.molecular_localization_20261118 import grouped_masked_count_mse
 
@@ -52,6 +54,8 @@ class VirtualTranscriptomeConfig:
     signal_steps: int = 48
     receptor_history: str = "steady"
     signal_phases: int = 4
+    burst_mode: str = "off"
+    burst_units_per_territory: int = 1
 
 
 def exact_birth_death_step(mass: Tensor, birth: Tensor, decay: Tensor,
@@ -126,6 +130,12 @@ class VirtualHETranscriptome(nn.Module):
         if config.transit_speed_um is not None and config.transit_speed_um <= 0:
             raise ValueError("Transit speed must be positive in um per relative history time")
         self.config = config
+        if config.burst_mode not in {"off","matched_mean","independent","shared","mixture"}:
+            raise ValueError("Unknown promoter coupling")
+        if type(config.burst_units_per_territory) is not int or config.burst_units_per_territory < 1:
+            raise ValueError("Positive integer number of effective promoter units required")
+        if config.burst_mode != "off" and config.marginalization != "laplace":
+            raise ValueError("Promoter path integration requires marginalization='laplace'")
         if config.signaling not in {"direct", "local_receptor", "diffusion_readout", "paracrine",
                                     "shared_receptor", "graph_context"}:
             raise ValueError("Unknown transcription signaling mode")
@@ -165,6 +175,8 @@ class VirtualHETranscriptome(nn.Module):
             self.signaling = HistologySignaling(c, config.signal_channels, p, config.signal_length_um,
                                                 shared_receptor=config.signaling == "shared_receptor",
                                                 history=config.receptor_history)
+        if config.burst_mode != "off":
+            self.promoters = HistologyPromoters(c,p)
 
     def _compartment_pools(self, birth: Tensor, resident_decay: Tensor,
                            mobile_decay: Tensor, release: Tensor, polarity: Tensor,
@@ -248,7 +260,7 @@ class VirtualHETranscriptome(nn.Module):
                 mode: str | None = None, gene_indices=None,
                 tissue_policy: str = "observed", optical_density_threshold: float = .05,
                 counts_only: bool = True, territories: Tensor | None = None,
-                trace_birth_phases: bool = False):
+                trace_birth_phases: bool = False, burst_reference: str | None = None):
         """H-only convenience API; masks describe capture geometry, never RNA.
 
         If tissue is omitted, 'observed' uses the entire image field. The 'od'
@@ -258,6 +270,10 @@ class VirtualHETranscriptome(nn.Module):
         trace_birth_phases returns nonnegative counts [phase,spot,gene] from
         the full shared allocation. Phase edges use normalized history time.
         Steady models use one tag per existing integration step.
+        burst_reference="matched_mean" compares with the same mean birth and
+        capacity. "matched_capacity" reports a diagnostic after matching the
+        destination's total accepted supply. Both return signed count contrasts
+        and quadrature bounds conditional on the fitted predictor.
         """
         if tissue is None:
             if tissue_policy == "observed":
@@ -268,13 +284,13 @@ class VirtualHETranscriptome(nn.Module):
                 raise ValueError("tissue_policy must be observed or od")
         return self(image, tissue, spot_masks, pixel_size_um, capture_efficiency,
                     mode=mode, gene_indices=gene_indices, counts_only=counts_only, territories=territories,
-                    trace_birth_phases=trace_birth_phases)
+                    trace_birth_phases=trace_birth_phases, burst_reference=burst_reference)
 
     def forward(self, image: Tensor, tissue: Tensor, spot_masks: Tensor,
                 pixel_size_um: float, capture_efficiency: float = 1.,
                 mode: str | None = None, gene_indices=None,
                 counts_only: bool = False, territories: Tensor | None = None,
-                trace_birth_phases: bool = False) -> dict[str, Tensor]:
+                trace_birth_phases: bool = False, burst_reference: str | None = None) -> dict[str, Tensor]:
         """Predict native counts; query masks/genes never alter molecular context.
 
         Modes share weights: local; history; localization; joint. These are
@@ -340,14 +356,21 @@ class VirtualHETranscriptome(nn.Module):
             birth, all_rates = split_birth_and_rates(birth,all_rates,class_fraction,modulation)
             decay,mobile_decay,release = all_rates[:3]
             lifecycle_rates = tuple(all_rates[3:])
+        bursting = self.config.burst_mode != "off"
+        if burst_reference not in {None,"matched_mean","matched_capacity"}:
+            raise ValueError("Unknown burst comparison")
+        if burst_reference is not None and not bursting:
+            raise ValueError("The paired mean-drive comparison requires an active promoter law")
+        variation = CaptureEdgeVariation(spot_masks,tissue,tissue.numel()) if burst_reference is not None else None
+        resolve_cohorts = trace_birth_phases or bursting
         resident, mobile, lifecycle_pools = self._compartment_pools(
             birth, decay, mobile_decay, release, fields["polarity"],
             fields["permeability"], tissue, pixel_size_um,
-            mode in {"history", "joint"}, lifecycle_rates, phase_gains, trace_birth_phases)
+            mode in {"history", "joint"}, lifecycle_rates, phase_gains, resolve_cohorts)
         if phase_gains is not None:
             birth = birth * signal_outputs["transcription_gain"].repeat_interleave(self.config.kinetic_classes, dim=0)
         source_units = fields["source_density"] * pixel_size_um**2
-        if trace_birth_phases:
+        if resolve_cohorts:
             # Give each birth cohort its own tracer channel. The destination
             # acceptance factor is computed once from demand across all labels.
             n_phases, n_channels = mobile.shape[1:3]
@@ -364,18 +387,32 @@ class VirtualHETranscriptome(nn.Module):
         if self.config.transit_speed_um is not None:
             duration = offsets.abs()[:,None,None] * confidence / self.config.transit_speed_um
             transit_survival = torch.exp(-mobile_decay * duration)
-        routing_offsets = offsets.repeat(n_phases) if trace_birth_phases else offsets
-        if trace_birth_phases and transit_survival is not None:
+        routing_offsets = offsets.repeat(n_phases) if resolve_cohorts else offsets
+        if resolve_cohorts and transit_survival is not None:
             transit_survival = transit_survival.repeat(n_phases,1,1)
         territory_probability = None
         marginal_diagnostics = {}
-        if self.config.orientation_scope == "territory":
+        promoter = None
+        if bursting or self.config.orientation_scope == "territory":
+            if territories is None and self.config.orientation_scope == "global":
+                territories = torch.zeros_like(tissue,dtype=torch.long)
             if territories is None or territories.shape != tissue.shape:
                 raise ValueError("Territory mode requires an H-derived HW integer partition")
             territories = territories.to(device=param.device, dtype=torch.long)
             ids = territories.unique()
             if not torch.equal(ids, torch.arange(len(ids), device=ids.device)):
                 raise ValueError("Territory IDs must be contiguous from zero")
+        if bursting:
+            gains = phase_gains
+            if gains is None:
+                gain = signal_outputs.get("transcription_gain")
+                if gain is None:
+                    gain = tissue.new_ones(1,*tissue.shape)
+                gains = gain.unsqueeze(0).expand(n_phases,-1,-1,-1)
+            promoter = self.promoters(features,tissue,territories,len(ids),gains,
+                                      self.config.history_horizon,self.config.burst_mode,
+                                      self.config.burst_units_per_territory)
+        if self.config.orientation_scope == "territory":
             logits = self.orientation_map(features)[0, 0] * confidence * tissue
             total = logits.new_zeros(len(ids)).scatter_add(0, territories.flatten(), logits.flatten())
             area = logits.new_zeros(len(ids)).scatter_add(0, territories.flatten(), tissue.flatten())
@@ -389,7 +426,8 @@ class VirtualHETranscriptome(nn.Module):
                     routing_offsets, fields["polarity"], fields["permeability"],
                     capacity_density, tissue.bool(), pixel_size_um,
                     method=self.config.marginalization, panels=self.config.laplace_panels,
-                    diagnostics=marginal_diagnostics, transit_survival=transit_survival)
+                    diagnostics=marginal_diagnostics, transit_survival=transit_survival,
+                    promoter=promoter,kinetic_classes=self.config.kinetic_classes,capture_contrast=variation,reference_kind=burst_reference)
                 routed = {key: value + (mean_resident if key in {"field","retained"} else 0)
                           for key, value in routed.items()}
             else:
@@ -402,10 +440,20 @@ class VirtualHETranscriptome(nn.Module):
             hypotheses = []
             for index, sign in enumerate((-1., 1.)):
                 if mode in {"localization", "joint"}:
-                    transported = route_program_mass(
-                        mobile[index], torch.ones_like(mobile[index]), routing_offsets,
-                        sign * fields["polarity"], fields["permeability"],
-                        capacity_density, tissue.bool(), pixel_size_um, transit_survival=transit_survival)
+                    if promoter is None:
+                        transported = route_program_mass(
+                            mobile[index], torch.ones_like(mobile[index]), routing_offsets,
+                            sign * fields["polarity"], fields["permeability"],
+                            capacity_density, tissue.bool(), pixel_size_um, transit_survival=transit_survival)
+                    else:
+                        diagnostic = {}
+                        transported = route_territory_mass(mobile,territories,tissue.new_full((len(ids),),index),
+                            routing_offsets,fields["polarity"],fields["permeability"],capacity_density,
+                            tissue.bool(),pixel_size_um,panels=self.config.laplace_panels,
+                            diagnostics=diagnostic,transit_survival=transit_survival,
+                            promoter=promoter,kinetic_classes=self.config.kinetic_classes,capture_contrast=variation,reference_kind=burst_reference)
+                        for key,value in diagnostic.items():
+                            marginal_diagnostics[key] = marginal_diagnostics.get(key,0.) + orientation_weights[index]*value
                     hypotheses.append({"field": resident[index] + transported["field"],
                                        "retained": resident[index] + transported["retained"],
                                        "deposited": transported["deposited"], "lost": transported["lost"]})
@@ -417,7 +465,7 @@ class VirtualHETranscriptome(nn.Module):
             routed = {key: (mixture_weights * torch.stack([value[key] for value in hypotheses])).sum(0)
                       for key in ("field", "retained", "deposited", "lost")}
             hypothesis_fields = torch.stack([value["field"] for value in hypotheses])
-        if trace_birth_phases:
+        if resolve_cohorts:
             tracer_shape = (n_phases,n_channels)
             phase_fields = routed["field"].unflatten(0,tracer_shape)
             phase_loss = routed["lost"].unflatten(0,tracer_shape).sum((-2,-1))
@@ -461,7 +509,23 @@ class VirtualHETranscriptome(nn.Module):
             result["regulatory_context"] = regulatory_context
             result["kinetic_channel_program"] = torch.arange(self.config.programs, device=param.device).repeat_interleave(self.config.kinetic_classes)
             result["kinetic_channel_class"] = torch.arange(self.config.kinetic_classes, device=param.device).repeat(self.config.programs)
+        if burst_reference is not None:
+            contrast = marginal_diagnostics.pop("capture_contrast_programs",None)
+            if contrast is None:
+                native = torch.zeros_like(result["counts"]).expand(3,-1,-1)
+            else:
+                native = capture_efficiency * (contrast @ composition)
+            control_counts = result["counts"]-native[0]
+            if burst_reference == "matched_capacity":
+                native = native.detach()
+                control_counts = control_counts.detach()
+            result["burst_contrast_counts"],result["burst_contrast_lower"],result["burst_contrast_upper"] = native.unbind(0)
+            result["burst_reference_counts"] = control_counts
         result.update(marginal_diagnostics)
+        if promoter is not None:
+            result["promoter_on_probability"] = promoter.on_probability
+            if promoter.mode == "mixture":
+                result["promoter_sharing_probability"] = promoter.sharing
         result.update(signal_outputs)
         if trace_birth_phases:
             if dense_capture:

@@ -4,6 +4,7 @@
 
 | Location | Purpose and boundary | Status |
 |---|---|---|
+| `tools/research_hub_20261016/virtual_he_bursts.py`, `literature/direction_discovery_20261103/promoter_switching_20261118.md` | Markov promoter switching and capacity-matched native counts | Constructed integration, controls and evidence in `manifests/promoter_burst_construction_20261118.json` |
 | `tools/research_hub_20261016/virtual_he_signaling.py`, `tests/test_virtual_he_signaling.py` | H-derived secretion history, receptor adaptation and transcription gain | Dynamic feedback and birth-time attribution in `manifests/receptor_history_construction_20261118.json` and `manifests/birth_phase_construction_20261118.json` |
 | `tools/research_hub_20261016/virtual_he_territories.py`, `tests/test_virtual_he_territories.py` | Exact/Laplace orientation marginalization with molecular lifecycle; integrated by virtual_he_transcriptome.py; H partition and kinetic pools -> captured count means | Eleven checks including tests/test_virtual_he_gene_kinetics.py; gene_kinetic_construction_20261118.json records gene-class and transit evidence; real fits deferred |
 | `literature/direction_discovery_20261103/morphology_count_v048.md`, `reading_coverage_v048.json`, `learning_progress_v048.json` | Current full mechanism, actual constructed evidence and entire reading-continuation index | OPEN_CONSTRUCTION, full literature/real efficacy pending |

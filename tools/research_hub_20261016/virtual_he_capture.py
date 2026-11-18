@@ -30,6 +30,59 @@ import torch
 from torch import Tensor
 
 
+class CaptureEdgeVariation:
+    """Sparse signed change of capture weight across each transport edge."""
+
+    def __init__(self, capture, template: Tensor, pixels: int):
+        if isinstance(capture, Tensor):
+            flat = capture.flatten(1).to(template)
+            spots, positions = flat.nonzero(as_tuple=True)
+            fractions = flat[spots,positions]
+            self.spots = flat.shape[0]
+        else:
+            self.spots = capture.num_spots
+            positions = capture.pixel_index.to(template.device)
+            spots = capture.spot_index.to(template.device)
+            fractions = capture.fractions.to(template)
+        # Multiple subpixel pieces belonging to one footprint and pixel add.
+        keys, reverse = (positions*self.spots+spots).unique(sorted=True,return_inverse=True)
+        self.weights = fractions.new_zeros(len(keys)).index_add(0,reverse,fractions)
+        if self.spots:
+            self.spot_id = keys % self.spots
+            positions = keys // self.spots
+        else:
+            self.spot_id = positions = keys
+        self.offset = torch.cat((positions.new_zeros(1),positions.bincount(minlength=pixels).cumsum(0)))
+
+    def _members(self, pixels):
+        starts = self.offset[pixels]
+        lengths = self.offset[pixels+1]-starts
+        edges = torch.arange(len(pixels),device=pixels.device).repeat_interleave(lengths)
+        within = torch.arange(len(edges),device=pixels.device) - (lengths.cumsum(0)-lengths)[edges]
+        member = starts[edges]+within
+        return edges*self.spots+self.spot_id[member], self.weights[member]
+
+    def project(self, origin, target, channel, channels, change, error_candidate, error_mean):
+        """Return point/lower/upper [3,S,channels] before nonnegative gene decoding."""
+        out = change.new_zeros(3,self.spots*channels)
+        if not self.spots:
+            return out.reshape(3,0,channels)
+        for start in range(0,len(origin),8192):
+            block = slice(start,start+8192)
+            sources,source_weights = self._members(origin[block])
+            destinations,target_weights = self._members(target[block])
+            keys,index = torch.cat((sources,destinations)).unique(return_inverse=True)
+            weight = change.new_zeros(len(keys)).index_add(0,index,torch.cat((-source_weights,target_weights)))
+            edge = keys // self.spots + start
+            point = weight*change[edge]
+            gain = weight.clamp_min(0)
+            loss = (-weight).clamp_min(0)
+            lower = point-gain*error_mean[edge]-loss*error_candidate[edge]
+            upper = point+gain*error_candidate[edge]+loss*error_mean[edge]
+            out = out.index_add(1,(keys%self.spots)*channels+channel[edge],torch.stack((point,lower,upper)))
+        return out.reshape(3,self.spots,channels)
+
+
 @dataclass(frozen=True)
 class PhysicalGrid:
     """Isotropic pixels; origin is the upper-left pixel's outer x,y corner (um).

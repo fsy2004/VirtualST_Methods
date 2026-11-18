@@ -779,3 +779,5 @@ first-half birth is 0.627881 and 0.326413. The second-half contributions are
 to final counts, overcoming a 0.183195 reduction from later production.
 The net difference is 0.118273 in these constructed units.
 [Birth-phase receipt](../../manifests/birth_phase_construction_20261118.json)
+
+The integrated stochastic extension is documented in [Promoter switching and native means](promoter_switching_20261118.md).

@@ -134,3 +134,5 @@ integral interval of width 1.34e-7. The test suite also exercised 16 phases,
 eight territories and three programs without enumerating their histories,
 plus saved-state inference, gradients, conservation and overlapping queries.
 [Constructed evidence and parameters](../../manifests/promoter_burst_construction_20261118.json)
+
+[Patient-weighted fitting and deployment](profiled_native_learning_20261118.md) extends the fixed-parameter comparison.

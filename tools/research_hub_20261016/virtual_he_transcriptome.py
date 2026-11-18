@@ -260,7 +260,8 @@ class VirtualHETranscriptome(nn.Module):
                 mode: str | None = None, gene_indices=None,
                 tissue_policy: str = "observed", optical_density_threshold: float = .05,
                 counts_only: bool = True, territories: Tensor | None = None,
-                trace_birth_phases: bool = False, burst_reference: str | None = None):
+                trace_birth_phases: bool = False, burst_reference: str | None = None,
+                physical_shape: Tensor | None = None):
         """H-only convenience API; masks describe capture geometry, never RNA.
 
         If tissue is omitted, 'observed' uses the entire image field. The 'od'
@@ -284,13 +285,15 @@ class VirtualHETranscriptome(nn.Module):
                 raise ValueError("tissue_policy must be observed or od")
         return self(image, tissue, spot_masks, pixel_size_um, capture_efficiency,
                     mode=mode, gene_indices=gene_indices, counts_only=counts_only, territories=territories,
-                    trace_birth_phases=trace_birth_phases, burst_reference=burst_reference)
+                    trace_birth_phases=trace_birth_phases, burst_reference=burst_reference,
+                    physical_shape=physical_shape)
 
     def forward(self, image: Tensor, tissue: Tensor, spot_masks: Tensor,
                 pixel_size_um: float, capture_efficiency: float = 1.,
                 mode: str | None = None, gene_indices=None,
                 counts_only: bool = False, territories: Tensor | None = None,
-                trace_birth_phases: bool = False, burst_reference: str | None = None) -> dict[str, Tensor]:
+                trace_birth_phases: bool = False, burst_reference: str | None = None,
+                physical_shape: Tensor | None = None) -> dict[str, Tensor]:
         """Predict native counts; query masks/genes never alter molecular context.
 
         Modes share weights: local; history; localization; joint. These are
@@ -330,6 +333,15 @@ class VirtualHETranscriptome(nn.Module):
         orientation_weights = torch.stack((1 - positive_weight, positive_weight))
         mixture_weights = orientation_weights[:, None, None, None]
         birth = (F.softplus(self.activity_map(features)) * state)[0]
+        if physical_shape is not None:
+            programs = self.config.programs
+            shape = torch.as_tensor(physical_shape, device=param.device, dtype=param.dtype)
+            if shape.shape != (2 * programs - 1,):
+                raise ValueError("Expected P-1 relative source and P relative capacity coefficients")
+            # The last program anchors source strength. A common intensity is
+            # profiled separately using joint homogeneity of budgets and capacity.
+            log_source = torch.cat((shape[:programs-1], shape.new_zeros(1)))
+            birth = birth * log_source.exp()[:, None, None]
         signal_outputs = {}
         phase_gains = None
         if self.config.signaling != "direct":
@@ -382,6 +394,10 @@ class VirtualHETranscriptome(nn.Module):
         directional = resident + mobile
         budgets = (mixture_weights * directional).sum(0)
         capacity_density = F.softplus(self.capacity_map(features))[0, 0]
+        if physical_shape is not None:
+            log_capacity = shape[programs-1] + (shape[programs:, None, None]
+                                                * (state[0, :-1] - state[0, -1:])).sum(0)
+            capacity_density = capacity_density * log_capacity.exp()
         offsets = (self.config.max_offset_um * self.offset_logits.tanh()).repeat_interleave(self.config.kinetic_classes)
         transit_survival = None
         if self.config.transit_speed_um is not None:

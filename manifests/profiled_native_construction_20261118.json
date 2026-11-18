@@ -1,0 +1,288 @@
+{
+  "status": "CONSTRUCTED_ONLY",
+  "real_fits": 0,
+  "physical_columns": "Two program-specific genes, source and destination, with source A exp(theta0), source B=1, C=exp(theta1). Constant A and equally likely B off/on at twice the mean. Weighted columns equal native counts divided by 2.",
+  "analytic": [
+    {
+      "counts": [
+        10,
+        12,
+        6,
+        4
+      ],
+      "reference_global_floor": 0.8752162636231138,
+      "profile": {
+        "mean": {
+          "shape": [
+            -0.08323721736641912,
+            -0.1481908717538081
+          ],
+          "weights": [
+            16.63673020915,
+            0.0
+          ],
+          "risk": 0.8752162636231413,
+          "initial_profiled_risk": 1.0999999999999996
+        },
+        "burst": {
+          "shape": [
+            0.0,
+            0.0
+          ],
+          "weights": [
+            0.0,
+            16.0
+          ],
+          "risk": 0.0,
+          "initial_profiled_risk": 0.0
+        },
+        "unique_shapes": 88,
+        "pair_evaluations": 129,
+        "diagnostic_pair_evaluations": 5,
+        "rounds": [
+          [
+            0.8785483986625149,
+            0.0
+          ],
+          [
+            0.8752574495109005,
+            0.0
+          ],
+          [
+            0.875216757723212,
+            0.0
+          ],
+          [
+            0.8752162695154216,
+            0.0
+          ],
+          [
+            0.8752162636914474,
+            0.0
+          ],
+          [
+            0.8752162636236935,
+            0.0
+          ],
+          [
+            0.8752162636231413,
+            0.0
+          ]
+        ],
+        "lower": [
+          -2.0,
+          -2.0
+        ],
+        "upper": [
+          2.0,
+          2.0
+        ],
+        "derivative_step": 0.003,
+        "initial_radius": 0.5,
+        "tangent": {
+          "nuisance_rank": 3,
+          "contrast_squared_norm": 1.1765738565391513,
+          "residual_contrast_squared_norm": 0.9068308269607335,
+          "residual_energy_fraction": 0.7707385489833533,
+          "local_mixture_fraction": 0.9824140209337549,
+          "local_tangent_risk_reduction": 0.8752162636224028,
+          "at_box_boundary": false
+        }
+      }
+    },
+    {
+      "counts": [
+        4,
+        2,
+        4,
+        2
+      ],
+      "reference_global_floor": 0.0,
+      "profile": {
+        "mean": {
+          "shape": [
+            0.6931471805599453,
+            1.0986122886681093
+          ],
+          "weights": [
+            4.0,
+            0.0
+          ],
+          "risk": 6.162975822039155e-32,
+          "initial_profiled_risk": 1.9000000000000004
+        },
+        "burst": {
+          "shape": [
+            0.6931471805599453,
+            1.0986122886681093
+          ],
+          "weights": [
+            4.0,
+            0.0
+          ],
+          "risk": 6.162975822039155e-32,
+          "initial_profiled_risk": 1.9000000000000004
+        },
+        "unique_shapes": 67,
+        "pair_evaluations": 102,
+        "diagnostic_pair_evaluations": 4,
+        "rounds": [
+          [
+            0.5554869807943839,
+            0.5554869807943839
+          ],
+          [
+            0.014756602534085577,
+            0.014756602534085577
+          ],
+          [
+            3.0363036873215684e-06,
+            3.0363036873215684e-06
+          ],
+          [
+            4.2325660545125086e-13,
+            4.2325660545125086e-13
+          ],
+          [
+            2.4058608889948948e-24,
+            2.4010513273152787e-24
+          ],
+          [
+            4.930380657631324e-31,
+            4.930380657631324e-31
+          ],
+          [
+            6.162975822039155e-32,
+            6.162975822039155e-32
+          ]
+        ],
+        "lower": [
+          -2.0,
+          -2.0
+        ],
+        "upper": [
+          2.0,
+          2.0
+        ],
+        "derivative_step": 0.003,
+        "initial_radius": 0.5,
+        "tangent": {
+          "nuisance_rank": 3,
+          "contrast_squared_norm": 0.047346938775510244,
+          "residual_contrast_squared_norm": 0.04702040816307725,
+          "residual_energy_fraction": 0.9931034482718895,
+          "local_mixture_fraction": 1.3107023232687774e-31,
+          "local_tangent_risk_reduction": 8.077826728196025e-64,
+          "at_box_boundary": false
+        }
+      }
+    }
+  ],
+  "full_model": {
+    "seed": 517,
+    "groups": [
+      "A",
+      "A",
+      "B"
+    ],
+    "integer_targets": "rounded simulated means times gene multipliers [400,900]; one masked entry per section",
+    "profile": {
+      "mean": {
+        "shape": [
+          0.5000002108721415
+        ],
+        "weights": [
+          621.3356220893122,
+          0.0
+        ],
+        "risk": 10.665088348800001,
+        "selected_proposal": "1:mean:joint:1.0"
+      },
+      "burst": {
+        "shape": [
+          0.5000002108721415
+        ],
+        "weights": [
+          0.0,
+          621.3356196865095
+        ],
+        "risk": 10.665081934885405,
+        "selected_proposal": "1:mean:joint:1.0"
+      },
+      "unique_shapes": 5,
+      "pair_evaluations": 5,
+      "diagnostic_pair_evaluations": 2,
+      "rounds": [
+        [
+          386.65052827864713,
+          386.65052827864713
+        ]
+      ],
+      "lower": [
+        -1.3862943611198906
+      ],
+      "upper": [
+        1.3862943611198906
+      ],
+      "derivative_step": 0.03,
+      "initial_radius": 0.5,
+      "tangent": {
+        "nuisance_rank": 2,
+        "contrast_squared_norm": 1.0115322870150031e-09,
+        "residual_contrast_squared_norm": 4.131672671207398e-14,
+        "residual_energy_fraction": 4.0845682577269195e-05,
+        "local_mixture_fraction": 0.0,
+        "local_tangent_risk_reduction": -0.0,
+        "at_box_boundary": false
+      },
+      "observed_entries_per_group": {
+        "A": 14,
+        "B": 7
+      },
+      "fixed_core_arms": {
+        "mean": {
+          "shape": [
+            0.5
+          ],
+          "weights": [
+            672.0502206312287,
+            0.0
+          ],
+          "risk": 386.65052827864713,
+          "initial_profiled_risk": 386.6508284956934
+        },
+        "burst": {
+          "shape": [
+            0.5
+          ],
+          "weights": [
+            672.0502206312287,
+            0.0
+          ],
+          "risk": 386.65052827864713,
+          "initial_profiled_risk": 386.6508284956934
+        }
+      },
+      "core_refinement": {
+        "rounds": [
+          [
+            48.433481745389045,
+            48.433481745389045
+          ],
+          [
+            10.665088348800001,
+            10.665081934885405
+          ]
+        ],
+        "pair_evaluations": 18,
+        "initial_radius": 0.35,
+        "scope": "Eligible named parameters and box-constrained physical shape"
+      }
+    },
+    "fresh_process_reload_max_abs": 0.0,
+    "new_query_shape": [
+      4,
+      2
+    ]
+  }
+}

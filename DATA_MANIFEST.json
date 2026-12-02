@@ -1,0 +1,49 @@
+{
+  "schema": "virtualst.data_manifest.v2",
+  "updated": "2026-11-26",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "pytorch": "2.6.0+cu124",
+    "cpu_threads": 32
+  },
+  "datasets": {
+    "STNet": {
+      "raw_dir": "data/STNet/mendeley_v5",
+      "counts_dir": "data/derived/R0_counts",
+      "kaiko_embeddings_dir": "data/derived/R0_frozen_kaiko_v1",
+      "patients_expected": 23,
+      "slides_expected": 67,
+      "notes": "Breast cancer ST dataset; verify exact slide/patient/gene alignment and check for any donor overlap with HER2ST."
+    },
+    "HER2ST": {
+      "raw_sections_dir": "data/HER2ST/raw_sections",
+      "b1_raw_dir": "data/HER2ST/85df7411b987a7dec3feff9718b869a7a82091ec/B1",
+      "kaiko_embeddings_dir": "data/derived/HER2ST_frozen_kaiko_v1",
+      "sections_expected": ["A1", "B1", "C1", "D1", "E1", "F1", "G2", "H1"],
+      "notes": "Check exact patient/donor mapping across A1-H1 and check potential overlap with STNet (e.g., BC23567/BC23810/BC23903/BC24044 filenames visible in E1-H1 HE images!)."
+    },
+    "molecular_reference": {
+      "geo_gse96583_batch2": "data/molecular_reference/geo-gse96583-batch2"
+    },
+    "histology_reference": {
+      "ncche_inputs": "data/NCCHE_inputs"
+    }
+  },
+  "autodl_job3_high_resolution": {
+    "xenium": {
+      "xenium_breast_rep1": "helix_s0/raw/xenium_breast_rep1",
+      "xenium_breast_rep2": "helix_s0/raw/xenium_breast_rep2",
+      "xenium_lung": "helix_s0/raw/xenium_lung"
+    },
+    "native_crc": "helix_s0/unpacked/visium_hd_crc",
+    "oliveira_p1": "helix_s1/crc_visium_hd/P1CRC",
+    "oliveira_p2": "helix_s1/crc_visium_hd/P2CRC",
+    "tma": "helix_s1/10x_hd_ffpe_tma"
+  },
+  "encoders": {
+    "kaiko_vitb16": {
+      "weights": "data/encoders/kaiko-vitb16/0.0.1/vitb16.pth",
+      "license": "data/encoders/kaiko-vitb16/0.0.1/LICENSE.original.txt"
+    }
+  }
+}

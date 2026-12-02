@@ -1,26 +1,23 @@
 # VirtualST Methods
 
-Current priority: develop useful differentiated H-only spatial-expression methods
-through original-method learning and the project's measured failure history.
-Both a substantial useful operation and >=20% grouped native-count improvement
-remain unproven. Nature Methods is a design standard, not an achieved outcome.
+Predict spatial transcriptomics from H&E at inference. The Q1 workflow uses frozen Midnight and Phikon features, donor-disjoint fitting and evaluation, and explicit assay apertures for the spatial field.
 
-Current runnable model: [VirtualHETranscriptome](tools/research_hub_20261016/virtual_he_transcriptome.py), with global or territory-specific orientation and shared capture capacity. Construction and usage: [molecular architectures](literature/direction_discovery_20261103/molecular_architectures_20261118.md).
+Start with the [project index](PROJECT_INDEX.json) for inputs, outputs, dependencies, and evidence. Read the [Q1 blueprint](FINAL_Q1_CROSSDOMAIN_BLUEPRINT.md) for the research design and the [data manifest](DATA_MANIFEST.json) for dataset paths.
 
-Start with [STATE](STATE.md), [the sole PLAN](PLAN.md), and
-[current original-method synthesis](literature/direction_discovery_20261103/synthesis.md).
-The synthesis compares actual learning/inference operations and records overlap,
-constructive alternatives, decisive controls and reading limits. Current alternatives
-are OPEN_CONSTRUCTION/ADAPTATION, with no new scientific execution release.
+| Step | Entry point | Recorded status |
+| --- | --- | --- |
+| Dual-FM caches on AutoDL | [Spot extraction](scripts/20_server_dualfm_extract.py) and [high-resolution extraction](scripts/27_server_dualfm_highres.py) | The spot cache receipt records 83 sections. The Job 2 report records 44.34 GB of features. High-resolution arrays account for 47.47 GB from their reported shapes. The remote GPU is sized at 96 GB. |
+| Job 3A: frozen comparison | [Runner](scripts/25_server_dualfm_job3.py) · [results](results/server_copir_dualfm_v2.md) | Five STNet donor folds and three transfer cohorts. STNet HVG250 PCC was 0.12524 for CoPIR, 0.12670 for Ridge, and 0.13038 for bilateral U-statistic. |
+| Job 3B: Q/V LoRA | [Runner](scripts/26_server_dualfm_lora.py) · [results](results/server_dualfm_lora_v1.md) | Fold 0 and P08 screen completed. The continuation gate closed. |
+| Job 3C: assay geometry and features | [Runner](scripts/27_server_dualfm_highres.py) · [manifest](results/server_dualfm_highres_manifest.md) | Seven sections and 753,774 registered footprints. |
+| Job 4: CoPIR-Field 2DGS | [Runner](scripts/28_server_job4_copir_field.py) · [field](src/virtualst/models/copir_2dgs_field.py) | CPU regression passed. The real-cohort Job 4 report is pending. |
+| Job 5: tournament | `scripts/29_server_job5_gacha_tournament.py` · `src/virtualst/tournament/` · [Fold 1 receipt](results/server_job5_hybrid_fold1.json) | The interface is under development in the worktree. The receipt covers one fold. |
 
-[Diagnosis route](knowledge/diagnosis_route.json) retains ten completed adaptive
-negatives, scoped positive fragments and separate resource/optimization failures.
-[Project map](PROJECT_MAP.md) and [components](knowledge/project_components.json)
-provide targeted retrieval. [Prior plan](archive/plan_history/PLAN_21_44_before_nov03_reconcile.md)
-is history, not another active queue.
+The [Stage 1 audit](results/stage1_audit_and_baselines.md) provides the dataset and baseline reference. The [archive manifest](archive/20261202_pre_q1_cleanup/ARCHIVE_MANIFEST.json) maps historical paths to their new locations and identifies the large artifacts stored locally.
 
-All roles request gpt-6.2-astra/xhigh under [live policy](knowledge/model_policy.json).
-V056 solely owns epoch17 in the original journal after transfer event510; versioned model policy preserves legacy history. Sole repository C:/Users/fsy/Desktop/VirtualST_Methods; local/serverOFFLINE.
-Raw data, model weights, private arrays and primary-source payloads stay outsideGit.
-One adaptive HER2ST cohort, smallROI/hashpanel and pretraining/physical-unit unknowns
-limit evidence. Sealed cases, frozen runs and seven parked files remain protected.
+## CPU regression
+
+```powershell
+$env:CUDA_VISIBLE_DEVICES = '-1'
+python -B -m unittest -v tests.test_copir_and_affine tests.test_copir_2dgs_field
+```

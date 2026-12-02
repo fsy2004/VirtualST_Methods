@@ -1,0 +1,166 @@
+{
+  "mode": "server_real",
+  "encoder": "midnight-12k,phikon-v2",
+  "profile": "rtx_pro6000_96gb",
+  "gpu_workers": 8,
+  "elapsed_sec": 362.66,
+  "s0_a_visium_hd": {
+    "iStar_Style_SumMIL": {
+      "within_pcc": 0.0023398125514449476,
+      "within_rmse": 0.26793425105697494,
+      "top8_pcc": 0.00514932707102266,
+      "tau": 0.40276697085973806,
+      "capture_err": 1.803720377967071e-16
+    },
+    "DeepSpot_Style_CoarseAgg": {
+      "within_pcc": 0.0019596350361577373,
+      "within_rmse": 0.2679322782429795,
+      "top8_pcc": 0.0047008892054585345,
+      "tau": 0.39987192863335447,
+      "capture_err": 1.7753835929109535e-16
+    },
+    "HELIX_BA_FreeHead": {
+      "within_pcc": 0.001842213897631424,
+      "within_rmse": 0.2686333272070876,
+      "top8_pcc": 0.006285506675740293,
+      "tau": 0.6778108613882898,
+      "capture_err": 1.9562437266373995e-16
+    },
+    "HELIX_BA_OrthProto": {
+      "within_pcc": 0.002657640755803368,
+      "within_rmse": 0.26829680027324765,
+      "top8_pcc": 0.007101877661905824,
+      "tau": 0.629266764846543,
+      "capture_err": 2.0091531234202234e-15
+    },
+    "Uniform_Split": {
+      "within_pcc": 0.0,
+      "within_rmse": 0.2678857385420405,
+      "top8_pcc": 0.0,
+      "tau": 0.0,
+      "capture_err": 0.0
+    }
+  },
+  "s0_b_xenium": {
+    "iStar_Style_SumMIL": {
+      "within_pcc": 0.08682728562332442,
+      "within_rmse": 0.23974486409769102,
+      "top8_pcc": 0.4361517796381699,
+      "tau": 0.9990693047040602,
+      "capture_err": 1.5008070198061165e-15
+    },
+    "DeepSpot_Style_CoarseAgg": {
+      "within_pcc": 0.08705839825131008,
+      "within_rmse": 0.2396944516146999,
+      "top8_pcc": 0.4371516088367821,
+      "tau": 0.9777149917996978,
+      "capture_err": 1.3617282111449619e-15
+    },
+    "HELIX_BA_FreeHead": {
+      "within_pcc": 0.0858086415437395,
+      "within_rmse": 0.23994532316394243,
+      "top8_pcc": 0.43188502970060005,
+      "tau": 1.0,
+      "capture_err": 1.3851621645070905e-15
+    },
+    "HELIX_BA_OrthProto": {
+      "within_pcc": 0.08596782269144765,
+      "within_rmse": 0.2401596723287579,
+      "top8_pcc": 0.4291995550380944,
+      "tau": 0.9807928830468753,
+      "capture_err": 1.4500155644675134e-15
+    },
+    "Uniform_Split": {
+      "within_pcc": 0.14405823525349837,
+      "within_rmse": 0.2367502251965773,
+      "top8_pcc": 0.45955148416549235,
+      "tau": 0.0,
+      "capture_err": 0.0
+    }
+  },
+  "s0_c_hest": {
+    "DeepSpot": {
+      "e1_pcc": 0.11297536877980663,
+      "e1_mse": 1.9847507165825886,
+      "e2_edge_r": 0.07975445296212498,
+      "e2_beta_cal": 0.9712675207335016,
+      "e3_unseen_pcc": 0.10398267339301064,
+      "e4_mantel_r": 0.2198033198036193
+    },
+    "MIST": {
+      "e1_pcc": 0.09196194710438232,
+      "e1_mse": 1.9890872240066528,
+      "e2_edge_r": 0.060635213115044204,
+      "e2_beta_cal": 1.6746491265037786,
+      "e3_unseen_pcc": 0.09685469887104689,
+      "e4_mantel_r": 0.15301046988509953
+    },
+    "TIGEM": {
+      "e1_pcc": 0.05466582616073346,
+      "e1_mse": 2.242565455644027,
+      "e2_edge_r": 0.03302160251004759,
+      "e2_beta_cal": 3.9397444527434264,
+      "e3_unseen_pcc": 0.08186794111722077,
+      "e4_mantel_r": 0.05452384304528731
+    },
+    "HELIX_A_IdentityMaps": {
+      "e1_pcc": 0.07057891677084162,
+      "e1_mse": 1.996553721635238,
+      "e2_edge_r": 0.049656825346674684,
+      "e2_beta_cal": 1.2488176122955654,
+      "e3_unseen_pcc": 0.09862651528434149,
+      "e4_mantel_r": 0.12541746697508538
+    },
+    "HELIX_A_SO8": {
+      "e1_pcc": 0.07079653041393504,
+      "e1_mse": 1.9978316296701846,
+      "e2_edge_r": 0.049874956233409665,
+      "e2_beta_cal": 1.1493941649146702,
+      "e3_unseen_pcc": 0.09762426572932843,
+      "e4_mantel_r": 0.1265613619456465
+    }
+  },
+  "verdict": {
+    "gate_s0_1a_visium_hd": false,
+    "gate_s0_1b_xenium": false,
+    "gate_s0_2_hest_uni2h": false,
+    "overall_go_to_s1": false,
+    "details": {
+      "gate_s0_1a_visium_hd": {
+        "HELIX_BA_OrthProto": {
+          "wins_vs_best_calibrated_baseline": 2,
+          "beats_uniform_rmse": false,
+          "capture_conserved": true,
+          "pass": false
+        },
+        "HELIX_BA_FreeHead": {
+          "wins_vs_best_calibrated_baseline": 1,
+          "beats_uniform_rmse": false,
+          "capture_conserved": true,
+          "pass": false
+        }
+      },
+      "gate_s0_1b_xenium": {
+        "HELIX_BA_OrthProto": {
+          "wins_vs_best_calibrated_baseline": 0,
+          "beats_uniform_rmse": false,
+          "capture_conserved": true,
+          "pass": false
+        },
+        "HELIX_BA_FreeHead": {
+          "wins_vs_best_calibrated_baseline": 0,
+          "beats_uniform_rmse": false,
+          "capture_conserved": true,
+          "pass": false
+        }
+      },
+      "gate_s0_2_hest_uni2h": {
+        "e2_beats_deepspot": false,
+        "e2_beats_identity_maps_ablation": true,
+        "e4_mantel_beats_deepspot": false,
+        "e3_unseen_beats_deepspot": false,
+        "pass": false
+      }
+    }
+  }
+}

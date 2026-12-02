@@ -1,0 +1,71 @@
+"""Server-ready Stage S0/S1 foundation encoders, public dataset loaders, and HELIX wrappers."""
+from __future__ import annotations
+
+from .encoders import (
+    ENCODER_REGISTRY,
+    HARDWARE_PROFILES,
+    EncoderSpec,
+    FrozenPathologyExtractor,
+    HardwareProfile,
+    OrthonormalSketcher,
+    WSIPatchDataset,
+    extract_multi_encoder_slide,
+    get_encoder_spec,
+    iter_wsi_patches,
+    resolve_hardware_profile,
+    strip_prefix_and_verify,
+)
+from .datasets import (
+    CohortSplit,
+    HestSlide,
+    SuperResSlide,
+    TissuePrior,
+    build_cell_polygon_capture,
+    build_tissue_matched_prior,
+    load_hest1k_cohort,
+    load_visium_hd_slide,
+    load_xenium_paired_slide,
+    make_synthetic_s0_suite,
+)
+from .models import (
+    S0GateVerdict,
+    ServerHELIX_A,
+    ServerHELIX_BA_Field,
+    build_spatial_graph,
+    calibrate_rates_variable_groups,
+    evaluate_s0_gates,
+)
+from .geometry_warp import verify_hd_lattice_orientation, warp_aligned_patch
+
+__all__ = [
+    "ENCODER_REGISTRY",
+    "HARDWARE_PROFILES",
+    "EncoderSpec",
+    "FrozenPathologyExtractor",
+    "HardwareProfile",
+    "OrthonormalSketcher",
+    "WSIPatchDataset",
+    "extract_multi_encoder_slide",
+    "get_encoder_spec",
+    "iter_wsi_patches",
+    "resolve_hardware_profile",
+    "strip_prefix_and_verify",
+    "CohortSplit",
+    "HestSlide",
+    "SuperResSlide",
+    "TissuePrior",
+    "build_cell_polygon_capture",
+    "build_tissue_matched_prior",
+    "load_hest1k_cohort",
+    "load_visium_hd_slide",
+    "load_xenium_paired_slide",
+    "make_synthetic_s0_suite",
+    "S0GateVerdict",
+    "ServerHELIX_A",
+    "ServerHELIX_BA_Field",
+    "build_spatial_graph",
+    "calibrate_rates_variable_groups",
+    "evaluate_s0_gates",
+    "verify_hd_lattice_orientation",
+    "warp_aligned_patch",
+]

@@ -1,0 +1,908 @@
+{
+  "schema": "virtualst.project_index.v7",
+  "updated": "2026-12-02",
+  "project_root": "C:/Users/fsy/Desktop/VirtualST_Methods",
+  "scientific_target": "Patient-held-out H&E-only spatial transcriptomics with physically identifiable measurement and matched-information controls.",
+  "active_architecture": "Dual-FM frozen encoders → donor-safe CoPIR readouts → assay-projected CoPIR-Field 2DGS → Job 5 tournament",
+  "entrypoints": {
+    "overview": "README.md",
+    "research_blueprint": "FINAL_Q1_CROSSDOMAIN_BLUEPRINT.md",
+    "protected_inputs": "DATA_MANIFEST.json",
+    "server_dependencies": "requirements_server.txt",
+    "archive_manifest": "archive/20261202_pre_q1_cleanup/ARCHIVE_MANIFEST.json"
+  },
+  "resources": [
+    {
+      "id": "cache.dualfm.spot",
+      "purpose": "Frozen full-channel multi-view H&E features for Job 3 and tournament spot comparisons",
+      "location": "AutoDL",
+      "path": "/root/autodl-tmp/VirtualST_Methods/work/tmp/dualfm_multiscale/features",
+      "inputs": [
+        "Registered H&E spot footprints",
+        "Midnight and Phikon"
+      ],
+      "outputs": [
+        "Per-section receipt, coordinates, IDs, and two FP16 feature arrays"
+      ],
+      "dependencies": [
+        "runner.dualfm.extract"
+      ],
+      "source": [
+        "results/server_job5_hybrid_fold1.json",
+        "results/server_dualfm_multiscale_v1.json"
+      ],
+      "status": "reported_complete",
+      "sections": 83,
+      "cohorts": {
+        "STNet": 67,
+        "HER2ST": 4,
+        "P08": 8,
+        "Meylan": 4
+      },
+      "job2_reported_feature_bytes": 44343542528
+    },
+    {
+      "id": "cache.dualfm.highres",
+      "purpose": "Assay-frame H&E tensors used to initialize the Job 4 field",
+      "location": "AutoDL",
+      "path": "/root/autodl-tmp/VirtualST_Methods/work/tmp/job3/highres",
+      "inputs": [
+        "Registered 55 µm Xenium footprints",
+        "16 µm Visium HD footprints"
+      ],
+      "outputs": [
+        "Full terminal CLSs",
+        "64-channel FP16 spatial sketches",
+        "Per-section receipts and inventory"
+      ],
+      "dependencies": [
+        "runner.job3c",
+        "DATA_MANIFEST.json"
+      ],
+      "source": [
+        "results/server_dualfm_highres_manifest.json"
+      ],
+      "status": "reported_complete",
+      "sections": 7,
+      "footprints": 753774,
+      "array_payload_bytes_from_shapes": 47469671424
+    },
+    {
+      "id": "hardware.autodl.gpu",
+      "purpose": "GPU capacity used for remote workflow planning",
+      "location": "AutoDL",
+      "source": [
+        "FINAL_Q1_CROSSDOMAIN_BLUEPRINT.md"
+      ],
+      "status": "documented_planning_capacity",
+      "nominal_gpu_memory_gb": 96
+    }
+  ],
+  "jobs": [
+    {
+      "id": "runner.dualfm.extract",
+      "path": "scripts/20_server_dualfm_extract.py",
+      "purpose": "Build the spot feature cache from registered H&E",
+      "inputs": [
+        "Cohort and registration inputs",
+        "Frozen model weights"
+      ],
+      "outputs": [
+        "Spot features and receipts"
+      ],
+      "dependencies": [
+        "mod.data.dualfm_features",
+        "mod.data.dualfm_cohorts"
+      ],
+      "source": [
+        "results/server_dualfm_multiscale_v1.json",
+        "results/server_job5_hybrid_fold1.json"
+      ],
+      "status": "retained_cache_producer"
+    },
+    {
+      "id": "runner.dualfm.assays",
+      "path": "scripts/21_server_dualfm_assays.py",
+      "purpose": "Materialize native count assay caches for fitting and scoring",
+      "inputs": [
+        "Cohort inputs",
+        "Native assays"
+      ],
+      "outputs": [
+        "Count and coordinate caches"
+      ],
+      "dependencies": [
+        "mod.data.dualfm_assays",
+        "mod.data.dualfm_cohorts"
+      ],
+      "source": [
+        "results/server_dualfm_multiscale_v1.json"
+      ],
+      "status": "retained_cache_producer"
+    },
+    {
+      "id": "runner.job3a",
+      "path": "scripts/25_server_dualfm_job3.py",
+      "purpose": "Compare shared-anchor frozen CoPIR with matched-input ridge and neural readouts",
+      "inputs": [
+        "Spot feature cache",
+        "Native assays",
+        "Existing STNet donor splits and fitted controls"
+      ],
+      "outputs": [
+        "Five STNet folds and transfer results for P08, HER2ST and Meylan"
+      ],
+      "dependencies": [
+        "runner.dualfm.benchmark",
+        "runner.dualfm.context",
+        "mod.eval.dualfm_job3",
+        "cache.dualfm.spot"
+      ],
+      "source": [
+        "results/server_copir_dualfm_v2.md",
+        "results/server_copir_dualfm_v2.json"
+      ],
+      "status": "complete_five_folds",
+      "reported_stnet_hvg250_pcc": {
+        "ridge": 0.1267,
+        "bilateral": 0.13038,
+        "copir": 0.12524
+      }
+    },
+    {
+      "id": "runner.job3b",
+      "path": "scripts/26_server_dualfm_lora.py",
+      "purpose": "Screen dual-backbone Q/V LoRA against frozen matched-feature controls",
+      "inputs": [
+        "Registered H&E crops",
+        "Native counts and donor splits",
+        "Frozen ridge and bilateral U-statistic controls"
+      ],
+      "outputs": [
+        "Fold 0 and P08 screen",
+        "Continuation decision"
+      ],
+      "dependencies": [
+        "runner.job3a",
+        "mod.models.dualfm_lora"
+      ],
+      "source": [
+        "results/server_dualfm_lora_v1.md",
+        "results/server_dualfm_lora_v1.json"
+      ],
+      "status": "fold0_screen_complete_gate_closed",
+      "advanced_to_five_folds": false
+    },
+    {
+      "id": "runner.job3c",
+      "path": "scripts/27_server_dualfm_highres.py",
+      "purpose": "Register assay footprints and cache high-resolution dual-FM features",
+      "inputs": [
+        "DATA_MANIFEST.json",
+        "H&E and vendor geometry",
+        "Frozen Midnight and Phikon weights"
+      ],
+      "outputs": [
+        "cache.dualfm.highres",
+        "Geometry and extraction receipts"
+      ],
+      "dependencies": [
+        "mod.data.dualfm_highres",
+        "mod.server.encoders",
+        "mod.server.geometry_warp"
+      ],
+      "source": [
+        "results/server_dualfm_highres_manifest.json",
+        "results/server_dualfm_highres_geometry_v1.json"
+      ],
+      "status": "complete_seven_sections"
+    },
+    {
+      "id": "runner.job4",
+      "path": "scripts/28_server_job4_copir_field.py",
+      "purpose": "Fit and score the anisotropic 2D Gaussian field across assay apertures",
+      "inputs": [
+        "Job 3C registered features",
+        "Job 3 spot caches",
+        "Cohort ledger and fit-only native assays"
+      ],
+      "outputs": [
+        "Deployable checkpoint",
+        "Patient-level evaluation and conservation receipts"
+      ],
+      "dependencies": [
+        "cache.dualfm.highres",
+        "mod.models.copir_2dgs_field",
+        "mod.models.copir_apertures"
+      ],
+      "source": [
+        "FINAL_Q1_CROSSDOMAIN_BLUEPRINT.md",
+        "tests/test_copir_2dgs_field.py"
+      ],
+      "status": "implementation_cpu_contract_passed_real_results_pending"
+    },
+    {
+      "id": "runner.job5",
+      "path": "scripts/29_server_job5_gacha_tournament.py",
+      "interface": "src/virtualst/tournament/",
+      "purpose": "Compare frozen spot predictions and shared-anchor mean/within arms on donor-held-out partitions",
+      "inputs": [
+        "Job 3 spot cache, fits and split ledger",
+        "Tournament comparison configuration"
+      ],
+      "outputs": [
+        "Fold-level score and invariant receipts"
+      ],
+      "dependencies": [
+        "runner.job3a",
+        "cache.dualfm.spot",
+        "mod.eval.dualfm_job3"
+      ],
+      "source": [
+        "results/server_job5_hybrid_fold1.json"
+      ],
+      "status": "interface_in_development_one_fold_receipt",
+      "source_availability": "worktree_only",
+      "reported_completed_fold": 1
+    }
+  ],
+  "compatibility_runners": [
+    {
+      "id": "runner.dualfm.benchmark",
+      "path": "scripts/22_server_dualfm_benchmark.py",
+      "purpose": "Shared split, feature-bank and ridge benchmark helpers",
+      "inputs": [
+        "Spot caches",
+        "Native assays"
+      ],
+      "outputs": [
+        "Shared helpers and historical benchmark report"
+      ],
+      "dependencies": [
+        "cache.dualfm.spot",
+        "mod.eval.v4_metrics"
+      ],
+      "source": [
+        "scripts/23_server_dualfm_context.py",
+        "results/server_dualfm_multiscale_v1.json"
+      ],
+      "status": "runtime_dependency"
+    },
+    {
+      "id": "runner.dualfm.context",
+      "path": "scripts/23_server_dualfm_context.py",
+      "purpose": "Shared donor partition and context embedding helpers",
+      "inputs": [
+        "Feature bank",
+        "Fit-only donor partitions"
+      ],
+      "outputs": [
+        "Fold-safe context embeddings and shared runner helpers"
+      ],
+      "dependencies": [
+        "runner.dualfm.benchmark"
+      ],
+      "source": [
+        "scripts/25_server_dualfm_job3.py"
+      ],
+      "status": "runtime_dependency"
+    }
+  ],
+  "retained_evidence": [
+    {
+      "id": "result.stage1",
+      "status": "protected_reference",
+      "source": [
+        "results/stage1_audit_and_baselines.md",
+        "results/stage1_audit_and_baselines.json"
+      ],
+      "purpose": "Dataset and baseline audit"
+    },
+    {
+      "id": "result.copir_preflight",
+      "status": "cpu_contract_reference",
+      "source": [
+        "results/copir_affine_job3_preflight.md"
+      ],
+      "purpose": "Implementation and alignment assumptions"
+    }
+  ],
+  "validation": {
+    "scope": "CPU-only software regression",
+    "modules": [
+      "tests.test_copir_and_affine",
+      "tests.test_copir_2dgs_field"
+    ],
+    "cuda_visible_devices": "-1",
+    "passed_test_count": 14,
+    "result": "passed",
+    "additional_runner_import_tests_passed": 2
+  },
+  "dependency_graph": {
+    "status": "static snapshot of protected entrypoints and retained runtime imports; includes explicit filename-based runner loads",
+    "paths": {
+      "scripts/20_server_dualfm_extract.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/data/__init__.py",
+        "src/virtualst/data/dualfm_cohorts.py",
+        "src/virtualst/data/dualfm_features.py"
+      ],
+      "scripts/21_server_dualfm_assays.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/data/__init__.py",
+        "src/virtualst/data/dualfm_assays.py",
+        "src/virtualst/data/dualfm_cohorts.py"
+      ],
+      "scripts/22_server_dualfm_benchmark.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/baselines/__init__.py",
+        "src/virtualst/baselines/dualfm_ridge.py",
+        "src/virtualst/baselines/models.py",
+        "src/virtualst/data/__init__.py",
+        "src/virtualst/data/dualfm_assays.py",
+        "src/virtualst/data/dualfm_cohorts.py",
+        "src/virtualst/eval/__init__.py",
+        "src/virtualst/eval/dualfm_report.py",
+        "src/virtualst/eval/v4_metrics.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/dualfm_mist.py"
+      ],
+      "scripts/23_server_dualfm_context.py": [
+        "scripts/22_server_dualfm_benchmark.py",
+        "src/virtualst/__init__.py",
+        "src/virtualst/baselines/__init__.py",
+        "src/virtualst/baselines/dualfm_bilateral.py",
+        "src/virtualst/data/__init__.py",
+        "src/virtualst/data/dualfm_assays.py",
+        "src/virtualst/data/dualfm_cohorts.py",
+        "src/virtualst/data/dualfm_spectral.py",
+        "src/virtualst/eval/__init__.py",
+        "src/virtualst/eval/dualfm_report.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/dualfm_context.py"
+      ],
+      "scripts/25_server_dualfm_job3.py": [
+        "scripts/23_server_dualfm_context.py",
+        "src/virtualst/__init__.py",
+        "src/virtualst/baselines/__init__.py",
+        "src/virtualst/baselines/dualfm_neural.py",
+        "src/virtualst/baselines/dualfm_ridge.py",
+        "src/virtualst/data/__init__.py",
+        "src/virtualst/data/dualfm_assays.py",
+        "src/virtualst/data/dualfm_cohorts.py",
+        "src/virtualst/eval/__init__.py",
+        "src/virtualst/eval/dualfm_job3.py",
+        "src/virtualst/eval/dualfm_report.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/dualfm_mist.py"
+      ],
+      "scripts/26_server_dualfm_lora.py": [
+        "scripts/25_server_dualfm_job3.py",
+        "src/virtualst/__init__.py",
+        "src/virtualst/baselines/__init__.py",
+        "src/virtualst/baselines/dualfm_bilateral.py",
+        "src/virtualst/baselines/dualfm_ridge.py",
+        "src/virtualst/data/__init__.py",
+        "src/virtualst/data/dualfm_assays.py",
+        "src/virtualst/data/dualfm_features.py",
+        "src/virtualst/data/dualfm_spectral.py",
+        "src/virtualst/eval/__init__.py",
+        "src/virtualst/eval/dualfm_job3.py",
+        "src/virtualst/eval/v4_metrics.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/dualfm_copir.py",
+        "src/virtualst/models/dualfm_lora.py"
+      ],
+      "scripts/27_server_dualfm_highres.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/data/__init__.py",
+        "src/virtualst/data/dualfm_features.py",
+        "src/virtualst/data/dualfm_highres.py",
+        "src/virtualst/server/__init__.py",
+        "src/virtualst/server/encoders.py",
+        "src/virtualst/server/geometry_warp.py"
+      ],
+      "scripts/28_server_job4_copir_field.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/data/__init__.py",
+        "src/virtualst/data/dualfm_assays.py",
+        "src/virtualst/data/dualfm_cohorts.py",
+        "src/virtualst/data/dualfm_highres.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/copir_2dgs_field.py",
+        "src/virtualst/models/copir_apertures.py",
+        "src/virtualst/server/__init__.py",
+        "src/virtualst/server/encoders.py",
+        "src/virtualst/server/geometry_warp.py"
+      ],
+      "src/virtualst/__init__.py": [],
+      "src/virtualst/baselines/__init__.py": [],
+      "src/virtualst/baselines/dualfm_bilateral.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/baselines/__init__.py",
+        "src/virtualst/baselines/dualfm_ridge.py"
+      ],
+      "src/virtualst/baselines/dualfm_neural.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/dualfm_mist.py",
+        "src/virtualst/models/v3_spatial_alloc.py"
+      ],
+      "src/virtualst/baselines/dualfm_ridge.py": [],
+      "src/virtualst/baselines/models.py": [],
+      "src/virtualst/baselines/v3_fit.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/v3_spatial_alloc.py"
+      ],
+      "src/virtualst/data/__init__.py": [],
+      "src/virtualst/data/dualfm_assays.py": [],
+      "src/virtualst/data/dualfm_cohorts.py": [],
+      "src/virtualst/data/dualfm_features.py": [],
+      "src/virtualst/data/dualfm_highres.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/server/__init__.py",
+        "src/virtualst/server/encoders.py",
+        "src/virtualst/server/geometry_warp.py"
+      ],
+      "src/virtualst/data/dualfm_spectral.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/baselines/__init__.py",
+        "src/virtualst/baselines/dualfm_ridge.py",
+        "src/virtualst/data/__init__.py",
+        "src/virtualst/data/dualfm_assays.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/dualfm_mist.py"
+      ],
+      "src/virtualst/eval/__init__.py": [],
+      "src/virtualst/eval/dualfm_job3.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/baselines/__init__.py",
+        "src/virtualst/baselines/dualfm_bilateral.py",
+        "src/virtualst/data/__init__.py",
+        "src/virtualst/data/dualfm_assays.py",
+        "src/virtualst/data/dualfm_spectral.py",
+        "src/virtualst/eval/__init__.py",
+        "src/virtualst/eval/dualfm_report.py",
+        "src/virtualst/eval/v4_metrics.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/dualfm_copir.py"
+      ],
+      "src/virtualst/eval/dualfm_report.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/eval/__init__.py",
+        "src/virtualst/eval/v4_metrics.py"
+      ],
+      "src/virtualst/eval/metrics.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/baselines/__init__.py",
+        "src/virtualst/baselines/models.py"
+      ],
+      "src/virtualst/eval/v3_report.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/baselines/__init__.py",
+        "src/virtualst/baselines/v3_fit.py",
+        "src/virtualst/eval/__init__.py",
+        "src/virtualst/eval/v3_showdown.py"
+      ],
+      "src/virtualst/eval/v3_showdown.py": [],
+      "src/virtualst/eval/v4_metrics.py": [],
+      "src/virtualst/eval/v4_report.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/eval/__init__.py",
+        "src/virtualst/eval/v4_metrics.py"
+      ],
+      "src/virtualst/models/__init__.py": [],
+      "src/virtualst/models/copir_2dgs_field.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/copir_apertures.py"
+      ],
+      "src/virtualst/models/copir_apertures.py": [],
+      "src/virtualst/models/copir_field.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/eval/__init__.py",
+        "src/virtualst/eval/v4_metrics.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/copir_lora.py",
+        "src/virtualst/models/copir_objective.py"
+      ],
+      "src/virtualst/models/copir_lora.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/server/__init__.py",
+        "src/virtualst/server/encoders.py"
+      ],
+      "src/virtualst/models/copir_objective.py": [],
+      "src/virtualst/models/dualfm_context.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/baselines/__init__.py",
+        "src/virtualst/baselines/dualfm_bilateral.py",
+        "src/virtualst/baselines/dualfm_ridge.py"
+      ],
+      "src/virtualst/models/dualfm_copir.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/eval/__init__.py",
+        "src/virtualst/eval/v4_metrics.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/copir_field.py",
+        "src/virtualst/models/copir_objective.py",
+        "src/virtualst/models/v4_sota_arch.py"
+      ],
+      "src/virtualst/models/dualfm_lora.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/baselines/__init__.py",
+        "src/virtualst/baselines/dualfm_bilateral.py",
+        "src/virtualst/data/__init__.py",
+        "src/virtualst/data/dualfm_features.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/copir_lora.py",
+        "src/virtualst/models/copir_objective.py"
+      ],
+      "src/virtualst/models/dualfm_mist.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/baselines/__init__.py",
+        "src/virtualst/baselines/dualfm_ridge.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/v3_spatial_alloc.py"
+      ],
+      "src/virtualst/models/helix_a.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/pilots/__init__.py",
+        "src/virtualst/pilots/p4_poststrat_count.py"
+      ],
+      "src/virtualst/models/helix_b.py": [],
+      "src/virtualst/models/v3_spatial_alloc.py": [],
+      "src/virtualst/models/v4_sota_arch.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/v3_spatial_alloc.py"
+      ],
+      "src/virtualst/pilots/__init__.py": [],
+      "src/virtualst/pilots/p4_poststrat_count.py": [],
+      "src/virtualst/server/__init__.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/server/datasets.py",
+        "src/virtualst/server/encoders.py",
+        "src/virtualst/server/geometry_warp.py",
+        "src/virtualst/server/models.py"
+      ],
+      "src/virtualst/server/datasets.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/helix_b.py",
+        "src/virtualst/server/__init__.py",
+        "src/virtualst/server/geometry_warp.py"
+      ],
+      "src/virtualst/server/encoders.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/server/__init__.py",
+        "src/virtualst/server/geometry_warp.py"
+      ],
+      "src/virtualst/server/geometry_warp.py": [],
+      "src/virtualst/server/models.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/helix_a.py",
+        "src/virtualst/models/helix_b.py"
+      ],
+      "tests/test_copir_2dgs_field.py": [
+        "scripts/28_server_job4_copir_field.py",
+        "src/virtualst/__init__.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/copir_2dgs_field.py",
+        "src/virtualst/models/copir_apertures.py"
+      ],
+      "tests/test_copir_and_affine.py": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/copir_field.py",
+        "src/virtualst/models/copir_lora.py",
+        "src/virtualst/models/copir_objective.py",
+        "src/virtualst/server/__init__.py",
+        "src/virtualst/server/datasets.py",
+        "src/virtualst/server/encoders.py",
+        "src/virtualst/server/geometry_warp.py"
+      ]
+    }
+  },
+  "archives": [
+    {
+      "id": "archive.pre_q1_cleanup",
+      "path": "archive/20261202_pre_q1_cleanup/ARCHIVE_MANIFEST.json",
+      "purpose": "Exact path relocation and content checksums for superseded runs",
+      "status": "archived"
+    },
+    {
+      "id": "archive.legacy_v001_v059",
+      "path": "archive/legacy_v001_v059/",
+      "purpose": "Frozen historical archive",
+      "status": "frozen"
+    }
+  ],
+  "modules": [
+    {
+      "id": "mod.data.dualfm_assays",
+      "path": "src/virtualst/data/dualfm_assays.py",
+      "purpose": "Native count matrix and assay cache preparation",
+      "inputs": [
+        "Assay count files",
+        "Ordered spot IDs"
+      ],
+      "outputs": [
+        "Sparse count matrices",
+        "Fold-safe native target panels"
+      ],
+      "dependencies": [],
+      "source": [
+        "src/virtualst/data/dualfm_assays.py"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mod.data.dualfm_cohorts",
+      "path": "src/virtualst/data/dualfm_cohorts.py",
+      "purpose": "Load registered H&E and donor/cohort metadata",
+      "inputs": [
+        "AutoDL dataset roots",
+        "Registration receipts"
+      ],
+      "outputs": [
+        "Histology and assay section descriptors"
+      ],
+      "dependencies": [],
+      "source": [
+        "src/virtualst/data/dualfm_cohorts.py"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mod.data.dualfm_features",
+      "path": "src/virtualst/data/dualfm_features.py",
+      "purpose": "Run frozen Midnight/Phikon extraction and open the spot feature bank",
+      "inputs": [
+        "Registered H&E RGB views",
+        "Frozen weights"
+      ],
+      "outputs": [
+        "SlideViews",
+        "Full-width dual-encoder caches"
+      ],
+      "dependencies": [],
+      "source": [
+        "src/virtualst/data/dualfm_features.py"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mod.data.dualfm_highres",
+      "path": "src/virtualst/data/dualfm_highres.py",
+      "purpose": "Build assay-frame HD and Xenium footprints",
+      "inputs": [
+        "Vendor affine and spatial metadata",
+        "Whole-slide H&E"
+      ],
+      "outputs": [
+        "AlignedTileDataset",
+        "Registered coordinates and geometry"
+      ],
+      "dependencies": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/server/__init__.py",
+        "src/virtualst/server/encoders.py",
+        "src/virtualst/server/geometry_warp.py"
+      ],
+      "source": [
+        "src/virtualst/data/dualfm_highres.py"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mod.eval.dualfm_job3",
+      "path": "src/virtualst/eval/dualfm_job3.py",
+      "purpose": "Run matched-anchor patient comparisons and transfer scoring",
+      "inputs": [
+        "Fit-only panels and anchors",
+        "Held-donor predictions"
+      ],
+      "outputs": [
+        "Per-donor and per-cohort score records"
+      ],
+      "dependencies": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/baselines/__init__.py",
+        "src/virtualst/baselines/dualfm_bilateral.py",
+        "src/virtualst/data/__init__.py",
+        "src/virtualst/data/dualfm_assays.py",
+        "src/virtualst/data/dualfm_spectral.py",
+        "src/virtualst/eval/__init__.py",
+        "src/virtualst/eval/dualfm_report.py",
+        "src/virtualst/eval/v4_metrics.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/dualfm_copir.py"
+      ],
+      "source": [
+        "src/virtualst/eval/dualfm_job3.py"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mod.eval.v4_metrics",
+      "path": "src/virtualst/eval/v4_metrics.py",
+      "purpose": "Shared physical-neighbor and patient-macro scoring",
+      "inputs": [
+        "Native targets and predictions",
+        "Physical coordinates and donor IDs"
+      ],
+      "outputs": [
+        "PCC, MSE, edge and bootstrap metrics"
+      ],
+      "dependencies": [],
+      "source": [
+        "src/virtualst/eval/v4_metrics.py"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mod.models.copir_field",
+      "path": "src/virtualst/models/copir_field.py",
+      "purpose": "Estimate donor-supported projected CoPIR readouts",
+      "inputs": [
+        "Frozen anchor and H&E descriptors",
+        "Fit-only moment bank"
+      ],
+      "outputs": [
+        "H&E-only mean-preserving predictions"
+      ],
+      "dependencies": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/eval/__init__.py",
+        "src/virtualst/eval/v4_metrics.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/copir_lora.py",
+        "src/virtualst/models/copir_objective.py"
+      ],
+      "source": [
+        "src/virtualst/models/copir_field.py"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mod.models.copir_objective",
+      "path": "src/virtualst/models/copir_objective.py",
+      "purpose": "Compute donor-aware CoPIR objectives",
+      "inputs": [
+        "Native targets and fitted support",
+        "Spatial measurement graph"
+      ],
+      "outputs": [
+        "Fit loss and dual constraints"
+      ],
+      "dependencies": [],
+      "source": [
+        "src/virtualst/models/copir_objective.py"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mod.models.copir_lora",
+      "path": "src/virtualst/models/copir_lora.py",
+      "purpose": "Attach calibrated Q/V adapters to the dual encoders",
+      "inputs": [
+        "Frozen encoder tails",
+        "Registered RGB views"
+      ],
+      "outputs": [
+        "Differentiable adapter readouts"
+      ],
+      "dependencies": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/server/__init__.py",
+        "src/virtualst/server/encoders.py"
+      ],
+      "source": [
+        "src/virtualst/models/copir_lora.py"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mod.models.dualfm_lora",
+      "path": "src/virtualst/models/dualfm_lora.py",
+      "purpose": "Train and replay the dual-FM LoRA screen",
+      "inputs": [
+        "Fold views, donor groups and native targets"
+      ],
+      "outputs": [
+        "Trained Q/V adapters and comparison predictions"
+      ],
+      "dependencies": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/baselines/__init__.py",
+        "src/virtualst/baselines/dualfm_bilateral.py",
+        "src/virtualst/data/__init__.py",
+        "src/virtualst/data/dualfm_features.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/copir_lora.py",
+        "src/virtualst/models/copir_objective.py"
+      ],
+      "source": [
+        "src/virtualst/models/dualfm_lora.py"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mod.models.copir_2dgs_field",
+      "path": "src/virtualst/models/copir_2dgs_field.py",
+      "purpose": "Construct and integrate the anisotropic spatial Gaussian expression field",
+      "inputs": [
+        "H&E descriptors and tissue geometry",
+        "Fit-side assay observations"
+      ],
+      "outputs": [
+        "Assay-projected predictions",
+        "Conservation and split checks"
+      ],
+      "dependencies": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/models/__init__.py",
+        "src/virtualst/models/copir_apertures.py"
+      ],
+      "source": [
+        "src/virtualst/models/copir_2dgs_field.py"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mod.models.copir_apertures",
+      "path": "src/virtualst/models/copir_apertures.py",
+      "purpose": "Represent disk, polygon and square assay apertures",
+      "inputs": [
+        "Footprint shape and physical geometry"
+      ],
+      "outputs": [
+        "Differentiable aperture operators"
+      ],
+      "dependencies": [],
+      "source": [
+        "src/virtualst/models/copir_apertures.py"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mod.server.encoders",
+      "path": "src/virtualst/server/encoders.py",
+      "purpose": "Read registered image patches and encode frozen features",
+      "inputs": [
+        "Whole-slide H&E",
+        "Patch geometry and frozen weights"
+      ],
+      "outputs": [
+        "Image batches and projection features"
+      ],
+      "dependencies": [
+        "src/virtualst/__init__.py",
+        "src/virtualst/server/__init__.py",
+        "src/virtualst/server/geometry_warp.py"
+      ],
+      "source": [
+        "src/virtualst/server/encoders.py"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "mod.server.geometry_warp",
+      "path": "src/virtualst/server/geometry_warp.py",
+      "purpose": "Validate and apply assay-to-H&E affine maps",
+      "inputs": [
+        "Vendor transforms or measured centers"
+      ],
+      "outputs": [
+        "Verified transforms and mapped centers"
+      ],
+      "dependencies": [],
+      "source": [
+        "src/virtualst/server/geometry_warp.py"
+      ],
+      "status": "active"
+    }
+  ]
+}

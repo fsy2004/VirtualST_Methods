@@ -1,0 +1,508 @@
+{
+  "status": "complete",
+  "assumptions": {
+    "Xenium": "55 µm assay-frame footprints, ≥2 native assay cells. Invert the full 3×3 H&E-to-Xenium map with native 0.2125 µm/px and verify child quadrant reprojection. Breast Rep1 and Rep2 are technical sections from the same donor.",
+    "Visium HD": "16 µm native bins on CRC and TMA. Oliveira P1/P2 use exact complete 2×2 parents from their supplied native 8 µm lattices. P2 and CRC share byte-identical H&E and the same tissue source, with separate features because their registrations differ.",
+    "Features": "224×224 inverse-bilinear level-zero H&E sampling in the assay frame. Keep full terminal CLS and seed-42 orthogonal 64-channel spatial sketches at native 16×16 Midnight and 14×14 Phikon grids; BF16 inference, FP16 storage."
+  },
+  "slides": {
+    "xenium_breast_rep1": {
+      "cell_count": 167780,
+      "minimum_cells": 2,
+      "origin_xy_um": [
+        2.1325160980224607,
+        1.3671555936336517
+      ],
+      "xenium_pixel_um": 0.2125,
+      "he_to_xenium_px": [
+        [
+          1.7125010585876286,
+          0.008345081015717404,
+          -10397.19948741904
+        ],
+        [
+          0.008345081015717404,
+          -1.7125010585876286,
+          37211.538978661185
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "child_quadrant_roundtrip_max_um": 4.547473508864641e-12,
+      "H&E": "/root/autodl-tmp/helix_s0/raw/xenium_breast_rep1/Xenium_FFPE_Human_Breast_Cancer_Rep1_he_image.ome.tif",
+      "alignment": "/root/autodl-tmp/helix_s0/raw/xenium_breast_rep1/Xenium_FFPE_Human_Breast_Cancer_Rep1_he_imagealignment.csv",
+      "width_height_px": [
+        30786,
+        24241
+      ],
+      "excluded_outside_image": 0,
+      "name": "xenium_breast_rep1",
+      "geometry": "assay_frame_v1",
+      "footprint_um": 55.0,
+      "spots": 11845,
+      "revisions": {
+        "midnight": "adc6b15679c981cce6f9b018bbad09d16eeeda9f",
+        "phikon": "2ae989a9c40cffaa27f0a6cb29cc94d1d6f9a5fd"
+      },
+      "feature_dtype": "float16",
+      "token_sketch_width": 64,
+      "token_sketch_seed": 42,
+      "shapes": {
+        "midnight_cls": [
+          11845,
+          1536
+        ],
+        "midnight_tokens": [
+          11845,
+          16,
+          16,
+          64
+        ],
+        "phikon_cls": [
+          11845,
+          1024
+        ],
+        "phikon_tokens": [
+          11845,
+          14,
+          14,
+          64
+        ]
+      },
+      "peak_reserved_mib": 16178,
+      "wall_seconds": 45.47204448282719
+    },
+    "xenium_breast_rep2": {
+      "cell_count": 118752,
+      "minimum_cells": 2,
+      "origin_xy_um": [
+        2.410377049446106,
+        1.5044696867465972
+      ],
+      "xenium_pixel_um": 0.2125,
+      "he_to_xenium_px": [
+        [
+          1.7125510159357942,
+          0.00835507354578135,
+          -8115.565054356047
+        ],
+        [
+          0.00835507354578135,
+          -1.7125510159357942,
+          19334.625970728754
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "child_quadrant_roundtrip_max_um": 2.7284841053187847e-12,
+      "H&E": "/root/autodl-tmp/helix_s0/raw/xenium_breast_rep2/Xenium_FFPE_Human_Breast_Cancer_Rep2_he_image.ome.tif",
+      "alignment": "/root/autodl-tmp/helix_s0/raw/xenium_breast_rep2/Xenium_FFPE_Human_Breast_Cancer_Rep2_he_imagealignment.csv",
+      "width_height_px": [
+        30786,
+        19877
+      ],
+      "excluded_outside_image": 1392,
+      "name": "xenium_breast_rep2",
+      "geometry": "assay_frame_v1",
+      "footprint_um": 55.0,
+      "spots": 8389,
+      "revisions": {
+        "midnight": "adc6b15679c981cce6f9b018bbad09d16eeeda9f",
+        "phikon": "2ae989a9c40cffaa27f0a6cb29cc94d1d6f9a5fd"
+      },
+      "feature_dtype": "float16",
+      "token_sketch_width": 64,
+      "token_sketch_seed": 42,
+      "shapes": {
+        "midnight_cls": [
+          8389,
+          1536
+        ],
+        "midnight_tokens": [
+          8389,
+          16,
+          16,
+          64
+        ],
+        "phikon_cls": [
+          8389,
+          1024
+        ],
+        "phikon_tokens": [
+          8389,
+          14,
+          14,
+          64
+        ]
+      },
+      "peak_reserved_mib": 16178,
+      "wall_seconds": 34.99724691361189
+    },
+    "xenium_lung": {
+      "cell_count": 162254,
+      "minimum_cells": 2,
+      "origin_xy_um": [
+        113.24744415283203,
+        92.33600616455078
+      ],
+      "xenium_pixel_um": 0.2125,
+      "he_to_xenium_px": [
+        [
+          0.004783507371151132,
+          1.2887244761014256,
+          -75.48202253664931
+        ],
+        [
+          -1.2887244761014256,
+          0.004783507371151132,
+          16309.102788536682
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "child_quadrant_roundtrip_max_um": 3.637978807091713e-12,
+      "H&E": "/root/autodl-tmp/helix_s0/raw/xenium_lung/Xenium_V1_humanLung_Cancer_FFPE_he_image.ome.tif",
+      "alignment": "/root/autodl-tmp/helix_s0/raw/xenium_lung/Xenium_V1_humanLung_Cancer_FFPE_he_imagealignment.csv",
+      "width_height_px": [
+        11580,
+        45087
+      ],
+      "excluded_outside_image": 77,
+      "name": "xenium_lung",
+      "geometry": "assay_frame_v1",
+      "footprint_um": 55.0,
+      "spots": 5910,
+      "revisions": {
+        "midnight": "adc6b15679c981cce6f9b018bbad09d16eeeda9f",
+        "phikon": "2ae989a9c40cffaa27f0a6cb29cc94d1d6f9a5fd"
+      },
+      "feature_dtype": "float16",
+      "token_sketch_width": 64,
+      "token_sketch_seed": 42,
+      "shapes": {
+        "midnight_cls": [
+          5910,
+          1536
+        ],
+        "midnight_tokens": [
+          5910,
+          16,
+          16,
+          64
+        ],
+        "phikon_cls": [
+          5910,
+          1024
+        ],
+        "phikon_tokens": [
+          5910,
+          14,
+          14,
+          64
+        ]
+      },
+      "peak_reserved_mib": 16178,
+      "wall_seconds": 24.280275583267212
+    },
+    "visium_hd_crc": {
+      "native_input_bin_um": 16,
+      "H&E": "/root/autodl-tmp/helix_s0/unpacked/visium_hd_crc/Visium_HD_Human_Colon_Cancer_tissue_image.btf",
+      "matrix": "/root/autodl-tmp/helix_s0/unpacked/visium_hd_crc/binned_outputs/square_016um/filtered_feature_bc_matrix.h5",
+      "positions": "/root/autodl-tmp/helix_s0/unpacked/visium_hd_crc/binned_outputs/square_016um/spatial/tissue_positions.parquet",
+      "orientation": "held_out_centers",
+      "p95_orientation_error_px": 7.177417734357221,
+      "max_orientation_error_px": 10.810013734486605,
+      "parent_colrow_to_he": [
+        [
+          58.39550276806467,
+          0.7672284431469906,
+          40625.98438779911
+        ],
+        [
+          0.7752917384284506,
+          -58.41002531839659,
+          22352.8490696267
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "width_height_px": [
+        75250,
+        48740
+      ],
+      "excluded_outside_image": 97,
+      "name": "visium_hd_crc",
+      "geometry": "assay_frame_v1",
+      "footprint_um": 16.0,
+      "spots": 136954,
+      "revisions": {
+        "midnight": "adc6b15679c981cce6f9b018bbad09d16eeeda9f",
+        "phikon": "2ae989a9c40cffaa27f0a6cb29cc94d1d6f9a5fd"
+      },
+      "feature_dtype": "float16",
+      "token_sketch_width": 64,
+      "token_sketch_seed": 42,
+      "shapes": {
+        "midnight_cls": [
+          136954,
+          1536
+        ],
+        "midnight_tokens": [
+          136954,
+          16,
+          16,
+          64
+        ],
+        "phikon_cls": [
+          136954,
+          1024
+        ],
+        "phikon_tokens": [
+          136954,
+          14,
+          14,
+          64
+        ]
+      },
+      "peak_reserved_mib": 16178,
+      "wall_seconds": 398.35206557810307
+    },
+    "oliveira_p1": {
+      "native_input_bin_um": 8,
+      "H&E": "work/tmp/job3/hd_inputs/p1.btf",
+      "matrix": "/root/autodl-tmp/helix_s1/crc_visium_hd/P1CRC/GSM8594567_P1CRC_filtered_feature_bc_matrix.h5",
+      "positions": "/root/autodl-tmp/helix_s1/crc_visium_hd/P1CRC/GSM8594567_P1CRC_tissue_positions.parquet.gz",
+      "orientation": "held_out_centers",
+      "p95_orientation_error_px": 0.835139159903983,
+      "max_orientation_error_px": 1.1799945790018873,
+      "parent_colrow_to_he": [
+        [
+          58.43381769323077,
+          0.5451800187084488,
+          -228.00074702434466
+        ],
+        [
+          0.5390410405562324,
+          -58.44316811349571,
+          36577.80820183332
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "width_height_px": [
+        71106,
+        58791
+      ],
+      "excluded_outside_image": 0,
+      "name": "oliveira_p1",
+      "geometry": "assay_frame_v1",
+      "footprint_um": 16.0,
+      "spots": 126050,
+      "revisions": {
+        "midnight": "adc6b15679c981cce6f9b018bbad09d16eeeda9f",
+        "phikon": "2ae989a9c40cffaa27f0a6cb29cc94d1d6f9a5fd"
+      },
+      "feature_dtype": "float16",
+      "token_sketch_width": 64,
+      "token_sketch_seed": 42,
+      "shapes": {
+        "midnight_cls": [
+          126050,
+          1536
+        ],
+        "midnight_tokens": [
+          126050,
+          16,
+          16,
+          64
+        ],
+        "phikon_cls": [
+          126050,
+          1024
+        ],
+        "phikon_tokens": [
+          126050,
+          14,
+          14,
+          64
+        ]
+      },
+      "peak_reserved_mib": 16178,
+      "wall_seconds": 367.2702871337533
+    },
+    "oliveira_p2": {
+      "native_input_bin_um": 8,
+      "H&E": "/root/autodl-tmp/helix_s0/unpacked/visium_hd_crc/Visium_HD_Human_Colon_Cancer_tissue_image.btf",
+      "matrix": "/root/autodl-tmp/helix_s1/crc_visium_hd/P2CRC/GSM8594568_P2CRC_filtered_feature_bc_matrix.h5",
+      "positions": "/root/autodl-tmp/helix_s1/crc_visium_hd/P2CRC/GSM8594568_P2CRC_tissue_positions.parquet.gz",
+      "orientation": "held_out_centers",
+      "p95_orientation_error_px": 2.492737324876022,
+      "max_orientation_error_px": 3.538636855076272,
+      "parent_colrow_to_he": [
+        [
+          58.40685191985258,
+          0.7509160431303793,
+          40606.66331774367
+        ],
+        [
+          0.7651215081571157,
+          -58.41589554496456,
+          22354.420448783752
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "width_height_px": [
+        75250,
+        48740
+      ],
+      "excluded_outside_image": 75,
+      "same_tissue_source_as": "visium_hd_crc",
+      "native_hd8_grid_matches": 545913,
+      "he_byte_equal": true,
+      "native_p2_coordinate_delta_px": [
+        16.33772435590683,
+        19.22296208612133,
+        24.32090928867945,
+        27.801802011724
+      ],
+      "coordinate_delta_quantiles": [
+        0,
+        0.5,
+        0.95,
+        1
+      ],
+      "accession": "GSM8594568",
+      "name": "oliveira_p2",
+      "geometry": "assay_frame_v1",
+      "footprint_um": 16.0,
+      "spots": 135822,
+      "revisions": {
+        "midnight": "adc6b15679c981cce6f9b018bbad09d16eeeda9f",
+        "phikon": "2ae989a9c40cffaa27f0a6cb29cc94d1d6f9a5fd"
+      },
+      "feature_dtype": "float16",
+      "token_sketch_width": 64,
+      "token_sketch_seed": 42,
+      "shapes": {
+        "midnight_cls": [
+          135822,
+          1536
+        ],
+        "midnight_tokens": [
+          135822,
+          16,
+          16,
+          64
+        ],
+        "phikon_cls": [
+          135822,
+          1024
+        ],
+        "phikon_tokens": [
+          135822,
+          14,
+          14,
+          64
+        ]
+      },
+      "peak_reserved_mib": 16178,
+      "wall_seconds": 395.80780194699764
+    },
+    "visium_hd_11mm_tma": {
+      "native_input_bin_um": 16,
+      "H&E": "/root/autodl-tmp/helix_s1/10x_hd_ffpe_tma/Visium_HD_11mm_Human_TA_tissue_image.btf",
+      "matrix": "work/tmp/job3/hd_inputs/tma/binned_outputs/square_016um/filtered_feature_bc_matrix.h5",
+      "positions": "work/tmp/job3/hd_inputs/tma/binned_outputs/square_016um/spatial/tissue_positions.parquet",
+      "orientation": "held_out_centers",
+      "p95_orientation_error_px": 0.09987729606292241,
+      "max_orientation_error_px": 0.150864292007617,
+      "parent_colrow_to_he": [
+        [
+          -58.437828339808874,
+          -0.10959227311168078,
+          44297.69888441237
+        ],
+        [
+          -0.11021801979868173,
+          58.442744219363966,
+          5684.083037824006
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "width_height_px": [
+        79157,
+        44649
+      ],
+      "excluded_outside_image": 36,
+      "name": "visium_hd_11mm_tma",
+      "geometry": "assay_frame_v1",
+      "footprint_um": 16.0,
+      "spots": 328804,
+      "revisions": {
+        "midnight": "adc6b15679c981cce6f9b018bbad09d16eeeda9f",
+        "phikon": "2ae989a9c40cffaa27f0a6cb29cc94d1d6f9a5fd"
+      },
+      "feature_dtype": "float16",
+      "token_sketch_width": 64,
+      "token_sketch_seed": 42,
+      "shapes": {
+        "midnight_cls": [
+          328804,
+          1536
+        ],
+        "midnight_tokens": [
+          328804,
+          16,
+          16,
+          64
+        ],
+        "phikon_cls": [
+          328804,
+          1024
+        ],
+        "phikon_tokens": [
+          328804,
+          14,
+          14,
+          64
+        ]
+      },
+      "peak_reserved_mib": 16178,
+      "wall_seconds": 950.3457955494523
+    }
+  },
+  "errors": {},
+  "gpu_telemetry": {
+    "sample_interval_seconds": 3,
+    "samples": 745,
+    "peak_used_mib": 16855,
+    "mean_utilization_pct": 92.26308724832215,
+    "first_timestamp": "2026/12/02 22:24:48.513",
+    "last_timestamp": "2026/12/02 23:02:00.932"
+  },
+  "server_feature_root": "/root/autodl-tmp/VirtualST_Methods/work/tmp/job3/highres",
+  "total_footprints": 753774
+}

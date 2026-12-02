@@ -1,0 +1,29 @@
+{
+  "settings": {
+    "lr": 0.0015,
+    "use_bf16": true,
+    "use_checkpointing": false,
+    "token_chunk_size": 0,
+    "s_idx": 0,
+    "epochs": 25,
+    "seed": 1042,
+    "arm": "HELIX_BA_OrthProto",
+    "identity": {
+      "slide": "XEN_BREAST_REP1",
+      "patient": "XEN_BREAST_DONOR_1",
+      "wsi": "/root/autodl-tmp/helix_s0/unpacked/xenium_breast_rep1/he_image.ome.tif",
+      "crop_px": 151.13593950408037,
+      "spots": 11845
+    }
+  },
+  "metrics": {
+    "HELIX_BA_OrthProto": {
+      "within_pcc": 0.09414248341157687,
+      "within_rmse": 0.2670094251524076,
+      "top8_pcc": 0.40339026524146265,
+      "tau": 0.935983994299693,
+      "capture_err": 1.4847530938044055e-15,
+      "tau0_within_rmse": 0.265049596323047
+    }
+  }
+}

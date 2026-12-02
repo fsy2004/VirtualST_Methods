@@ -163,3 +163,11 @@ archive/project_reset_20261024/artifact_blobs/
 
 # Local OS writer lease; journal/state are versioned.
 /coordination/research_hub_20261016/scientific_loop/writer.lock
+
+# Keep machine-local archives and credential filenames out of Git.
+/archive/20261202_pre_q1_cleanup/local_artifacts/
+/%SystemDrive%/
+*密码*
+
+# Original retained by a Windows sharing lock. The checked archive copy is local.
+/results/helix_a_v3_showdown.json

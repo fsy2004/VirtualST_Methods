@@ -1,0 +1,2213 @@
+{
+  "schema": "virtualst.archive_manifest.v1",
+  "created": "2026-12-02",
+  "id": "archive.pre_q1_cleanup",
+  "source_git_head": "05b4c091cd37a329521a5fd40ef244cba863d89c",
+  "status": "superseded_workflows",
+  "purpose": "Keep historical experiments findable while routing current work through the Q1 index.",
+  "restore": "Use old_path to restore original relative locations in an isolated copy. Historical commands may depend on retained shared modules, local-only evidence, and original external data.",
+  "assumptions_and_choices": [
+    {
+      "item": "Historical routing",
+      "choice": "Retire superseded workflows as an archive. Retain 20 and 21 as cache producers and 22 and 23 for filename-based imports from Job 3."
+    },
+    {
+      "item": "Archive storage",
+      "choice": "Keep original bytes and SHA-256 checksums. Store historical files of 5 MiB or more under ignored local_artifacts/."
+    },
+    {
+      "item": "Git scope",
+      "choice": "Publish no remote changes. Keep the concurrent Job 5 source in the worktree and preserve unrelated changes from the earlier reset."
+    },
+    {
+      "item": "Scientific scope",
+      "choice": "Use existing reports for run status and metrics. Run the two requested CPU unittest modules for software regression."
+    },
+    {
+      "item": "Temporary files",
+      "choice": "Recycle confirmed retired files and regenerable caches. Retain protected paths, current parallel experiments, and caches of uncertain ownership."
+    }
+  ],
+  "entries": [
+    {
+      "old_path": "ARCHITECTURE_V4.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/ARCHITECTURE_V4.md",
+      "category": "document",
+      "status": "superseded",
+      "failure_reason": "Superseded by the Q1 blueprint and current project index.",
+      "bytes": 26656,
+      "storage": "git",
+      "sha256": "bf001768c9d554497943fc558522d414803c3f6b1f94ecc6ca4650ea15bf3da9"
+    },
+    {
+      "old_path": "ARCHITECTURE_V5.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/ARCHITECTURE_V5.md",
+      "category": "document",
+      "status": "superseded",
+      "failure_reason": "Superseded by the Q1 blueprint and current project index.",
+      "bytes": 32449,
+      "storage": "git",
+      "sha256": "aa381c6f5c5b5ec408a851bd12bb72464a257980bbc6abe861a8115e69086f7c"
+    },
+    {
+      "old_path": "PAPER_BLUEPRINT.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/PAPER_BLUEPRINT.md",
+      "category": "document",
+      "status": "superseded",
+      "failure_reason": "Superseded by the Q1 blueprint and current project index.",
+      "bytes": 29153,
+      "storage": "git",
+      "sha256": "748c1c056bd5e54695f2e2e4fcc53ce11eb5d99d3b376620fb1aa01aab805e97"
+    },
+    {
+      "old_path": "PLAN.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/PLAN.md",
+      "category": "document",
+      "status": "superseded",
+      "failure_reason": "Superseded by the Q1 blueprint and current project index.",
+      "bytes": 4333,
+      "storage": "git",
+      "sha256": "452391cc315971aa48154426f27c1829df75ee6919c314e10f91914af393bd18"
+    },
+    {
+      "old_path": "REDESIGN_V3_PLAN.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/REDESIGN_V3_PLAN.md",
+      "category": "document",
+      "status": "superseded",
+      "failure_reason": "Superseded by the Q1 blueprint and current project index.",
+      "bytes": 5947,
+      "storage": "git",
+      "sha256": "374723f6bca5b07e180410de052aec7383add287a5e99bb0bb3a76d94e7599e6"
+    },
+    {
+      "old_path": "results/ba_lockin_verification.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/local_artifacts/results/ba_lockin_verification.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 53274108,
+      "storage": "local_only",
+      "sha256": "79e8ce6880d9a1edf65c8ddbce5daa4a2d380c9bbc9bb4ae33d92dc2a2e40701"
+    },
+    {
+      "old_path": "results/ba_lockin_verification.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/ba_lockin_verification.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 26314,
+      "storage": "git",
+      "sha256": "9c0656c487ef838becd3eaaa3c67d5fd86d22375abd842a740df43c544635794"
+    },
+    {
+      "old_path": "results/helix_a_showdown.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/local_artifacts/results/helix_a_showdown.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 19390761,
+      "storage": "local_only",
+      "sha256": "c3ee1ddbce56925871f7eca3b6b8309b847791ecd0d7c6d1a9da3fda9d148bf1"
+    },
+    {
+      "old_path": "results/helix_a_showdown.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/helix_a_showdown.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 47757,
+      "storage": "git",
+      "sha256": "0d53fa5db8c84fe83d7249f92076d9d7768777adff09d73664b3694140bd4545"
+    },
+    {
+      "old_path": "results/helix_a_v2_showdown.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/local_artifacts/results/helix_a_v2_showdown.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 21296166,
+      "storage": "local_only",
+      "sha256": "080e2bf60de559d7e8d3ba7e218119f0933a483ab46b7658167698ad0a4024df"
+    },
+    {
+      "old_path": "results/helix_a_v2_showdown.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/helix_a_v2_showdown.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 53643,
+      "storage": "git",
+      "sha256": "6c1a94f96f13c8d0cb6bca3296b22bf5b960a08de339d4316d3f85478e50e89e"
+    },
+    {
+      "old_path": "results/helix_a_v3_showdown.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/local_artifacts/results/helix_a_v3_showdown.json",
+      "category": "result",
+      "status": "superseded_original_locked",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 25026737,
+      "storage": "local_only",
+      "sha256": "f1e29730d6230f3032cc916d5679d23b374c4e6efdf9452c90eb1097bc85848e",
+      "relocation": "archive_copy_verified_original_pending"
+    },
+    {
+      "old_path": "results/helix_a_v3_showdown.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/helix_a_v3_showdown.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 66824,
+      "storage": "git",
+      "sha256": "6e933318a27f3e04a17e9173e062e230c52c6ae22f3c513bd278329f2c1a4318"
+    },
+    {
+      "old_path": "results/helix_b_showdown.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/local_artifacts/results/helix_b_showdown.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 25354198,
+      "storage": "local_only",
+      "sha256": "86ac54d0b7fd626f173f7bdbc7485dde7fadb0e60818d8eda035433863415e9a"
+    },
+    {
+      "old_path": "results/helix_b_showdown.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/helix_b_showdown.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 6438,
+      "storage": "git",
+      "sha256": "1fc2064a550366d3e98e5a5d37a6aaaf065ecc442b50785988957fd9d54f4685"
+    },
+    {
+      "old_path": "results/helix_b_v2_showdown.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/local_artifacts/results/helix_b_v2_showdown.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 28886979,
+      "storage": "local_only",
+      "sha256": "3136954de7d30206feda0de5ee266d1a4eb62885ed515893565db27b6cc934b2"
+    },
+    {
+      "old_path": "results/helix_b_v2_showdown.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/helix_b_v2_showdown.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 7682,
+      "storage": "git",
+      "sha256": "e483579d71c41162c91c29dff852af5de823fe99e8869480b340034483f12f8d"
+    },
+    {
+      "old_path": "results/pilot_p1_enrichment.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/pilot_p1_enrichment.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 5032610,
+      "storage": "git",
+      "sha256": "3310e0105136bd60f677d6c5b57d0cc8725758fd9c6a2f7c797df4e1d7770f81"
+    },
+    {
+      "old_path": "results/pilot_p1_enrichment.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/pilot_p1_enrichment.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 12538,
+      "storage": "git",
+      "sha256": "08b7336fa2a6fb22e9684ed06d07568c3d0d30ae80b6225b5cdc9d65f4f36845"
+    },
+    {
+      "old_path": "results/pilot_p2_joint_counts.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/pilot_p2_joint_counts.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 1076715,
+      "storage": "git",
+      "sha256": "9181f244b1287d945bf806d4c6c79f7987b5a05bbb1ebed9b96690bfbe5a5923"
+    },
+    {
+      "old_path": "results/pilot_p2_joint_counts.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/pilot_p2_joint_counts.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 14081,
+      "storage": "git",
+      "sha256": "d9a2dd6f9c47d98d527d9b613c46c8e47a0a2b2b53b5494223d33301f858eee1"
+    },
+    {
+      "old_path": "results/pilot_p3_double_contrast.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/pilot_p3_double_contrast.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 3738088,
+      "storage": "git",
+      "sha256": "ee9d480b3c3a05bbb8d36e495e477019710a8f9463fbe328b549a6235b294816"
+    },
+    {
+      "old_path": "results/pilot_p3_double_contrast.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/pilot_p3_double_contrast.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 14834,
+      "storage": "git",
+      "sha256": "44c7844f00be0aa707f0346657345f11d0035f2969902fb3464454baa4e937fc"
+    },
+    {
+      "old_path": "results/pilot_p4_poststrat.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/pilot_p4_poststrat.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 212114,
+      "storage": "git",
+      "sha256": "c3322a7d292dbf762972bc97cab5c68f46db1973a46d36a70a8cc0a9988cb218"
+    },
+    {
+      "old_path": "results/pilot_p4_poststrat.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/pilot_p4_poststrat.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 5438,
+      "storage": "git",
+      "sha256": "b3079c9ceabc2ca78a554f76cf3f7deb868950d623ba4909b923dd2e05097445"
+    },
+    {
+      "old_path": "results/pilot_p6_token_paradigms.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/local_artifacts/results/pilot_p6_token_paradigms.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 8003195,
+      "storage": "local_only",
+      "sha256": "aea6190774a15a492cb40306e27dacb90b9ad7fb9d2643e769b36b131602a9b4"
+    },
+    {
+      "old_path": "results/pilot_p6_token_paradigms.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/pilot_p6_token_paradigms.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 22862,
+      "storage": "git",
+      "sha256": "1fbc189fe8fedcae0e91525913745c65b71c74b7dc7ab9065c7a9214cd5869af"
+    },
+    {
+      "old_path": "results/pilot_p7_slope_shift.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/local_artifacts/results/pilot_p7_slope_shift.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 11103663,
+      "storage": "local_only",
+      "sha256": "ac756979a006bf2e6aaac563be1f2c4c31b24a47ce3f8b83c5130d9be31dc869"
+    },
+    {
+      "old_path": "results/pilot_p7_slope_shift.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/pilot_p7_slope_shift.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 17251,
+      "storage": "git",
+      "sha256": "1a4ecd51b8dddd8fcdafbb011d8d3dbc8f60534f48c00374c09b2cd7ed965edc"
+    },
+    {
+      "old_path": "results/pilot_p8_bare_sana.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/local_artifacts/results/pilot_p8_bare_sana.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 5988880,
+      "storage": "local_only",
+      "sha256": "649420777692cad94beebf9b10181b7240e70c7bbf298f0fe1a7dcf9522e1ca1"
+    },
+    {
+      "old_path": "results/pilot_p8_bare_sana.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/pilot_p8_bare_sana.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 22183,
+      "storage": "git",
+      "sha256": "1195bc5dc3d499af834872b08553c66575cc7b4eb5da0d6a9608405a857d984f"
+    },
+    {
+      "old_path": "results/probe_deft_fission.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/probe_deft_fission.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 3946120,
+      "storage": "git",
+      "sha256": "751eb397b409b2ee58f5e497b7accf5a737279935bdb33d9c476a4ede6575fa2"
+    },
+    {
+      "old_path": "results/probe_deft_fission.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/probe_deft_fission.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 15092,
+      "storage": "git",
+      "sha256": "fc380734fa14d839002bcb3c957824ac1d5f1c14750e5bae1ef32abe2fb2ceb9"
+    },
+    {
+      "old_path": "results/stage2a_morphofield.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/local_artifacts/results/stage2a_morphofield.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 5475769,
+      "storage": "local_only",
+      "sha256": "5a39ec3132d2c80d0115eef08cc5ff85fa9708940b00f00c92e744b63de75d6a"
+    },
+    {
+      "old_path": "results/stage2a_morphofield.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/stage2a_morphofield.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 43469,
+      "storage": "git",
+      "sha256": "8a72de90f6fcbd651fb65200153d72642752cbbe9976179c9f34ee1404dd656a"
+    },
+    {
+      "old_path": "results/stage2b_barrier_operator.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/stage2b_barrier_operator.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 4676489,
+      "storage": "git",
+      "sha256": "b55bae71f734eb5b818e5ddacd074d701c404159b387d2a02ac04d1ed739e848"
+    },
+    {
+      "old_path": "results/stage2b_barrier_operator.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/stage2b_barrier_operator.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 78122,
+      "storage": "git",
+      "sha256": "2748531043983a9b1ae15d3b1b202f75f5876b98bb54d2b461ff6c50e460cc48"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_a_visium_hd__VHD_CRC_P1__DeepSpot_Style_CoarseAgg.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_a_visium_hd__VHD_CRC_P1__DeepSpot_Style_CoarseAgg.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 280,
+      "storage": "git",
+      "sha256": "e5ffdb10a14dba435306e5fd4568819c17fd50046aa1595306040b1fedefe82b"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_a_visium_hd__VHD_CRC_P1__HELIX_BA_FreeHead.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_a_visium_hd__VHD_CRC_P1__HELIX_BA_FreeHead.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 270,
+      "storage": "git",
+      "sha256": "3d1c6f20dd50363cef4a9b835a2a0213a0e3c0bd4866d44d56ec54ce0f41c31e"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_a_visium_hd__VHD_CRC_P1__HELIX_BA_OrthProto.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_a_visium_hd__VHD_CRC_P1__HELIX_BA_OrthProto.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 271,
+      "storage": "git",
+      "sha256": "bd6feb7fc9748bb5669c6f35b8baf1fc8bffd013163d8c2b91ecf73fb6b537e3"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_a_visium_hd__VHD_CRC_P1__iStar_Style_SumMIL.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_a_visium_hd__VHD_CRC_P1__iStar_Style_SumMIL.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 272,
+      "storage": "git",
+      "sha256": "12a1111a0eb529d1d3b64784a38825f0a685825aa776887146521bc445bdbdd6"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_b_xenium__XEN_BREAST_REP1__DeepSpot_Style_CoarseAgg.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_b_xenium__XEN_BREAST_REP1__DeepSpot_Style_CoarseAgg.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 264,
+      "storage": "git",
+      "sha256": "93c5101cb1d88bc65b0d4270d261fb29276ff83927e7a1f2778d7ac122c999b0"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_b_xenium__XEN_BREAST_REP1__HELIX_BA_FreeHead.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_b_xenium__XEN_BREAST_REP1__HELIX_BA_FreeHead.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 259,
+      "storage": "git",
+      "sha256": "897dc61a9cd1a23510377e0ceaee355709701b4dd52ad63398819c5e28a1ca95"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_b_xenium__XEN_BREAST_REP1__HELIX_BA_OrthProto.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_b_xenium__XEN_BREAST_REP1__HELIX_BA_OrthProto.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 274,
+      "storage": "git",
+      "sha256": "71cc1cf9b27fd36fc326bb7a2d51715a00693e9f3c74517bdf0b6403801eb2c3"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_b_xenium__XEN_BREAST_REP1__iStar_Style_SumMIL.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_b_xenium__XEN_BREAST_REP1__iStar_Style_SumMIL.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 259,
+      "storage": "git",
+      "sha256": "77e03dc25aebbd64e470319c0f3b0b824d30af1cb1f5d0a56bcf4cdfb6d1eb63"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_b_xenium__XEN_BREAST_REP2__DeepSpot_Style_CoarseAgg.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_b_xenium__XEN_BREAST_REP2__DeepSpot_Style_CoarseAgg.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 280,
+      "storage": "git",
+      "sha256": "89050e9443cea662ac2c4417f7bd226cb897c68fc30fefd40e4dc4e53b16c5df"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_b_xenium__XEN_BREAST_REP2__HELIX_BA_FreeHead.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_b_xenium__XEN_BREAST_REP2__HELIX_BA_FreeHead.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 259,
+      "storage": "git",
+      "sha256": "daf2e4b0a403f9fb8443cc131048a61ed8bbd9906e3f72eb6617b32783df1e90"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_b_xenium__XEN_BREAST_REP2__HELIX_BA_OrthProto.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_b_xenium__XEN_BREAST_REP2__HELIX_BA_OrthProto.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 275,
+      "storage": "git",
+      "sha256": "828b746768bffe6e0f101e35c9c34cce33a496bad757e8b48db7fdb5c5081274"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_b_xenium__XEN_BREAST_REP2__iStar_Style_SumMIL.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_b_xenium__XEN_BREAST_REP2__iStar_Style_SumMIL.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 273,
+      "storage": "git",
+      "sha256": "b43262da269e85efbb4b7f57893b3bb71e7623e7f69534329671c52a3306d0ba"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_b_xenium__XEN_LUNG__DeepSpot_Style_CoarseAgg.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_b_xenium__XEN_LUNG__DeepSpot_Style_CoarseAgg.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 258,
+      "storage": "git",
+      "sha256": "3ab4b9fbbf09181cff4b7151d5ca5a2b1d1f2647c808cd3dafb4ba5b0aff5123"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_b_xenium__XEN_LUNG__HELIX_BA_FreeHead.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_b_xenium__XEN_LUNG__HELIX_BA_FreeHead.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 251,
+      "storage": "git",
+      "sha256": "a9c2d56a15ea3c1ed9dc4abcd6b657ac8e1c0bec0ef7ddcd9ad878afccdf2c62"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_b_xenium__XEN_LUNG__HELIX_BA_OrthProto.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_b_xenium__XEN_LUNG__HELIX_BA_OrthProto.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 252,
+      "storage": "git",
+      "sha256": "2d8e136c4db7f64f1e909c7a7732ab9b4d0ac594c31840950e0b9589f447ec7a"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_b_xenium__XEN_LUNG__iStar_Style_SumMIL.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_b_xenium__XEN_LUNG__iStar_Style_SumMIL.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 250,
+      "storage": "git",
+      "sha256": "3a2f0217474227863faff30c7aa1feb26697f74b10647d3c90c90ece7bacbc96"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-1__DeepSpot.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-1__DeepSpot.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1310,
+      "storage": "git",
+      "sha256": "efc3196bc9bc7d0424f1030ac009a5b464c9e155424540269857dd7fbb7efaca"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-1__HELIX_A_IdentityMaps.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-1__HELIX_A_IdentityMaps.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1335,
+      "storage": "git",
+      "sha256": "2434faba1bd5f01a006c24893a05f5476f921fcc8853af9938aa997ea618b9bd"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-1__HELIX_A_SO8.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-1__HELIX_A_SO8.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1321,
+      "storage": "git",
+      "sha256": "12daab138713420a1ae6932227a5575dc6560ce8c2a6088de7785160ec69a35a"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-1__MIST.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-1__MIST.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1309,
+      "storage": "git",
+      "sha256": "b6c1ff525a996c8366c253910e9a2dc1a8963e30879042b05f072dfd43bd7615"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-1__TIGEM.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-1__TIGEM.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1318,
+      "storage": "git",
+      "sha256": "c75269c403152c99919971e9633270533057180f1b2649e7416e466de5a44f98"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-2__DeepSpot.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-2__DeepSpot.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1309,
+      "storage": "git",
+      "sha256": "24a3f73b54fed7b10decdca17449a2a6b247730ea4a46d8ee4abf586ada590dd"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-2__HELIX_A_IdentityMaps.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-2__HELIX_A_IdentityMaps.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1336,
+      "storage": "git",
+      "sha256": "b4b9b857a94cf22b1281679f2c13c91a311541f287bf311936ad12d868953ce0"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-2__HELIX_A_SO8.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-2__HELIX_A_SO8.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1327,
+      "storage": "git",
+      "sha256": "fe9f635b59ee05b61bb46f2b0ab2cb84e6ce5af228cf4bb950ab894384d0b909"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-2__MIST.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-2__MIST.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1323,
+      "storage": "git",
+      "sha256": "15d962e8cecb5ab9020a385c6086e39c65807bbddf1e645d70aad3bfdc97a058"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-2__TIGEM.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-2__TIGEM.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1325,
+      "storage": "git",
+      "sha256": "edf586eb27a57cf9d9a1b5051f6feac2b0129152cdfb85eee7024f180d6ebe1c"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-3__DeepSpot.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-3__DeepSpot.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1315,
+      "storage": "git",
+      "sha256": "9f1af57cf57e52b407e3f1ae321545df268be29735d544ad46e63a6ef88dc520"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-3__HELIX_A_IdentityMaps.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-3__HELIX_A_IdentityMaps.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1332,
+      "storage": "git",
+      "sha256": "18d646b616d1f65f167fbf9bdf49854328361b60105ec89ec7502c12519402db"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-3__HELIX_A_SO8.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-3__HELIX_A_SO8.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1320,
+      "storage": "git",
+      "sha256": "7a6dc5c216cd8888333d8b3dd623eb79ec08dd88c93187a74cbd79af85025242"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-3__MIST.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-3__MIST.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1316,
+      "storage": "git",
+      "sha256": "ef2d5c3796af929fddc2b080eddabaf771b95b27329f4b26925cfa3bc14dceaf"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-3__TIGEM.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-3__TIGEM.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1324,
+      "storage": "git",
+      "sha256": "522499267dfa0f505addc41defc3f6f174f5300b77a1367e37641584fd7e6fab"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-4__DeepSpot.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-4__DeepSpot.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1066,
+      "storage": "git",
+      "sha256": "2261da20fa493f0a7b79a3dfd8e6d4f9572389d6138b9d8906c5042fbd26e688"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-4__HELIX_A_IdentityMaps.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-4__HELIX_A_IdentityMaps.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1071,
+      "storage": "git",
+      "sha256": "5692db6c97fc96ce89a1e3838f2e1386e572beaa49a0233b6808a27d5ea258d8"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-4__HELIX_A_SO8.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-4__HELIX_A_SO8.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1070,
+      "storage": "git",
+      "sha256": "f71712b9f4108e4236a7c26a32538485078ce9c0eec1481259af1620b67a9398"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-4__MIST.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-4__MIST.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1057,
+      "storage": "git",
+      "sha256": "ef1ec611f48cb89d977eebeec9ee9d7feaf92d639855e2abce82bd510ff10c08"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-4__TIGEM.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-4__TIGEM.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1082,
+      "storage": "git",
+      "sha256": "b45bbfaaa5d4c5772bcbfcae3466552f5d2bef94b17e12ea65fdf673914d9512"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-5__DeepSpot.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-5__DeepSpot.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1065,
+      "storage": "git",
+      "sha256": "f36e67910545dd69ae80dc758403b1a32f4b6f431bcd51146f82300a0eddb76a"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-5__HELIX_A_IdentityMaps.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-5__HELIX_A_IdentityMaps.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1085,
+      "storage": "git",
+      "sha256": "f6356ba7778493bba7ead0ae0a3bd47d3c1acbc683e29fead7e61488bf825729"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-5__HELIX_A_SO8.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-5__HELIX_A_SO8.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1070,
+      "storage": "git",
+      "sha256": "5321c56ff6c229fad999af0393396f55eec8e1ee987e68d6c381eadbd4ae18ea"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-5__MIST.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-5__MIST.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1071,
+      "storage": "git",
+      "sha256": "f27e61ec39739753d1eb32ac106a69ef914f1e49379264de47651932292562ee"
+    },
+    {
+      "old_path": "results/tasks_midnight-12k/s0_c_hest__Fold-5__TIGEM.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_midnight-12k/s0_c_hest__Fold-5__TIGEM.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 1077,
+      "storage": "git",
+      "sha256": "5f9b09330c4fb8a9570d9bc642233a931a78cc063fa8da7cc516bcbaa504e2dd"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_a_visium_hd__0__DeepSpot_Style_CoarseAgg.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_a_visium_hd__0__DeepSpot_Style_CoarseAgg.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 980,
+      "storage": "git",
+      "sha256": "107530e8f1efe5a4b6327aaec9473bfb164d78e9f4a85e08b955f61acb51247f"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_a_visium_hd__0__HELIX_BA_FreeHead.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_a_visium_hd__0__HELIX_BA_FreeHead.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 728,
+      "storage": "git",
+      "sha256": "c0508eafce062e67132d58ea982619151a01f21ae110158ba89a0d1d62dd09e6"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_a_visium_hd__0__HELIX_BA_OrthProto.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_a_visium_hd__0__HELIX_BA_OrthProto.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 748,
+      "storage": "git",
+      "sha256": "4461dc10cf36096bcf66481db56b2521a79a9e9f5cd8dd70f3bf93a317be1b9c"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_a_visium_hd__0__iStar_Style_SumMIL.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_a_visium_hd__0__iStar_Style_SumMIL.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 765,
+      "storage": "git",
+      "sha256": "d2fd42fa5ebed43dccc33b9761b8b9ae7c0cd93ca07b206c82fff1db7535a1ec"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_b_xenium__0__DeepSpot_Style_CoarseAgg.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_b_xenium__0__DeepSpot_Style_CoarseAgg.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 972,
+      "storage": "git",
+      "sha256": "38b47a3455609bee73ea5c92a8624efd977dd600988362ef3bd384bcb8f4f5d9"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_b_xenium__0__HELIX_BA_FreeHead.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_b_xenium__0__HELIX_BA_FreeHead.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 746,
+      "storage": "git",
+      "sha256": "1318945bf99937c3166839c77414726f88db21ef6ce64db72aa92f11d0739264"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_b_xenium__0__HELIX_BA_OrthProto.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_b_xenium__0__HELIX_BA_OrthProto.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 745,
+      "storage": "git",
+      "sha256": "97b2eb415f2ff74a82607873fa4758b57a68144c49aa02ea289a3181a4310544"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_b_xenium__0__iStar_Style_SumMIL.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_b_xenium__0__iStar_Style_SumMIL.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 748,
+      "storage": "git",
+      "sha256": "82e15fa75b8222ba2746d2b0c9b583d52a653d67a6ea657927b2f9b2dbbc8868"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_b_xenium__1__DeepSpot_Style_CoarseAgg.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_b_xenium__1__DeepSpot_Style_CoarseAgg.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 969,
+      "storage": "git",
+      "sha256": "c6f38b77ea7bd45f2710328f0bfeff5cd8d390be14a1f88a2c7533272c631d38"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_b_xenium__1__HELIX_BA_FreeHead.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_b_xenium__1__HELIX_BA_FreeHead.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 745,
+      "storage": "git",
+      "sha256": "94cfcad65f8bf535c3b0350913d09fda72b80808d6b37cc96950e7614e12b679"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_b_xenium__1__HELIX_BA_OrthProto.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_b_xenium__1__HELIX_BA_OrthProto.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 746,
+      "storage": "git",
+      "sha256": "b5270348dc68dbc24eae7a6e87d70f127febefd74ed243878c0fdce7458bfed4"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_b_xenium__1__iStar_Style_SumMIL.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_b_xenium__1__iStar_Style_SumMIL.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 747,
+      "storage": "git",
+      "sha256": "64e388e5aa50b9a8c55d0b31198589f19c792ac2a6a9eef94a1b571a575982f1"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_b_xenium__2__DeepSpot_Style_CoarseAgg.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_b_xenium__2__DeepSpot_Style_CoarseAgg.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 951,
+      "storage": "git",
+      "sha256": "3a19119c39c599dabe7db1db3e147ba8a2fe2b63b294da9bfb1d2e8b58590856"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_b_xenium__2__HELIX_BA_FreeHead.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_b_xenium__2__HELIX_BA_FreeHead.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 714,
+      "storage": "git",
+      "sha256": "1ee5c3c5241ebae91782f74895d796f3881ed2c03d4a0a68c731805767bf6e4f"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_b_xenium__2__HELIX_BA_OrthProto.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_b_xenium__2__HELIX_BA_OrthProto.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 730,
+      "storage": "git",
+      "sha256": "224cfde5849818b12b45f3f1c16848c43267447d5a3a47166de9a044ddd3a0a7"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_b_xenium__2__iStar_Style_SumMIL.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_b_xenium__2__iStar_Style_SumMIL.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 730,
+      "storage": "git",
+      "sha256": "913fcd9d501111602b235612ed8d2a1d949c6a78f8167f6bfea0f3e91b457dc2"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__0__DeepSpot.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__0__DeepSpot.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2328,
+      "storage": "git",
+      "sha256": "2be16d6fa74b2a6956fd8879b27dcf0bed7bd199bc67665fb9d62a26a609eee2"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__0__HELIX_A_IdentityMaps.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__0__HELIX_A_IdentityMaps.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2350,
+      "storage": "git",
+      "sha256": "4ec87af461517be237836f2679c8764d39275e7e2c738975fc0c52ec2a408d4b"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__0__HELIX_A_SO8.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__0__HELIX_A_SO8.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2336,
+      "storage": "git",
+      "sha256": "df195a75ae5b088208b15fd2ca9ba929f15d798ac9ebafc9e024908c7df7efc0"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__0__MIST.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__0__MIST.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2321,
+      "storage": "git",
+      "sha256": "2d5f1fbc55a4b0dfed3458a717c34f23732203aa540697b11203c47f8fdd641f"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__0__TIGEM.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__0__TIGEM.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2329,
+      "storage": "git",
+      "sha256": "ca25a73769b173113f881d75c6731b4545ccd3e34e7bddb5f85f5f4f49b16950"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__1__DeepSpot.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__1__DeepSpot.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2328,
+      "storage": "git",
+      "sha256": "2494bff2131dff9660bb37a63e9da2c4155f71ce2ddd1c84881bea2b1e557d77"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__1__HELIX_A_IdentityMaps.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__1__HELIX_A_IdentityMaps.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2351,
+      "storage": "git",
+      "sha256": "548a78e2eab98f8c476937753899b2c513b392247fb26e9c67f36daf53703412"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__1__HELIX_A_SO8.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__1__HELIX_A_SO8.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2336,
+      "storage": "git",
+      "sha256": "f33ed49eec75cd3903250f2c7f9a32fff97666f65adeea067ddb0940b28be6d9"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__1__MIST.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__1__MIST.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2321,
+      "storage": "git",
+      "sha256": "c2c109cccf3e2a3b471c6fc35cbb33c63a7331ed5dc6e6f6c21b96242b925934"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__1__TIGEM.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__1__TIGEM.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2333,
+      "storage": "git",
+      "sha256": "9b775df11ca9f5a4015381b3a1e3f726046735281db03dd4bef49a1c75e4f7c0"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__2__DeepSpot.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__2__DeepSpot.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2321,
+      "storage": "git",
+      "sha256": "5cbd27775c0c9325ab21705f5908e4e775ca8a0470e20d371dde12cc5635bf54"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__2__HELIX_A_IdentityMaps.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__2__HELIX_A_IdentityMaps.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2346,
+      "storage": "git",
+      "sha256": "44e148415f36932dd8a880a89c8bc35bc4cfe7e8660190015aa4964ac328d481"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__2__HELIX_A_SO8.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__2__HELIX_A_SO8.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2335,
+      "storage": "git",
+      "sha256": "74e555dd5df5e0f113649f723be01601b64e2669a933894b2182ee5c02f918bd"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__2__MIST.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__2__MIST.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2318,
+      "storage": "git",
+      "sha256": "8f2d2cbae9abbebff3059683a0075073b65d07e62d0aa6ff3e650d544ee77ce7"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__2__TIGEM.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__2__TIGEM.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2330,
+      "storage": "git",
+      "sha256": "993792dd0b65adcf8807b7ee658d85b1c2c12d8084bc186eeb121ce01e3ec64a"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__3__DeepSpot.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__3__DeepSpot.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2039,
+      "storage": "git",
+      "sha256": "ddb71c42b215ff00e4985f7672d4fdc3257142d05d2265175c841a6aa3719ee3"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__3__HELIX_A_IdentityMaps.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__3__HELIX_A_IdentityMaps.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2066,
+      "storage": "git",
+      "sha256": "1008c69ddfae2c2ab1d0f12b1cfbe4f37c965f49e51cb8c102d3bfe48a1696bc"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__3__HELIX_A_SO8.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__3__HELIX_A_SO8.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2049,
+      "storage": "git",
+      "sha256": "c9bc68cabbc6c45f4583bf83fec55856eb885373c94f848d409b88e24ef56caa"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__3__MIST.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__3__MIST.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2031,
+      "storage": "git",
+      "sha256": "3cff310d9bc34adbfbc85ccd98609de17a82027377efa57a6cc0e258fb65a4f7"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__3__TIGEM.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__3__TIGEM.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2048,
+      "storage": "git",
+      "sha256": "fb55c2ef2e3a1fa421341aff873458c7f16c058d419e17eb8d9d28b8792bd4d8"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__4__DeepSpot.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__4__DeepSpot.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2041,
+      "storage": "git",
+      "sha256": "c2629db63a0871307a91ed082ced14cd0de42e9b1816a142447b45e1b7776695"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__4__HELIX_A_IdentityMaps.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__4__HELIX_A_IdentityMaps.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2065,
+      "storage": "git",
+      "sha256": "b3aa176f01504d1edfe085b56d1a5a56977e6adf130c98ddb65516f51eba4a2c"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__4__HELIX_A_SO8.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__4__HELIX_A_SO8.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2050,
+      "storage": "git",
+      "sha256": "211e3691f51d63dae165ec2584a475fd83eb4a6189b655046a58cadfc27f391c"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__4__MIST.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__4__MIST.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2029,
+      "storage": "git",
+      "sha256": "9b8c559db13dd4bc156cbe6087a11c0f5e06493178ab34e8d03a07f1f34c619f"
+    },
+    {
+      "old_path": "results/tasks_v2_midnight-12k/s0_c_hest__4__TIGEM.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/tasks_v2_midnight-12k/s0_c_hest__4__TIGEM.json",
+      "category": "task_receipt",
+      "status": "superseded",
+      "failure_reason": "Historical Stage S0 task receipt; the protected server summary stays at its original path.",
+      "bytes": 2051,
+      "storage": "git",
+      "sha256": "78cc97d8b8f092d4dca26a0fafab462c7647ea63c242933837d13280509c9d3e"
+    },
+    {
+      "old_path": "results/v3_local_mechanism_showdown.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/v3_local_mechanism_showdown.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 4736504,
+      "storage": "git",
+      "sha256": "67903d0c87523638c129b8c79d1fc2bfe0c8b46c39fc2ef31475b06945b2c496"
+    },
+    {
+      "old_path": "results/v3_local_mechanism_showdown.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/v3_local_mechanism_showdown.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 17842,
+      "storage": "git",
+      "sha256": "b8ea7b969648f6c491ef1f194fde0bef5ecbe91726cd95c41ab8362976228b91"
+    },
+    {
+      "old_path": "results/v4_stageA_math_oracle.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/v4_stageA_math_oracle.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 34641,
+      "storage": "git",
+      "sha256": "152f11e44e776c221bef691a59f28a9dba35fc45bb64af824b0ef908c317fcb8"
+    },
+    {
+      "old_path": "results/v4_stageA_math_oracle.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/v4_stageA_math_oracle.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 3850,
+      "storage": "git",
+      "sha256": "d89e3e9c69960feb5634412a27eb9dd99134f4ecee9579ccee3c9d5af44b629d"
+    },
+    {
+      "old_path": "results/v5_stageA_math_oracle.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/v5_stageA_math_oracle.json",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 12347,
+      "storage": "git",
+      "sha256": "0a5bbf32ed5f2146928d599829f67782a1a73401af81589ef2282c56d0f29b87"
+    },
+    {
+      "old_path": "results/v5_stageA_math_oracle.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/results/v5_stageA_math_oracle.md",
+      "category": "result",
+      "status": "superseded",
+      "failure_reason": "Historical local experiment evidence superseded by the Q1 evaluation.",
+      "bytes": 3946,
+      "storage": "git",
+      "sha256": "f7285bc17433c442b7eb7b47ade42fa6215abdf6536e7fe24593fe9277f7e17d"
+    },
+    {
+      "old_path": "scripts/01_stage1_audit_and_baselines.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/01_stage1_audit_and_baselines.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 15045,
+      "storage": "git",
+      "sha256": "9bb4afb6578852223ea7ca1b880b113336d6a4308b35ee8e0330f7da0e9d1d2a"
+    },
+    {
+      "old_path": "scripts/02_stage2a_morphofield.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/02_stage2a_morphofield.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 22041,
+      "storage": "git",
+      "sha256": "c78e162b24583b35832bb23e128b00a906035f95df21a55b04be03ce17e381d2"
+    },
+    {
+      "old_path": "scripts/03_stage2b_barrier_operator.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/03_stage2b_barrier_operator.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 40358,
+      "storage": "git",
+      "sha256": "5b6a3aa9ef22ccb6c4646e4b6b765a10215db2bfd499c901c37748ea39797f41"
+    },
+    {
+      "old_path": "scripts/04_v4_stageA_oracle.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/04_v4_stageA_oracle.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 9097,
+      "storage": "git",
+      "sha256": "0a9b6f94c1ffd781a44bdd700ae620c136f1c0e6814c20298056d474ef0a0c61"
+    },
+    {
+      "old_path": "scripts/05_v5_stageA_oracle.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/05_v5_stageA_oracle.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 8350,
+      "storage": "git",
+      "sha256": "938aa7a3b12d4bce33aa7975e982031369832621e9a8e90822d3690665f3fa1d"
+    },
+    {
+      "old_path": "scripts/06_pilot_p1_enrichment.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/06_pilot_p1_enrichment.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 46052,
+      "storage": "git",
+      "sha256": "c75c077cc711b43a3458b26cb6d690636637c0433e9513d3e733195aea5ddf20"
+    },
+    {
+      "old_path": "scripts/07_pilot_p2_joint_counts.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/07_pilot_p2_joint_counts.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 35506,
+      "storage": "git",
+      "sha256": "7d80c68cf6938750d609354358736e10bef32d25b3c967c08754d210e9c7286a"
+    },
+    {
+      "old_path": "scripts/08_pilot_p3_double_contrast.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/08_pilot_p3_double_contrast.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 69693,
+      "storage": "git",
+      "sha256": "e1ec785707d4ac2571367ff711182782392ec8d62c25d807814abbb4fc268688"
+    },
+    {
+      "old_path": "scripts/09_pilot_p4_poststrat.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/09_pilot_p4_poststrat.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 84767,
+      "storage": "git",
+      "sha256": "9af7c08fa0f76be4bf8ec823afab6884d20c0c0d9fff1b977e4a72f036f29a0b"
+    },
+    {
+      "old_path": "scripts/10_probe_deft_fission.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/10_probe_deft_fission.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 61448,
+      "storage": "git",
+      "sha256": "b36a87c412915b9febe845ea6f832920062d6495554be90210c2fdf8068b32f9"
+    },
+    {
+      "old_path": "scripts/11_pilot_p6_token_paradigms.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/11_pilot_p6_token_paradigms.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 63042,
+      "storage": "git",
+      "sha256": "79a6601dcd04ea7b815b791323bcad787ca32be953591864fd67beb6784fea3e"
+    },
+    {
+      "old_path": "scripts/12_pilot_p7_slope_shift.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/12_pilot_p7_slope_shift.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 75316,
+      "storage": "git",
+      "sha256": "e588196dc4daf2cb81c2f8a41770bd0d1faa431743befe7293f350d880a19b09"
+    },
+    {
+      "old_path": "scripts/13_pilot_p8_bare_sana.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/13_pilot_p8_bare_sana.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 53093,
+      "storage": "git",
+      "sha256": "ee9d72e39702a28e77f18c56e45aee989ea7b64bfbae95774dc88e1ce2664455"
+    },
+    {
+      "old_path": "scripts/14_train_helix_a_showdown.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/14_train_helix_a_showdown.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 76898,
+      "storage": "git",
+      "sha256": "f72db7ae3633f027e9f42ed9dca4972696d4bd3812189ba35ae32479bc1e7a31"
+    },
+    {
+      "old_path": "scripts/15_train_helix_b_showdown.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/15_train_helix_b_showdown.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 72555,
+      "storage": "git",
+      "sha256": "6b7080e448fa56047699c157f4c8ae07116cd67221ce5836ff3309bc10a09866"
+    },
+    {
+      "old_path": "scripts/16_verify_ba_lockin.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/16_verify_ba_lockin.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 89587,
+      "storage": "git",
+      "sha256": "3bfbc883e788693ead4c78abc53e0df3658f47b3998f89e9eaeee1140a156379"
+    },
+    {
+      "old_path": "scripts/17_server_s0_lockin.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/17_server_s0_lockin.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 55953,
+      "storage": "git",
+      "sha256": "6a9c41bb90e00f41a2c6786dd5573c052c8f366960085fba41705cde6d1f3234"
+    },
+    {
+      "old_path": "scripts/17_server_s0_preflight.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/17_server_s0_preflight.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 7555,
+      "storage": "git",
+      "sha256": "6c39a2e584c1003a9d4ddc0d254f9e56046f8e994def8c938cf418acd5d2ddb9"
+    },
+    {
+      "old_path": "scripts/18_local_v3_mechanism_showdown.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/18_local_v3_mechanism_showdown.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 10259,
+      "storage": "git",
+      "sha256": "9453a953f41732a9a736d7ff697a6333f75896413eec13398313abc5128f03a4"
+    },
+    {
+      "old_path": "scripts/19_v4_multi_metric_sota_showdown.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/19_v4_multi_metric_sota_showdown.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 10110,
+      "storage": "git",
+      "sha256": "e700f60d0756081dc6694188b4bac21a8daee4ca3f078d133fe6a0f342094264"
+    },
+    {
+      "old_path": "scripts/24_server_dualfm_refiner.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/24_server_dualfm_refiner.py",
+      "category": "runner",
+      "status": "superseded",
+      "failure_reason": "Historical experiment entrypoint with no current runner dependency.",
+      "bytes": 7289,
+      "storage": "git",
+      "sha256": "80dde40177ddd9784b4c076854c503c4706962357158936606c5e1a58139ca52"
+    },
+    {
+      "old_path": "scripts/s0_config.example.json",
+      "new_path": "archive/20261202_pre_q1_cleanup/scripts/s0_config.example.json",
+      "category": "runner_config",
+      "status": "superseded",
+      "failure_reason": "Configuration example for the archived Stage S0 runner.",
+      "bytes": 1333,
+      "storage": "git",
+      "sha256": "865cf907f7d58d92389815dc19fde1a2f3cf3f897366030a6487c67093cbda5d"
+    },
+    {
+      "old_path": "SERVER_VALIDATION_PLAN.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/SERVER_VALIDATION_PLAN.md",
+      "category": "document",
+      "status": "superseded",
+      "failure_reason": "Superseded by the Q1 blueprint and current project index.",
+      "bytes": 7450,
+      "storage": "git",
+      "sha256": "495448cdace1f8b98c6d373a3ad1251f92f0002c16d56c3761127c094ccda151"
+    },
+    {
+      "old_path": "src/virtualst/baselines/strong.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/baselines/strong.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 6647,
+      "storage": "git",
+      "sha256": "dbd75e472af28f3ae77e05c042ea12f2d74d104f2f94d0d10b158900adcb619f"
+    },
+    {
+      "old_path": "src/virtualst/baselines/v4_ridge.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/baselines/v4_ridge.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 3336,
+      "storage": "git",
+      "sha256": "a188d9886d511e9618f7ea0f63c8ed54a72bac5812112245e20b77ab8f31a796"
+    },
+    {
+      "old_path": "src/virtualst/data/dualfm_pure.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/data/dualfm_pure.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 3522,
+      "storage": "git",
+      "sha256": "131f2b6c58e82481dee601b34963d9c1178d5ba955bdfc139d688783e07a7a62"
+    },
+    {
+      "old_path": "src/virtualst/data/loaders.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/data/loaders.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 15797,
+      "storage": "git",
+      "sha256": "ae151a7ed0314a89f67d8e61f46b055f7105d6264a0b343412c6c3295d578a15"
+    },
+    {
+      "old_path": "src/virtualst/data/v3_inputs.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/data/v3_inputs.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 10850,
+      "storage": "git",
+      "sha256": "a07fb6a9adc92fad736c86abc1d2bf4a750176fa97523a8a18b5eecb5ae5b626"
+    },
+    {
+      "old_path": "src/virtualst/data/v4_inputs.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/data/v4_inputs.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 8428,
+      "storage": "git",
+      "sha256": "3f5502b0685fe29660786545d6da1c9a2e4f28ab7e1b7cb7ccec56b18f20049c"
+    },
+    {
+      "old_path": "src/virtualst/losses/v4_multi_metric.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/losses/v4_multi_metric.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 5683,
+      "storage": "git",
+      "sha256": "2c75b617d98adeb81a43ca0c82b94bfaa6ee3dca86a5da7ed7a5b0e6c46319b1"
+    },
+    {
+      "old_path": "src/virtualst/models/barrier_operator.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/models/barrier_operator.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 12278,
+      "storage": "git",
+      "sha256": "3474d74630b1b70b045712f69fce12539040a058ef3853db14d1aedc3742c1f8"
+    },
+    {
+      "old_path": "src/virtualst/models/dualfm_refiner.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/models/dualfm_refiner.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 6632,
+      "storage": "git",
+      "sha256": "f31738e84e48d09d4881d963b132c429bba826ffb29b45f113d0bcbd1f544785"
+    },
+    {
+      "old_path": "src/virtualst/models/helix_ba_unified.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/models/helix_ba_unified.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 12896,
+      "storage": "git",
+      "sha256": "0bb8cf19110d51ef5aeb3394bec2d27385965d28dd9da759ddbc69ff41abecbd"
+    },
+    {
+      "old_path": "src/virtualst/models/morphofield.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/models/morphofield.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 8673,
+      "storage": "git",
+      "sha256": "dfa02be84f44fff15f60627e4782bf8d4012cea23a6ba3d7cacf712f3a39ef7f"
+    },
+    {
+      "old_path": "src/virtualst/models/paracrine_pde.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/models/paracrine_pde.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 5448,
+      "storage": "git",
+      "sha256": "666b6fe59a6d4245247c5cf31c3b6e03c5a8fed083046e50ecb3181e12f4baf0"
+    },
+    {
+      "old_path": "src/virtualst/models/v4_training.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/models/v4_training.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 8626,
+      "storage": "git",
+      "sha256": "92af54bb9b13e785c54aa3276789844649309fbc2aaf52f1df7c366b1f21a4c8"
+    },
+    {
+      "old_path": "src/virtualst/pilots/p1_conditional_enrichment.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/pilots/p1_conditional_enrichment.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 17475,
+      "storage": "git",
+      "sha256": "a99352531bf8c1d53762caa1e262a0c20297081cb8b5c5e93acfd14f051cac33"
+    },
+    {
+      "old_path": "src/virtualst/pilots/p2_joint_shift_counts.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/pilots/p2_joint_shift_counts.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 9920,
+      "storage": "git",
+      "sha256": "59f4c10f594e99b8d7d5a8a17b76ddc63fb2bf89a9565a0c2ecf319d9d681d1f"
+    },
+    {
+      "old_path": "src/virtualst/pilots/p3_double_contrast_state.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/pilots/p3_double_contrast_state.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 8719,
+      "storage": "git",
+      "sha256": "e45e2e0f9752a4a23345ff91e3c9c8de756bd1ced698a679b0ac9f6bcd692732"
+    },
+    {
+      "old_path": "src/virtualst/pilots/p5_deft_fission.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/pilots/p5_deft_fission.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 9002,
+      "storage": "git",
+      "sha256": "e7241f0f01411e2ef9cc197dd374e0fa59ba9e616c2651417a34cdac7d89e199"
+    },
+    {
+      "old_path": "src/virtualst/pilots/p6_token_paradigms.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/pilots/p6_token_paradigms.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 9103,
+      "storage": "git",
+      "sha256": "da7850025f68bcc98cba45f6f1e032c21a7acdcb567fee2dc4682967d30ec4de"
+    },
+    {
+      "old_path": "src/virtualst/pilots/p7_slope_shift.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/pilots/p7_slope_shift.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 13732,
+      "storage": "git",
+      "sha256": "4ac0df78c3ad6293530dcf6996834f55222a3f6e0377eb5bec483afdd065dc05"
+    },
+    {
+      "old_path": "src/virtualst/pilots/p8_bare_sana.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/pilots/p8_bare_sana.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 13827,
+      "storage": "git",
+      "sha256": "e10dff38e8dbdbb6780f0070fdaae1d6c987463ff2f822f657b5a56dcbeaf3b6"
+    },
+    {
+      "old_path": "src/virtualst/v4/__init__.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/v4/__init__.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 1115,
+      "storage": "git",
+      "sha256": "539f5db78cd9d0d06da7593da2620fbd10ff9bd037a9b5e81d3f15f2b9e88d58"
+    },
+    {
+      "old_path": "src/virtualst/v4/equilibrium.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/v4/equilibrium.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 16377,
+      "storage": "git",
+      "sha256": "0c5a8ef2ff74ec284d0cd81ee5596ec39a41cd4c4726fbf85d9304e2525db7a7"
+    },
+    {
+      "old_path": "src/virtualst/v4/geometry.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/v4/geometry.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 6753,
+      "storage": "git",
+      "sha256": "02f5e6364e60934ef86a9af329912394b450869069eb5b69fa74e8339d5caa94"
+    },
+    {
+      "old_path": "src/virtualst/v4/observation.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/v4/observation.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 15372,
+      "storage": "git",
+      "sha256": "308c4147290c8eb65f1b55ead9f31b7ca8463c9c36f953bf639d2b4b8c3af99d"
+    },
+    {
+      "old_path": "src/virtualst/v4/transport.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/v4/transport.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 11753,
+      "storage": "git",
+      "sha256": "aa1e3283bd5df94daf7c0a9481d924e339015434cfb36964473eacda2f1f7aa3"
+    },
+    {
+      "old_path": "src/virtualst/v5/__init__.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/v5/__init__.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 239,
+      "storage": "git",
+      "sha256": "12b1b72effcc9581c83657a4022e6ad6aa30f79b97e83003d10e24cd5bb8c754"
+    },
+    {
+      "old_path": "src/virtualst/v5/dictionary.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/v5/dictionary.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 10187,
+      "storage": "git",
+      "sha256": "d4d78c0a4bf8dcb68a0167f4222b0989f6edeb0e380520ffb1edbaa8f58e5392"
+    },
+    {
+      "old_path": "src/virtualst/v5/identifiability.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/v5/identifiability.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 8288,
+      "storage": "git",
+      "sha256": "481f3929b697007cff9d007b70df985a11515650cbd8a998853229344b89045b"
+    },
+    {
+      "old_path": "src/virtualst/v5/joint_pgf.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/v5/joint_pgf.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 16137,
+      "storage": "git",
+      "sha256": "cf446457f9ac2b30d3bb6faf7223be03bdabf3665d99b2346194b20194bfe6b8"
+    },
+    {
+      "old_path": "src/virtualst/v5/spatial_solver.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/src/virtualst/v5/spatial_solver.py",
+      "category": "module",
+      "status": "superseded",
+      "failure_reason": "Historical model, data, baseline, or pilot outside the retained import graph.",
+      "bytes": 11585,
+      "storage": "git",
+      "sha256": "46634118ee65c6cffd3c908788ebca2bc343c77cce03e43c361d6e8b0883b722"
+    },
+    {
+      "old_path": "STATE.md",
+      "new_path": "archive/20261202_pre_q1_cleanup/STATE.md",
+      "category": "document",
+      "status": "superseded",
+      "failure_reason": "Superseded by the Q1 blueprint and current project index.",
+      "bytes": 9705,
+      "storage": "git",
+      "sha256": "ee6b663cf8db03b555bce441b1147d484ee9552a7c22b8be29b483bfddcbe3bc"
+    },
+    {
+      "old_path": "tests/test_ba_lockin.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_ba_lockin.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 12327,
+      "storage": "git",
+      "sha256": "9b0da4d651970b2bed870d6b255d7f0d91e9051e28eec417d154ccf53cfb69fe"
+    },
+    {
+      "old_path": "tests/test_helix_a.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_helix_a.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 28583,
+      "storage": "git",
+      "sha256": "48320e1f785fa515b0205736b6a777d13048ae282bc6a4adb84614e2a75d9024"
+    },
+    {
+      "old_path": "tests/test_helix_b.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_helix_b.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 21903,
+      "storage": "git",
+      "sha256": "ca10e2e66065a7148dcccbc40b22481d7e93dce785156672ed5ca333ac712b84"
+    },
+    {
+      "old_path": "tests/test_pilot_p1.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_pilot_p1.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 4812,
+      "storage": "git",
+      "sha256": "39e1a2f682caefc19c9400a3bfa90ff0b597458682bd9c9d145e61bb635cfeda"
+    },
+    {
+      "old_path": "tests/test_pilot_p2.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_pilot_p2.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 6157,
+      "storage": "git",
+      "sha256": "f322665091c7167748017aa985d503ccad879027d4a48f69e0af1eb42f6d7b9f"
+    },
+    {
+      "old_path": "tests/test_pilot_p3.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_pilot_p3.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 3814,
+      "storage": "git",
+      "sha256": "c4024ae792d4183b3e2c7ad69384f017e878f02016728daef893294474544813"
+    },
+    {
+      "old_path": "tests/test_pilot_p4.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_pilot_p4.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 12607,
+      "storage": "git",
+      "sha256": "6b4ba4dc3cbc1d5c087d36874efc34636bdb94ab316c5bd602645681600e16a3"
+    },
+    {
+      "old_path": "tests/test_pilot_p5.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_pilot_p5.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 5379,
+      "storage": "git",
+      "sha256": "a3c20dd848ac6aa8333cdd587b6c8046a777b34ea817b4f479ee12e015810222"
+    },
+    {
+      "old_path": "tests/test_pilot_p6.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_pilot_p6.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 5606,
+      "storage": "git",
+      "sha256": "f8f1c25a558809a968954bfde94fe262128d141bfe456ebdc217c03b9ebf1f76"
+    },
+    {
+      "old_path": "tests/test_pilot_p7.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_pilot_p7.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 15525,
+      "storage": "git",
+      "sha256": "adb42c0c452804cf5886945c0de2ff262d08fb953edb77774ddf0ae7ebe69735"
+    },
+    {
+      "old_path": "tests/test_pilot_p8.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_pilot_p8.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 10173,
+      "storage": "git",
+      "sha256": "8378b2a778a880acf8eaba9c1c36b5940e9e584f78697729e3befbd8a7a9f73a"
+    },
+    {
+      "old_path": "tests/test_server_s0.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_server_s0.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 24643,
+      "storage": "git",
+      "sha256": "5da6a71e00bd0d96a83ca9399e86f07fc40709690d218bf23b4dccc86d0da6ba"
+    },
+    {
+      "old_path": "tests/test_stage1_contracts.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_stage1_contracts.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 5700,
+      "storage": "git",
+      "sha256": "da63459f93d0268ef7a5302e7e0befbdc2562332dd62777ab6615b64a0d654c1"
+    },
+    {
+      "old_path": "tests/test_stage2a_morphofield.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_stage2a_morphofield.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 8167,
+      "storage": "git",
+      "sha256": "f805057bdcb868a1c4abce8286e536f99a03254927ff92c46e7ad768d0c4f209"
+    },
+    {
+      "old_path": "tests/test_stage2b_barrier_operator.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_stage2b_barrier_operator.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 12761,
+      "storage": "git",
+      "sha256": "2fa02334a7b199991f7d5caf0e4cadb3bf96fa4a4a783e56ae26abd78a0c85b6"
+    },
+    {
+      "old_path": "tests/test_v3_spatial_alloc.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_v3_spatial_alloc.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 5260,
+      "storage": "git",
+      "sha256": "347b922ab9b930a28353d274de8860774323729175f22db2d87a00a471ccc915"
+    },
+    {
+      "old_path": "tests/test_v4_sota.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_v4_sota.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 6722,
+      "storage": "git",
+      "sha256": "1e455ee6add15ad284b955f2ac39da148d314666e0097e2705579a5473f2122b"
+    },
+    {
+      "old_path": "tests/test_v4_synthetic_oracle.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_v4_synthetic_oracle.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 33133,
+      "storage": "git",
+      "sha256": "df36c09bf3348374edd2ea3e09b476ced334a220efcc5f8fccdd6b37bf1f65d3"
+    },
+    {
+      "old_path": "tests/test_v5_synthetic_oracle.py",
+      "new_path": "archive/20261202_pre_q1_cleanup/tests/test_v5_synthetic_oracle.py",
+      "category": "test",
+      "status": "superseded",
+      "failure_reason": "Regression or oracle suite for a historical experiment.",
+      "bytes": 22743,
+      "storage": "git",
+      "sha256": "fb7fc33ed77af1aa334399b954dfb504162d8bccd9909bdcc435b6175d87b326"
+    }
+  ],
+  "temp_cleanup": [
+    {
+      "old_path": "work/tmp/ba_lockin_cache",
+      "status": "recycled",
+      "files": 2,
+      "bytes": 88387976
+    },
+    {
+      "old_path": "work/tmp/helix_tokens64_cache.npz",
+      "status": "recycled",
+      "files": 1,
+      "bytes": 785717674
+    },
+    {
+      "old_path": "work/tmp/luad_no2a_kaiko_cache.npz",
+      "status": "recycled",
+      "files": 1,
+      "bytes": 16338358
+    },
+    {
+      "old_path": "work/tmp/p4_count_execution.pkl",
+      "status": "recycled",
+      "files": 1,
+      "bytes": 1175291
+    },
+    {
+      "old_path": "work/tmp/p4_pgf_11296.dll",
+      "status": "recycled",
+      "files": 1,
+      "bytes": 741394
+    },
+    {
+      "old_path": "work/tmp/p4_pgf_24288.dll",
+      "status": "recycled",
+      "files": 1,
+      "bytes": 782717
+    },
+    {
+      "old_path": "work/tmp/p4_pgf_24312.dll",
+      "status": "recycled",
+      "files": 1,
+      "bytes": 782717
+    },
+    {
+      "old_path": "work/tmp/p7_5tmpzfn7",
+      "status": "recycled",
+      "files": 0,
+      "bytes": 0
+    },
+    {
+      "old_path": "work/tmp/p7_compact_tokens_cache.npz",
+      "status": "recycled",
+      "files": 1,
+      "bytes": 295982401
+    },
+    {
+      "old_path": "work/tmp/v4_round1_regions.npz",
+      "status": "recycled",
+      "files": 1,
+      "bytes": 769639866
+    },
+    {
+      "old_path": "work/tmp/rad01_core",
+      "status": "recycled",
+      "files": 7,
+      "bytes": 42988
+    },
+    {
+      "old_path": "work/tmp/rad01_eval",
+      "status": "recycled",
+      "files": 9,
+      "bytes": 5823469
+    },
+    {
+      "old_path": "work/tmp/rad01_her2",
+      "status": "recycled",
+      "files": 3,
+      "bytes": 1683016
+    },
+    {
+      "old_path": "work/tmp/rad01_replay",
+      "status": "recycled",
+      "files": 2,
+      "bytes": 242787
+    },
+    {
+      "old_path": "work/tmp/rad03_integrate",
+      "status": "recycled",
+      "files": 6,
+      "bytes": 158669
+    },
+    {
+      "old_path": "work/tmp/rad03_numerics",
+      "status": "recycled",
+      "files": 3,
+      "bytes": 49815
+    },
+    {
+      "old_path": "work/tmp/rad03_patient",
+      "status": "recycled",
+      "files": 7,
+      "bytes": 642245
+    },
+    {
+      "old_path": "work/tmp/rad03_verify_delivery",
+      "status": "recycled",
+      "files": 6,
+      "bytes": 75841
+    },
+    {
+      "old_path": "work/tmp/__pycache__",
+      "status": "retained",
+      "reason": "Contains protected job bytecode."
+    },
+    {
+      "old_path": "%SystemDrive%",
+      "status": "recycled",
+      "files": 4,
+      "bytes": 976856
+    },
+    {
+      "old_path": "scripts/__pycache__",
+      "status": "recycled",
+      "files": 2,
+      "bytes": 226125
+    },
+    {
+      "old_path": "tests/__pycache__",
+      "status": "recycled",
+      "files": 14,
+      "bytes": 385291
+    },
+    {
+      "old_path": "src/virtualst/__pycache__",
+      "status": "recycled",
+      "files": 1,
+      "bytes": 203
+    },
+    {
+      "old_path": "src/virtualst/baselines/__pycache__",
+      "status": "recycled",
+      "files": 6,
+      "bytes": 55519
+    },
+    {
+      "old_path": "src/virtualst/data/__pycache__",
+      "status": "recycled",
+      "files": 4,
+      "bytes": 71709
+    },
+    {
+      "old_path": "src/virtualst/eval/__pycache__",
+      "status": "recycled",
+      "files": 6,
+      "bytes": 89978
+    },
+    {
+      "old_path": "src/virtualst/losses/__pycache__",
+      "status": "recycled",
+      "files": 1,
+      "bytes": 11211
+    },
+    {
+      "old_path": "src/virtualst/models/__pycache__",
+      "status": "recycled",
+      "files": 10,
+      "bytes": 236426
+    },
+    {
+      "old_path": "src/virtualst/pilots/__pycache__",
+      "status": "recycled",
+      "files": 3,
+      "bytes": 47034
+    },
+    {
+      "old_path": "src/virtualst/server/__pycache__",
+      "status": "recycled",
+      "files": 4,
+      "bytes": 171996
+    },
+    {
+      "old_path": "src/virtualst/v4/__pycache__",
+      "status": "recycled",
+      "files": 5,
+      "bytes": 88743
+    },
+    {
+      "old_path": "src/virtualst/v5/__pycache__",
+      "status": "recycled",
+      "files": 5,
+      "bytes": 91581
+    }
+  ],
+  "git_governance": {
+    "stale_tracked_work_entries": 1238,
+    "status": "index_only_removal",
+    "recovery_ref": "05b4c091cd37a329521a5fd40ef244cba863d89c",
+    "scope": "Pre-existing missing tracked work/ paths; no working tree files removed by Git."
+  }
+}

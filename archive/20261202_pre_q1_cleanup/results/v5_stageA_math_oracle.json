@@ -1,0 +1,338 @@
+{
+  "status": "PASS",
+  "passed": 5,
+  "failure_count": 0,
+  "core_lines": {
+    "dictionary.py": 223,
+    "spatial_solver.py": 281,
+    "joint_pgf.py": 349,
+    "identifiability.py": 193,
+    "Total": 1046
+  },
+  "budgets_met": true,
+  "total_witness_seconds": 1.3776219000010315,
+  "witnesses": {
+    "V5-A1": {
+      "id": "V5-A1",
+      "test": "test_A1_dictionary_and_mass",
+      "status": "PASS",
+      "metrics": {
+        "means": [
+          3.4999999999999996,
+          1.7499999999999998,
+          0.0
+        ],
+        "structural_zero_bitwise": true,
+        "pool": [
+          6.0,
+          3.0
+        ],
+        "form_B_determinants": [
+          2.0,
+          -2.0
+        ],
+        "form_B_targets": [
+          1.0,
+          2.0
+        ],
+        "effective_information": [
+          [
+            3.247924927484424e-30,
+            7.504643147886935e-17
+          ],
+          [
+            7.504643147886935e-17,
+            0.34285714285714275
+          ]
+        ],
+        "comparator_rejected": true,
+        "max_abs_error": 4.440892098500626e-16,
+        "wall_seconds": 0.017927799999597482
+      }
+    },
+    "V5-A2": {
+      "id": "V5-A2",
+      "test": "test_A2_spatial_kkt_and_vjp",
+      "status": "PASS",
+      "metrics": {
+        "p": [
+          3.0000000000022364,
+          1.9999999999977633
+        ],
+        "optimum_max_abs_error": 2.2366553054098404e-12,
+        "kkt": 8.946297457622263e-13,
+        "kkt_primal_inf": 4.4731487288111315e-12,
+        "kkt_dual_inf": 0.0,
+        "adjoint_residual": 0.0,
+        "gradient": [
+          0.75,
+          0.25,
+          -0.25,
+          -0.5000000000022365
+        ],
+        "gradient_analytic_max_abs_error": 2.236544283107378e-12,
+        "gradient_central_max_abs_error": 1.564702811762686e-10,
+        "gradient_five_point_max_abs_error": 1.194627730072284e-10,
+        "random_start_max_abs_error": 6.680878072984342e-12,
+        "fused": [
+          2.1000000000004273,
+          2.0999999999995733
+        ],
+        "threshold": "nondifferentiable",
+        "projection": [
+          1.5,
+          0.5,
+          0.0
+        ],
+        "wall_seconds": 0.2992619000015111
+      }
+    },
+    "V5-A3": {
+      "id": "V5-A3",
+      "test": "test_A3_capture_and_gate",
+      "status": "PASS",
+      "metrics": {
+        "snr": 6.788225099390858,
+        "snr_abs_error": 9.142020473973389e-12,
+        "fine_mode": "placement",
+        "disabled_modes": {
+          "equal_columns": "mass_only",
+          "collinear": "mass_only",
+          "missing_blur": "mass_only",
+          "missing_support": "mass_only",
+          "design_rank": "mass_only",
+          "55_um": "mass_only",
+          "100_um": "mass_only"
+        },
+        "chunk_max_abs_error": 8.881784197001252e-16,
+        "merge_abs_error": 0.0,
+        "conservation_max_abs_error": 1.7763568394002505e-15,
+        "uncaptured": [
+          [
+            0.0,
+            3.9000000000000012
+          ],
+          [
+            0.0,
+            3.799999999999999
+          ]
+        ],
+        "wall_seconds": 0.026765900000100373
+      }
+    },
+    "V5-A4": {
+      "id": "V5-A4",
+      "test": "test_A4_joint_pgf_and_certified_readouts",
+      "status": "PASS",
+      "metrics": {
+        "between_scale_zero_rates": [
+          0.49999999999999994,
+          0.19999999999999998
+        ],
+        "variance_difference": 1.5,
+        "cross_window_covariance_difference": -1.5,
+        "same_mean_zero_rates": [
+          0.008264462809917354,
+          0.008264462809917354
+        ],
+        "count_oracles": [
+          {
+            "mu_L": 3.0,
+            "fraction": 0.25,
+            "rho": 0.35,
+            "q": 0.8400000000000001,
+            "q_rel_error": 6.661338147750939e-16,
+            "cpm_interval": [
+              4.622702005318688,
+              4.62270298294258
+            ],
+            "cpm_oracle": 4.622702281115524,
+            "enumeration_tail": 8.679372596580945e-69,
+            "cpm_width": 9.776238920622404e-07,
+            "raw_interval": [
+              0.42568400633969017,
+              0.42568499054920583
+            ],
+            "raw_oracle": 0.42568429319167167
+          },
+          {
+            "mu_L": 3.0,
+            "fraction": 0.25,
+            "rho": 0.65,
+            "q": 0.8175958759275083,
+            "q_rel_error": 0.0,
+            "cpm_interval": [
+              4.59859963027397,
+              4.598600614228183
+            ],
+            "cpm_oracle": 4.598599906515066,
+            "enumeration_tail": 6.2083142112498555e-43,
+            "cpm_width": 9.839542132183965e-07,
+            "raw_interval": [
+              0.4182980839738989,
+              0.41829886508958747
+            ],
+            "raw_oracle": 0.4182983614228858
+          },
+          {
+            "mu_L": 3.0,
+            "fraction": 0.25,
+            "rho": 0.0,
+            "q": 0.788837222525608,
+            "q_rel_error": 1.1102230246251565e-16,
+            "cpm_interval": [
+              4.658742354961322,
+              4.658743348863302
+            ],
+            "cpm_oracle": 4.658742631634092,
+            "enumeration_tail": 3.3428469560247394e-49,
+            "cpm_width": 9.939019802729376e-07,
+            "raw_interval": [
+              0.4146029977268821,
+              0.414603785224813
+            ],
+            "raw_oracle": 0.4146032753308738
+          },
+          {
+            "mu_L": 3.0,
+            "fraction": 0.25,
+            "rho": 1.0,
+            "q": 0.6882349546100928,
+            "q_rel_error": 0.0,
+            "cpm_interval": [
+              4.75160576856315,
+              4.751606763061039
+            ],
+            "cpm_oracle": 4.751606044349377,
+            "enumeration_tail": 1.744469743478353e-29,
+            "cpm_width": 9.944978893727807e-07,
+            "raw_interval": [
+              0.39121932324029424,
+              0.3912201782084251
+            ],
+            "raw_oracle": 0.39121960466106
+          },
+          {
+            "mu_L": 1e-120,
+            "fraction": 0.25,
+            "rho": 0.35,
+            "q": 1e-120,
+            "q_rel_error": 2.220446049250313e-16,
+            "cpm_interval": [
+              2.302609811238704,
+              2.3026108043151843
+            ],
+            "cpm_oracle": 2.3026100917441292,
+            "enumeration_tail": 0.0,
+            "cpm_width": 9.930764801602265e-07,
+            "raw_interval": [
+              8.962569093830096e-126,
+              7.033448419953705e-09
+            ],
+            "raw_oracle": 1.732867951399863e-121
+          },
+          {
+            "mu_L": 2.0,
+            "fraction": 1.0,
+            "rho": 0.35,
+            "q": 0.75,
+            "q_rel_error": 2.220446049250313e-16,
+            "cpm_interval": [
+              9.210440092236396,
+              9.210441071072848
+            ],
+            "cpm_oracle": 9.210440366976519,
+            "enumeration_tail": 4.642628903677553e-94,
+            "cpm_width": 9.788364518925619e-07,
+            "raw_interval": [
+              0.893141539217023,
+              0.893142487089417
+            ],
+            "raw_oracle": 0.8931418208697923
+          }
+        ],
+        "tile_covariance": 2.5994140624999997,
+        "tiled_covariance_abs_error": 0.0,
+        "q_zero_returns_none": true,
+        "zero_gene": true,
+        "wall_seconds": 0.992063199999393
+      }
+    },
+    "V5-A5": {
+      "id": "V5-A5",
+      "test": "test_A5_row_certificate_and_sharp_bounds",
+      "status": "PASS",
+      "metrics": {
+        "q_star": [
+          0.4999999999999999,
+          2.0,
+          0.49999999999999983
+        ],
+        "q_max_abs_error": 1.6653345369377348e-16,
+        "q_norm": 2.1213203435596424,
+        "row_residual": 7.447602459741819e-16,
+        "back_substitution_residual": 3.1401849173675503e-16,
+        "singular_values": [
+          2.0,
+          1.0,
+          0.0
+        ],
+        "rank": 2,
+        "threshold": 1.7763568394002505e-15,
+        "lp": {
+          "c_eps_0": [
+            3.0,
+            3.0
+          ],
+          "e1_eps_0": [
+            0.0,
+            1.0
+          ],
+          "c_eps_0.1": [
+            2.7,
+            3.3000000000000003
+          ],
+          "e1_eps_0.1": [
+            0.0,
+            1.1
+          ]
+        },
+        "max_lp_primal_residual": 0.0,
+        "max_lp_dual_gap": 0.0,
+        "fixed_p4": 0.0,
+        "near_singular_amplification": 1000000000000.0,
+        "anchor_determinant": -1.0,
+        "wall_seconds": 0.04160310000042955
+      }
+    }
+  },
+  "assumptions_and_choices": {
+    "Inputs and scope": "FP64 synthetic witnesses with pre-calibrated reference arrays. Gene categories, reference folds and compartments are specified by each witness. No cohort filtering, model fit, gene selection, library normalization, or data split.",
+    "Dictionary and mass units": "Source-visible area divided by reference area. Mass has independent source caps. Synthetic baselines are given in reference RNA units. Reference provenance and held-out IDs are synthetic. Baseline pool ties use minimum L2 load.",
+    "Spatial objective": "Source-major flattening, R0 = identity, edge orientation 0 to 1, TV = 0.5, ell = 1, and cap = 5 in A2. Start at projected F, dual zero, or use seeds 42, 43, 44 for uniform [-8, 8] proposals. A2 solves at relative KKT 1e-12 and compares central and five-point differences at step 1e-5.",
+    "Capture": "The A3 2 µm design uses frozen mass 40, identity noise, fixed compartment allocations, and a constant nuisance. Contrast is 0.20 with minimum SNR 3. Native sizes at least 55 µm use the reference footprint. Window and gene bins are window-major.",
+    "Joint counting law": "Independent Gamma shape–rate pairs with globally indexed field atoms. The three input parameters and library fractions are explicit in A4. CPM uses C0 = 10,000 and conditions on a positive library.",
+    "Quadrature and rounding": "Geometric panels with adaptive 3-node Gauss–Legendre lower and 3-node left Gauss–Radau upper brackets. Each tail uses up to one quarter of the 1e-6 budget. Arithmetic uses outward FP64 rounding, with an error bound for disjoint-tile accumulation. The elementary-function envelope assumes at most 8 ulps on the runtime, as in the V4 replay. A separate NB count enumeration checks coverage.",
+    "Identifiability and bounds": "Compact SVD uses max(m,d) × machine epsilon × largest singular value. Numerical pass uses affine parameter residual 1e-9 × (1 + norm(v)). HiGHS verifies endpoint feasibility and dual gaps using row-wise absolute budgets."
+  },
+  "runtime": {
+    "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+    "executable": "C:\\Users\\fsy\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "torch": "2.6.0+cu124",
+    "scipy": "1.16.3",
+    "numpy": "2.4.6"
+  },
+  "source_sha256": {
+    "ARCHITECTURE_V5.md": "b1a655f81a17b20130a8d79e2449917e23f406c3d8d226eb38594799a9bebba4",
+    "src/virtualst/v5/__init__.py": "12b1b72effcc9581c83657a4022e6ad6aa30f79b97e83003d10e24cd5bb8c754",
+    "src/virtualst/v5/dictionary.py": "d4d78c0a4bf8dcb68a0167f4222b0989f6edeb0e380520ffb1edbaa8f58e5392",
+    "src/virtualst/v5/identifiability.py": "481f3929b697007cff9d007b70df985a11515650cbd8a998853229344b89045b",
+    "src/virtualst/v5/joint_pgf.py": "cf446457f9ac2b30d3bb6faf7223be03bdabf3665d99b2346194b20194bfe6b8",
+    "src/virtualst/v5/spatial_solver.py": "46634118ee65c6cffd3c908788ebca2bc343c77cce03e43c361d6e8b0883b722",
+    "src/virtualst/v4/geometry.py": "02f5e6364e60934ef86a9af329912394b450869069eb5b69fa74e8339d5caa94",
+    "src/virtualst/v4/transport.py": "aa1e3283bd5df94daf7c0a9481d924e339015434cfb36964473eacda2f1f7aa3",
+    "tests/test_v5_synthetic_oracle.py": "fb7fc33ed77af1aa334399b954dfb504162d8bccd9909bdcc435b6175d87b326",
+    "scripts/05_v5_stageA_oracle.py": "938aa7a3b12d4bce33aa7975e982031369832621e9a8e90822d3690665f3fa1d"
+  }
+}

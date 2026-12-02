@@ -1,0 +1,36 @@
+{
+  "settings": {
+    "lr": 0.0015,
+    "use_bf16": true,
+    "use_checkpointing": false,
+    "token_chunk_size": 0,
+    "s_idx": 2,
+    "epochs": 25,
+    "seed": 1042,
+    "arm": "DeepSpot_Style_CoarseAgg",
+    "identity": {
+      "slide": "XEN_LUNG",
+      "patient": "XEN_LUNG_DONOR_1",
+      "wsi": "/root/autodl-tmp/helix_s0/unpacked/xenium_lung/he_image.ome.tif",
+      "crop_px": 200.83559461293223,
+      "spots": 5910
+    }
+  },
+  "metrics": {
+    "DeepSpot_Style_CoarseAgg": {
+      "within_pcc": 0.08790281709454133,
+      "within_rmse": 0.1823186126927711,
+      "top8_pcc": 0.517063695117567,
+      "tau": 0.9411493213116827,
+      "capture_err": 1.4956149394933641e-15,
+      "tau0_within_rmse": 0.18217401001197925
+    },
+    "Uniform_Split": {
+      "within_pcc": 0.0883763466568727,
+      "within_rmse": 0.18217401001197925,
+      "top8_pcc": 0.5198593655838823,
+      "tau": 0.0,
+      "capture_err": 6.66133814775094e-16
+    }
+  }
+}

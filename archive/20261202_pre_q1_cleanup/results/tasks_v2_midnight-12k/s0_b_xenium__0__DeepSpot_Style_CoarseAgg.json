@@ -1,0 +1,36 @@
+{
+  "settings": {
+    "lr": 0.0015,
+    "use_bf16": true,
+    "use_checkpointing": false,
+    "token_chunk_size": 0,
+    "s_idx": 0,
+    "epochs": 25,
+    "seed": 1042,
+    "arm": "DeepSpot_Style_CoarseAgg",
+    "identity": {
+      "slide": "XEN_BREAST_REP1",
+      "patient": "XEN_BREAST_DONOR_1",
+      "wsi": "/root/autodl-tmp/helix_s0/unpacked/xenium_breast_rep1/he_image.ome.tif",
+      "crop_px": 151.13593950408037,
+      "spots": 11845
+    }
+  },
+  "metrics": {
+    "DeepSpot_Style_CoarseAgg": {
+      "within_pcc": 0.09642395746087865,
+      "within_rmse": 0.26492824188373776,
+      "top8_pcc": 0.41448833525489964,
+      "tau": 0.8479667089131679,
+      "capture_err": 1.4355430016407584e-15,
+      "tau0_within_rmse": 0.2649135605909482
+    },
+    "Uniform_Split": {
+      "within_pcc": 0.09631766628675596,
+      "within_rmse": 0.2649135605909482,
+      "top8_pcc": 0.41493157356007326,
+      "tau": 0.0,
+      "capture_err": 5.551115123125784e-16
+    }
+  }
+}

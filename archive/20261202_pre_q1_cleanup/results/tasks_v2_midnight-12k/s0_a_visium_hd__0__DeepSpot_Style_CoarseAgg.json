@@ -1,0 +1,36 @@
+{
+  "settings": {
+    "lr": 0.0015,
+    "use_bf16": true,
+    "use_checkpointing": false,
+    "token_chunk_size": 0,
+    "s_idx": 0,
+    "epochs": 25,
+    "seed": 42,
+    "arm": "DeepSpot_Style_CoarseAgg",
+    "identity": {
+      "slide": "VHD_CRC_64to16",
+      "patient": "VHD_CRC_64to16",
+      "wsi": "/root/autodl-tmp/helix_s0/unpacked/visium_hd_crc/Visium_HD_Human_Colon_Cancer_tissue_image.btf",
+      "crop_px": 233.7320091667608,
+      "spots": 8319
+    }
+  },
+  "metrics": {
+    "DeepSpot_Style_CoarseAgg": {
+      "within_pcc": 0.026820954950127936,
+      "within_rmse": 0.47512578754621343,
+      "top8_pcc": 0.03595785023743357,
+      "tau": 0.9151097944770015,
+      "capture_err": 2.0979575829734927e-16,
+      "tau0_within_rmse": 0.47530434751051326
+    },
+    "Uniform_Split": {
+      "within_pcc": -3.6154148771422607e-19,
+      "within_rmse": 0.47530434751051326,
+      "top8_pcc": -2.0876097053214276e-18,
+      "tau": 0.0,
+      "capture_err": 0.0
+    }
+  }
+}

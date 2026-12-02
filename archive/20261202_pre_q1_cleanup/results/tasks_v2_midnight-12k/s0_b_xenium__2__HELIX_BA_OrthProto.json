@@ -1,0 +1,29 @@
+{
+  "settings": {
+    "lr": 0.0015,
+    "use_bf16": true,
+    "use_checkpointing": false,
+    "token_chunk_size": 0,
+    "s_idx": 2,
+    "epochs": 25,
+    "seed": 1042,
+    "arm": "HELIX_BA_OrthProto",
+    "identity": {
+      "slide": "XEN_LUNG",
+      "patient": "XEN_LUNG_DONOR_1",
+      "wsi": "/root/autodl-tmp/helix_s0/unpacked/xenium_lung/he_image.ome.tif",
+      "crop_px": 200.83559461293223,
+      "spots": 5910
+    }
+  },
+  "metrics": {
+    "HELIX_BA_OrthProto": {
+      "within_pcc": 0.08110139344742354,
+      "within_rmse": 0.1851935341641619,
+      "top8_pcc": 0.46018180073024917,
+      "tau": 0.9820265858452044,
+      "capture_err": 1.5262435142172513e-15,
+      "tau0_within_rmse": 0.1822912265190326
+    }
+  }
+}

@@ -15,7 +15,7 @@ Predict spatial transcriptomics from H&E alone. Start with the [project index](P
 | AutoDL Dual-FM spot cache | **83 sections** across STNet 67, HER2ST 4, P08 8, and Meylan 4. The Job 2 report records **44.34 GB** of Midnight and Phikon features. The **96 GB** figure describes the AutoDL GPU. | [Spot benchmark](results/server_dualfm_multiscale_v1.md), [cache ledger](results/server_job5_hybrid_fold1.json) |
 | AutoDL high-resolution cache | **753,774 registered footprints** across seven Xenium and Visium HD sections. Listed array shapes imply **47.47 GB** of feature payload. | [Cache inventory](results/server_dualfm_highres_manifest.md), [machine-readable geometry and arrays](results/server_dualfm_highres_manifest.json) |
 | Job 3A frozen comparison | Five STNet donor folds plus HER2ST, P08, and Meylan transfer. | [Matched-information results](results/server_copir_dualfm_v2.md), [Stage 1 assay audit](results/stage1_audit_and_baselines.md) |
-| Job 4 field / Job 5 tournament | Job 4 has CPU regression evidence and retained cohort manifests. Its real-cohort field result is pending. Job 5 has one measured hybrid comparison on STNet fold 1. | [Job 4 runner](scripts/28_server_job4_copir_field.py), [checkpoint inventory](archive/20261206_cleanup/ARCHIVE_MANIFEST.json), [Job 5 runner](scripts/29_server_job5_gacha_tournament.py), [fold 1 result](results/server_job5_hybrid_fold1.json) |
+| Job 4 field / Job 5 tournament | Job 4 has CPU regression evidence and retained cohort manifests. Its real-cohort field result is pending. Job 5 has one measured hybrid comparison on STNet fold 1. | [Job 4 runner](scripts/28_server_job4_copir_field.py), [local Job 4 checkpoints](work/tmp/job4/), [Job 5 runner](scripts/29_server_job5_gacha_tournament.py), [fold 1 result](results/server_job5_hybrid_fold1.json) |
 
 ## Routes that missed their measured targets
 
@@ -35,10 +35,10 @@ Predict spatial transcriptomics from H&E alone. Start with the [project index](P
 | scripts/ | Cache producers 20?21, runtime helpers 22?23, and research runners 25?29. |
 | tests/ | Active CoPIR, 2DGS, and Job 5 CPU regressions. |
 | results/ | Versioned server reports, cache inventories, and the Stage 1 audit. |
-| archive/ | Historical snapshots and path mappings. Start from the [December 6 archive manifest](archive/20261206_cleanup/ARCHIVE_MANIFEST.json). |
-| data/ and work/tmp/ | Protected local inputs and retained Job 4 checkpoints. See the [data manifest](DATA_MANIFEST.json) and the [checkpoint inventory](archive/20261206_cleanup/ARCHIVE_MANIFEST.json). |
+| archive/ | [Failed routes ledger](archive/FAILED_ROUTES_LEDGER.md) with outcomes, local commits, and recovery paths. |
+| data/ and work/tmp/ | Protected [local inputs](DATA_MANIFEST.json) and six [Job 4 checkpoint files](work/tmp/job4/). |
 
-The [research mandate](USER_RESEARCH_PROMPT.md) defines claim boundaries. The [archived Q1 blueprint](archive/20261206_cleanup/design/FINAL_Q1_CROSSDOMAIN_BLUEPRINT.md) preserves the preceding field design and dispatch plan.
+The [research mandate](USER_RESEARCH_PROMPT.md) defines claim boundaries. The [failed routes ledger](archive/FAILED_ROUTES_LEDGER.md) locates the historical Q1 blueprint and related records in local Git.
 
 ## CPU regression
 

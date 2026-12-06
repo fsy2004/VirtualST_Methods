@@ -1,5 +1,0 @@
-# Executed model0.4 source
-
-model.py is the exact source executed by experiments/COUNT_DEVELOPMENT_20261014/config_v001.json. SHA-256:03e9257deb342f7dc36344c16050ebe5f4efe2265d05060b840db7b81093c476. The seven package source pins (including this file's original path) and five test pins are in that frozen config. All other pinned source/test files still match their recorded bytes at D166.
-
-The active src/virtualst/model.py now contains the unfitted0.5residual repair. The frozen development runner checks exact original source paths and deliberately rejects running config_v001 against changed live model.py. To replay0.4, use a separate checkout/copy containing the pinned source set, place this archived model at src/virtualst/model.py there, and choose a fresh exclusive output path under a separately recorded replay contract. Do not replace the live0.5file or overwrite run01. Original input hashes and cached-array/weight locations remain recorded rather than committed. This archive is a source snapshot, not an additional experiment or fit.

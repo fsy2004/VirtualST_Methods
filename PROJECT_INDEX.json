@@ -84,9 +84,8 @@
     "research_index": "PROJECT_INDEX.json",
     "research_mandate": "USER_RESEARCH_PROMPT.md",
     "protected_inputs": "DATA_MANIFEST.json",
-    "archive_manifest": "archive/20261206_cleanup/ARCHIVE_MANIFEST.json",
     "server_dependencies": "requirements_server.txt",
-    "historical_research_blueprint": "archive/20261206_cleanup/design/FINAL_Q1_CROSSDOMAIN_BLUEPRINT.md"
+    "failed_routes_ledger": "archive/FAILED_ROUTES_LEDGER.md"
   },
   "directory_layout": {
     "src/virtualst/": {
@@ -114,16 +113,27 @@
       "purpose": "Versioned real-cohort server evaluations, cache receipts and Stage 1 audit"
     },
     "archive/": {
-      "purpose": "Historical snapshots and relocations",
-      "manifest": "archive/20261206_cleanup/ARCHIVE_MANIFEST.json"
+      "purpose": "Compact index of retired routes and local recovery through Git",
+      "ledger": "archive/FAILED_ROUTES_LEDGER.md"
     },
     "data/": {
       "purpose": "Protected local inputs",
       "manifest": "DATA_MANIFEST.json"
     },
     "work/tmp/": {
-      "purpose": "Local Job 4 manifests and dispatch provenance",
-      "manifest": "archive/20261206_cleanup/ARCHIVE_MANIFEST.json"
+      "purpose": "Retained local Job 4 checkpoint inputs and dispatch provenance",
+      "job4_checkpoints": [
+        "work/tmp/job4/cohort_manifest.json",
+        "work/tmp/job4/cohort_manifest_atlas_guided.json",
+        "work/tmp/job4/symbol_to_ensembl.json",
+        "work/tmp/job4/run.sh",
+        "work/tmp/job4/freeze_manifest.py",
+        "work/tmp/job4/prepare_atlases.py"
+      ],
+      "git_inventory": {
+        "commit": "d130fc7",
+        "path": "archive/20261206_cleanup/ARCHIVE_MANIFEST.json"
+      }
     }
   },
   "resources": [
@@ -187,12 +197,17 @@
       "purpose": "GPU capacity used for remote workflow planning",
       "location": "AutoDL",
       "source": [
-        "results/server_dualfm_multiscale_v1.json",
-        "archive/20261206_cleanup/design/FINAL_Q1_CROSSDOMAIN_BLUEPRINT.md"
+        "results/server_dualfm_multiscale_v1.json"
       ],
       "status": "reported_hardware",
       "nominal_gpu_memory_gb": 96,
-      "reported_total_mib": 97250
+      "reported_total_mib": 97250,
+      "git_sources": [
+        {
+          "commit": "d130fc7",
+          "path": "archive/20261206_cleanup/design/FINAL_Q1_CROSSDOMAIN_BLUEPRINT.md"
+        }
+      ]
     }
   ],
   "tested_routes": [
@@ -425,14 +440,22 @@
         "mod.models.copir_apertures"
       ],
       "source": [
-        "archive/20261206_cleanup/design/FINAL_Q1_CROSSDOMAIN_BLUEPRINT.md",
-        "tests/test_copir_2dgs_field.py",
-        "archive/20261206_cleanup/ARCHIVE_MANIFEST.json"
+        "tests/test_copir_2dgs_field.py"
       ],
       "status": "implementation_cpu_contract_passed_real_results_pending",
       "priorities": [
         "P1",
         "P2"
+      ],
+      "git_sources": [
+        {
+          "commit": "d130fc7",
+          "path": "archive/20261206_cleanup/design/FINAL_Q1_CROSSDOMAIN_BLUEPRINT.md"
+        },
+        {
+          "commit": "d130fc7",
+          "path": "archive/20261206_cleanup/ARCHIVE_MANIFEST.json"
+        }
       ]
     },
     {
@@ -481,9 +504,15 @@
       "id": "result.copir_preflight",
       "status": "cpu_contract_reference",
       "source": [
-        "archive/20261206_cleanup/results/copir_affine_job3_preflight.md"
+        "archive/FAILED_ROUTES_LEDGER.md"
       ],
-      "purpose": "Implementation and alignment assumptions"
+      "purpose": "Implementation and alignment assumptions",
+      "git_sources": [
+        {
+          "commit": "d130fc7",
+          "path": "archive/20261206_cleanup/results/copir_affine_job3_preflight.md"
+        }
+      ]
     },
     {
       "id": "result.job5_hybrid_fold1",
@@ -503,13 +532,21 @@
     },
     {
       "id": "result.atlas_projector_fixture",
-      "purpose": "Historical scoped atlas-projector validation with local detailed results",
+      "purpose": "Historical scoped atlas-projector validation and fixture provenance",
       "paths": [
-        "archive/20261206_cleanup/ARCHIVE_MANIFEST.json",
-        "archive/20261206_cleanup/scripts/verify_atlas_projector_fixture.py"
+        "archive/FAILED_ROUTES_LEDGER.md"
       ],
-      "status": "archived_local_payload",
-      "archive_entry": "results/atlas_projector_fixture"
+      "status": "tracked_snapshots_in_git_local_payload_recycled",
+      "git_sources": [
+        {
+          "commit": "d130fc7",
+          "path": "archive/20261206_cleanup/ARCHIVE_MANIFEST.json"
+        },
+        {
+          "commit": "d130fc7",
+          "path": "archive/20261206_cleanup/scripts/verify_atlas_projector_fixture.py"
+        }
+      ]
     }
   ],
   "validation": {
@@ -525,23 +562,25 @@
   },
   "archives": [
     {
-      "id": "archive.cleanup_20261206",
-      "path": "archive/20261206_cleanup/ARCHIVE_MANIFEST.json",
-      "purpose": "Latest restore mappings, legacy relocation provenance, and local Job 4 checkpoint inventory",
-      "status": "complete"
-    },
-    {
-      "id": "archive.pre_q1_cleanup",
-      "path": "archive/20261202_pre_q1_cleanup/ARCHIVE_MANIFEST.json",
-      "purpose": "Exact path relocation and content checksums for superseded runs",
-      "status": "archived"
-    },
-    {
-      "id": "archive.legacy_v001_v059",
-      "path": "archive/legacy_v001_v059/",
-      "purpose": "Frozen historical archive",
-      "status": "frozen_local_only",
-      "git_source_record": "archive/20261206_cleanup/ARCHIVE_MANIFEST.json"
+      "id": "archive.failed_routes_ledger",
+      "path": "archive/FAILED_ROUTES_LEDGER.md",
+      "purpose": "Retired route outcomes, archive location history and recovery guidance",
+      "status": "current",
+      "git_sources": [
+        {
+          "commit": "d130fc7",
+          "path": "archive/20261206_cleanup/ARCHIVE_MANIFEST.json"
+        },
+        {
+          "commit": "c1e6428",
+          "path": "archive/20261202_pre_q1_cleanup/ARCHIVE_MANIFEST.json"
+        },
+        {
+          "commit": "1cdab64",
+          "path": "archive/project_reset_20261024/cleanup_summary.json"
+        }
+      ],
+      "legacy_original_paths_commit": "1a7d2b1f3072f53bef8cfcc6b36eea7fe9020886"
     }
   ],
   "active_architecture": "Dual-FM frozen encoders \u2192 donor-safe CoPIR readouts \u2192 assay-projected CoPIR-Field 2DGS \u2192 Job 5 tournament",
@@ -916,7 +955,7 @@
       ],
       "dependencies": [],
       "source": [
-        "archive/20261206_cleanup/ARCHIVE_MANIFEST.json"
+        "archive/FAILED_ROUTES_LEDGER.md"
       ],
       "status": "active"
     },
@@ -933,7 +972,7 @@
       ],
       "dependencies": [],
       "source": [
-        "archive/20261206_cleanup/ARCHIVE_MANIFEST.json"
+        "archive/FAILED_ROUTES_LEDGER.md"
       ],
       "status": "active"
     },
@@ -949,7 +988,7 @@
       ],
       "dependencies": [],
       "source": [
-        "archive/20261206_cleanup/ARCHIVE_MANIFEST.json"
+        "archive/FAILED_ROUTES_LEDGER.md"
       ],
       "status": "active"
     },
@@ -965,7 +1004,7 @@
       ],
       "dependencies": [],
       "source": [
-        "archive/20261206_cleanup/ARCHIVE_MANIFEST.json"
+        "archive/FAILED_ROUTES_LEDGER.md"
       ],
       "status": "active"
     },
@@ -981,7 +1020,7 @@
       ],
       "dependencies": [],
       "source": [
-        "archive/20261206_cleanup/ARCHIVE_MANIFEST.json"
+        "archive/FAILED_ROUTES_LEDGER.md"
       ],
       "status": "active"
     },
@@ -997,7 +1036,7 @@
       ],
       "dependencies": [],
       "source": [
-        "archive/20261206_cleanup/ARCHIVE_MANIFEST.json"
+        "archive/FAILED_ROUTES_LEDGER.md"
       ],
       "status": "active"
     },
@@ -1013,7 +1052,7 @@
       ],
       "dependencies": [],
       "source": [
-        "archive/20261206_cleanup/ARCHIVE_MANIFEST.json"
+        "archive/FAILED_ROUTES_LEDGER.md"
       ],
       "status": "active"
     },
@@ -1029,7 +1068,7 @@
       ],
       "dependencies": [],
       "source": [
-        "archive/20261206_cleanup/ARCHIVE_MANIFEST.json"
+        "archive/FAILED_ROUTES_LEDGER.md"
       ],
       "status": "active"
     }

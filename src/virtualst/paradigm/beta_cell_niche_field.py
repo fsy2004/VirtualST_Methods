@@ -24,6 +24,18 @@ class RewireSpec:
     attempts: int
 
 
+@dataclass(frozen=True)
+class RewireStats:
+    """Final changed directed edges across programs, excluding self-edges."""
+
+    original_edges: int
+    changed_edges: int
+
+    @property
+    def changed_fraction(self) -> float:
+        return self.changed_edges / max(self.original_edges, 1)
+
+
 class PhysicalNicheExposure(nn.Module):
     """Geometry is measured in one registered physical coordinate frame."""
 
@@ -57,14 +69,43 @@ class PhysicalNicheExposure(nn.Module):
         return (kernel @ owned_area) / reference_area
 
     @staticmethod
-    def rewire_graph(weights: Tensor, spec: RewireSpec) -> Tensor:
+    def knn_graph(weights: Tensor, distances: Tensor, *, k: int) -> Tensor:
+        """Keep up to k nearest available senders per receiver and program in COO.
+
+        Exclude self-edges and blocked (infinite) distances. Sender index
+        breaks distance ties. Use this same graph as the original and rewire
+        input when measuring a sparse-topology negative control.
+        """
+        nodes, senders, programs = weights.shape
+        if nodes != senders or distances.shape != (nodes, nodes) or k < 1:
+            raise ValueError("Require a square contact graph, matching distances and positive k")
+        edges = weights.to_sparse().coalesce()
+        receiver, sender, program = edges.indices()
+        distance = distances[receiver, sender]
+        available = ((receiver != sender) & torch.isfinite(distance) & (edges.values() != 0)).nonzero().flatten()
+        order = available[distance[available].argsort(stable=True)]
+        group = receiver * programs + program
+        order = order[group[order].argsort(stable=True)]
+        positions = torch.arange(order.numel(), device=order.device)
+        starts = torch.where(group[order] != group[order].roll(1), positions, 0).cummax(0).values
+        keep = order[positions - starts < k]
+        return torch.sparse_coo_tensor(
+            edges.indices()[:, keep], edges.values()[keep], weights.shape
+        ).coalesce()
+
+    @staticmethod
+    def rewire_graph(
+        weights: Tensor, spec: RewireSpec, *, return_stats: bool = False
+    ) -> Tensor | tuple[Tensor, RewireStats]:
         """Swap senders in directed, program-specific edges with matching strata.
 
         Both endpoint degrees and distance-label counts are preserved. Each edge
         carries its receiver-side weight, so receiver weight totals are preserved.
-        Edges without admissible swaps can survive the negative control.
+        Both dense and COO graphs are accepted. With return_stats=True, a
+        saturated stratum is visible as zero final edge turnover. Compare a
+        kNN graph and its rewire when dense support leaves no vacancies.
         """
-        nodes, senders, programs = weights.shape
+        nodes, senders, _ = weights.shape
         if (nodes != senders or spec.cell_strata.shape[0] != nodes
                 or spec.distance_bins.shape != (nodes, nodes) or spec.attempts < 0):
             raise ValueError("Rewire strata, distance bins and swap budget must match the graph")
@@ -72,29 +113,34 @@ class PhysicalNicheExposure(nn.Module):
         labels = [tuple(row) for row in labels]
         distances = spec.distance_bins.detach().cpu().numpy()
         rng = Random(spec.seed)
-        rewired = torch.zeros_like(weights)
-        for program in range(programs):
-            edges = weights[:, :, program].detach().nonzero().cpu().tolist()
-            occupied = {(i, j) for i, j in edges if i != j}
-            groups = defaultdict(list)
-            for i, j in edges:
-                if i != j:
-                    groups[labels[i], labels[j], distances[i, j]].append((i, j, j))
-            for (_, _, distance), group in groups.items():
-                attempts = spec.attempts if len(group) > 1 else 0
-                for _ in range(attempts):
-                    a, b = rng.sample(range(len(group)), 2)
-                    i, j, original_j = group[a]
-                    k, l, original_l = group[b]
-                    if (i == l or k == j or (i, l) in occupied or (k, j) in occupied
-                            or distances[i, l] != distance or distances[k, j] != distance):
-                        continue
-                    occupied.difference_update(((i, j), (k, l)))
-                    occupied.update(((i, l), (k, j)))
-                    group[a] = (i, l, original_j)
-                    group[b] = (k, j, original_l)
-                receivers, new_senders, old_senders = zip(*group)
-                rewired[receivers, new_senders, program] = weights[receivers, old_senders, program]
+        sparse = weights.to_sparse().coalesce()
+        receiver, sender, program = sparse.indices()
+        keep = (receiver != sender) & (sparse.values() != 0)
+        indices, values = sparse.indices()[:, keep], sparse.values()[keep]
+        edges = [tuple(edge) for edge in indices.detach().T.cpu().tolist()]
+        original = set(edges)
+        occupied = original.copy()
+        groups = defaultdict(list)
+        for edge_id, (i, j, r) in enumerate(edges):
+            groups[r, labels[i], labels[j], distances[i, j]].append(edge_id)
+        for (_, _, _, distance), group in sorted(groups.items(), key=lambda entry: entry[0][0]):
+            for _ in range(spec.attempts if len(group) > 1 else 0):
+                a, b = rng.sample(group, 2)
+                i, j, r = edges[a]
+                k, l, _ = edges[b]
+                new_a, new_b = (i, l, r), (k, j, r)
+                if (i == l or k == j or new_a in occupied or new_b in occupied
+                        or distances[i, l] != distance or distances[k, j] != distance):
+                    continue
+                occupied.difference_update((edges[a], edges[b]))
+                occupied.update((new_a, new_b))
+                edges[a], edges[b] = new_a, new_b
+        indices = indices.new_tensor(edges).reshape(-1, 3).T
+        rewired = torch.sparse_coo_tensor(indices, values, weights.shape).coalesce()
+        if weights.layout == torch.strided:
+            rewired = rewired.to_dense()
+        if return_stats:
+            return rewired, RewireStats(len(original), len(original - occupied))
         return rewired
 
     def forward(
@@ -108,6 +154,15 @@ class PhysicalNicheExposure(nn.Module):
         """Use [receiver, sender, program] weights and [cell, program] competence."""
         if rewire_graph is not None:
             weights = self.rewire_graph(weights, rewire_graph)
+        if weights.layout == torch.sparse_coo:
+            weights = weights.coalesce()
+            receiver, sender, program = weights.indices()
+            keep = receiver != sender
+            receiver, sender, program = receiver[keep], sender[keep], program[keep]
+            contribution = weights.values()[keep] * sender_competence[sender, program]
+            bins = receiver * weights.size(2) + program
+            exposure = contribution.new_zeros(receiver_competence.numel()).index_add(0, bins, contribution)
+            return receiver_competence * exposure.reshape_as(receiver_competence)
         self_edges = torch.eye(weights.shape[0], dtype=torch.bool, device=weights.device)
         weights = weights.masked_fill(self_edges[..., None], 0)
         return receiver_competence * torch.einsum("ijr,jr->ir", weights, sender_competence)
@@ -152,10 +207,18 @@ class CellNichePrediction:
         if not (torch.isfinite(support_area) & (support_area > 0)).all():
             raise ValueError("Kernel support integrals must be positive and finite")
         mass = torch.cat((self.cell_mass, self.unresolved_mass))
-        fraction = intersection_area / support_area
-        if fraction.ndim == 2:
-            return fraction @ mass
-        return torch.einsum("aig,ig->ag", fraction, mass)
+        sources, genes = mass.shape
+        if intersection_area.ndim == 2 and intersection_area.size(1) == sources:
+            if support_area.shape != (sources,):
+                raise ValueError("Uniform kernels require [source] support integrals")
+            return (intersection_area / support_area) @ mass
+        if intersection_area.ndim != 3 or intersection_area.shape[1:] != (sources, genes):
+            raise ValueError("Overlap must have shape [aperture, source] or [aperture, source, gene]")
+        if support_area.shape == (sources,):
+            support_area = support_area[:, None]
+        if support_area.shape not in ((sources, 1), (sources, genes)):
+            raise ValueError("Gene-specific kernels require [source] or [source, gene] support integrals")
+        return torch.einsum("aig,ig->ag", intersection_area / support_area, mass)
 
 
 class CellNativeNicheField(nn.Module):
@@ -228,23 +291,30 @@ class CellNativeNicheField(nn.Module):
     ) -> CellNichePrediction:
         """Apply B1 to intrinsic state probabilities and reference anchor masses."""
         response = exposure * (self.beta if beta is None else beta)
-        base = mixture @ self.atlas
-        tilt = response @ self.program_loadings.T
+        base = mixture.double() @ self.atlas.double()
+        tilt = response.double() @ self.program_loadings.double().T
         anchor_base = base.index_select(1, self.anchor_indices)
         anchor_tilt = tilt.index_select(1, self.anchor_indices)
-        # Stabilize against the supported anchors alone, retaining exact atlas zeros.
-        anchor_tilt = anchor_tilt.masked_fill(anchor_base == 0, -torch.inf)
-        shift = anchor_tilt.amax(1, keepdim=True)
-        denominator = (anchor_base * (anchor_tilt - shift).exp()).sum(1, keepdim=True)
+        if not (anchor_base.sum(1) > 0).all():
+            raise ValueError("Intrinsic mixtures need positive anchor support")
+
+        def log_positive(x: Tensor) -> Tensor:
+            return torch.where(x > 0, x, 1.).log().masked_fill(x == 0, -torch.inf)
+
+        log_denominator = (log_positive(anchor_base) + anchor_tilt).logsumexp(1, keepdim=True)
 
         def cell_mass(spectrum: Tensor, logits: Tensor) -> Tensor:
-            multiplier = (logits - shift).masked_fill(spectrum == 0, -torch.inf).exp()
-            return anchor_mass[:, None] * (spectrum * multiplier / denominator)
+            if not anchor_tilt.count_nonzero() and not logits.count_nonzero():
+                denominator = (anchor_base * anchor_tilt.exp()).sum(1, keepdim=True)
+                return (anchor_mass[:, None] * (spectrum * logits.exp() / denominator)).to(mixture.dtype)
+            log_mass = log_positive(anchor_mass[:, None].double()) + log_positive(spectrum)
+            return (log_mass + (logits - log_denominator)).exp().to(mixture.dtype)
 
         resolved = cell_mass(base, tilt)
         if query is not None:
-            query_base = mixture @ (query.atlas / self.atlas_totals)
-            resolved = torch.cat((resolved, cell_mass(query_base, response @ query.loadings.T)), 1)
+            query_base = mixture.double() @ (query.atlas.double() / self.atlas_totals.double())
+            query_tilt = response.double() @ query.loadings.double().T
+            resolved = torch.cat((resolved, cell_mass(query_base, query_tilt)), 1)
 
         if unresolved is None:
             return CellNichePrediction(resolved, resolved[:0], resolved.new_zeros(()))

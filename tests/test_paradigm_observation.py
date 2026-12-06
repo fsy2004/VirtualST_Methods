@@ -5,12 +5,14 @@ import sys
 import unittest
 
 import numpy as np
+from scipy.special import gammaln, logsumexp
 from scipy.stats import multinomial, nbinom, nchypergeom_fisher, poisson
 from shapely.affinity import rotate
 from shapely.geometry import Polygon, box
 import torch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+from virtualst.paradigm.alpha_balanced_field import ConservativeGeneAllocationField
 from virtualst.paradigm.observation_and_geometry import (
     ApertureIntegrator, UnifiedObservationLoss, donor_supported_subspace, profiled_fisher_information,
 )
@@ -67,6 +69,104 @@ class ApertureTests(unittest.TestCase):
 
 
 class ObservationTests(unittest.TestCase):
+    def test_direct_call_retains_prediction_gradient(self):
+        loss = UnifiedObservationLoss()
+        counts = torch.tensor([[1, 3], [2, 4]])
+        prediction = torch.ones_like(counts, dtype=torch.float32, requires_grad=True)
+        nll = loss(counts, prediction)
+        torch.testing.assert_close(nll, loss.calibrated(counts, prediction))
+        nll.backward()
+        torch.testing.assert_close(prediction.grad, 1 - counts.to(prediction))
+        with self.assertRaisesRegex(ValueError, "integer donor ID"):
+            loss.donor_mean(nll, prediction)
+
+    def test_efficiency_axis_is_explicit_when_blocks_equal_supports(self):
+        loss = UnifiedObservationLoss()
+        counts = torch.zeros(2, 2, 2)
+        prediction = torch.ones_like(counts)
+        efficiency = fp64([[1, 2], [4, 8]])
+        with self.assertRaisesRegex(ValueError, "gene efficiencies"):
+            loss(counts, prediction, efficiency=efficiency)
+        torch.testing.assert_close(loss(counts, prediction, efficiency=efficiency[:, None]), fp64([6, 24]))
+        torch.testing.assert_close(loss(counts, prediction, efficiency=efficiency[0]), fp64([6, 6]))
+        with self.assertRaisesRegex(ValueError, "explicit"):
+            loss.calibrated(counts[..., 0].flatten(), prediction[..., 0].flatten())
+
+    def test_empty_support_and_positive_off_support_counts(self):
+        loss = UnifiedObservationLoss()
+        empty = torch.zeros(2, 2, requires_grad=True)
+        counts = torch.zeros_like(empty)
+        combined = loss(counts, empty) + loss.multinomial(counts, empty).sum()
+        self.assertEqual(combined.item(), 0.)
+        gradient, = torch.autograd.grad(combined, empty)
+        self.assertTrue(torch.isfinite(gradient).all())
+        for observed, predicted in (([1, 0], [0., 0.]), ([1, 0], [0., 2.])):
+            with self.assertRaisesRegex(ValueError, "positive support"):
+                loss.multinomial(torch.tensor(observed), fp64(predicted))
+            with self.assertRaisesRegex(ValueError, "positive support"):
+                loss(torch.tensor([observed]), fp64([predicted]))
+        with self.assertRaisesRegex(ValueError, "positive support"):
+            loss.multinomial(torch.tensor([1, 0]), fp64([1, 2]), capture=fp64([0, 1]))
+
+    def test_sparse_high_depth_calibrated_and_odds_gradients(self):
+        loss = UnifiedObservationLoss()
+        counts = torch.zeros(2, 4, 250, dtype=torch.int64)
+        counts[0, 0, 0], counts[1, 3, 200] = 5000, 3
+        prediction = torch.full(counts.shape, .01, dtype=torch.float32)
+        prediction[0, 0, 0], prediction[1, 3, 200] = 5000., 1.
+        prediction.requires_grad_()
+        poisson_nll = loss(counts, prediction)
+        reference = -poisson.logpmf(counts.numpy(), prediction.detach().double().numpy()).sum((1, 2))
+        torch.testing.assert_close(poisson_nll, fp64(reference), atol=1e-10, rtol=0)
+        gradient, = torch.autograd.grad(poisson_nll.sum(), prediction)
+        torch.testing.assert_close(gradient, 1. - counts / prediction)
+
+        odds = fp64([-30., -5., 0., 5., 30.]).requires_grad_()
+        y = torch.tensor([[2700, 2300], [2300, 2700]]).expand(5, -1, -1)
+        result = loss.conditional_odds(y, log_odds=odds)
+        grad, = torch.autograd.grad(result.nll.sum(), odds)
+        support = np.arange(5001.)
+        shift = support - 2700
+        log_weight = -2 * (gammaln(support + 1) + gammaln(5001 - support))
+        log_weight = log_weight - log_weight[2700] + odds.detach().numpy()[:, None] * shift
+        normalizer = logsumexp(log_weight, axis=1)
+        torch.testing.assert_close(result.nll, fp64(normalizer), rtol=0, atol=1e-10)
+        torch.testing.assert_close(grad, fp64(np.exp(log_weight - normalizer[:, None]) @ shift),
+                                   rtol=0, atol=1e-7)
+
+    def test_two_by_two_odds_cancel_budget_but_fine_count_terms_supervise_it(self):
+        loss = UnifiedObservationLoss()
+        field = ConservativeGeneAllocationField(1, 1, 1, learn_budgets=True).double()
+        with torch.no_grad():
+            field.child_program.weight.fill_(.4)
+        children = fp64([[[1.], [-1.]]])
+        counts = torch.tensor([[[0, 4], [3, 2]]])
+        areas = fp64([[1., 1.]])
+        descriptors = fp64([[1.], [-1.]])
+        support = torch.ones(1, dtype=torch.bool)
+        anchors = torch.ones(2, dtype=torch.bool)
+        budget_weight = field.budget_head.weight
+
+        def allocate(weight):
+            with torch.no_grad():
+                budget_weight.fill_(weight)
+            return field.allocate_children(fp64([[3., 6.]]), children, areas, descriptors, anchors, support)
+
+        before = allocate(0.)
+        before_odds = loss.conditional_odds(counts, before).nll.detach()
+        after = allocate(.65)
+        self.assertGreater((after - before).abs().max().item(), .1)
+        odds = loss.conditional_odds(counts, after).nll
+        torch.testing.assert_close(odds, before_odds, rtol=0, atol=1e-12)
+        budget_gradient, = torch.autograd.grad(odds.sum(), budget_weight, retain_graph=True)
+        self.assertLess(budget_gradient.abs().item(), 1e-12)
+        for budget_nll in (loss.multinomial(counts.mT, after.mT), loss(counts, after)):
+            gradient, = torch.autograd.grad(budget_nll.sum(), budget_weight, retain_graph=True)
+            self.assertTrue(torch.isfinite(gradient).all())
+            self.assertGreater(gradient.abs().item(), .1)
+        with self.assertRaisesRegex(ValueError, "cannot supervise"):
+            loss.conditional_odds(counts, after, supervise_budgets=True)
+
     def test_exact_conditional_odds_invariance_and_gradient(self):
         y = torch.tensor([[[3, 5], [4, 2]], [[0, 4], [3, 2]], [[0, 0], [0, 0]], [[0, 0], [0, 7]]])
         f = fp64([[[1.1, 3.2], [2.4, 1.3]], [[1.7, 4.1], [.8, 5.7]],

@@ -7,6 +7,7 @@ import unittest
 import torch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+from virtualst.paradigm import NonlinearGeneQueryScorer
 from virtualst.paradigm.alpha_balanced_field import (
     BalancedChildPriceSolver,
     ConservativeGeneAllocationField,
@@ -71,6 +72,143 @@ class AlphaTests(unittest.TestCase):
         allocated = (logits + price[..., None]).softmax(1) * mass[:, None]
         self.near(allocated.sum(-1), tau, 1e-12)
         self.near(price.sum(1), torch.zeros(1, dtype=torch.float64), 1e-12)
+
+    def test_stress_a_price_solver_120_cases(self):
+        # Audit A uses 16 children, 250 anchors, and seeds 100–107 per regime and dtype.
+        gene_index = torch.arange(250)
+        for dtype in (torch.float64, torch.float32, torch.bfloat16):
+            for regime in ("random", "separated", "tiny_budget", "mixed_mass", "large_total"):
+                for seed in range(100, 108):
+                    with self.subTest(dtype=dtype, regime=regime, seed=seed):
+                        generator = torch.Generator(device="cpu").manual_seed(seed)
+                        logits = torch.rand((1, 16, 250), generator=generator, dtype=torch.float64) * 30 - 15
+                        logits[0, 0, 0], logits[0, -1, -1] = -15, 15
+                        mass = torch.full((1, 250), 1e-6, dtype=torch.float64)
+                        shares = torch.linspace(.6, 1.4, 16, dtype=torch.float64)
+                        if regime == "separated":
+                            logits.fill_(-15)
+                            logits[0, gene_index % 16, gene_index] = 15
+                            shares = torch.bincount(gene_index % 16, minlength=16).double()
+                        if regime == "tiny_budget":
+                            shares[0] = 1e-9
+                        if regime in ("mixed_mass", "large_total"):
+                            width, offset = (6, -6) if regime == "mixed_mass" else (5, -1)
+                            mass = 10 ** (torch.rand(mass.shape, generator=generator, dtype=mass.dtype) * width + offset)
+                        mass, logits = (x.to(dtype).requires_grad_() for x in (mass, logits))
+                        total = mass.detach().double().sum()
+                        tau = (shares[None] / shares.sum() * total).to(dtype).requires_grad_()
+                        price = BalancedChildPriceSolver.apply(logits, tau, mass)
+                        self.assertEqual(price.dtype, torch.float64)
+                        allocated = (logits.double() + price[..., None]).softmax(1) * mass[:, None].double()
+                        # Quantized totals can disagree. Check the proportional margins.
+                        target = tau.double() / tau.double().sum() * total
+                        torch.testing.assert_close(allocated.sum(-1), target, rtol=1e-10, atol=0)
+                        torch.testing.assert_close(allocated.sum(1), mass.double(), rtol=1e-12, atol=0)
+                        upstream = torch.randn(price.shape, generator=generator)
+                        price_grad = torch.autograd.grad(
+                            (price * upstream / upstream.norm()).sum(), (logits, tau, mass), retain_graph=True
+                        )
+                        weights = torch.randn(allocated.shape, generator=generator, dtype=torch.float64)
+                        mass_grad = torch.autograd.grad((allocated * weights).sum(), (logits, tau, mass))
+                        self.assertTrue(all(torch.isfinite(g).all() for g in (*price_grad, *mass_grad)))
+                        self.assertLess(price_grad[1].double().abs().max().item() * total.item(), 2e8)
+                        self.assertGreater(mass_grad[0].abs().max().item(), 0.)
+
+    def test_stress_b_high_depth_preserves_prices_and_relative_budgets(self):
+        logits = (.3 * self.draw(4, 16, 2)).requires_grad_()
+        shares = self.draw(4, 16).softmax(1)
+        proportion = torch.tensor([[.42, .58], [.55, .45], [.33, .67], [.51, .49]], dtype=torch.float64)
+        # Totals from the STNet stress report, with deterministic fixture margins.
+        totals = torch.tensor([28834, 35018, 43499, 119388], dtype=torch.float64)[:, None]
+        mass = (proportion * totals).requires_grad_()
+        tau = (shares * totals).requires_grad_()
+        prices = BalancedChildPriceSolver.apply(logits, tau, mass)
+        self.near(prices, BalancedChildPriceSolver.apply(logits, shares, proportion), 1e-12)
+        allocated = (logits + prices[..., None]).softmax(1) * mass[:, None]
+        torch.testing.assert_close(allocated.sum(-1), tau, rtol=2e-12, atol=0)
+        gradients = torch.autograd.grad((allocated * self.draw(4, 16, 2)).sum(), (logits, tau, mass))
+        for gradient in gradients:
+            self.assertTrue(torch.isfinite(gradient).all())
+            self.assertGreater(gradient.abs().max().item(), 0.)
+        with self.assertRaisesRegex(ValueError, "totals"):
+            BalancedChildPriceSolver.apply(logits, tau * 1.2, mass)
+
+    def test_near_disconnected_and_singular_price_adjoint(self):
+        mass = torch.full((3, 2), 1e-6, dtype=torch.float64, requires_grad=True)
+        tau = mass.detach().clone().requires_grad_()
+        logits = torch.tensor([[[15., -15.], [-15., 15.]], [[500., -500.], [-500., 500.]],
+                               [[.25, -.25], [-.25, .25]]], dtype=torch.float64, requires_grad=True)
+        price = BalancedChildPriceSolver.apply(logits, tau, mass)
+        for gradient in torch.autograd.grad(price[:, 0].sum(), (logits, tau, mass)):
+            self.assertTrue(torch.isfinite(gradient).all())
+            self.assertEqual(gradient[:2].count_nonzero().item(), 0)
+            self.assertGreater(gradient[2].abs().max().item(), 0.)
+
+    def test_low_precision_allocation_preserves_both_margins(self):
+        field = ConservativeGeneAllocationField(3, 3, 3).bfloat16()
+        mass = self.draw(2, 20).exp().bfloat16()
+        children = self.draw(2, 8, 3).bfloat16()
+        descriptors = self.draw(20, 3).bfloat16()
+        areas = self.draw(2, 8).exp().bfloat16()
+        anchors = torch.ones(20, dtype=torch.bool)
+        allocated = field.allocate_children(mass, children, areas, descriptors, anchors, torch.ones(2, dtype=torch.bool))
+        self.assertEqual(allocated.dtype, torch.float32)
+        torch.testing.assert_close(allocated.sum(1).double(), mass.double(), rtol=1e-6, atol=0)
+        tau = (areas.double() / areas.double().sum(1, keepdim=True)) * mass.double().sum(1, keepdim=True)
+        torch.testing.assert_close(allocated.sum(-1).double(), tau, rtol=1e-6, atol=0)
+
+    def test_root_query_mass_avoids_intermediate_exponential_overflow(self):
+        field = ConservativeGeneAllocationField(1, 1, 1)
+        with torch.no_grad():
+            field.root_program.weight.fill_(1.)
+            field.root_program.bias.zero_()
+            field.root_total.weight.zero_()
+            field.root_total.bias.fill_(-46.)
+        query_mass = field.predict_root(torch.ones(1, 1), torch.tensor([[0.], [100.]]),
+                                        torch.tensor([True, False]))[0, 1]
+        gradient, = torch.autograd.grad(query_mass, field.root_total.bias)
+        expected = torch.tensor(54.).exp()
+        torch.testing.assert_close(query_mass, expected)
+        torch.testing.assert_close(gradient[0], expected)
+
+    def test_nonlinear_head_shares_projection_query_isolation_and_frozen_roots(self):
+        scorer = NonlinearGeneQueryScorer(3, hidden_dim=5)
+        field = ConservativeGeneAllocationField(3, 2, 3, query_scorer=scorer).double()
+        roots, children, genes = self.draw(2, 3), self.draw(2, 3, 2), self.draw(37, 3)
+        areas = self.draw(2, 3).exp()
+        anchors = torch.arange(37) % 3 == 0
+        supported = torch.ones(2, dtype=torch.bool)
+        field.freeze_root()
+        root_mass = field.predict_root(roots, genes, anchors)
+        nonlinear, prices = field.allocate_children(root_mass, children, areas, genes, anchors, supported,
+                                                     return_prices=True)
+        logits = scorer(field.child_program(children), genes)
+        side = logits[:, 0] - logits[:, 1]
+        self.near(sibling_cross_ratio(nonlinear), side[:, :, None] - side[:, None, :], 1e-12)
+        field.query_scorer = None
+        linear = field.allocate_children(root_mass, children, areas, genes, anchors, supported)
+        self.assertGreater((nonlinear - linear).abs().max().item(), 1e-5)
+        field.query_scorer = scorer
+        target = areas / areas.sum(1, keepdim=True) * root_mass[:, anchors].sum(1, keepdim=True)
+        for allocated in (linear, nonlinear):
+            self.near(allocated.sum(1), root_mass, 1e-12)
+            self.near(allocated[:, :, anchors].sum(-1), target, 1e-12)
+
+        extended_genes = torch.cat((genes, self.draw(50, 3)))
+        extended_anchors = torch.cat((anchors, torch.zeros(50, dtype=torch.bool)))
+        extended_root = field.predict_root(roots, extended_genes, extended_anchors)
+        extended, extended_prices = field.allocate_children(
+            extended_root, children, areas, extended_genes, extended_anchors, supported, return_prices=True
+        )
+        self.assertTrue(torch.equal(extended_root[:, :37], root_mass))
+        self.assertTrue(torch.equal(extended_prices, prices))
+        self.assertTrue(torch.equal(extended[:, :, :37], nonlinear))
+        optimizer = torch.optim.SGD(field.parameters(), lr=.1)
+        (nonlinear * self.draw(2, 3, 37)).sum().backward()
+        self.assertTrue(all(p.grad is not None and p.grad.isfinite().all() and p.grad.count_nonzero()
+                            for p in scorer.parameters()))
+        optimizer.step()
+        self.assertTrue(torch.equal(field.predict_root(roots, genes, anchors), root_mass))
 
     def test_p2_cross_ratios_and_fifty_unseen_queries(self):
         field = ConservativeGeneAllocationField(5, 3, 7).double()

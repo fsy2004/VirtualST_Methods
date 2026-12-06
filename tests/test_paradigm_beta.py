@@ -24,6 +24,7 @@ import torch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from virtualst.paradigm.beta_cell_niche_field import (
     CellNativeNicheField,
+    CellNichePrediction,
     PhysicalNicheExposure,
     QueryGenes,
     RewireSpec,
@@ -46,6 +47,46 @@ def tearDownModule():
 
 
 class PhysicalExposureTests(unittest.TestCase):
+    def test_saturated_radius_control_reports_zero_and_knn_rewires(self):
+        operator = PhysicalNicheExposure()
+        weights = (tensor([[0., 1., 3., 3.], [2., 0., 3., 3.],
+                           [3., 3., 0., 4.], [3., 3., 5., 0.]])[..., None]).requires_grad_()
+        distance = tensor([[0., 1., 2., 2.], [1., 0., 2., 2.],
+                           [2., 2., 0., 1.], [2., 2., 1., 0.]])
+        spec = RewireSpec(torch.zeros(4, dtype=torch.long), torch.zeros(4, 4, dtype=torch.long),
+                          seed=19, attempts=1)
+        dense, dense_stats = operator.rewire_graph(weights, spec, return_stats=True)
+        self.assertTrue(torch.equal(dense, weights))
+        self.assertEqual((dense_stats.original_edges, dense_stats.changed_edges, dense_stats.changed_fraction),
+                         (12, 0, 0.))
+
+        graph = operator.knn_graph(weights, distance, k=1)
+        self.assertEqual(graph.layout, torch.sparse_coo)
+        self.assertEqual(graph._nnz(), 4)
+        self.assertEqual(graph.indices()[1].tolist(), [1, 0, 3, 2])
+        rewired, stats = operator.rewire_graph(graph, spec, return_stats=True)
+        original, changed = graph.to_dense(), rewired.to_dense()
+        lost_edges = ((original != 0) & (changed == 0)).count_nonzero().item()
+        self.assertGreater(lost_edges, 0)
+        self.assertEqual((stats.original_edges, stats.changed_edges, stats.changed_fraction),
+                         (4, lost_edges, lost_edges / 4))
+        for dim in (0, 1):
+            self.assertTrue(torch.equal((original != 0).sum(dim), (changed != 0).sum(dim)))
+        torch.testing.assert_close(original.sum(1), changed.sum(1))
+        sender, receiver = tensor([[1], [2], [4], [8]]), tensor([[1], [1], [1], [1]])
+        original_exposure = operator(graph, sender, receiver)
+        new_exposure = operator(graph, sender, receiver, rewire_graph=spec)
+        torch.testing.assert_close(new_exposure, operator(changed, sender, receiver))
+        self.assertGreater((original_exposure - new_exposure).abs().max().item(), 0.)
+        gradient, = torch.autograd.grad(new_exposure.sum(), weights)
+        self.assertTrue(torch.isfinite(gradient).all())
+        self.assertEqual(gradient.count_nonzero().item(), 4)
+
+        empty_graph = operator.knn_graph(weights * 0., distance, k=1)
+        empty, empty_stats = operator.rewire_graph(empty_graph, spec, return_stats=True)
+        self.assertEqual(empty._nnz(), 0)
+        self.assertEqual((empty_stats.original_edges, empty_stats.changed_fraction), (0, 0.))
+
     def test_sender_split_preserves_contact_and_soluble_exposure(self):
         operator = PhysicalNicheExposure()
 
@@ -88,11 +129,12 @@ class PhysicalExposureTests(unittest.TestCase):
         weights[0, 5, 0] = 0.2
         weights[0, 6, 0] = 0.1
         spec = RewireSpec(strata, distance, seed=19, attempts=1)
-        rewired = operator.rewire_graph(weights, spec)
+        rewired, stats = operator.rewire_graph(weights, spec, return_stats=True)
         expected = weights.clone()
         expected[0, 4, :], expected[1, 3, :] = weights[0, 3, :], weights[1, 4, :]
         expected[0, 3, :] = expected[1, 4, :] = 0
         self.assertTrue(torch.equal(expected, rewired))
+        self.assertEqual((stats.original_edges, stats.changed_edges), (7, 4))
         for axis in (0, 1):
             self.assertTrue(torch.equal((weights != 0).sum(axis), (rewired != 0).sum(axis)))
         torch.testing.assert_close(weights.sum(1), rewired.sum(1), rtol=0, atol=5e-16)
@@ -148,6 +190,34 @@ class CellNativeFieldTests(unittest.TestCase):
             self.mixture, self.mass, self.exposure, beta=0, unresolved=unresolved
         )
         self.assertTrue(torch.equal(prediction.unresolved_mass, zero_beta.unresolved_mass))
+
+    def test_gene_kernel_normalizes_on_source_axis_when_counts_match(self):
+        mass = tensor([[1., 1.], [1., 1.]]).requires_grad_()
+        prediction = CellNichePrediction(mass[:1], mass[1:], tensor(0.))
+        overlap = tensor([[[2., 2.], [4., 4.]], [[1., .5], [0., 3.]]])
+        shared = tensor([2., 4.])
+        integrated = prediction.integrate(overlap, shared)
+        torch.testing.assert_close(integrated, tensor([[2., 2.], [.5, 1.]]))
+        torch.testing.assert_close(integrated, prediction.integrate(overlap, shared[:, None]))
+        per_gene = tensor([[2., 4.], [8., 4.]])
+        torch.testing.assert_close(prediction.integrate(overlap, per_gene), tensor([[1.5, 1.5], [.5, .875]]))
+        gradient, = torch.autograd.grad(integrated[0].sum(), mass)
+        torch.testing.assert_close(gradient, torch.ones_like(mass))
+        with self.assertRaisesRegex(ValueError, "support integrals"):
+            prediction.integrate(overlap, tensor([2., 4., 1.]))
+
+    def test_large_query_tilt_preserves_finite_mass_and_gradients(self):
+        model = CellNativeNicheField(1, torch.tensor([[1., 0.]]), [0], torch.zeros(2, 1))
+        shared = torch.ones(1, 1, requires_grad=True)
+        query = QueryGenes(torch.tensor([[1e-20]]), torch.tensor([[100.]]))
+        baseline = model.from_mixture(shared, torch.ones(1), shared, beta=1.)
+        appended = model.from_mixture(shared, torch.ones(1), shared, beta=1., query=query)
+        self.assertTrue(torch.equal(appended.cell_mass[:, :2], baseline.cell_mass))
+        query_mass = appended.cell_mass[0, 2]
+        gradient, = torch.autograd.grad(query_mass, shared)
+        expected = (query.atlas.double().log() + 100).exp().float()[0, 0]
+        torch.testing.assert_close(query_mass, expected)
+        torch.testing.assert_close(gradient[0, 0], 100 * expected)
 
     def test_p2_within_lineage_ratio_and_e3_append(self):
         beta = tensor([0.9, -0.7])

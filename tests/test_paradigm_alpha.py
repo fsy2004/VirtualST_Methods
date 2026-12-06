@@ -7,7 +7,13 @@ import unittest
 import torch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-from virtualst.paradigm import NonlinearGeneQueryScorer
+from virtualst.paradigm import (
+    BalancedAllocationField,
+    NonlinearGeneQueryScorer,
+    ResidualGeneQueryScorer,
+    budget_kl_penalty,
+    solve_balanced_prices_packed,
+)
 from virtualst.paradigm.alpha_balanced_field import (
     BalancedChildPriceSolver,
     ConservativeGeneAllocationField,
@@ -111,7 +117,11 @@ class AlphaTests(unittest.TestCase):
                         weights = torch.randn(allocated.shape, generator=generator, dtype=torch.float64)
                         mass_grad = torch.autograd.grad((allocated * weights).sum(), (logits, tau, mass))
                         self.assertTrue(all(torch.isfinite(g).all() for g in (*price_grad, *mass_grad)))
-                        self.assertLess(price_grad[1].double().abs().max().item() * total.item(), 2e8)
+                        if regime == "tiny_budget":
+                            # Log-budget sensitivity tau * db/dtau is O(1) even when tau_0/T ~ 1e-10 (exact whitened C2 adjoint).
+                            self.assertLess((price_grad[1].double() * tau.detach().double()).abs().max().item(), 20.0)
+                        else:
+                            self.assertLess(price_grad[1].double().abs().max().item() * total.item(), 2e8)
                         self.assertGreater(mass_grad[0].abs().max().item(), 0.)
 
     def test_stress_b_high_depth_preserves_prices_and_relative_budgets(self):
@@ -143,6 +153,148 @@ class AlphaTests(unittest.TestCase):
             self.assertTrue(torch.isfinite(gradient).all())
             self.assertEqual(gradient[:2].count_nonzero().item(), 0)
             self.assertGreater(gradient[2].abs().max().item(), 0.)
+
+    def test_rare_budget_retains_the_exact_query_gauge(self):
+        q = torch.tensor([[1e-9, 1 - 1e-9]], dtype=torch.float64)
+        odds = (q[0, 0] / q[0, 1]).log()
+        shift = q.new_zeros((), requires_grad=True)
+        log_odds_delta = q.new_zeros((), requires_grad=True)
+        budget_logits = q.log() + torch.stack((log_odds_delta, log_odds_delta * 0))
+        anchor = torch.stack((shift, shift * 0)).reshape(1, 2, 1)
+        price = BalancedChildPriceSolver.apply(anchor, budget_logits.softmax(1), q.new_ones((1, 1)))
+        query = (torch.stack((shift - odds, shift * 0)) + price[0]).softmax(0)[0]
+        self.assertEqual(torch.autograd.grad(price[0, 0], shift, retain_graph=True)[0].item(), -0.5)
+        gauge_grad, budget_grad = torch.autograd.grad(query, (shift, log_odds_delta))
+        self.assertEqual(gauge_grad.item(), 0.0)
+        self.assertAlmostEqual(budget_grad.item(), 0.25, places=15)
+
+        # Repeat with several anchors to exercise the whitened covariance adjoint.
+        wide = torch.stack((shift, shift * 0)).reshape(1, 2, 1) + q.new_tensor([2., 0., -4.])
+        budget = (q.log() + torch.stack((log_odds_delta, log_odds_delta * 0))).softmax(1)
+        price = BalancedChildPriceSolver.apply(wide, budget, q.new_tensor([[0.25, 0.25, 0.5]]))
+        query = (torch.stack((shift - odds, shift * 0)) + price[0]).softmax(0)[0]
+        self.near(price[0, 0], odds / 2, 1e-14)
+        price_grad, = torch.autograd.grad(price[0, 0], shift, retain_graph=True)
+        gauge_grad, budget_grad = torch.autograd.grad(query, (shift, log_odds_delta))
+        self.assertAlmostEqual(price_grad.item(), -0.5, places=14)
+        self.assertAlmostEqual(gauge_grad.item(), 0.0, places=14)
+        self.assertAlmostEqual(budget_grad.item(), 0.25, places=14)
+
+    def test_packed_prices_match_individual_values_and_vjps(self):
+        sizes = torch.tensor([1, 2, 5, 17, 32, 5, 81])
+        ptr = torch.cat((sizes.new_zeros(1), sizes.cumsum(0)))
+        parent_id = torch.arange(len(sizes)).repeat_interleave(sizes)
+        n = parent_id.numel()
+        anchor_mass = self.draw(len(sizes), 4).exp().requires_grad_()
+        logits = self.draw(n, 4).requires_grad_()
+        budgets = torch.cat([
+            self.draw(int(count)).softmax(0) * mass_i.detach().sum()
+            for count, mass_i in zip(sizes, anchor_mass)
+        ]).requires_grad_()
+        upstream = self.draw(n)
+        arguments = (logits, budgets, anchor_mass)
+
+        reference = torch.cat([
+            BalancedChildPriceSolver.apply(logit_i[None], budget_i[None], mass_i[None]).flatten()
+            for logit_i, budget_i, mass_i in zip(logits.split(sizes.tolist()), budgets.split(sizes.tolist()), anchor_mass)
+        ])
+        expected_grads = torch.autograd.grad(reference @ upstream, arguments, retain_graph=True)
+        order = torch.arange(n).roll(11).flip(0)
+        for order, child_ptr in ((torch.arange(n), ptr), (order, None)):
+            actual = solve_balanced_prices_packed(logits[order], anchor_mass, budgets[order], parent_id[order], child_ptr)
+            self.near(actual, reference[order], 1e-10)
+            actual_grads = torch.autograd.grad(actual @ upstream[order], arguments)
+            for actual_grad, expected_grad in zip(actual_grads, expected_grads):
+                self.near(actual_grad, expected_grad, 1e-10)
+            self.assertEqual(actual_grads[1][0].item(), 0.0)
+
+    def test_packed_field_conserves_and_passes_prior_gradients(self):
+        field = BalancedAllocationField(
+            2, 2, 3, learn_budgets=True, learn_prior_weight=True,
+            query_scorer=ResidualGeneQueryScorer(3, 7, canonicalize=True),
+        ).double()
+        parent_id = torch.tensor([2, 1, 2, 0, 2, 1])
+        roots = self.draw(3, 4).exp()
+        children = self.draw(6, 2).requires_grad_()
+        areas = self.draw(6).exp()
+        genes = self.draw(4, 3)
+        anchors = torch.tensor([True, False, True, True])
+        support = torch.tensor([[True, True, True, True], [True, True, True, False], [False, True, True, True]])
+        prior = self.draw(6, 4).requires_grad_()
+        allocated, price = field.forward_packed(
+            roots, children, areas, genes, anchors, support, parent_id,
+            return_prices=True, local_prior_logits=prior,
+        )
+        self.assertTrue(torch.equal(allocated[3], roots[0]))
+        self.assertEqual(price[3].item(), 0.0)
+        self.near(torch.zeros_like(roots).index_add(0, parent_id, allocated), roots, 1e-12)
+        for p in range(3):
+            bag = parent_id == p
+            dense, dense_price = field(
+                roots[p:p+1], children[bag][None], areas[bag][None], genes,
+                anchors, support[p:p+1], return_prices=True, local_prior_logits=prior[bag][None],
+            )
+            self.near(allocated[bag], dense[0], 1e-12)
+            self.near(price[bag], dense_price[0], 1e-12)
+        grads = torch.autograd.grad((allocated * self.draw(6, 4)).sum(),
+                                    (prior, field.prior_weight, field.budget_head.weight))
+        self.assertTrue(all(g.isfinite().all() and g.count_nonzero() for g in grads))
+        self.assertEqual(grads[0][3].count_nonzero().item(), 0)
+
+    def test_residual_scorer_has_bilinear_gradient_and_anchor_double_centering(self):
+        with torch.random.fork_rng(devices=[]):
+            torch.manual_seed(808)
+            scorer = ResidualGeneQueryScorer(3, hidden_dim=8, canonicalize=True).double()
+        optical = self.draw(2, 5, 3).requires_grad_()
+        genes = self.draw(37, 3)
+        anchors = torch.arange(37) % 3 == 0
+        weight = self.draw(2, 5, 37)
+        scores = scorer(optical, genes, anchors)
+        self.near(scores.mean(1), torch.zeros_like(scores[:, 0]), 1e-14)
+        self.near(scores[..., anchors].mean(-1), torch.zeros_like(scores[..., 0]), 1e-14)
+        bilinear = torch.einsum("pcd,gd->pcg", optical, genes - genes[anchors].mean(0))
+        bilinear = bilinear - bilinear.mean(1, keepdim=True)
+        expected_grad, = torch.autograd.grad((bilinear * weight).sum(), optical)
+        act_grad, *mlp_grad = torch.autograd.grad((scores * weight).sum(), (optical, *scorer.mlp.parameters()))
+        self.assertGreater(act_grad.norm().item(), 0.8 * expected_grad.norm().item())
+        self.assertGreater(torch.cat([g.flatten() for g in mlp_grad]).norm().item(), 0.0)
+        extended = scorer(optical, torch.cat((genes, self.draw(50, 3))),
+                          torch.cat((anchors, torch.zeros(50, dtype=torch.bool))))
+        self.assertTrue(torch.equal(scores, extended[..., :37]))
+
+    def test_budget_kl_has_area_proportional_minimum(self):
+        area = self.draw(3, 5).exp()
+        constant = torch.full_like(area, 7.).requires_grad_()
+        loss = budget_kl_penalty(constant, area)
+        self.assertEqual(loss.item(), 0.0)
+        self.near(torch.autograd.grad(loss, constant)[0], torch.zeros_like(constant), 1e-15)
+        self.assertGreater(budget_kl_penalty(self.draw(3, 5), area).item(), 0.)
+
+    def test_root_freeze_state_round_trip_and_fp32_log_mass_limits(self):
+        field = BalancedAllocationField(1, 1, 1)
+        with torch.no_grad():
+            field.root_total.weight.zero_()
+            field.root_total.bias.fill_(-120.)
+            field.root_program.weight.zero_()
+            field.root_program.bias.fill_(1.)
+        field.freeze_root()
+        reloaded = BalancedAllocationField(1, 1, 1)
+        reloaded.load_state_dict(field.state_dict())
+        self.assertTrue(reloaded._root_frozen.item())
+        self.assertTrue(all(not p.requires_grad for p in (*reloaded.root_total.parameters(),
+                                                         *reloaded.root_program.parameters())))
+        optical = torch.ones(1, 1, requires_grad=True)
+        descriptors = torch.tensor([[0.], [220.]])
+        anchors = torch.tensor([True, False])
+        mass = reloaded.predict_root(optical, descriptors, anchors)
+        self.assertFalse(mass.requires_grad)
+        self.assertEqual(mass.dtype, torch.float32)
+        torch.testing.assert_close(mass[0], torch.tensor([-40., 40.]).exp(), rtol=1e-7, atol=0)
+        self.assertTrue((mass > 0).all())
+        legacy_state = {key: value for key, value in field.state_dict().items() if key != "_root_frozen"}
+        reloaded.load_state_dict(legacy_state, strict=True)
+        self.assertFalse(reloaded._root_frozen.item())
+        self.assertTrue(reloaded.predict_root(optical, descriptors, anchors).requires_grad)
 
     def test_low_precision_allocation_preserves_both_margins(self):
         field = ConservativeGeneAllocationField(3, 3, 3).bfloat16()

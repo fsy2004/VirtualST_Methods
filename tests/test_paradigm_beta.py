@@ -16,19 +16,25 @@ import os
 from pathlib import Path
 import sys
 import unittest
+from unittest.mock import patch
 
 os.environ["CUDA_VISIBLE_DEVICES"] = "-1"
 
 import torch
+from torch.utils._python_dispatch import TorchDispatchMode
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from virtualst.paradigm.beta_cell_niche_field import (
+    CellNicheField,
     CellNativeNicheField,
     CellNichePrediction,
     PhysicalNicheExposure,
     QueryGenes,
     RewireSpec,
     UnresolvedTissue,
+    build_sparse_niche_edges,
+    stratified_rewire_edges,
+    stratified_rewire_graph,
 )
 
 
@@ -47,6 +53,90 @@ def tearDownModule():
 
 
 class PhysicalExposureTests(unittest.TestCase):
+    def test_origin_fragments_never_expose_each_other(self):
+        operator = PhysicalNicheExposure()
+        origin = torch.tensor([7, 7, 12])
+        shared = tensor([[1., 2., 3.], [2., 1., 3.], [3., 3., 1.]])
+        contact = operator.contact(shared, tensor([4., 4., 4.]), origin_cell_id=origin)
+        paracrine = operator.paracrine(torch.zeros_like(shared), torch.eye(3, dtype=shared.dtype),
+                                      decay_length=1., cutoff=1., reference_area=1., origin_cell_id=origin)
+        same_origin = origin[:, None] == origin
+        for weights in (contact, paracrine):
+            self.assertTrue((weights[same_origin] == 0).all())
+            self.assertTrue((weights[~same_origin] > 0).all())
+
+        spec = RewireSpec(torch.zeros(3, dtype=torch.long), torch.zeros(3, 3, dtype=torch.long), 19, 8)
+        original = shared[..., None]
+        rewired = stratified_rewire_graph(original, spec, origin_cell_id=origin)
+        self.assertTrue((rewired[..., 0][same_origin] == 0).all())
+        sparse = operator.knn_graph(original, torch.zeros_like(shared), k=2, origin_cell_id=origin)
+        dst, src, _ = sparse.indices()
+        self.assertTrue((origin[src] != origin[dst]).all())
+        competence = tensor([[1.], [2.], [3.]])
+        direct = operator(original, competence, torch.ones_like(competence), origin_cell_id=origin)
+        torch.testing.assert_close(direct[:, 0], tensor([9., 9., 9.]))
+
+    def test_radius_graph_uses_local_grid_and_applies_barrier_weights(self):
+        count = 4096
+
+        class ForbidSquareAllocation(TorchDispatchMode):
+            def __torch_dispatch__(self, func, types, args=(), kwargs=None):
+                result = func(*args, **(kwargs or {}))
+                outputs = result if isinstance(result, (list, tuple)) else (result,)
+                for output in outputs:
+                    if isinstance(output, torch.Tensor) and output.shape[-2:] == (count, count):
+                        raise AssertionError("Dense all-pairs allocation")
+                return result
+
+        x = torch.arange(count, dtype=torch.float64)
+        coords = torch.stack((x, torch.zeros_like(x)), dim=1)
+        origin = torch.arange(count)
+        origin[1] = origin[0]
+        compartment = torch.zeros(count, dtype=torch.long)
+        compartment[2] = 1
+        with ForbidSquareAllocation(), patch.object(torch, "cdist", side_effect=AssertionError("All-pairs distance")):
+            src, dst, weights, bins = build_sparse_niche_edges(
+                coords, radius=1.1, max_k=2, origin_cell_id=origin,
+                compartment_id=compartment, barrier_penalty=.5,
+            )
+            stratified_rewire_edges(src, dst, weights, compartment, compartment, bins,
+                                    origin_cell_id=origin, n_swaps=16,
+                                    generator=torch.Generator().manual_seed(19))
+        self.assertEqual(src.numel(), 2 * (count - 2))
+        self.assertTrue((origin[src] != origin[dst]).all())
+        self.assertTrue((dst.bincount(minlength=count) <= 2).all())
+        self.assertTrue((bins == 3).all())
+        cross = compartment[src] != compartment[dst]
+        self.assertEqual(cross.sum().item(), 4)
+        torch.testing.assert_close(weights, math.exp(-1 / 1.1) * (1 - .5 * cross.to(weights)))
+
+    def test_sparse_rewire_preserves_degrees_receiver_weights_and_physical_bins(self):
+        coords = tensor([[0., 0.], [0., .1], [1., 0.], [1., .1], [2., 0.], [2., .1]])
+        src, dst = torch.tensor([0, 1, 4]), torch.tensor([2, 3, 5])
+        weights, bins = tensor([.3, .7, .5]).requires_grad_(), torch.tensor([2, 2, 0])
+        strata = torch.tensor([0, 0, 1, 1, 2, 3])
+
+        def bin_for_edge(s, d):
+            return min(3, int(2 * math.dist(coords[s], coords[d])))
+
+        def rewire(origin=None, lookup=bin_for_edge):
+            return stratified_rewire_edges(src, dst, weights, strata, strata, bins,
+                                           origin_cell_id=origin, n_swaps=1,
+                                           generator=torch.Generator().manual_seed(19), distance_bin_lookup=lookup)
+
+        new_src, new_dst, new_weights, swap_rate = rewire()
+        self.assertEqual(swap_rate, 2 / 3)
+        self.assertTrue(torch.equal(new_src, torch.tensor([1, 0, 4])))
+        self.assertTrue(torch.equal(new_src.bincount(), src.bincount()))
+        self.assertTrue(torch.equal(new_dst.bincount(), dst.bincount()))
+        self.assertEqual(len(set(zip(new_src.tolist(), new_dst.tolist()))), 3)
+        torch.testing.assert_close(weights.new_zeros((6,)).index_add(0, dst, weights),
+                                   weights.new_zeros((6,)).index_add(0, new_dst, new_weights))
+        self.assertIs(weights, new_weights)
+        self.assertEqual([bin_for_edge(s, d) for s, d in zip(new_src, new_dst)], bins.tolist())
+        self.assertEqual(rewire(origin=torch.tensor([0, 1, 1, 3, 4, 5]))[-1], 0.)
+        self.assertEqual(rewire(lookup=lambda s, d: 1)[-1], 0.)
+
     def test_saturated_radius_control_reports_zero_and_knn_rewires(self):
         operator = PhysicalNicheExposure()
         weights = (tensor([[0., 1., 3., 3.], [2., 0., 3., 3.],
@@ -159,6 +249,85 @@ class CellNativeFieldTests(unittest.TestCase):
         self.mixture = tensor([[0.25, 0.75], [0.25, 0.75]])
         self.mass = tensor([4.5, 2.3])
         self.exposure = tensor([[0.2, 0.8], [0.9, 0.1]])
+
+    def test_extensive_anchor_mass_is_invariant_to_half_area_fragments(self):
+        features = tensor([[[1., 2.]]])
+        mask = torch.ones(1, 1, dtype=torch.bool)
+        beta = tensor([.7, -.5])
+        whole = self.model(features, mask, self.exposure[:1], beta=beta, cell_area=tensor([150.]))
+        split = self.model(features.expand(2, -1, -1), mask.expand(2, -1), self.exposure[:1].expand(2, -1),
+                           beta=beta, cell_area=tensor([75., 75.]))
+        torch.testing.assert_close(split.cell_mass.sum(0), whole.cell_mass[0], rtol=1e-14, atol=0)
+        direct = self.model.from_mixture(self.mixture, self.mass, self.exposure, cell_area=tensor([50., 200.]))
+        torch.testing.assert_close(direct.cell_mass[:, :2].sum(-1), self.mass * tensor([.5, 2.]))
+
+    def test_two_stage_freeze_persists_and_isolates_niche_gradients(self):
+        features = tensor([[[1., 2.]], [[2., 4.]]]).requires_grad_()
+        mask = torch.ones(2, 1, dtype=torch.bool)
+        exposure = self.exposure.requires_grad_()
+        unresolved = UnresolvedTissue(tensor([[1., 1., 1.]]).requires_grad_(), tensor([2.]).requires_grad_())
+        (self.model(features, mask, exposure, unresolved=unresolved).cell_mass[:, 0].sum()).backward()
+        self.assertIsNotNone(self.model.intrinsic_head.weight.grad)
+        self.model.freeze_intrinsic_and_unresolved()
+        self.assertIsNone(self.model.intrinsic_head.weight.grad)
+
+        restored = CellNicheField(2, self.atlas, [0, 1], self.loadings)
+        restored.load_state_dict(self.model.state_dict())
+        self.assertTrue(all(not p.requires_grad for p in restored.intrinsic_head.parameters()))
+        with torch.no_grad():
+            restored.beta.copy_(tensor([.1, -.2]))
+        features.grad = exposure.grad = None
+        prediction = restored(features, mask, exposure, unresolved=unresolved)
+        self.assertFalse(prediction.unresolved_mass.requires_grad)
+        self.assertAlmostEqual(restored.niche_l2_penalty().item(), .05)
+        (prediction.cell_mass[:, 0].sum() + .01 * restored.niche_l2_penalty()).backward()
+        self.assertTrue((restored.beta.grad.abs() > 0).all())
+        for value in (features, exposure, unresolved.spectrum, unresolved.anchor_mass,
+                      *restored.intrinsic_head.parameters()):
+            self.assertIsNone(value.grad)
+        restored.unfreeze_all()
+        self.assertTrue(all(p.requires_grad for p in restored.parameters()))
+        old_checkpoint = {key: value for key, value in restored.state_dict().items()
+                          if key != "_intrinsic_and_unresolved_frozen"}
+        restored.freeze_intrinsic_and_unresolved()
+        restored.load_state_dict(old_checkpoint, strict=True)
+        self.assertTrue(all(p.requires_grad for p in restored.parameters()))
+
+    def test_orthogonal_niche_fit_recovers_polarity_after_profiling(self):
+        confound = tensor([[1.], [1.], [1.], [1.]])
+        niche = 5 * confound + tensor([[1.], [-1.], [2.], [-2.]])
+        response = 2 * niche - 20 * confound
+        nuisance = torch.cat((confound, 1e-7 * tensor([[1.], [1.], [-1.], [-1.]])), dim=1)
+        weights = tensor([1., 2., 3., 4.])
+        residual = self.model.project_niche_orthogonal_to_nuisance(niche, nuisance, weights)
+        weighted = weights[:, None] * residual
+        torch.testing.assert_close(nuisance.T @ weighted, tensor([[0.], [0.]]), rtol=0, atol=1e-12)
+        self.assertLess((niche.T @ response).item(), 0.)
+        coefficient = (weighted.T @ response) / (weighted.T @ residual)
+        torch.testing.assert_close(coefficient, tensor([[2.]]), rtol=0, atol=1e-12)
+
+    def test_tilted_structural_zero_has_the_exact_right_gradient(self):
+        model = CellNicheField(1, tensor([[1., 0.], [1., 1.]]), [0], tensor([[0.], [1.]]))
+        for eps in (0., 1e-8):
+            rare = tensor(eps).requires_grad_()
+            mixture = torch.stack((1 - rare, rare))[None, :]
+            prediction = model.from_mixture(mixture, tensor([1.]), tensor([[1.]]), beta=1.)
+            gradient, = torch.autograd.grad(prediction.cell_mass[0, 1], rare)
+            self.assertAlmostEqual(gradient.item(), math.e, delta=1e-14)
+        extreme = model.from_mixture(tensor([[1., 1e-300]]), tensor([1.]), tensor([[1.]]), beta=800.)
+        torch.testing.assert_close(extreme.cell_mass, tensor([[1., math.exp(800 + math.log(1e-300))]]))
+
+    def test_negative_and_nonfinite_spectra_raise(self):
+        model = CellNicheField(1, tensor([[1., 0.], [1., 1.]]), [0], tensor([[0.], [1.]]))
+        with self.assertRaisesRegex(ValueError, "nonnegative"):
+            model.from_mixture(tensor([[2., -1.]]), tensor([1.]), tensor([[1.]]), beta=1.)
+        for invalid in (-1., math.inf):
+            query = QueryGenes(tensor([[invalid], [1.]]), tensor([[1.]]))
+            with self.assertRaisesRegex(ValueError, "nonnegative"):
+                model.from_mixture(tensor([[.5, .5]]), tensor([1.]), tensor([[1.]]), beta=1., query=query)
+        unresolved = UnresolvedTissue(tensor([[1., -1.]]), tensor([1.]))
+        with self.assertRaisesRegex(ValueError, "Unresolved spectrum"):
+            model.from_mixture(tensor([[.5, .5]]), tensor([1.]), tensor([[1.]]), unresolved=unresolved)
 
     def test_p1_disjoint_apertures_conserve_cell_and_unresolved_mass(self):
         unresolved = UnresolvedTissue(tensor([[3.0, 5.0, 2.0]]), tensor([1.7]))

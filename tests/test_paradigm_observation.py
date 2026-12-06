@@ -1,5 +1,5 @@
 """CPU checks for the physical measurement and source identifiability contract."""
-from math import pi
+from math import lgamma, log, pi
 from pathlib import Path
 import sys
 import unittest
@@ -14,7 +14,9 @@ import torch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from virtualst.paradigm.alpha_balanced_field import ConservativeGeneAllocationField
 from virtualst.paradigm.observation_and_geometry import (
-    ApertureIntegrator, UnifiedObservationLoss, donor_supported_subspace, profiled_fisher_information,
+    ApertureIntegrator, UnifiedObservationLoss, compute_unit_normalized_loss, donor_supported_subspace,
+    inverse_rms_loss_weights, joint_subspace_identifiability, profiled_fisher_information,
+    sample_informative_odds_tables, schur_profiled_fisher,
 )
 
 
@@ -69,6 +71,83 @@ class ApertureTests(unittest.TestCase):
 
 
 class ObservationTests(unittest.TestCase):
+    def test_nb2_at_large_sizes_matches_poisson_score_and_mean_gradient(self):
+        counts = torch.tensor([[3]])
+        expected = 2 - 3 * log(2) + lgamma(4)
+        for dtype in (torch.float32, torch.float64):
+            prediction = torch.tensor([[2.]], dtype=dtype, requires_grad=True)
+            for size in (1e14, 1e16):
+                with self.subTest(dtype=dtype, size=size):
+                    score = UnifiedObservationLoss()(counts, prediction, dispersion=size)
+                    self.assertAlmostEqual(score.item(), expected, delta=1e-6)
+                    gradient, = torch.autograd.grad(score, prediction)
+                    torch.testing.assert_close(gradient, torch.full_like(prediction, -.5))
+
+    def test_per_kind_units_reduce_shared_gradient_disparity(self):
+        theta = fp64(0.).requires_grad_()
+        calibrated = torch.zeros(2, 64, dtype=torch.long)
+        allocation = torch.cat((torch.tensor([[0, 2]]).expand(24, -1), torch.zeros(48, 2, dtype=torch.long)))
+        odds = torch.cat((torch.tensor([[[0, 1], [1, 0]]]).expand(4, -1, -1),
+                          torch.zeros(4, 2, 2, dtype=torch.long)))
+        allocations = torch.stack((theta.exp(), theta.new_ones(()))).expand_as(allocation)
+
+        def gradient_norms(loss):
+            scores = (
+                loss(calibrated, theta.exp().expand_as(calibrated)),
+                loss(allocation, allocations, kind="multinomial"),
+                loss(odds, None, kind="conditional_odds", log_odds=theta),
+            )
+            return torch.stack([torch.autograd.grad(score.sum(), theta, retain_graph=True)[0].abs()
+                                for score in scores])
+
+        raw = gradient_norms(UnifiedObservationLoss())
+        normalized = gradient_norms(UnifiedObservationLoss(unit_normalize=True))
+        torch.testing.assert_close(normalized, fp64([1., 1., .25]))
+        self.assertGreater(((raw.max() / raw.min()) / (normalized.max() / normalized.min())).item(), 10)
+        weights = inverse_rms_loss_weights(torch.stack((normalized, normalized)).requires_grad_())
+        self.assertFalse(weights.requires_grad)
+        torch.testing.assert_close(weights * normalized, fp64([1., 1., 1.]))
+
+    def test_unit_normalized_risk_is_equal_by_donor(self):
+        prediction = fp64([1., 3., 7.]).reshape(-1, 1, 1).requires_grad_()
+        calibrated = UnifiedObservationLoss(unit_normalize=True)(
+            torch.zeros_like(prediction), prediction, observation_donor_ids=[0, 0, 1],
+        )
+        self.assertEqual(calibrated.item(), 4.5)
+        gradient, = torch.autograd.grad(calibrated, prediction)
+        torch.testing.assert_close(gradient.flatten(), fp64([.25, .25, .5]))
+        counts = torch.tensor([[2, 0], [0, 0], [2, 0], [3, 0], [0, 0]])
+        got = compute_unit_normalized_loss(counts, fp64([1, 1]).expand_as(counts),
+                                           kind="multinomial", donor_ids=[0, 0, 1, 1, 2])
+        self.assertAlmostEqual(got.item(), 2.25 * log(2), delta=1e-12)
+
+    def test_informative_sampling_is_unbiased_and_reduces_sparse_odds_variance(self):
+        a, b = torch.zeros(80, dtype=torch.long), torch.zeros(80, dtype=torch.long)
+        a[:4], b[4:8] = torch.tensor([1, 1, 1, 2]), 1
+        candidate_pairs = torch.triu_indices(80, 80, 1).T
+        counts = torch.stack((a, b))
+        tables = counts[:, candidate_pairs].transpose(0, 1)
+        exact = UnifiedObservationLoss.conditional_odds(tables, log_odds=fp64(0.))
+        full, full_weight = sample_informative_odds_tables(a, b)
+        self.assertTrue(torch.equal(full, candidate_pairs[exact.valid]))
+        self.assertEqual((full.size(0), full_weight), (16, 1.))
+        gen = torch.Generator().manual_seed(133)
+        selected, weight = sample_informative_odds_tables(a, b, candidate_pairs, max_tables=1, generator=gen)
+        self.assertTrue((full == selected).all(-1).any())
+        self.assertEqual(weight, 16.)
+
+        # Enumerate both single-table sampling distributions, including the
+        # empty-gradient draws when sampling uniformly from all declared pairs.
+        gradient = -exact.score_gradient
+        naive = candidate_pairs.size(0) * gradient
+        stratified = weight * gradient[exact.valid]
+        torch.testing.assert_close(stratified.mean(), gradient.sum(), rtol=0, atol=1e-12)
+        torch.testing.assert_close(stratified.mean(), naive.mean(), rtol=0, atol=1e-12)
+        self.assertGreater((naive.var(unbiased=False) / stratified.var(unbiased=False)).item(), 180)
+        torch.testing.assert_close(weight * exact.nll[exact.valid].mean(), exact.nll.sum())
+        empty, empty_weight = sample_informative_odds_tables(a * 0, b)
+        self.assertEqual((empty.shape, empty_weight), ((0, 2), 0.))
+
     def test_direct_call_retains_prediction_gradient(self):
         loss = UnifiedObservationLoss()
         counts = torch.tensor([[1, 3], [2, 4]])
@@ -252,6 +331,26 @@ class ObservationTests(unittest.TestCase):
 
 
 class GeometryInformationTests(unittest.TestCase):
+    def test_schur_uses_unsquared_nuisance_rank(self):
+        target = fp64([[0., 0.], [1., 0.], [0., 1.]])
+        nuisance = fp64([[1., 0.], [0., 1.], [0., 0.]])
+        weight = fp64([1., 1., 1.])
+        expected = fp64([[0., 0.], [0., 1.]])
+        for scale in (1., 1e-7):
+            rescaled = nuisance * fp64([1., scale])
+            result = schur_profiled_fisher(target, rescaled, weight)
+            torch.testing.assert_close(result, expected, rtol=0, atol=0)
+            self.assertEqual(profiled_fisher_information(target[:, 0], rescaled, weight).item(), 0.)
+
+    def test_joint_identifiability_is_rotation_invariant(self):
+        axis_information = torch.diag_embed(fp64([[1., 0.], [0., 1.]]))
+        rotation = fp64([[1., -1.], [1., 1.]]) / 2**.5
+        identity = torch.eye(2, dtype=torch.float64)
+        for basis in (identity, rotation):
+            self.assertFalse(joint_subspace_identifiability(axis_information, basis))
+            self.assertFalse(joint_subspace_identifiability(rotation.T @ axis_information @ rotation, basis))
+            self.assertTrue(joint_subspace_identifiability(axis_information + .2 * identity, basis))
+
     def test_schur_rejects_translation_and_preserves_orthogonal_interface(self):
         translation = fp64([1, -1, 0, 0])
         interface = fp64([0, 0, 2, -2])

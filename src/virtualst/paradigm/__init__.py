@@ -7,14 +7,25 @@ Modules:
   with implicit differentiation, exact parent-mass conservation, and zero-perturbation unseen-gene queries.
 - beta_cell_niche_field: split-invariant cell-native & receiver-niche molecular response field
   with unresolved-tissue support and anchor-only denominator isolation.
+- multiscale_bilateral_field: morphology-weighted macro and detail fields with
+  descriptor queries and a protected fine-to-coarse root.
 """
 
-from . import alpha_balanced_field, beta_cell_niche_field, observation_and_geometry
-from .alpha_balanced_field import NonlinearGeneQueryScorer
+from . import alpha_balanced_field, beta_cell_niche_field, multiscale_bilateral_field, observation_and_geometry
+from .alpha_balanced_field import BalancedAllocationField, NonlinearGeneQueryScorer, ResidualGeneQueryScorer
+from .alpha_balanced_field import budget_kl_penalty, solve_balanced_prices_packed
+from .multiscale_bilateral_field import BilateralMultiscaleGeneField, ProtectedFineToCoarseRoot
 
 __all__ = [
     "observation_and_geometry",
     "alpha_balanced_field",
     "beta_cell_niche_field",
+    "multiscale_bilateral_field",
+    "BalancedAllocationField",
     "NonlinearGeneQueryScorer",
+    "ResidualGeneQueryScorer",
+    "BilateralMultiscaleGeneField",
+    "ProtectedFineToCoarseRoot",
+    "budget_kl_penalty",
+    "solve_balanced_prices_packed",
 ]

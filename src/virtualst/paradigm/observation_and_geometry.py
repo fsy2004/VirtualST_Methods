@@ -9,8 +9,9 @@ Assumptions & Choices
 | Records | Caller supplies a disjoint source block and its acquisition-supported likelihood. |
 | Calibration | FP64 score. Unit exposure/efficiency and zero background unless specified. NB uses inverse dispersion. |
 | Odds | Informative tables require positive predictions. Degenerate blocks have zero NLL and gradient. |
+| Risk | Optional per-kind units and equal donor means. Odds units include all declared tables. |
 | Budget supervision | Same-support 2×2 odds eliminate shared child prices. Supply a fine multinomial or calibrated term for learned budgets. |
-| Profiling | FP64, relative pseudoinverse cutoff 1e-12, zero ridge unless specified. |
+| Profiling | FP64, relative singular-value cutoff 1e-12, zero ridge unless specified. |
 | Source support | Equal donor Gram weighting, explicit information floor, two donors by default. |
 """
 
@@ -143,6 +144,74 @@ def _as_tensors(reference, *values):
     return tuple(torch.as_tensor(v, dtype=reference.dtype, device=reference.device) for v in values)
 
 
+def _centered_log_rising_factorial(size, count):
+    """Compute log Gamma(r+y) - log Gamma(r) - y log(r)."""
+    large = size >= 1e4
+    direct_size = torch.where(large, 1., size)
+    direct_count = torch.where(large, 0., count)
+    direct = (torch.lgamma(direct_size + direct_count) - torch.lgamma(direct_size)
+              - direct_count * direct_size.log())
+
+    # Stirling's series on the large-r branch, after canceling y log(r).
+    r = torch.where(large, size, 1e4)
+    y = torch.where(large, count, 0.)
+    x = y / r
+    log1px = torch.log1p(x)
+    small = x < 1e-3
+    z = torch.where(small, x, 0.)
+    log1pmx = torch.where(small, z.square() * (-.5 + z * (1/3 + z * (-.25 + z/5))), log1px - x)
+    inv_r, inv_end = r.reciprocal(), (r + y).reciprocal()
+    correction = (inv_end - inv_r) / 12 - (inv_end.pow(3) - inv_r.pow(3)) / 360
+    stable = r * log1pmx + (y - .5) * log1px + correction
+    return torch.where(large, stable, direct)
+
+
+def _odds_bounds(tables):
+    row_a, row_b = tables.sum(-1).unbind(-1)
+    col_a = tables[..., 0, 0] + tables[..., 1, 0]
+    return (col_a - row_b).clamp_min(0), torch.minimum(row_a, col_a)
+
+
+def sample_informative_odds_tables(counts_a, counts_b, candidate_gene_pairs=None,
+                                   max_tables=64, generator=None):
+    """Sample distinct informative gene pairs for two one-dimensional count rows.
+
+    The returned factor multiplies the sampled sum to estimate the declared
+    sum. For a declared-table mean, divide this estimate by the original table
+    count. An empty informative population returns an empty [0, 2] and zero.
+    """
+    a = torch.as_tensor(counts_a)
+    b = torch.as_tensor(counts_b, device=a.device)
+    if a.ndim != 1 or a.shape != b.shape or max_tables < 1:
+        raise ValueError("Supply matching count rows and a positive table budget")
+    rows = torch.stack((a, b))
+    if not ((rows >= 0) & (rows == rows.long())).all():
+        raise ValueError("Odds sampling requires nonnegative integer counts")
+    rows = rows.long()
+    if candidate_gene_pairs is None:
+        genes = rows.any(0).nonzero().flatten()
+        pairs = genes[torch.triu_indices(genes.numel(), genes.numel(), 1, device=a.device).T]
+    else:
+        pairs = torch.as_tensor(candidate_gene_pairs, device=a.device)
+        if pairs.numel() == 0:
+            pairs = pairs.reshape(0, 2).long()
+        if (pairs.ndim != 2 or pairs.shape[1] != 2 or pairs.is_floating_point()
+                or pairs.is_complex() or pairs.dtype == torch.bool
+                or ((pairs < 0) | (pairs >= a.numel())).any()
+                or (pairs[:, 0] == pairs[:, 1]).any()):
+            raise ValueError("Candidate gene pairs must contain two distinct valid indices")
+        pairs = pairs.long()
+    lower, upper = _odds_bounds(rows[:, pairs].transpose(0, 1))
+    pairs = pairs[upper > lower]
+    population = pairs.size(0)
+    selected = min(population, max_tables)
+    if selected < population:
+        device = a.device if generator is None else generator.device
+        index = torch.randperm(population, device=device, generator=generator)[:selected]
+        pairs = pairs[index.to(a.device)]
+    return pairs, population / selected if selected else 0.
+
+
 class UnifiedObservationLoss(nn.Module):
     """Score batched source blocks, then reduce mixed block scores by donor.
 
@@ -151,7 +220,12 @@ class UnifiedObservationLoss(nn.Module):
     Call ``loss(counts, prediction)`` for calibrated blocks and ``donor_mean``
     for mixed scores. Pass ``ConditionalOdds.valid`` only for an informative-only
     donor objective. Include every block when using predetermined block weights.
+    Set ``unit_normalize=True`` for scalar per-kind risk through ``forward``.
     """
+
+    def __init__(self, unit_normalize: bool = False):
+        super().__init__()
+        self.unit_normalize = unit_normalize
 
     @staticmethod
     def calibrated(counts, integrated, *, exposure=1., efficiency=1., background=0., dispersion=None):
@@ -179,8 +253,8 @@ class UnifiedObservationLoss(nn.Module):
             size = torch.broadcast_to(size, integrated.shape)
             if not (torch.isfinite(size) & (size > 0)).all():
                 raise ValueError("NB2 inverse dispersion must be finite and positive")
-            nll = nll + (size + y) * torch.log1p(mu / size) + y * size.log()
-            nll = nll + torch.lgamma(size) - torch.lgamma(size + y)
+            log_ratio = torch.log1p(mu / size)
+            nll = nll + size * log_ratio + y * log_ratio - _centered_log_rising_factorial(size, y)
         return nll.sum(dim=(-2, -1))
 
     @staticmethod
@@ -203,9 +277,7 @@ class UnifiedObservationLoss(nn.Module):
         tables = tables.long()
         n_left, n_right = tables.sum(dim=-1).unbind(dim=-1)
         k, other = tables[..., 0, 0], tables[..., 1, 0]
-        gene_total = k + other
-        lower = (gene_total - n_right).clamp_min(0)
-        upper = torch.minimum(n_left, gene_total)
+        lower, upper = _odds_bounds(tables)
         valid = lower < upper
         if log_odds is None:
             if integrated.shape[-2:] != (2, 2):
@@ -279,50 +351,167 @@ class UnifiedObservationLoss(nn.Module):
         sums = scores.new_zeros(count.shape).scatter_add(0, donor, scores)
         return (sums / count).sum() / max(count.numel(), 1)
 
-    def forward(self, block_nll, donor_ids, valid=None, **calibration):
-        """Score a floating prediction tensor or reduce scores with integer IDs."""
-        if isinstance(donor_ids, torch.Tensor) and donor_ids.is_floating_point():
+    def forward(self, block_nll, donor_ids, valid=None, *, kind=None, observation_donor_ids=None, **calibration):
+        """Score predictions by kind or reduce pre-scored blocks with integer IDs.
+
+        While scoring, ``observation_donor_ids`` assigns one donor to each score
+        block. Raw scores retain their legacy shapes when normalization is off.
+        """
+        if kind is not None or isinstance(donor_ids, torch.Tensor) and donor_ids.is_floating_point():
             if valid is not None:
                 raise ValueError("Apply validity flags in donor_mean after scoring observations")
-            return self.calibrated(block_nll, donor_ids, **calibration)
-        if calibration:
+            if kind is None and not self.unit_normalize and observation_donor_ids is None:
+                return self.calibrated(block_nll, donor_ids, **calibration)
+            kind = "calibrated" if kind is None else kind
+            if self.unit_normalize:
+                return compute_unit_normalized_loss(
+                    block_nll, donor_ids, kind=kind, donor_ids=observation_donor_ids, **calibration,
+                )
+            scores, _ = _score_observation_units(kind, block_nll, donor_ids, **calibration)
+            return scores if observation_donor_ids is None else self.donor_mean(scores, observation_donor_ids)
+        if calibration or observation_donor_ids is not None:
             raise ValueError("Calibration requires a floating prediction tensor")
         return self.donor_mean(block_nll, donor_ids, valid)
 
 
-def profiled_fisher_information(j, J, W, Lambda=None, *, rtol=1e-12, ridge=0., dense_weight=None):
-    """FP64 Schur information for response [..., n] and nuisances [..., n, p].
+def _score_observation_units(kind, counts, prediction, **options):
+    loss = UnifiedObservationLoss
+    if kind == "calibrated":
+        scores = loss.calibrated(counts, prediction, **options)
+        return scores, torch.full_like(scores, prediction.size(-2) * prediction.size(-1))
+    if kind == "multinomial":
+        scores = loss.multinomial(counts, prediction, **options)
+        active = torch.as_tensor(counts, device=scores.device).sum(-1) > 0
+        return scores, active.to(scores)
+    if kind == "conditional_odds":
+        scores = loss.conditional_odds(counts, prediction, **options).nll
+        return scores, torch.ones_like(scores)
+    raise ValueError(f"Unknown observation kind: {kind}")
 
-    W is a nonnegative diagonal vector or a PSD matrix. Use dense_weight=False
-    for diagonal batches whose final two axes happen to both equal n. Lambda is
-    a PSD matrix or a scalar precision. Optional ridge adds to that precision.
+
+def compute_unit_normalized_loss(counts, prediction=None, *, kind="calibrated", donor_ids=None, **options):
+    """Compute one scalar risk per likelihood kind, with optional donor macro averaging.
+
+    Donor IDs align with the raw score shape: one per calibrated block,
+    parent-gene allocation, or declared odds table. Donors with zero units are
+    excluded. A single composite risk can sum the resulting per-kind scalars.
     """
-    j, J = j.double(), J.double()
-    (W,) = _as_tensors(j, W)
-    n, p = J.shape[-2:]
+    scores, units = _score_observation_units(kind, counts, prediction, **options)
+    if donor_ids is None:
+        return scores.sum() / units.sum().clamp_min(1)
+    ids = torch.as_tensor(donor_ids, device=scores.device).reshape(-1)
+    if ids.numel() != scores.numel() or (
+        ids.numel() and (ids.is_floating_point() or ids.is_complex() or ids.dtype == torch.bool)
+    ):
+        raise ValueError("Supply one integer donor ID per observation block")
+    unique, donor = ids.unique(return_inverse=True)
+    zero = scores.new_zeros((unique.numel(),))
+    sums = zero.scatter_add(0, donor, scores.reshape(-1))
+    totals = zero.scatter_add(0, donor, units.reshape(-1))
+    return (sums / totals.clamp_min(1)).sum() / (totals > 0).sum().clamp_min(1)
+
+
+def inverse_rms_loss_weights(gradient_norms, *, eps=1e-12):
+    """Return frozen inverse RMS weights from calibration steps on axis zero."""
+    norms = torch.as_tensor(gradient_norms).detach().double()
+    rms = norms.square().mean(0).sqrt()
+    return torch.where(rms > eps, rms.reciprocal(), 0.)
+
+
+def _psd_sqrt_factor(matrix):
+    values, vectors = torch.linalg.eigh(matrix)
+    return values.clamp_min(0).sqrt().unsqueeze(-1) * vectors.mT
+
+
+def _whiten_designs(target, nuisance, weights, dense_weight=None):
+    if weights is None:
+        return target, nuisance
+    weights = torch.as_tensor(weights, dtype=target.dtype, device=target.device)
+    n = target.size(-2)
     if dense_weight is None:
-        dense_weight = W.ndim >= 2 and W.shape[-2:] == (n, n)
+        dense_weight = weights.ndim >= 2 and weights.shape[-2:] == (n, n)
     if dense_weight:
-        weighted_J = W @ J
-        weighted_j = (W @ j.unsqueeze(-1)).squeeze(-1)
-    else:
-        weighted_J = W.unsqueeze(-1) * J
-        weighted_j = W * j
-    eye = torch.eye(p, dtype=J.dtype, device=J.device)
-    prior = ridge * eye
-    if Lambda is not None:
-        (Lambda,) = _as_tensors(J, Lambda)
-        prior = prior + (Lambda * eye if Lambda.ndim == 0 else Lambda)
-    JT = J.transpose(-2, -1)
-    gram = JT @ weighted_J + prior
-    rhs = JT @ weighted_j.unsqueeze(-1)
-    beta = torch.linalg.pinv(gram, rtol=rtol, hermitian=True) @ rhs
-    # The weighted residual form is the Schur complement without subtracting
-    # nearly equal energies when a proposed contrast is a free translation.
-    residual = j.unsqueeze(-1) - J @ beta
-    weighted_residual = weighted_j.unsqueeze(-1) - weighted_J @ beta
-    value = (residual * weighted_residual).sum(-2) + (beta * (prior @ beta)).sum(-2)
-    return value.squeeze(-1).clamp_min(0.)
+        root = _psd_sqrt_factor(weights)
+        return root @ target, root @ nuisance
+    root = weights.sqrt().unsqueeze(-1)
+    return root * target, root * nuisance
+
+
+def _nuisance_projection(target, nuisance, rtol):
+    q, singular, vh = torch.linalg.svd(nuisance.detach(), full_matrices=False)
+    active = singular > rtol * singular[..., :1]
+    coordinates = (q.mT @ target) * active.unsqueeze(-1)
+    coefficients = vh.mT @ (coordinates / singular.masked_fill(~active, 1.).unsqueeze(-1))
+    return q @ coordinates, coefficients
+
+
+def residualize_nuisance(design, nuisance, weights=None, *, rtol=1e-12):
+    """Residualize in the original units for a fixed nuisance design and metric."""
+    target, nuisance = design.double(), nuisance.detach().double()
+    if target.ndim == 1:
+        target = target[:, None]
+    if nuisance.ndim == 1:
+        nuisance = nuisance[:, None]
+    if isinstance(weights, torch.Tensor):
+        weights = weights.detach()
+    whitened, weighted_nuisance = _whiten_designs(target, nuisance, weights)
+    _, coefficients = _nuisance_projection(whitened, weighted_nuisance, rtol)
+    residual = target - nuisance @ coefficients
+    if design.ndim == 1:
+        residual = residual.squeeze(-1)
+    return residual.to(design.dtype) if design.is_floating_point() else residual
+
+
+def schur_profiled_fisher(J_B, N, W, Lambda=None, *, rtol=1e-12, ridge=0., dense_weight=None):
+    """Profile FP64 target Jacobians [..., n, b] against nuisances [..., n, p].
+
+    Project the whitened design onto the complement of the nuisance column
+    space. Optional PSD precision enters as additional rows in that design.
+    Use ``dense_weight=False`` for ambiguous batched diagonal weights.
+    """
+    target, nuisance = _whiten_designs(J_B.double(), N.double(), W, dense_weight)
+    if Lambda is not None or ridge:
+        p = nuisance.size(-1)
+        eye = torch.eye(p, dtype=nuisance.dtype, device=nuisance.device)
+        prior = ridge * eye
+        if Lambda is not None:
+            (Lambda,) = _as_tensors(nuisance, Lambda)
+            prior = prior + (Lambda * eye if Lambda.ndim == 0 else Lambda)
+        prior_root = _psd_sqrt_factor(prior)
+        batch = torch.broadcast_shapes(target.shape[:-2], nuisance.shape[:-2], prior_root.shape[:-2])
+        target = torch.cat((target.expand(*batch, *target.shape[-2:]),
+                            target.new_zeros((*batch, p, target.size(-1)))), dim=-2)
+        nuisance = torch.cat((nuisance.expand(*batch, *nuisance.shape[-2:]),
+                              prior_root.expand(*batch, p, p)), dim=-2)
+    projection, coefficients = _nuisance_projection(target, nuisance, rtol)
+    residual = target - projection
+    # At fixed rank the profile gradient follows the residual with the fitted
+    # nuisance coefficients held fixed. This avoids differentiating the SVD.
+    if nuisance.requires_grad:
+        residual = residual - (nuisance - nuisance.detach()) @ coefficients.detach()
+    return residual.mT @ residual
+
+
+def profiled_fisher_information(j, J, W, Lambda=None, *, rtol=1e-12, ridge=0., dense_weight=None):
+    """Scalar-contrast wrapper for FP64 orthogonal-projection Schur information."""
+    information = schur_profiled_fisher(j.unsqueeze(-1), J, W, Lambda, rtol=rtol,
+                                       ridge=ridge, dense_weight=dense_weight)
+    return information[..., 0, 0]
+
+
+def joint_subspace_identifiability(info_by_donor, basis_V, min_info=0.1, min_donors=2):
+    """Check whether enough donors identify every direction in a proposed span."""
+    info, basis = info_by_donor.double(), basis_V.double()
+    if basis.ndim != 2 or info.ndim != 3 or info.shape[-2:] != (basis.size(0), basis.size(0)):
+        raise ValueError("Expected [donor, feature, feature] information and a [feature, direction] basis")
+    if not 0 < basis.size(1) <= basis.size(0):
+        return False
+    q, singular, _ = torch.linalg.svd(basis, full_matrices=False)
+    if singular[-1] <= 1e-12 * singular[0]:
+        return False
+    restricted = q.mT @ info @ q
+    weakest = torch.linalg.eigvalsh((restricted + restricted.mT) * .5)[..., 0]
+    return bool((weakest >= min_info).sum() >= min_donors)
 
 
 def donor_supported_subspace(donor_grams, *, min_information, min_donors=2):
@@ -331,6 +520,7 @@ def donor_supported_subspace(donor_grams, *, min_information, min_donors=2):
     Inputs are source-only [donor, feature, feature] PSD information matrices.
     A direction must exceed the information floor in the pooled spectrum and
     in at least min_donors individual donors. Columns are ordered strongest first.
+    Use ``joint_subspace_identifiability`` to validate a proposed joint span.
     """
     grams = donor_grams.double()
     eigenvalues, basis = torch.linalg.eigh(grams.mean(0))

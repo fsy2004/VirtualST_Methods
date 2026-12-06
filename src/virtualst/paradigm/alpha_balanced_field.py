@@ -5,12 +5,18 @@ Assumptions & Choices
 Item                 | Choice
 ---------------------|-------------------------------------------------------
 Panel and support    | Caller supplies fixed anchor roles and Boolean support.
-Parameterization     | Softplus root total with bilinear or optional nonlinear child scores.
+Parameterization     | Softplus root total; optional residual query and H&E prior.
 Child budgets        | Area prior by default. Enable learned budgets only
                      | where source fine observations support their scale.
-Precision and gauge  | FP64 prices, parent-normalized masses, zero-sum coordinates,
+Precision and gauge  | FP64 prices, budget-whitened contrasts, zero-sum prices,
                      | per-child relative residual tolerance 2e-12.
-Adjoint              | Keep normalized curvature modes above sqrt(FP64 epsilon).
+Adjoint              | Spectral tolerance relative to the unit categorical
+                     | curvature bound and the observed whitened spectrum.
+Local prior          | Caller supplies calibrated, scale-compatible H&E scores.
+                     | Fixed unit weight by default; learned gate is opt-in.
+Root log-mass bounds | [-40, 40] in BalancedAllocationField. The historical
+                     | ConservativeGeneAllocationField retains an FP32-safe
+                     | upper limit of 88 for existing high-mass queries.
 Protected roots      | Freeze the root heads. The caller freezes any shared
                      | feature encoder and reuses the protected partition.
 """
@@ -20,22 +26,42 @@ from torch import Tensor, nn
 from torch.nn import functional as F
 
 
-def _gauge_basis(size: int, like: Tensor) -> Tensor:
-    """Orthonormal Helmert contrasts, spanning the zero-sum price space."""
-    row = torch.arange(size, device=like.device)[:, None]
-    col = row[:-1].T
-    width = (col + 1).to(like.dtype)
-    entries = (row <= col).to(like.dtype) - (row == col + 1) * width
-    return entries / (width * (width + 1)).sqrt()
+def _whitened_contrasts(budget: Tensor) -> Tensor:
+    """Return D^-1/2 times a Householder basis orthogonal to sqrt(q)."""
+    children = budget.size(1)
+    sqrt_budget = budget.sqrt()
+    reflector = sqrt_budget.clone()
+    reflector[:, -1] += 1
+    eye = torch.eye(children, dtype=budget.dtype, device=budget.device)
+    basis = eye[:, :-1] - (
+        2 * reflector[..., None] * reflector[:, None, :-1]
+        / reflector.square().sum(1)[:, None, None]
+    )
+    return basis / sqrt_budget[..., None]
 
 
-def _projected_hessian(probability: Tensor, mass: Tensor, basis: Tensor) -> Tensor:
-    # Write the categorical covariance as a sum over sibling pairs. This
-    # avoids subtracting nearly equal numbers when a child probability is near 1.
-    left, right = torch.triu_indices(basis.size(0), basis.size(0), offset=1, device=mass.device)
-    edge_weight = ((probability[:, left] * probability[:, right]) * mass[:, None]).sum(-1)
-    edge_contrast = basis[left] - basis[right]
-    return edge_contrast.T @ (edge_weight[..., None] * edge_contrast)
+def _contrast_spectrum(probability: Tensor, mass: Tensor, contrasts: Tensor) -> tuple[Tensor, Tensor]:
+    # The diagonal of diag(E[P]) - E[PP^T] equals the negative sum of
+    # off-diagonals. Use that identity to retain rare edges in saturated rows.
+    weighted = probability * mass[:, None].sqrt()
+    hessian = -torch.bmm(weighted, weighted.mT)
+    hessian.diagonal(dim1=-2, dim2=-1).zero_()
+    hessian = hessian - torch.diag_embed(hessian.sum(-1))
+    projected = contrasts.mT @ hessian @ contrasts
+    return torch.linalg.eigh((projected + projected.mT) * 0.5)
+
+
+def _zero_sum(value: Tensor) -> Tensor:
+    if value.size(1) == 2:
+        half_difference = 0.5 * (value[:, :1] - value[:, 1:])
+        return torch.cat((half_difference, -half_difference), dim=1)
+    return value - value.mean(1, keepdim=True)
+
+
+def _contrast_direction(contrasts: Tensor, eigenvectors: Tensor, inverse: Tensor, rhs: Tensor) -> Tensor:
+    modes = contrasts @ eigenvectors
+    scaled = (modes.mT @ rhs[..., None]).squeeze(-1) * inverse
+    return _zero_sum((modes @ scaled[..., None]).squeeze(-1))
 
 
 class BalancedChildPriceSolver(torch.autograd.Function):
@@ -73,24 +99,24 @@ class BalancedChildPriceSolver(torch.autograd.Function):
             raise ValueError("Normalized child budget underflows in FP64")
 
         ctx.input_dtypes = (logits_anchor.dtype, tau.dtype, m_anchor.dtype)
-        basis = _gauge_basis(children, logits)
-        if children == 1:
-            ctx.save_for_backward(torch.ones_like(logits), mass, basis, budget, total, budget_total)
-            return logits.new_zeros((parents, 1))
+        if children == 1 or anchors == 1:
+            ctx.save_for_backward(mass, budget, budget_total)
+            # The one-anchor problem can be inverted exactly in log space.
+            return (logits.new_zeros((parents, 1)) if children == 1
+                    else _zero_sum(budget.log() - logits.squeeze(-1)))
 
+        contrasts = _whitened_contrasts(budget)
         logits = logits - logits.amax(dim=1, keepdim=True)
         log_mass, log_budget = mass[:, None].log(), budget.log()
         start = log_budget - (logits + log_mass).logsumexp(dim=-1)
-        coordinates = start @ basis
+        price = _zero_sum(start)
         # The step cap and curvature floor keep the Newton direction usable
         # even when the initial softmax probabilities underflow.
         step_limit = 1.0 + (logits.amin(dim=(1, 2)).abs() + start.abs().amax(1))
-        identity = torch.eye(children - 1, dtype=logits.dtype, device=logits.device)
         eps = torch.finfo(logits.dtype).eps
         tolerance = 2e-12
 
         for _ in range(128):
-            price = coordinates @ basis.T
             log_probability = (logits + price[..., None]).log_softmax(dim=1)
             probability = log_probability.exp()
             row_log_ratio = (log_probability + log_mass).logsumexp(-1) - log_budget
@@ -105,24 +131,20 @@ class BalancedChildPriceSolver(torch.autograd.Function):
             # from the large rows along the tiny row's low-curvature direction.
             absolute_error = residual.abs().amax(1)
             local = (absolute_error < 1e-9) & (error > 128 * absolute_error) & ~done
-            coordinates = coordinates - torch.where(local[:, None], row_log_ratio @ basis, 0.)
+            price = price - torch.where(local[:, None], _zero_sum(row_log_ratio), 0.)
             done = done | local
             if done.all():
                 continue
 
-            gradient = residual @ basis
-            hessian = _projected_hessian(probability, mass, basis)
-            # Raise the least curvature to the normalized FP64 noise floor.
-            min_curvature = torch.linalg.eigvalsh(hessian)[:, 0]
-            ridge = (eps - min_curvature).clamp_min(0)
-            direction = torch.linalg.solve(
-                hessian + ridge[:, None, None] * identity, -gradient[..., None]
-            ).squeeze(-1)
-            displacement = direction @ basis.T
+            eigenvalues, modes = _contrast_spectrum(probability, mass, contrasts)
+            floor = eps * eigenvalues[:, -1:].clamp_min(1)
+            inverse = eigenvalues.clamp_min(floor).reciprocal()
+            # Keep tiny-row residuals accurate when subtracting near-equal margins.
+            residual = torch.where(row_log_ratio.abs() < 0.5, budget * row_log_ratio.expm1(), residual)
+            displacement = _contrast_direction(contrasts, modes, inverse, -_zero_sum(residual))
             divisor = (displacement.abs().amax(1) / step_limit).clamp_min(1)
-            direction = direction / divisor[:, None]
             displacement = displacement / divisor[:, None]
-            slope = (gradient * direction).sum(-1)
+            slope = (residual * displacement).sum(-1)
             step = torch.where(done, 0.0, 1.0).to(logits.dtype)
 
             for _ in range(64):
@@ -142,7 +164,7 @@ class BalancedChildPriceSolver(torch.autograd.Function):
                 improving = (absolute_error < 1e-9) & (trial_error < error)
                 accepted = done | (trial_error <= tolerance) | improving | (change <= 1e-4 * step * slope)
                 if accepted.all():
-                    coordinates = coordinates + step[:, None] * direction
+                    price = _zero_sum(price + step[:, None] * displacement)
                     break
                 step = torch.where(accepted, step, step * 0.5)
             else:
@@ -150,29 +172,78 @@ class BalancedChildPriceSolver(torch.autograd.Function):
         else:
             raise RuntimeError(f"A2 price solve did not converge; max row-relative residual {error.max().item():.3g}")
 
-        ctx.save_for_backward(probability, mass, basis, budget, total, budget_total)
+        ctx.save_for_backward(probability, mass, contrasts, budget, total, budget_total)
         return price
 
     @staticmethod
     def backward(ctx, grad_price: Tensor) -> tuple[Tensor, Tensor, Tensor]:
-        probability, mass, basis, budget, total, budget_total = ctx.saved_tensors
-        if basis.size(1) == 0:
-            gradients = (torch.zeros_like(probability), torch.zeros_like(grad_price), torch.zeros_like(mass))
+        if len(ctx.saved_tensors) == 3:
+            mass, budget, budget_total = ctx.saved_tensors
+            if budget.size(1) == 1:
+                gradients = (torch.zeros_like(budget[..., None] * mass[:, None]),
+                             torch.zeros_like(budget), torch.zeros_like(mass))
+            else:
+                cotangent = _zero_sum(grad_price)
+                gradients = (-cotangent[..., None], cotangent / (budget * budget_total), torch.zeros_like(mass))
         else:
-            eigenvalues, modes = torch.linalg.eigh(_projected_hessian(probability, mass, basis))
-            tangent_gradient = grad_price.to(mass.dtype) @ basis
-            # A nearly disconnected allocation can have a well-conditioned
-            # Hessian with vanishing absolute curvature. Truncate the
-            # unresolved modes in normalized units, including exact zeros.
-            floor = torch.finfo(mass.dtype).eps ** 0.5
+            probability, mass, contrasts, budget, total, budget_total = ctx.saved_tensors
+            eigenvalues, modes = _contrast_spectrum(probability, mass, contrasts)
+            # At the target margins the whitened covariance is bounded by I.
+            # Keep that reference for numerically disconnected components.
+            floor = torch.finfo(mass.dtype).eps ** 0.5 * eigenvalues[:, -1:].clamp_min(1)
             inverse = (eigenvalues > floor) / eigenvalues.clamp_min(floor)
-            mode_gradient = (tangent_gradient[:, None] @ modes).squeeze(1)
-            adjoint = ((mode_gradient * inverse)[:, None] @ modes.mT).squeeze(1) @ basis.T
-            mean_adjoint = (probability * adjoint[..., None]).sum(1)
-            grad_logits = -mass[:, None] * probability * (adjoint[..., None] - mean_adjoint[:, None])
+            adjoint = _contrast_direction(contrasts, modes, inverse, _zero_sum(grad_price))
+            reference = adjoint.gather(1, probability.argmax(1))
+            difference = adjoint[..., None] - reference[:, None]
+            mean_difference = (probability * difference).sum(1)
+            mean_adjoint = reference + mean_difference
+            grad_logits = -mass[:, None] * probability * (difference - mean_difference[:, None])
             center = (adjoint * budget).sum(-1, keepdim=True)
             gradients = (grad_logits, (adjoint - center) / budget_total, (center - mean_adjoint) / total)
         return tuple(value.to(dtype) for value, dtype in zip(gradients, ctx.input_dtypes))
+
+
+def _packed_buckets(parent_id: Tensor, child_ptr: Tensor | None, parents: int, children: int):
+    """Yield parent rows and child indices for each populated cardinality."""
+    if parent_id.shape != (children,) or parent_id.dtype not in (torch.int32, torch.int64):
+        raise ValueError("parent_id must be an integer vector of length N")
+    if parents == 0 or (parent_id < 0).any() or (parent_id >= parents).any():
+        raise ValueError("parent_id must index the P parent rows")
+    counts = torch.bincount(parent_id, minlength=parents)
+    if (counts == 0).any():
+        raise ValueError("Each packed parent must contain at least one child")
+    ptr = F.pad(counts.cumsum(0), (1, 0))
+    if child_ptr is None:
+        order = parent_id.argsort(stable=True)
+    else:
+        if (child_ptr.dtype not in (torch.int32, torch.int64)
+                or not torch.equal(ptr, child_ptr)
+                or (parent_id[1:] < parent_id[:-1]).any()):
+            raise ValueError("child_ptr must index contiguous parent bags in parent order")
+        order = torch.arange(children, device=parent_id.device)
+    for count in counts.unique().tolist():
+        rows = (counts == count).nonzero(as_tuple=True)[0]
+        offsets = torch.arange(count, device=parent_id.device)
+        yield rows, order[ptr[rows, None] + offsets]
+
+
+def solve_balanced_prices_packed(logits: Tensor, anchor_mass: Tensor, child_budget: Tensor,
+                                 parent_id: Tensor, child_ptr: Tensor | None = None) -> Tensor:
+    """Solve packed [N,R] logits, [P,R] masses and [N] budgets into FP64 [N] prices.
+
+    Child indices may be interleaved. Providing CSR child_ptr requires groups
+    contiguous in parent order. All tensors share a device.
+    """
+    if (logits.ndim != 2 or anchor_mass.ndim != 2 or anchor_mass.size(1) != logits.size(1)
+            or child_budget.shape != (logits.size(0),)):
+        raise ValueError("Expected logits [N,R], anchor_mass [P,R] and child_budget [N]")
+    packed_indices, prices = [], []
+    for rows, indices in _packed_buckets(parent_id, child_ptr, anchor_mass.size(0), logits.size(0)):
+        result = BalancedChildPriceSolver.apply(logits[indices], child_budget[indices], anchor_mass[rows])
+        packed_indices.append(indices.flatten())
+        prices.append(result.flatten())
+    packed = torch.cat(prices)
+    return torch.zeros_like(packed).index_copy(0, torch.cat(packed_indices), packed)
 
 
 def _gene_scores(region: Tensor, descriptors: Tensor) -> Tensor:
@@ -206,6 +277,54 @@ class NonlinearGeneQueryScorer(nn.Module):
         return torch.cat(scores, dim=-1)
 
 
+class ResidualGeneQueryScorer(nn.Module):
+    """Unit bilinear skip plus a learned, initially 0.2-weighted Hadamard MLP."""
+
+    def __init__(self, program_dim: int, hidden_dim: int, *, alpha_nl: float = 0.2,
+                 canonicalize: bool = False):
+        super().__init__()
+        self.mlp = nn.Sequential(nn.Linear(3 * program_dim, hidden_dim), nn.SiLU(), nn.Linear(hidden_dim, 1))
+        self.alpha_nl = nn.Parameter(torch.tensor(float(alpha_nl)))
+        self.canonicalize = canonicalize
+
+    def forward(self, region: Tensor, descriptors: Tensor, anchor_mask: Tensor | None = None) -> Tensor:
+        """Score [*,C,D] optical programs against [G,D] gene descriptors.
+
+        A supplied frozen anchor mask enables double-centering: first remove
+        each gene's mean across siblings, then each child's mean over anchors.
+        """
+        if anchor_mask is None and self.canonicalize:
+            raise ValueError("Canonicalization requires the frozen anchor_mask")
+        anchors = None if anchor_mask is None else _anchor_indices(anchor_mask, descriptors.size(0))
+        scores = []
+        for block in descriptors.split(64):
+            genes = F.pad(block, (0, 0, 0, 64 - block.size(0)))
+            optical = region.unsqueeze(-2).expand(*region.shape[:-1], 64, region.size(-1))
+            genes_expanded = genes.expand_as(optical)
+            interactions = torch.cat((optical, genes_expanded, optical * genes_expanded), dim=-1)
+            score = F.linear(region, genes) + self.alpha_nl * self.mlp(interactions).squeeze(-1)
+            if anchors is not None:
+                score = score - score.mT.contiguous().mean(-1).unsqueeze(-2)
+            scores.append(score[..., :block.size(0)])
+        result = torch.cat(scores, dim=-1)
+        if anchors is not None:
+            result = result - result.index_select(-1, anchors).mean(-1, keepdim=True)
+        return result
+
+
+def budget_kl_penalty(child_logits: Tensor, child_area: Tensor) -> Tensor:
+    """Mean KL(area share || learned share), using the last axis for children."""
+    if (child_logits.shape != child_area.shape or child_area.ndim == 0 or child_area.size(-1) == 0
+            or not torch.isfinite(child_area).all() or (child_area <= 0).any()):
+        raise ValueError("Child logits and positive finite areas must have matching nonempty child axes")
+    log_area = child_area.double().log()
+    log_partition = log_area.logsumexp(dim=-1, keepdim=True)
+    prior = (log_area - log_partition).exp()
+    offset = child_logits.double() - child_logits[..., :1].double()
+    log_ratio = (log_area + offset).logsumexp(dim=-1, keepdim=True) - log_partition
+    return (log_ratio - (prior * offset).sum(-1, keepdim=True)).mean().clamp_min(0)
+
+
 def _anchor_indices(anchor_mask: Tensor, gene_count: int) -> Tensor:
     if anchor_mask.dtype != torch.bool or anchor_mask.shape != (gene_count,):
         raise ValueError("anchor_mask must be Boolean with shape [G]")
@@ -228,9 +347,12 @@ def sibling_cross_ratio(m_child: Tensor, left: int = 0, right: int = 1) -> Tenso
 class ConservativeGeneAllocationField(nn.Module):
     """A1 root predictor and A2 refinement on caller-supplied H&E features."""
 
+    _root_log_mass_max = 88.0
+
     def __init__(self, parent_dim: int, child_dim: int, gene_dim: int, *,
                  program_dim: int | None = None, learn_budgets: bool = False,
-                 query_scorer: NonlinearGeneQueryScorer | None = None):
+                 query_scorer: NonlinearGeneQueryScorer | ResidualGeneQueryScorer | None = None,
+                 prior_weight: float = 1.0, learn_prior_weight: bool = False):
         super().__init__()
         self.root_total = nn.Linear(parent_dim, 1)
         self.root_program = nn.Linear(parent_dim, gene_dim)
@@ -239,14 +361,30 @@ class ConservativeGeneAllocationField(nn.Module):
         self.budget_head = nn.Linear(child_dim, 1, bias=False) if learn_budgets else None
         if self.budget_head is not None:
             nn.init.zeros_(self.budget_head.weight)
-        self._root_frozen = False
+        self.prior_weight = (nn.Parameter(torch.tensor(float(prior_weight))) if learn_prior_weight
+                             else float(prior_weight))
+        self.register_buffer("_root_frozen", torch.tensor(False))
+        self.register_load_state_dict_post_hook(self._after_load)
 
     def freeze_root(self) -> None:
         """Freeze A1 heads and stop gradients through their root features."""
+        self._root_frozen.fill_(True)
+        self._sync_root_freeze()
+
+    def _sync_root_freeze(self) -> None:
+        frozen = bool(self._root_frozen)
         for head in (self.root_total, self.root_program):
-            head.requires_grad_(False)
-            head.zero_grad(set_to_none=True)
-        self._root_frozen = True
+            head.requires_grad_(not frozen)
+            if frozen:
+                head.zero_grad(set_to_none=True)
+
+    def _load_from_state_dict(self, state_dict, prefix, *args):
+        # Legacy checkpoints predate the freeze marker.
+        state_dict.setdefault(prefix + "_root_frozen", torch.zeros_like(self._root_frozen))
+        super()._load_from_state_dict(state_dict, prefix, *args)
+
+    def _after_load(self, module, incompatible_keys):
+        self._sync_root_freeze()
 
     def predict_root(self, H_parent: Tensor, e_genes: Tensor, anchor_mask: Tensor) -> Tensor:
         """Return A1 masses [P,G] from root features [P,Dp] and descriptors [G,De]."""
@@ -257,15 +395,18 @@ class ConservativeGeneAllocationField(nn.Module):
             raw_total = self.root_total(H_parent).double()
             log_total = torch.where(raw_total < -35, raw_total, F.softplus(raw_total.clamp_min(-35)).log())
             dtype = torch.promote_types(score.dtype, torch.float32)
-            return (log_total + (score.double() - log_normalizer)).exp().to(dtype)
+            log_mass = log_total + (score.double() - log_normalizer)
+            return log_mass.clamp(-40.0, self._root_log_mass_max).exp().to(dtype)
 
     def allocate_children(self, m_parent: Tensor, H_child: Tensor, areas_child: Tensor,
                           u_genes: Tensor, anchor_mask: Tensor, support_mask: Tensor, *,
-                          return_prices: bool = False) -> Tensor | tuple[Tensor, Tensor]:
+                          return_prices: bool = False,
+                          local_prior_logits: Tensor | None = None) -> Tensor | tuple[Tensor, Tensor]:
         """Return child masses [P,C,G] and optionally prices [P,C].
 
         H_child is [P,C,Dc], areas_child is positive [P,C], and u_genes is
         [G,Du]. Support is Boolean [P], [P,1] (parent), or [P,G] (gene).
+        Optional local_prior_logits [P,C,G] are optical logits on the same scale.
         A parent without supported anchors uses the common share for every gene.
         Returned prices are zero on bypassed parents and for singleton splits.
         """
@@ -281,6 +422,8 @@ class ConservativeGeneAllocationField(nn.Module):
         support = support_mask.expand(parents, genes)
         if areas_child.shape != (parents, children) or children == 0:
             raise ValueError("areas_child must have nonempty shape [P, C]")
+        if local_prior_logits is not None and local_prior_logits.shape != (parents, children, genes):
+            raise ValueError("local_prior_logits must have shape [P, C, G]")
         if not torch.isfinite(areas_child).all() or (areas_child <= 0).any():
             raise ValueError("Child areas must be finite and positive")
         if children == 1:
@@ -292,8 +435,13 @@ class ConservativeGeneAllocationField(nn.Module):
             log_budget = log_budget + self.budget_head(H_child).squeeze(-1)
         share = log_budget.softmax(dim=1)
         program = self.child_program(H_child)
-        scorer = _gene_scores if self.query_scorer is None else self.query_scorer
-        logits = scorer(program, u_genes).double()
+        if isinstance(self.query_scorer, ResidualGeneQueryScorer) and self.query_scorer.canonicalize:
+            logits = self.query_scorer(program, u_genes, anchor_mask).double()
+        else:
+            scorer = _gene_scores if self.query_scorer is None else self.query_scorer
+            logits = scorer(program, u_genes).double()
+        if local_prior_logits is not None:
+            logits = logits + self.prior_weight * local_prior_logits.double()
         anchor_mass = m_parent.index_select(1, anchors).to(torch.float64)
         anchor_logits = logits.index_select(2, anchors)
         anchor_support = support.index_select(1, anchors)
@@ -319,4 +467,40 @@ class ConservativeGeneAllocationField(nn.Module):
         child_mass = (m_parent[:, None] * fractions).to(torch.promote_types(m_parent.dtype, torch.float32))
         return (child_mass, prices) if return_prices else child_mass
 
+    def forward_packed(self, m_parent: Tensor, H_child: Tensor, areas_child: Tensor,
+                       u_genes: Tensor, anchor_mask: Tensor, support_mask: Tensor, parent_id: Tensor,
+                       child_ptr: Tensor | None = None, *, return_prices: bool = False,
+                       local_prior_logits: Tensor | None = None) -> Tensor | tuple[Tensor, Tensor]:
+        """Allocate [N,G] child masses (and optional [N] prices) from packed H&E."""
+        if H_child.ndim != 2 or areas_child.shape != (H_child.size(0),):
+            raise ValueError("Expected H_child [N,D] and areas_child [N]")
+        if local_prior_logits is not None and local_prior_logits.shape != (H_child.size(0), m_parent.size(1)):
+            raise ValueError("local_prior_logits must have shape [N, G]")
+        packed_indices, allocations, price_blocks = [], [], []
+        for rows, indices in _packed_buckets(parent_id, child_ptr, m_parent.size(0), H_child.size(0)):
+            prior = None if local_prior_logits is None else local_prior_logits[indices]
+            result = self.allocate_children(
+                m_parent[rows], H_child[indices], areas_child[indices], u_genes,
+                anchor_mask, support_mask[rows], return_prices=return_prices, local_prior_logits=prior,
+            )
+            packed_indices.append(indices.flatten())
+            if return_prices:
+                result, prices = result
+                price_blocks.append(prices.flatten())
+            allocations.append(result.flatten(0, 1))
+        indices = torch.cat(packed_indices)
+        allocated = torch.cat(allocations)
+        allocated = torch.zeros_like(allocated).index_copy(0, indices, allocated)
+        if return_prices:
+            prices = torch.cat(price_blocks)
+            return allocated, torch.zeros_like(prices).index_copy(0, indices, prices)
+        return allocated
+
     sibling_cross_ratio = staticmethod(sibling_cross_ratio)
+
+
+class BalancedAllocationField(ConservativeGeneAllocationField):
+    """Alpha v2 with packed refinement and bounded root log-masses."""
+
+    _root_log_mass_max = 40.0
+    forward = ConservativeGeneAllocationField.allocate_children

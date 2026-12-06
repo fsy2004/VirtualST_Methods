@@ -1,5 +1,0 @@
-# C14-C7 repair verification clarification
-
-2026-09-26 Asia/Shanghai. This prospective source-only clarification supplements, and does not overwrite, C14_C7_IO_REPAIR_DIRECTIVE_v001.json. Add one deterministic regression group to the next already charged literal invocation: a temporary PermissionError from atomic replacement is retried within the declared <=0.5 second backoff ceiling, the eventual JSON bytes are correct, and a non-PermissionError is propagated without retry. Retain the original four literal groups. No separate test invocation or scientific draw is released. Only the owned test/source and their new version2 snapshots/config hash binding change. Preserve version1 bytes.
-
-The card's requested quadrature tolerances are epsabs=epsrel1e-8 and1e-10. Both resulting probabilities must agree within1e-6 and each accumulated error diagnostic must be<=1e-6. The reported first-call error1.285731941e-8 passes that unchanged criterion. All560 preserved partial objects passed the registered diagnostics; no numerical failure is inferred from exceeding the requested per-call epsabs. The exact Windows handle holder remains unknown.

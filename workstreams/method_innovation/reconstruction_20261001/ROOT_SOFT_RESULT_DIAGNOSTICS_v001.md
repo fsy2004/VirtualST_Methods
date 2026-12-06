@@ -1,7 +1,0 @@
-# Saved soft-reference field decomposition v001
-
-Exploratory arithmetic from the existing selected native fields, all eight requested slots, unchanged primary operator and scale5000. No fitting, transport, PCA fitting, projection/bisection, new endpoint or count-value parse.
-
-On A1, pure soft slope is−.016502, residual contribution−1.457934, preclip slope−1.474435 and deployed slope−.037615. Clipping changes the slope by+1.436820. On E1, pure soft slope is−.035283 versus same-packet row−.035848; the residual adds+1.314262, giving1.278978 before clipping and.790637 deployed. Clipping reduces the E1 distortion. On F1, pure soft versus row differs−.009863 while the residual adds−.495246 and clipping adds+.209369. Full six available and C1/H1 predicted/unavailable slots are in JSON.
-
-These saved observations show a large fitting/deployment clipping difference and residual-dominated slopes. They do not identify the cause of held-out failure: selected rival configurations differ and no same-config outer learner intervention was run. A1 tuning of seven folds can interact with clipping, but that hypothesis needs a new prospective comparison. Global coupling's direct raw slope effect is small here; its indirect training/selection effect remains possible. Do not attribute the E1 result solely to mass geometry or drop E1/low-gradient patients. All original results stay frozen and negative.

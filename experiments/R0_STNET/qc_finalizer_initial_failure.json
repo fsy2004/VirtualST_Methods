@@ -1,7 +1,0 @@
-{
-  "utc": "2026-09-24T16:36:55.911644+00:00",
-  "status": "failed_before_output",
-  "source_sha256": "07beff3830addf884fdf1f25a4f5ec0489f331607df05af2492b1256eecc050b",
-  "error": "AssertionError: primary review head ledger declares reviewer at document level, tail ledger per section",
-  "repair": "Use the declared document-level reviewer/date as fallback for per-section entries; do not alter review decisions, times or original review files."
-}

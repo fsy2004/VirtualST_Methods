@@ -142,6 +142,27 @@ class BilateralTests(unittest.TestCase):
                         anchor_mask=torch.tensor([True, True, False]), gene_descriptors=e3)
         torch.testing.assert_close(extended[:, :2], anchor_prediction, atol=1e-14, rtol=0)
 
+    def test_separable_descriptor_ridge_preserves_subtle_gene_program(self):
+        dtype = torch.float64
+        coords = torch.arange(32, dtype=dtype)[:, None]
+        x = torch.randn((32, 3), generator=torch.Generator().manual_seed(7), dtype=dtype)
+        _, k2 = build_bilateral_morphology_kernel(coords, x, k=2, sigma_feat=1.0)
+        # Descriptor mode 0 has 100x larger norm than subtle biological program mode 1.
+        u = torch.tensor([[10.0, 0.0], [10.0, 0.0], [0.0, 1.0], [0.0, 1.0]], dtype=dtype)
+        true_w = torch.tensor([[0.5, 1.0], [-0.3, -0.8], [0.2, 0.6]], dtype=dtype)
+        y = x @ true_w @ u.mT
+        kronecker = BilateralMultiscaleGeneField(3, descriptor_dim=2, adaptive_low_shrinkage=0.0).double().fit_ridge(
+            [(x, y, k2)], gene_descriptors=u, ridge_low=50.0, ridge_high=50.0,
+        )
+        separable = BilateralMultiscaleGeneField(3, descriptor_dim=2, adaptive_low_shrinkage=0.0).double().fit_ridge(
+            [(x, y, k2)], gene_descriptors=u, ridge_low=1.0, ridge_high=1.0, descriptor_ridge=0.1,
+        )
+        e3 = torch.tensor([[0.0, 1.0]], dtype=dtype)
+        target_e3 = x @ true_w @ e3.mT
+        mse_kron = (kronecker(x, k2, e3) - target_e3).square().mean().item()
+        mse_sep = (separable(x, k2, e3) - target_e3).square().mean().item()
+        self.assertLess(mse_sep, 0.2 * mse_kron)
+
 
 if __name__ == "__main__":
     unittest.main()

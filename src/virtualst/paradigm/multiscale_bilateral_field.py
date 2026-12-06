@@ -112,13 +112,21 @@ def _smooth(kernel: Tensor, values: Tensor) -> Tensor:
     return torch.mm(kernel.to(device=values.device, dtype=values.dtype), values)
 
 
-def _ridge(x: Tensor, y: Tensor, penalty: float | Tensor, descriptors: Tensor | None) -> Tensor:
-    """Fit XW or XWU^T, penalizing the squared Frobenius norm of W."""
+def _ridge(x: Tensor, y: Tensor, penalty: float | Tensor, descriptors: Tensor | None,
+           descriptor_penalty: float | None = None) -> Tensor:
+    """Fit XW or XWU^T; supports Kronecker or separable dual-factor bilinear ridge."""
     gram = x.mT @ x
     cross = x.mT @ y
     if descriptors is None:
         gram.diagonal().add_(penalty)
         return torch.linalg.solve(gram, cross)
+    if descriptor_penalty is not None:
+        gram.diagonal().add_(penalty)
+        u_gram = descriptors.mT @ descriptors
+        u_gram.diagonal().add_(descriptor_penalty)
+        # Separable (X^T X + lam_x I)^{-1} X^T Y U (U^T U + lam_u I)^{-1} preserves subtle gene programs.
+        left = torch.linalg.solve(gram, cross @ descriptors)
+        return torch.linalg.solve(u_gram, left.mT).mT
     x_values, x_vectors = torch.linalg.eigh(gram)
     g_values, g_vectors = torch.linalg.eigh(descriptors.mT @ descriptors)
     scale = x_values.clamp_min(0)[:, None] * g_values.clamp_min(0)[None, :] + penalty
@@ -185,12 +193,15 @@ class BilateralMultiscaleGeneField(nn.Module):
     @torch.no_grad()
     def fit_ridge(self, slides, *, gene_descriptors: Tensor | None = None,
                   ridge_low: float = 1.0, ridge_high: float = 1.0,
-                  ridge_residual: float = 10.0):
+                  ridge_residual: float = 10.0,
+                  descriptor_ridge: float | None = None):
         """Fit source (features, targets, K²) slide triples in place and return self."""
         if (self.descriptor_dim is None) != (gene_descriptors is None):
             raise ValueError("Supply source gene_descriptors for a descriptor-coupled fit")
         if any(not math.isfinite(value) or value <= 0 for value in (ridge_low, ridge_high, ridge_residual)):
             raise ValueError("Ridge penalties must be finite and positive")
+        if descriptor_ridge is not None and (not math.isfinite(descriptor_ridge) or descriptor_ridge <= 0):
+            raise ValueError("descriptor_ridge must be finite and positive")
         slides = tuple(slides)
         if not slides:
             raise ValueError("At least one source slide is required")
@@ -222,15 +233,19 @@ class BilateralMultiscaleGeneField(nn.Module):
         energy = macro.var(0, correction=0).mean()
         low_penalty = ridge_low * (1 + self.adaptive_low_shrinkage / energy.clamp_min(1e-6))
 
-        def fit_scale(x, y, layer, penalty, u=None):
+        def fit_scale(x, y, layer, penalty, u=None, u_penalty=None):
             x_center = x.mean(0) if layer.bias is not None else x.new_zeros(x.size(1))
             y_center = y.mean(0) if layer.bias is not None else y.new_zeros(y.size(1))
-            weight = _ridge(x - x_center, y - y_center, penalty, u)
+            weight = _ridge(x - x_center, y - y_center, penalty, u, descriptor_penalty=u_penalty)
             prediction = (x - x_center) @ weight
             bias = None
             if layer.bias is not None:
                 if u is None:
                     offset = y_center
+                elif u_penalty is not None:
+                    u_gram = u.mT @ u
+                    u_gram.diagonal().add_(u_penalty)
+                    offset = torch.linalg.solve(u_gram, u.mT @ y_center)
                 else:
                     offset = _ridge(x.new_ones((1, 1)), y_center[None], penalty / x.size(0), u).squeeze(0)
                 bias = offset - x_center @ weight
@@ -239,8 +254,8 @@ class BilateralMultiscaleGeneField(nn.Module):
                 prediction = prediction @ u.mT
             return weight.mT, bias, y - prediction
 
-        low = fit_scale(macro, y_low, self.low, low_penalty, descriptors)
-        high = fit_scale(detail, y_high, self.high, ridge_high, descriptors)
+        low = fit_scale(macro, y_low, self.low, low_penalty, descriptors, descriptor_ridge)
+        high = fit_scale(detail, y_high, self.high, ridge_high, descriptors, descriptor_ridge)
         fitted = [(self.low, low), (self.high, high)]
         if self.low_residual is not None:
             fitted.extend([

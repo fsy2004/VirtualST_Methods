@@ -1,26 +1,56 @@
-# Raw data, restricted sources, weights and rebuildable work never enter Git
-/work/
+# Protected data and rebuildable local state
 /data/
+/work/
 /datasets/
 /cache/
 /checkpoints/
 /weights/
-**/__pycache__/
+/%SystemDrive%/
+__pycache__/
 *.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
 .venv/
+.venv-*/
+venv/
+.coverage
+.coverage.*
+htmlcov/
+*.tmp
+*.temp
+*.partial
+*.swp
+*.bak
+*.log
+Thumbs.db
+.DS_Store
+
+# Credentials
 .env
 .env.*
 *.pem
 *.key
 *.p12
+*.pfx
+id_rsa
+id_ed25519
+*密码*
+credentials.json
+secrets.json
+
+# Native assay matrices, images, feature arrays and weights
 *.pdf
 *.zip
 *.tar
 *.gz
+*.7z
 *.h5
 *.h5ad
 *.hdf5
 *.loom
+*.zarr/
 *.tif
 *.tiff
 *.svs
@@ -42,132 +72,35 @@
 *.bam
 *.fastq
 *.fq
-*.log
-!experiments/C13_REPORT_PLANNING/C13B1_*_stdout.log
-!experiments/C13_REPORT_PLANNING/C13B1_*_stderr.log
-Thumbs.db
-.DS_Store
 
-# C15 fitted objects and data-rich native/function outputs stay local.
-/experiments/C15_REAL_NATIVE*/run*/fit_checkpoint.json
-/experiments/C15_REAL_NATIVE*/run*/function_rows.json
-/experiments/C15_REAL_NATIVE*/run*/support_ledger.json
+# Local archive payloads and repeated fixture outputs
+/archive/legacy_v001_v059/
+/archive/20261202_pre_q1_cleanup/local_artifacts/
+/archive/20261206_cleanup/local_artifacts/
+/archive/project_reset_20261024/recovery/oversize_fixtures/whole_files/
+/archive/project_reset_20261024/artifact_blobs/
+/results/atlas_projector_fixture/
 
-# C16 native/fitted objects and data-rich per-query rows stay local.
-/experiments/C16_COMMON_MOMENTS/run*/function_rows.json
-/experiments/C16_COMMON_MOMENTS/run*/support_ledger.json
-/experiments/C16_COMMON_MOMENTS/run*/new_arm_function_rows.json
-/experiments/C16_COMMON_MOMENTS/run*/inner_*_role.json
-/experiments/C16_COMMON_MOMENTS/run*/inner_*_grid.json
-/experiments/C16_COMMON_MOMENTS/run*/final_role.json
-/experiments/C16_COMMON_MOMENTS/run*/final_C16_COMMON_MOMENT.json
-/experiments/C16_COMMON_MOMENTS/run*/final_DIRECT_EXPANDED_MAE.json
-/experiments/C16_COMMON_MOMENTS/run*/final_COMMON_MEAN_PLUS_NUGGET.json
-/experiments/C16_COMMON_MOMENTS/run*/final_MOMENT_NO_CONDUCTANCE.json
-/experiments/C16_COMMON_MOMENTS/run*/failed_solver_certificate.json
-
-# C16-R2 per-gene raw solver vectors, fitted parameters and native rows stay local.
-/experiments/C16_COMMON_MOMENTS_R2/run*/gene_fits/
-/experiments/C16_COMMON_MOMENTS_R2/run*/inner_*_role.json
-/experiments/C16_COMMON_MOMENTS_R2/run*/inner_*_grid.json
-/experiments/C16_COMMON_MOMENTS_R2/run*/final_role.json
-/experiments/C16_COMMON_MOMENTS_R2/run*/final_C16_COMMON_MOMENT.json
-/experiments/C16_COMMON_MOMENTS_R2/run*/final_DIRECT_EXPANDED_MAE.json
-/experiments/C16_COMMON_MOMENTS_R2/run*/final_COMMON_MEAN_PLUS_NUGGET.json
-/experiments/C16_COMMON_MOMENTS_R2/run*/final_MOMENT_NO_CONDUCTANCE.json
-/experiments/C16_COMMON_MOMENTS_R2/run*/new_arm_function_rows.json
-/experiments/C16_COMMON_MOMENTS_R2/run*/failed_solver_certificate.json
-
-# R3 fitted/native/solver arrays stay local; small hash receipts remain versioned.
-/experiments/C16_COMMON_MOMENTS_R3/run*/gene_fits/
-/experiments/C16_COMMON_MOMENTS_R3/run*/inner_*_role.json
-/experiments/C16_COMMON_MOMENTS_R3/run*/inner_*_grid.json
-/experiments/C16_COMMON_MOMENTS_R3/run*/final_role.json
-/experiments/C16_COMMON_MOMENTS_R3/run*/final_C16_COMMON_MOMENT.json
-/experiments/C16_COMMON_MOMENTS_R3/run*/final_DIRECT_EXPANDED_MAE.json
-/experiments/C16_COMMON_MOMENTS_R3/run*/final_COMMON_MEAN_PLUS_NUGGET.json
-/experiments/C16_COMMON_MOMENTS_R3/run*/final_MOMENT_NO_CONDUCTANCE.json
-/experiments/C16_COMMON_MOMENTS_R3/run*/new_arm_function_rows.json
-/experiments/C16_COMMON_MOMENTS_R3/run*/failed_solver_certificate.json
-# R4 fitted/native/solver arrays stay local; small hash receipts remain versioned.
-/experiments/C16_COMMON_MOMENTS_R4/run*/gene_fits/
-/experiments/C16_COMMON_MOMENTS_R4/run*/inner_*_role.json
-/experiments/C16_COMMON_MOMENTS_R4/run*/inner_*_grid.json
-/experiments/C16_COMMON_MOMENTS_R4/run*/final_role.json
-/experiments/C16_COMMON_MOMENTS_R4/run*/final_C16_COMMON_MOMENT.json
-/experiments/C16_COMMON_MOMENTS_R4/run*/final_DIRECT_EXPANDED_MAE.json
-/experiments/C16_COMMON_MOMENTS_R4/run*/final_COMMON_MEAN_PLUS_NUGGET.json
-/experiments/C16_COMMON_MOMENTS_R4/run*/final_MOMENT_NO_CONDUCTANCE.json
-/experiments/C16_COMMON_MOMENTS_R4/run*/new_arm_function_rows.json
-/experiments/C16_COMMON_MOMENTS_R4/run*/failed_solver_certificate.json
-
-/experiments/C16_COMMON_MOMENTS_R*/run*/fit_checkpoint.json
-
-# C17 fitted native objects and raw solver vectors stay local.
-/experiments/C17_SPLIT_ENERGY/run*/gene_fits/
-/experiments/C17_SPLIT_ENERGY/run*/*_role.json
-/experiments/C17_SPLIT_ENERGY/run*/*_grid.json
-/experiments/C17_SPLIT_ENERGY/run*/final_*.json
-/experiments/C17_SPLIT_ENERGY/run*/fit_checkpoint.json
-/experiments/C17_SPLIT_ENERGY/run*/new_arm_function_rows.json
-/experiments/C17_SPLIT_ENERGY/run*/failed_solver_certificate.json
-
-# C17-R2 retains fitted objects and raw solver vectors locally.
-/experiments/C17_SPLIT_ENERGY_R2/run*/gene_fits/
-/experiments/C17_SPLIT_ENERGY_R2/run*/*_role.json
-/experiments/C17_SPLIT_ENERGY_R2/run*/*_grid.json
-/experiments/C17_SPLIT_ENERGY_R2/run*/final_*.json
-/experiments/C17_SPLIT_ENERGY_R2/run*/fit_checkpoint.json
-/experiments/C17_SPLIT_ENERGY_R2/run*/new_arm_function_rows.json
-/experiments/C17_SPLIT_ENERGY_R2/run*/failed_solver_certificate.json
-
-# C17-R3 fitted native objects and raw solver vectors stay local.
-/experiments/C17_SPLIT_ENERGY_R3/run*/gene_fits/
-/experiments/C17_SPLIT_ENERGY_R3/run*/*_role.json
-/experiments/C17_SPLIT_ENERGY_R3/run*/*_grid.json
-/experiments/C17_SPLIT_ENERGY_R3/run*/final_*.json
-/experiments/C17_SPLIT_ENERGY_R3/run*/fit_checkpoint.json
-/experiments/C17_SPLIT_ENERGY_R3/run*/new_arm_function_rows.json
-/experiments/C17_SPLIT_ENERGY_R3/run*/failed_solver_certificate.json
-
-# C17-R4 fitted objects and raw solver/analytic vectors remain local.
-/experiments/C17_SPLIT_ENERGY_R4/run*/gene_fits/
-/experiments/C17_SPLIT_ENERGY_R4/run*/*_role.json
-/experiments/C17_SPLIT_ENERGY_R4/run*/*_grid.json
-/experiments/C17_SPLIT_ENERGY_R4/run*/final_*.json
-/experiments/C17_SPLIT_ENERGY_R4/run*/fit_checkpoint.json
-/experiments/C17_SPLIT_ENERGY_R4/run*/new_arm_function_rows.json
-/experiments/C17_SPLIT_ENERGY_R4/run*/failed_solver_certificate.json
-
-# M1A measured/predicted per-query truth remains local; scoped summaries only.
+# Historical experiments retain derived runs locally if restored from archive
+/experiments/**/fit_checkpoint.json
+/experiments/**/gene_fits/
+/experiments/**/function_rows.json
+/experiments/**/new_arm_function_rows.json
+/experiments/**/support_ledger.json
+/experiments/C16_COMMON_MOMENTS*/run*/inner_*_*.json
+/experiments/C16_COMMON_MOMENTS*/run*/final_*.json
+/experiments/C17_SPLIT_ENERGY*/run*/*_role.json
+/experiments/C17_SPLIT_ENERGY*/run*/*_grid.json
+/experiments/C17_SPLIT_ENERGY*/run*/final_*.json
+/experiments/**/failed_solver_certificate.json
+/experiments/**/failed_analytic_certificate.json
 /experiments/M1A_HER2ST_V1/run*/report_rows.json
 /experiments/M1A_HER2ST_V1/run*/descriptive_truth_context.json
-/experiments/C17_SPLIT_ENERGY_R4/run*/failed_analytic_certificate.json
-
-# D142 actual fitted objects/native fields stay local; small result receipts are extracted after review.
 /experiments/M1_ALIGNED_RELATION_REAL_V1/run01/
-
-# D145 fitted model manifests contain learned scalar parameters; keep them local.
 /experiments/M1_ALIGNED_RELATION_HISTORICAL_ASSESSMENT_V1/run01/models/
-
-# Local per-ROI captured-target/prediction verification detail; compact summary is versioned.
 /experiments/QUERY_JOINT_DESIGN_20261017/independent_check_v001.json
-
-# Local adaptive per-ROI/native verification detail; compact result summary is versioned.
 /experiments/QUERY_ADAPTIVE_20261017/independent_check_v002.json
-
-# Local full-byte recovery payloads; indexed manifests remain reviewable.
-archive/project_reset_20261024/recovery/oversize_fixtures/whole_files/
-archive/project_reset_20261024/recovery/oversize_fixtures/*.bin
-archive/project_reset_20261024/artifact_blobs/
-
-# Local OS writer lease; journal/state are versioned.
 /coordination/research_hub_20261016/scientific_loop/writer.lock
 
-# Keep machine-local archives and credential filenames out of Git.
-/archive/20261202_pre_q1_cleanup/local_artifacts/
-/%SystemDrive%/
-*密码*
-
-# Original retained by a Windows sharing lock. The checked archive copy is local.
+# The validated archived copy is the recovery source for this large duplicate
 /results/helix_a_v3_showdown.json

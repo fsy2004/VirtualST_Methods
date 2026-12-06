@@ -1,0 +1,573 @@
+{
+  "schema": "virtualst.archive_manifest.v2",
+  "id": "archive.cleanup_20261206",
+  "date": "2026-12-06",
+  "source_git_head": "1a7d2b1f3072f53bef8cfcc6b36eea7fe9020886",
+  "assumptions_and_choices": [
+    {
+      "item": "Scope",
+      "choice": "Workspace retirement, archive indexing, and CPU software regression. Existing scientific inputs, splits, transforms, objectives, and seeds are preserved."
+    },
+    {
+      "item": "Research design",
+      "choice": "README and PROJECT_INDEX are current. The preceding Q1 blueprint is a historical design snapshot."
+    },
+    {
+      "item": "Recovery",
+      "choice": "Use same-volume relocations for reusable evidence, the Windows Recycle Bin for scratch, and Git history plus the existing local archive for the prior legacy relocation."
+    }
+  ],
+  "previously_relocated_legacy": {
+    "file_count": 4836,
+    "status": "all_destination_paths_checked",
+    "storage": "local_only",
+    "git_source": "1a7d2b1f3072f53bef8cfcc6b36eea7fe9020886",
+    "path_rules": [
+      {
+        "old_prefix": "coordination/",
+        "new_prefix": "archive/legacy_v001_v059/coordination/",
+        "file_count": 350
+      },
+      {
+        "old_prefix": "docs/",
+        "new_prefix": "archive/legacy_v001_v059/docs/",
+        "file_count": 19
+      },
+      {
+        "old_prefix": "experiments/",
+        "new_prefix": "archive/legacy_v001_v059/experiments/",
+        "file_count": 1083
+      },
+      {
+        "old_prefix": "knowledge/",
+        "new_prefix": "archive/legacy_v001_v059/knowledge/",
+        "file_count": 769
+      },
+      {
+        "old_prefix": "literature/",
+        "new_prefix": "archive/legacy_v001_v059/literature/",
+        "file_count": 483
+      },
+      {
+        "old_prefix": "manifests/",
+        "new_prefix": "archive/legacy_v001_v059/manifests/",
+        "file_count": 408
+      },
+      {
+        "old_prefix": "outputs/",
+        "new_prefix": "archive/legacy_v001_v059/outputs/",
+        "file_count": 57
+      },
+      {
+        "old_prefix": "protocols/",
+        "new_prefix": "archive/legacy_v001_v059/protocols/",
+        "file_count": 135
+      },
+      {
+        "old_prefix": "src/",
+        "new_prefix": "archive/legacy_v001_v059/src/",
+        "file_count": 533
+      },
+      {
+        "old_prefix": "tests/",
+        "new_prefix": "archive/legacy_v001_v059/tests/",
+        "file_count": 424
+      },
+      {
+        "old_prefix": "tools/",
+        "new_prefix": "archive/legacy_v001_v059/tools/",
+        "file_count": 112
+      },
+      {
+        "old_prefix": "workstreams/",
+        "new_prefix": "archive/legacy_v001_v059/workstreams/",
+        "file_count": 459
+      }
+    ],
+    "root_file_map": {
+      "DECISIONS.md": "archive/legacy_v001_v059/root_docs/DECISIONS.md",
+      "GLOSSARY.md": "archive/legacy_v001_v059/root_docs/GLOSSARY.md",
+      "HANDOFF_N3.md": "archive/legacy_v001_v059/root_docs/HANDOFF_N3.md",
+      "PROJECT_MAP.md": "archive/legacy_v001_v059/root_docs/PROJECT_MAP.md"
+    }
+  },
+  "cloud_checkpoints": {
+    "status": "recorded_remote_assets_and_retained_local_job4_inputs",
+    "job3": {
+      "spot_cache_receipt": "results/server_job5_hybrid_fold1.json",
+      "frozen_comparison": "results/server_copir_dualfm_v2.json",
+      "lora_screen": "results/server_dualfm_lora_v1.json",
+      "high_resolution_cache_receipt": "results/server_dualfm_highres_manifest.json"
+    },
+    "job4": {
+      "local_only": [
+        {
+          "path": "work/tmp/job4/cohort_manifest.json",
+          "purpose": "Frozen base cohort selection and fit/held provenance.",
+          "sha256": "5ed2e30c096e7cb283041fd1595f7a1b0a2433c87cba07701a55fdeb5c6a2172"
+        },
+        {
+          "path": "work/tmp/job4/cohort_manifest_atlas_guided.json",
+          "purpose": "Frozen atlas-guided cohort selection and scoring roles.",
+          "sha256": "a157067bc399d205ae802b9af5507bc1d4a9d9321a3831cbf2014190c9a08e81"
+        },
+        {
+          "path": "work/tmp/job4/symbol_to_ensembl.json",
+          "purpose": "Exact symbol bridge referenced by both manifests.",
+          "sha256": "321a3b866d252d3eb6cde6bbd8ab5ccd800aeb66a114353524fa247e7c3655e7"
+        },
+        {
+          "path": "work/tmp/job4/run.sh",
+          "purpose": "Existing dispatch command and manifest selection.",
+          "sha256": "a79b641082a58179d2fe5008ac4810868e50369beda9a252ae56629069f36f19"
+        },
+        {
+          "path": "work/tmp/job4/freeze_manifest.py",
+          "purpose": "Provenance and assembly of both cohort manifests.",
+          "sha256": "2456626f0a01bc15daf33a2418211898f106027132435f1b7264f2e42d406453"
+        },
+        {
+          "path": "work/tmp/job4/prepare_atlases.py",
+          "purpose": "Preparation of the atlas inventory and symbol bridge.",
+          "sha256": "fa3c796fb2b0d7b70ac6a7dc1a5c30c14869004168a70127bcff912dc4522c67"
+        }
+      ],
+      "runner": "scripts/28_server_job4_copir_field.py",
+      "status": "inputs_and_dispatch_retained_real_cohort_result_pending"
+    }
+  },
+  "entries": [
+    {
+      "old_path": "FINAL_Q1_CROSSDOMAIN_BLUEPRINT.md",
+      "new_path": "archive/20261206_cleanup/design/FINAL_Q1_CROSSDOMAIN_BLUEPRINT.md",
+      "operation": "archive",
+      "storage": "git",
+      "purpose": "Superseded root entry and preserved Q1 design snapshot. Restore to the old path to resolve original relative citations.",
+      "status": "complete",
+      "files": [
+        {
+          "path": ".",
+          "bytes": 54318,
+          "sha256": "97adb9fbf03a357df198b5d6ec4d0397ff953ec862c37e9d3a63ab6b2419e935"
+        }
+      ]
+    },
+    {
+      "old_path": "results/copir_affine_job3_preflight.md",
+      "new_path": "archive/20261206_cleanup/results/copir_affine_job3_preflight.md",
+      "operation": "archive",
+      "storage": "git",
+      "purpose": "Retained historical CPU and geometry preflight.",
+      "status": "complete",
+      "files": [
+        {
+          "path": ".",
+          "bytes": 4522,
+          "sha256": "1097d56fa0c3878237be662755cbca887326c71cc09080df5f364462cb7b149e"
+        }
+      ]
+    },
+    {
+      "old_path": "results/atlas_projector_fixture",
+      "new_path": "archive/20261206_cleanup/local_artifacts/results/atlas_projector_fixture",
+      "operation": "archive",
+      "storage": "local_only",
+      "purpose": "Historical local validation outputs with detailed per-gene rows.",
+      "status": "complete",
+      "files": [
+        {
+          "path": "algebra_receipt.json",
+          "bytes": 366,
+          "sha256": "05a45852cd5bec0dc6f2632b64fc88b10dcbd1d8774f9836bfffcc444e2c03e1"
+        },
+        {
+          "path": "gene_receipt.json",
+          "bytes": 1296,
+          "sha256": "9b4a9580c3b92278e62de1b4cb2474bb8864df849b8b86cbceab780429feca67"
+        },
+        {
+          "path": "guard_receipt.json",
+          "bytes": 809,
+          "sha256": "c029c76e84c572709c2a3270bc2c271126d70bd11b6bdd0a90553aa68b1e6efd"
+        },
+        {
+          "path": "patient_gene.csv",
+          "bytes": 76343,
+          "sha256": "83a217062c8856870bff7a82948696aa81e7da7ed090eabe0bc5572c40d2d810"
+        },
+        {
+          "path": "receipt.json",
+          "bytes": 5555,
+          "sha256": "58afb94c82086a440cf75b2cb32a66706f8a5e28085dd8f969bdd3f23d9a4b4a"
+        },
+        {
+          "path": "sparse_receipt.json",
+          "bytes": 395,
+          "sha256": "ea498b165ffe96cafdf6ba7a98795cd4edb4ca0f954135b85840aeb8efcdb602"
+        },
+        {
+          "path": "state_receipt.json",
+          "bytes": 1257,
+          "sha256": "964cc54d5d2fbaeb68d5621514661be25c920b81e0506f46c509bb6d4376fbc1"
+        }
+      ]
+    },
+    {
+      "old_path": "tests/atlas_projector_fixture",
+      "new_path": "archive/20261206_cleanup/tests/atlas_projector_fixture",
+      "operation": "archive",
+      "storage": "git",
+      "purpose": "Historical projector verification sources. Restore to the old path before replay.",
+      "status": "complete",
+      "files": [
+        {
+          "path": "algebra_fixture.py",
+          "bytes": 4433,
+          "sha256": "6fcc3f063bed1c26f7889d9e5b1956d11e71341c08da0f8aecbafbaa6605f91b"
+        },
+        {
+          "path": "fixture_inputs.py",
+          "bytes": 7221,
+          "sha256": "1936bc37bd18562f99895236a17873a611f28119697c2a2f5338c43bf4c3dbeb"
+        },
+        {
+          "path": "matched_fisher.py",
+          "bytes": 1885,
+          "sha256": "6e04c468fff8f9077eb30badbe05b709c62cb6d110e79e95b0e2610d8e090803"
+        },
+        {
+          "path": "paired_fixture.py",
+          "bytes": 13368,
+          "sha256": "4d6e1916f384f84a603986df2de9a72db34ed6f49f4f14b76daf7f85bdc9244a"
+        },
+        {
+          "path": "reload_predict.py",
+          "bytes": 1042,
+          "sha256": "c54df9db7447e28f0e76916b7734c4c30dd2db56f0695cfcd4ce0b23753efa51"
+        },
+        {
+          "path": "roles_fixture.py",
+          "bytes": 4984,
+          "sha256": "0e1abbea42d3511cc9184b14d9891ae2646944469966d1ad74037735f53ec86f"
+        },
+        {
+          "path": "sparse_fixture.py",
+          "bytes": 1808,
+          "sha256": "4e7f42e94b0a7f5084b34061d16a53361a104604a1776e58919f0a2683f743ae"
+        },
+        {
+          "path": "verify_gene.py",
+          "bytes": 5658,
+          "sha256": "d3ca3e5f9c81ccd98476f50df3a8d817e1eb10d65fca949dd2ee3b94b3559fd8"
+        },
+        {
+          "path": "verify_state.py",
+          "bytes": 6616,
+          "sha256": "708515b82fbe4a6c32becf2940697ea23c9c3dfbd16f1ac7a271bbb7bd787e7c"
+        }
+      ]
+    },
+    {
+      "old_path": "scripts/verify_atlas_projector_fixture.py",
+      "new_path": "archive/20261206_cleanup/scripts/verify_atlas_projector_fixture.py",
+      "operation": "archive",
+      "storage": "git",
+      "purpose": "Historical fixture entry point. Restore to the old path before replay.",
+      "status": "complete",
+      "files": [
+        {
+          "path": ".",
+          "bytes": 1607,
+          "sha256": "03d8b05c9d2e501ef5c6212a85b269c154adb3bc762a1259b34eb4d6322d16d8"
+        }
+      ]
+    },
+    {
+      "old_path": "work/tmp/job4/job5_hybrid_fold1.json",
+      "new_path": "archive/20261206_cleanup/local_artifacts/work/tmp/job4/job5_hybrid_fold1.json",
+      "operation": "archive",
+      "storage": "local_only",
+      "purpose": "Earlier comparison-only receipt. The active result also includes cache lineage.",
+      "status": "complete",
+      "files": [
+        {
+          "path": ".",
+          "bytes": 8535,
+          "sha256": "1346d32f87a1f8a74b54a1d6b36443e5e9b0aaff4114048e89597ea37dde2126"
+        }
+      ]
+    },
+    {
+      "old_path": "work/tmp/__pycache__",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Completed or abandoned experiment scratch output, empty stub, or rebuildable cache.",
+      "status": "complete",
+      "file_count": 2,
+      "bytes": 10443
+    },
+    {
+      "old_path": "work/tmp/arena_r2_kqadx5gl.json",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Completed or abandoned experiment scratch output, empty stub, or rebuildable cache.",
+      "status": "complete",
+      "file_count": 1,
+      "bytes": 247451
+    },
+    {
+      "old_path": "work/tmp/dualfm_multiscale",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Completed or abandoned experiment scratch output, empty stub, or rebuildable cache.",
+      "status": "complete",
+      "file_count": 0,
+      "bytes": 0
+    },
+    {
+      "old_path": "work/tmp/job3_ssh.py",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Superseded local synchronization helper or log. Published results and cache manifests record the checkpoint.",
+      "status": "complete",
+      "file_count": 1,
+      "bytes": 1570
+    },
+    {
+      "old_path": "work/tmp/job3_sync.log",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Superseded local synchronization helper or log. Published results and cache manifests record the checkpoint.",
+      "status": "complete",
+      "file_count": 1,
+      "bytes": 56
+    },
+    {
+      "old_path": "work/tmp/job3_sync.py",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Superseded local synchronization helper or log. Published results and cache manifests record the checkpoint.",
+      "status": "complete",
+      "file_count": 1,
+      "bytes": 2016
+    },
+    {
+      "old_path": "work/tmp/job3_sync_errors.log",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Superseded local synchronization helper or log. Published results and cache manifests record the checkpoint.",
+      "status": "complete",
+      "file_count": 1,
+      "bytes": 0
+    },
+    {
+      "old_path": "work/tmp/r2_hd16_cpu",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Completed or abandoned experiment scratch output, empty stub, or rebuildable cache.",
+      "status": "complete",
+      "file_count": 2,
+      "bytes": 14348
+    },
+    {
+      "old_path": "work/tmp/r2_hd16_evidence",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Completed or abandoned experiment scratch output, empty stub, or rebuildable cache.",
+      "status": "complete",
+      "file_count": 4,
+      "bytes": 20831
+    },
+    {
+      "old_path": "work/tmp/r2_hd16_rivals",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Completed or abandoned experiment scratch output, empty stub, or rebuildable cache.",
+      "status": "complete",
+      "file_count": 3,
+      "bytes": 25656
+    },
+    {
+      "old_path": "work/tmp/r2_hd16_spec3",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Completed or abandoned experiment scratch output, empty stub, or rebuildable cache.",
+      "status": "complete",
+      "file_count": 100,
+      "bytes": 6255710
+    },
+    {
+      "old_path": "work/tmp/r2upg02_fixture",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Completed or abandoned experiment scratch output, empty stub, or rebuildable cache.",
+      "status": "complete",
+      "file_count": 8,
+      "bytes": 81607
+    },
+    {
+      "old_path": "work/tmp/r2upg02_main",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Completed or abandoned experiment scratch output, empty stub, or rebuildable cache.",
+      "status": "complete",
+      "file_count": 4,
+      "bytes": 723896
+    },
+    {
+      "old_path": "work/tmp/r2upg02_me",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Completed or abandoned experiment scratch output, empty stub, or rebuildable cache.",
+      "status": "complete",
+      "file_count": 11,
+      "bytes": 869109
+    },
+    {
+      "old_path": "work/tmp/wild03_bench",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Completed or abandoned experiment scratch output, empty stub, or rebuildable cache.",
+      "status": "complete",
+      "file_count": 17,
+      "bytes": 4398136
+    },
+    {
+      "old_path": "work/tmp/wild03_core_ops.py",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Completed or abandoned experiment scratch output, empty stub, or rebuildable cache.",
+      "status": "complete",
+      "file_count": 1,
+      "bytes": 2981
+    },
+    {
+      "old_path": "work/tmp/wild03_cpu",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Completed or abandoned experiment scratch output, empty stub, or rebuildable cache.",
+      "status": "complete",
+      "file_count": 2,
+      "bytes": 131992
+    },
+    {
+      "old_path": "work/tmp/wild03_edf.py",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Completed or abandoned experiment scratch output, empty stub, or rebuildable cache.",
+      "status": "complete",
+      "file_count": 1,
+      "bytes": 1753
+    },
+    {
+      "old_path": "work/tmp/wild03_package.py",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Completed or abandoned experiment scratch output, empty stub, or rebuildable cache.",
+      "status": "complete",
+      "file_count": 1,
+      "bytes": 3187
+    },
+    {
+      "old_path": "work/tmp/wild03_verify_math.py",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Completed or abandoned experiment scratch output, empty stub, or rebuildable cache.",
+      "status": "complete",
+      "file_count": 1,
+      "bytes": 2759
+    },
+    {
+      "old_path": "work/tmp/job4/check_hybrid.py",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Ad hoc Job 4 runtime helper superseded by the retained manifests and dispatch sources.",
+      "status": "complete",
+      "file_count": 1,
+      "bytes": 4659
+    },
+    {
+      "old_path": "work/tmp/job4/compare_gpu_pool.py",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Ad hoc Job 4 runtime helper superseded by the retained manifests and dispatch sources.",
+      "status": "complete",
+      "file_count": 1,
+      "bytes": 1716
+    },
+    {
+      "old_path": "work/tmp/job4/finish_job4.py",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Ad hoc Job 4 runtime helper superseded by the retained manifests and dispatch sources.",
+      "status": "complete",
+      "file_count": 1,
+      "bytes": 6452
+    },
+    {
+      "old_path": "work/tmp/job4/monitor.py",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Ad hoc Job 4 runtime helper superseded by the retained manifests and dispatch sources.",
+      "status": "complete",
+      "file_count": 1,
+      "bytes": 4493
+    },
+    {
+      "old_path": "work/tmp/job4/profile_crop.py",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Ad hoc Job 4 runtime helper superseded by the retained manifests and dispatch sources.",
+      "status": "complete",
+      "file_count": 1,
+      "bytes": 2048
+    },
+    {
+      "old_path": "%SystemDrive%",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Stray repository-local Windows cache path.",
+      "status": "complete",
+      "file_count": 4,
+      "bytes": 976856
+    },
+    {
+      "old_path": "results/helix_a_v3_showdown.json",
+      "new_path": "shell:RecycleBinFolder",
+      "operation": "recycle",
+      "storage": "windows_recycle_bin",
+      "purpose": "Duplicate of the SHA-256 verified copy already retained in the December 2 local archive.",
+      "status": "complete",
+      "file_count": 1,
+      "bytes": 25026737,
+      "recovery_copy": "archive/20261202_pre_q1_cleanup/local_artifacts/results/helix_a_v3_showdown.json",
+      "sha256": "f1e29730d6230f3032cc916d5679d23b374c4e6efdf9452c90eb1097bc85848e"
+    }
+  ]
+}

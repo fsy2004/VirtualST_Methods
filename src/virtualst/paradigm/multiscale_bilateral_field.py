@@ -11,6 +11,10 @@ Morphology bandwidth  | Median neighbor feature distance by default, with a
 Fit boundary          | Caller supplies source slides, graph features, panels
                       | and target transform. Feature scaling uses source
                       | spot statistics and is saved with the fitted weights.
+Fit weighting         | Equal per spot by default. Optional slide weights
+                      | fix each slide's total share; donor IDs split each
+                      | donor's equal share across its slides. All spot weights
+                      | sum to the source spot count for the ridge penalties.
 Macro centering       | Within-slide H&E centering by default; the intercept
                       | learns the source expression baseline.
 Regularization        | L2 per scale, with additional low-scale shrinkage
@@ -22,6 +26,8 @@ Protected root        | Total and composition corrections are calibrated on
 """
 
 import math
+from collections import Counter
+from collections.abc import Sequence
 
 import torch
 from torch import Tensor, nn
@@ -63,12 +69,14 @@ def build_bilateral_morphology_kernel(
 
     points = coords.detach().to(device="cpu", dtype=torch.float64).numpy()
     distances, neighbors = cKDTree(points).query(points, k=k + 1)
-    distances = torch.as_tensor(distances, device=features.device)
-    neighbors = torch.as_tensor(neighbors, device=features.device, dtype=torch.long)
-    distances = distances.masked_fill(neighbors == rows[:, None], torch.inf)
+    # Use a common CPU ranking when spatial distances tie at the kNN cutoff.
+    neighbors = torch.from_numpy(neighbors)
+    tree_rows = torch.arange(n, device="cpu")
+    distances = torch.from_numpy(distances).masked_fill(neighbors == tree_rows[:, None], torch.inf)
     distances, slots = distances.topk(k, dim=1, largest=False)
-    neighbors = neighbors.gather(1, slots)
-    keep = torch.ones_like(neighbors, dtype=torch.bool) if max_radius is None else distances <= max_radius
+    neighbors = neighbors.gather(1, slots).to(device=features.device, dtype=torch.long)
+    keep = (torch.ones_like(neighbors, dtype=torch.bool) if max_radius is None
+            else (distances <= max_radius).to(features.device))
 
     # Bound feature gathering even for slides with wide optical embeddings.
     chunk_size = max(1, 2**20 // (k * features.size(1)))
@@ -179,12 +187,14 @@ class BilateralMultiscaleGeneField(nn.Module):
         macro, detail = self._split(features, kernel2, self.feature_mean, self.feature_scale)
         low, high = self.low(macro), self.high(detail)
         if gene_descriptors is not None:
+            gene_descriptors = gene_descriptors.to(low.device)
             low, high = _gene_scores(low, gene_descriptors), _gene_scores(high, gene_descriptors)
         if seen_gene_index is not None:
             if (self.low_residual is None or seen_gene_index.shape != (low.size(-1),)
                     or seen_gene_index.dtype != torch.long or (seen_gene_index < -1).any()
                     or (seen_gene_index >= self.low_residual.out_features).any()):
                 raise ValueError("seen_gene_index must map each query to a fitted residual or -1")
+            seen_gene_index = seen_gene_index.to(low.device)
             columns = seen_gene_index.clamp_min(0)
             low = low + torch.where(seen_gene_index >= 0, self.low_residual(macro)[:, columns], 0.)
             high = high + torch.where(seen_gene_index >= 0, self.high_residual(detail)[:, columns], 0.)
@@ -194,8 +204,14 @@ class BilateralMultiscaleGeneField(nn.Module):
     def fit_ridge(self, slides, *, gene_descriptors: Tensor | None = None,
                   ridge_low: float = 1.0, ridge_high: float = 1.0,
                   ridge_residual: float = 10.0,
-                  descriptor_ridge: float | None = None):
-        """Fit source (features, targets, K²) slide triples in place and return self."""
+                  descriptor_ridge: float | None = None,
+                  slide_weights: Sequence[float] | None = None,
+                  slide_donors: Sequence[object] | None = None):
+        """Fit source (features, targets, K²) slide triples in place and return self.
+
+        Slide weights are relative slide totals. Alternatively, supply one
+        hashable donor ID per slide to give each donor the same total weight.
+        """
         if (self.descriptor_dim is None) != (gene_descriptors is None):
             raise ValueError("Supply source gene_descriptors for a descriptor-coupled fit")
         if any(not math.isfinite(value) or value <= 0 for value in (ridge_low, ridge_high, ridge_residual)):
@@ -205,7 +221,10 @@ class BilateralMultiscaleGeneField(nn.Module):
         slides = tuple(slides)
         if not slides:
             raise ValueError("At least one source slide is required")
-        descriptors = None if gene_descriptors is None else gene_descriptors.double()
+        if slide_weights is not None and slide_donors is not None:
+            raise ValueError("Supply either slide_weights or slide_donors")
+        device = slides[0][0].device
+        descriptors = None if gene_descriptors is None else gene_descriptors.to(device=device, dtype=torch.float64)
         if descriptors is not None and (descriptors.ndim != 2 or descriptors.size(1) != self.descriptor_dim
                                         or descriptors.size(0) == 0 or not torch.isfinite(descriptors).all()):
             raise ValueError("Expected finite source descriptors [G, descriptor_dim]")
@@ -218,26 +237,64 @@ class BilateralMultiscaleGeneField(nn.Module):
                     or not torch.isfinite(x).all() or not torch.isfinite(y).all()):
                 raise ValueError("Expected aligned finite source features, targets and a square slide operator")
         features = torch.cat([x.double() for x, _, _ in slides])
-        mean = features.mean(0)
-        scale = features.std(0, correction=0)
+        if slide_donors is not None:
+            if len(slide_donors) != len(slides):
+                raise ValueError("Supply one donor ID per source slide")
+            slides_by_donor = Counter(slide_donors)
+            slide_weights = [1 / slides_by_donor[donor] for donor in slide_donors]
+        spot_weight = None
+        if slide_weights is not None:
+            totals = torch.as_tensor(slide_weights, dtype=features.dtype, device=features.device)
+            if totals.shape != (len(slides),) or not (totals.isfinite() & (totals > 0)).all():
+                raise ValueError("Supply one finite positive weight per source slide")
+            sizes = torch.tensor([x.size(0) for x, _, _ in slides], device=features.device)
+            relative = totals / totals.max()
+            per_spot = relative / relative.sum() * features.size(0) / sizes
+            spot_weight = per_spot.repeat_interleave(sizes, output_size=features.size(0))[:, None]
+            if (spot_weight == 0).any():
+                raise ValueError("Normalized spot weights must be positive in FP64")
+            weight_sum = spot_weight.sum()
+            sqrt_weight = spot_weight.sqrt()
+
+        def mean_over_spots(values):
+            if spot_weight is None:
+                return values.mean(0)
+            return (spot_weight * values).sum(0) / weight_sum
+
+        if spot_weight is None:
+            mean, scale = features.mean(0), features.std(0, correction=0)
+        else:
+            # Subtract a reference so a constant feature has exactly zero variance.
+            deviation = features - features[0]
+            mean_offset = mean_over_spots(deviation)
+            mean = features[0] + mean_offset
+            scale = mean_over_spots(deviation.sub_(mean_offset).square_()).sqrt()
+            del deviation
         scale = torch.where(scale > 0, scale, 1.)
         macro, detail, y_low, y_high = [], [], [], []
         for x, y, kernel2 in slides:
             low, high = self._split(x.double(), kernel2, mean, scale)
-            smooth_y = _smooth(kernel2, y.double())
+            y = y.to(device=device, dtype=torch.float64)
+            smooth_y = _smooth(kernel2, y)
             macro.append(low)
             detail.append(high)
             y_low.append(smooth_y)
-            y_high.append(y.double() - smooth_y)
+            y_high.append(y - smooth_y)
         macro, detail, y_low, y_high = map(torch.cat, (macro, detail, y_low, y_high))
-        energy = macro.var(0, correction=0).mean()
+        variance = (macro.var(0, correction=0) if spot_weight is None
+                    else mean_over_spots((macro - mean_over_spots(macro)).square()))
+        energy = variance.mean()
         low_penalty = ridge_low * (1 + self.adaptive_low_shrinkage / energy.clamp_min(1e-6))
 
         def fit_scale(x, y, layer, penalty, u=None, u_penalty=None):
-            x_center = x.mean(0) if layer.bias is not None else x.new_zeros(x.size(1))
-            y_center = y.mean(0) if layer.bias is not None else y.new_zeros(y.size(1))
-            weight = _ridge(x - x_center, y - y_center, penalty, u, descriptor_penalty=u_penalty)
-            prediction = (x - x_center) @ weight
+            x_center = mean_over_spots(x) if layer.bias is not None else x.new_zeros(x.size(1))
+            y_center = mean_over_spots(y) if layer.bias is not None else y.new_zeros(y.size(1))
+            x_centered, y_centered = x - x_center, y - y_center
+            x_fit, y_fit = (x_centered, y_centered) if spot_weight is None else (
+                x_centered * sqrt_weight, y_centered * sqrt_weight,
+            )
+            weight = _ridge(x_fit, y_fit, penalty, u, descriptor_penalty=u_penalty)
+            prediction = x_centered @ weight
             bias = None
             if layer.bias is not None:
                 if u is None:

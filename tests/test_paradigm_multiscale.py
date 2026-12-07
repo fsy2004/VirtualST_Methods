@@ -1,4 +1,4 @@
-"""CPU regressions for bilateral boundaries, descriptor queries and root protection."""
+"""Regressions for bilateral boundaries, descriptor queries and root protection."""
 
 from pathlib import Path
 import sys
@@ -24,6 +24,64 @@ def tearDownModule():
 
 
 class BilateralTests(unittest.TestCase):
+    def test_donor_weights_equalize_uneven_spot_counts(self):
+        pattern = torch.tensor([-1., 1.], dtype=torch.float64)
+
+        def slide(n, shift, slope, intercept):
+            signal = pattern.repeat(n // 2)[:, None]
+            features = signal + shift
+            _, kernel2 = build_bilateral_morphology_kernel(features, features, k=0)
+            return features, slope * signal + intercept, kernel2
+
+        def fit(slides, **weights):
+            return BilateralMultiscaleGeneField(1, n_genes=1).double().fit_ridge(
+                slides, ridge_low=1e-8, **weights,
+            )
+
+        small, large = slide(10, 0., 2., 1.), slide(500, 2., 6., 3.)
+        donors = fit([small, large], slide_donors=["small", "large"])
+        unweighted = fit([small, large])
+        slope = lambda field: (field.low.weight / field.feature_scale).item()
+        self.assertAlmostEqual(slope(donors), 4., places=8)
+        self.assertGreater(slope(unweighted), 5.9)
+        self.assertAlmostEqual(donors.feature_mean.item(), 1.)
+        self.assertAlmostEqual(donors.feature_scale.item(), 2. ** .5)
+        self.assertAlmostEqual(donors.low.bias.item(), 2.)
+
+        second = slide(10, 2., 6., 3.)
+        equal_spots = fit([small, second], slide_donors=["small", "large"])
+        explicit = fit([small, large], slide_weights=[2., 2.])
+        repeated = fit([small, large, second], slide_donors=["small", "large", "large"])
+        for reference, weighted, atol in (
+            (fit([small, second]), equal_spots, 1e-12), (donors, explicit, 1e-12), (donors, repeated, 1e-8),
+        ):
+            torch.testing.assert_close(reference(small[0], small[2]), weighted(small[0], small[2]), atol=atol, rtol=0)
+        with self.assertRaises(ValueError):
+            fit([small, large], slide_weights=[1., 1.], slide_donors=["small", "large"])
+
+    @unittest.skipUnless(torch.cuda.is_available(), "CUDA is unavailable")
+    def test_cuda_kernel_weighted_fit_and_forward_match_cpu(self):
+        coords = torch.arange(8, dtype=torch.float64)[:, None]
+        features = torch.cat((coords.sin(), coords.cos()), dim=1)
+        targets = torch.cat((coords.cos(), (coords / 2).sin()), dim=1)
+        descriptors = torch.eye(2, dtype=torch.float64)
+        seen = torch.arange(2)
+
+        def evaluate(device):
+            x, y = features.to(device), targets.to(device)
+            kernel, kernel2 = build_bilateral_morphology_kernel(coords, x, k=3)
+            self.assertEqual(kernel.device, x.device)
+            self.assertEqual(kernel2.device, x.device)
+            field = BilateralMultiscaleGeneField(2, n_genes=2, descriptor_dim=2, seen_residual=True)
+            field.to(device=device, dtype=x.dtype).fit_ridge(
+                [(x, y, kernel2)], slide_weights=[1.], gene_descriptors=descriptors,
+            )
+            prediction = field(x, kernel2, descriptors, seen_gene_index=seen)
+            return kernel.to_dense().cpu(), kernel2.to_dense().cpu(), prediction.cpu()
+
+        for actual, expected in zip(evaluate("cuda:0"), evaluate("cpu")):
+            torch.testing.assert_close(actual, expected, atol=1e-11, rtol=1e-11)
+
     def test_bilateral_kernel_suppresses_cross_boundary_edges_and_composes(self):
         coords = torch.arange(6, dtype=torch.float64)[:, None]
         features = torch.tensor([[0.], [.1], [0.], [4.], [4.05], [4.1]], dtype=torch.float64, requires_grad=True)

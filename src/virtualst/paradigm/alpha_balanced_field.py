@@ -14,12 +14,18 @@ Adjoint              | Spectral tolerance relative to the unit categorical
                      | curvature bound and the observed whitened spectrum.
 Local prior          | Caller supplies calibrated, scale-compatible H&E scores.
                      | Fixed unit weight by default; learned gate is opt-in.
+Density prior        | Exponentiate the child gene mean clipped to +/-2 by default.
+Temperature          | Source validation only. Mean full multinomial NLL per
+                     | parent, summed across genes. First grid entry wins ties.
 Root log-mass bounds | [-40, 40] in BalancedAllocationField. The historical
                      | ConservativeGeneAllocationField retains an FP32-safe
                      | upper limit of 88 for existing high-mass queries.
 Protected roots      | Freeze the root heads. The caller freezes any shared
                      | feature encoder and reuses the protected partition.
 """
+
+import math
+from collections.abc import Sequence
 
 import torch
 from torch import Tensor, nn
@@ -81,6 +87,8 @@ class BalancedChildPriceSolver(torch.autograd.Function):
             raise ValueError("tau and m_anchor must match the parent, child and anchor axes")
         if any(not x.is_floating_point() for x in (logits_anchor, tau, m_anchor)):
             raise TypeError("Logits, budgets and masses must be floating point")
+        if tau.device != logits_anchor.device or m_anchor.device != logits_anchor.device:
+            raise ValueError("Logits, budgets and masses must share a device")
 
         logits, budget, mass = (x.to(torch.float64) for x in (logits_anchor, tau, m_anchor))
         if not all(torch.isfinite(x).all() for x in (logits, budget, mass)):
@@ -232,11 +240,15 @@ def solve_balanced_prices_packed(logits: Tensor, anchor_mass: Tensor, child_budg
     """Solve packed [N,R] logits, [P,R] masses and [N] budgets into FP64 [N] prices.
 
     Child indices may be interleaved. Providing CSR child_ptr requires groups
-    contiguous in parent order. All tensors share a device.
+    contiguous in parent order. Index metadata is moved to the logits device.
     """
     if (logits.ndim != 2 or anchor_mass.ndim != 2 or anchor_mass.size(1) != logits.size(1)
             or child_budget.shape != (logits.size(0),)):
         raise ValueError("Expected logits [N,R], anchor_mass [P,R] and child_budget [N]")
+    if anchor_mass.device != logits.device or child_budget.device != logits.device:
+        raise ValueError("Logits, budgets and masses must share a device")
+    parent_id = parent_id.to(logits.device)
+    child_ptr = None if child_ptr is None else child_ptr.to(logits.device)
     packed_indices, prices = [], []
     for rows, indices in _packed_buckets(parent_id, child_ptr, anchor_mass.size(0), logits.size(0)):
         result = BalancedChildPriceSolver.apply(logits[indices], child_budget[indices], anchor_mass[rows])
@@ -325,6 +337,20 @@ def budget_kl_penalty(child_logits: Tensor, child_area: Tensor) -> Tensor:
     return (log_ratio - (prior * offset).sum(-1, keepdim=True)).mean().clamp_min(0)
 
 
+def prior_child_area_from_logits(local_prior_logits: Tensor, *, clamp_range: float = 2.0) -> Tensor:
+    """Convert coarse-trained optical logits [..., C, G] to child budget weights."""
+    if (local_prior_logits.ndim < 2 or min(local_prior_logits.shape[-2:]) == 0
+            or not local_prior_logits.is_floating_point() or not local_prior_logits.isfinite().all()):
+        raise ValueError("Expected finite floating-point local prior logits with nonempty child and gene axes")
+    if not math.isfinite(clamp_range) or clamp_range < 0:
+        raise ValueError("clamp_range must be finite and nonnegative")
+    limit = min(clamp_range, torch.finfo(local_prior_logits.dtype).max)
+    area = local_prior_logits.mean(-1).clamp(-limit, limit).exp()
+    if not (area.isfinite() & (area > 0)).all():
+        raise ValueError("Child weights must be finite and positive in the input dtype")
+    return area
+
+
 def _anchor_indices(anchor_mask: Tensor, gene_count: int) -> Tensor:
     if anchor_mask.dtype != torch.bool or anchor_mask.shape != (gene_count,):
         raise ValueError("anchor_mask must be Boolean with shape [G]")
@@ -332,6 +358,83 @@ def _anchor_indices(anchor_mask: Tensor, gene_count: int) -> Tensor:
     if anchors.numel() == 0:
         raise ValueError("At least one anchor gene is required")
     return anchors
+
+
+def _anchor_prices(logits: Tensor, root_mass: Tensor, share: Tensor, anchors: Tensor,
+                   support: Tensor) -> tuple[Tensor, Tensor]:
+    anchor_mass = root_mass.index_select(1, anchors).double()
+    anchor_logits = logits.index_select(2, anchors)
+    anchor_support = support.index_select(1, anchors)
+    prices = logits.new_zeros(logits.shape[:2])
+
+    # Unsupported anchors consume their common shares first. The residual
+    # budget is the common share times the sum of the supported anchor masses.
+    patterns, groups = anchor_support.unique(dim=0, return_inverse=True)
+    for group, pattern in enumerate(patterns):
+        active = pattern.nonzero(as_tuple=True)[0]
+        if active.numel() == 0:
+            continue
+        rows = (groups == group).nonzero(as_tuple=True)[0]
+        mass = anchor_mass.index_select(0, rows).index_select(1, active)
+        scores = anchor_logits.index_select(0, rows).index_select(2, active)
+        budget = share.index_select(0, rows) * mass.sum(1, keepdim=True)
+        prices = prices.index_copy(0, rows, BalancedChildPriceSolver.apply(scores, budget, mass))
+    return prices, support & anchor_support.any(1, keepdim=True)
+
+
+@torch.no_grad()
+def calibrate_allocation_temperature(
+    counts: Tensor, root_mass: Tensor, logits: Tensor, child_area: Tensor, anchor_mask: Tensor, *,
+    grid: Sequence[float] | None = None, parent_supported: Tensor | None = None,
+) -> tuple[float, float]:
+    """Select an inverse temperature using source-validation child counts only.
+
+    Counts and logits are [P, C, G], root masses [P, G], and areas [P, C].
+    Support [P], [P, 1], or [P, G] follows the allocation field: unsupported
+    genes use the area share. The score is full multinomial NLL, summed over
+    genes and averaged over parents. Grid order breaks ties.
+    """
+    if logits.ndim != 3 or min(logits.shape) == 0 or not logits.is_floating_point():
+        raise ValueError("Expected nonempty floating-point logits [P, C, G]")
+    parents, children, genes = logits.shape
+    if (counts.shape != logits.shape or root_mass.shape != (parents, genes)
+            or child_area.shape != (parents, children)):
+        raise ValueError("Counts, root masses and child areas must match the logits axes")
+    if any(x.is_complex() for x in (counts, root_mass, child_area)):
+        raise ValueError("Counts, root masses and child areas must be real")
+    counts, root_mass, logits, child_area = (
+        x.to(device=logits.device, dtype=torch.float64) for x in (counts, root_mass, logits, child_area)
+    )
+    if (not all(x.isfinite().all() for x in (counts, root_mass, logits, child_area))
+            or (counts < 0).any() or (root_mass <= 0).any() or (child_area <= 0).any()):
+        raise ValueError("Expected finite logits, nonnegative counts and positive root masses and areas")
+    anchors = _anchor_indices(anchor_mask.to(logits.device), genes)
+    if parent_supported is None:
+        support = torch.ones_like(root_mass, dtype=torch.bool)
+    else:
+        if parent_supported.dtype != torch.bool or parent_supported.shape not in (
+            (parents,), (parents, 1), (parents, genes)
+        ):
+            raise ValueError("parent_supported must be Boolean with shape [P], [P, 1] or [P, G]")
+        support = parent_supported.to(logits.device).reshape(parents, -1).expand(parents, genes)
+    scales = ((0., .1, .2, .3, .4, .5, .65, .8, 1., 1.25) if grid is None
+              else tuple(float(alpha) for alpha in grid))
+    if not scales or any(not math.isfinite(alpha) or alpha < 0 for alpha in scales):
+        raise ValueError("grid must contain finite nonnegative inverse temperatures")
+
+    log_share = child_area.log().log_softmax(1)
+    share = log_share.exp()
+    count_offset = ((counts + 1).lgamma().sum(1) - (counts.sum(1) + 1).lgamma()).sum(1)
+    results = []
+    for alpha in scales:
+        scaled = alpha * logits
+        prices, priced = _anchor_prices(scaled, root_mass, share, anchors, support)
+        log_prob = (scaled + prices[..., None]).mT.contiguous().log_softmax(-1).mT
+        log_prob = torch.where(priced[:, None], log_prob, log_share[..., None])
+        log_prob = log_prob.masked_fill(counts == 0, 0.)
+        nll = (count_offset - (counts * log_prob).sum(dim=(1, 2))).mean().item()
+        results.append((alpha, nll))
+    return min(results, key=lambda result: result[1])
 
 
 def sibling_cross_ratio(m_child: Tensor, left: int = 0, right: int = 1) -> Tensor:
@@ -442,28 +545,10 @@ class ConservativeGeneAllocationField(nn.Module):
             logits = scorer(program, u_genes).double()
         if local_prior_logits is not None:
             logits = logits + self.prior_weight * local_prior_logits.double()
-        anchor_mass = m_parent.index_select(1, anchors).to(torch.float64)
-        anchor_logits = logits.index_select(2, anchors)
-        anchor_support = support.index_select(1, anchors)
-        supported_parent = anchor_support.any(1)
-        prices = logits.new_zeros((parents, children))
-
-        # Unsupported anchors consume their common shares first. The residual
-        # budget is the common share times the sum of the supported anchor masses.
-        patterns, groups = anchor_support.unique(dim=0, return_inverse=True)
-        for group, pattern in enumerate(patterns):
-            active = pattern.nonzero(as_tuple=True)[0]
-            if active.numel() == 0:
-                continue
-            rows = (groups == group).nonzero(as_tuple=True)[0]
-            mass = anchor_mass.index_select(0, rows).index_select(1, active)
-            scores = anchor_logits.index_select(0, rows).index_select(2, active)
-            budget = share.index_select(0, rows) * mass.sum(1, keepdim=True)
-            prices = prices.index_copy(0, rows, BalancedChildPriceSolver.apply(scores, budget, mass))
-
+        prices, priced = _anchor_prices(logits, m_parent, share, anchors, support)
         adjusted = (logits + prices[..., None]).transpose(1, 2).contiguous()
         priced_share = adjusted.softmax(dim=-1).transpose(1, 2)
-        fractions = torch.where((support & supported_parent[:, None])[:, None], priced_share, share[..., None])
+        fractions = torch.where(priced[:, None], priced_share, share[..., None])
         child_mass = (m_parent[:, None] * fractions).to(torch.promote_types(m_parent.dtype, torch.float32))
         return (child_mass, prices) if return_prices else child_mass
 

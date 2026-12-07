@@ -1,4 +1,4 @@
-"""CPU contracts for Alpha's solver, query isolation, and protected roots."""
+"""Contracts for Alpha's solver, calibration, query isolation and protected roots."""
 
 from pathlib import Path
 import sys
@@ -12,6 +12,8 @@ from virtualst.paradigm import (
     NonlinearGeneQueryScorer,
     ResidualGeneQueryScorer,
     budget_kl_penalty,
+    calibrate_allocation_temperature,
+    prior_child_area_from_logits,
     solve_balanced_prices_packed,
 )
 from virtualst.paradigm.alpha_balanced_field import (
@@ -32,7 +34,7 @@ def tearDownModule():
 
 
 class AlphaTests(unittest.TestCase):
-    """All fixtures use CPU FP64, and use seeded draws only where indicated."""
+    """Fixtures start in CPU FP64 unless a test specifies a different dtype."""
 
     def setUp(self):
         self.generator = torch.Generator(device="cpu").manual_seed(314159)
@@ -42,6 +44,68 @@ class AlphaTests(unittest.TestCase):
 
     def near(self, first, second, tolerance):
         self.assertLess((first - second).abs().max().item(), tolerance)
+
+    def test_coarse_density_prior_formula_and_gradients(self):
+        logits = torch.tensor([[[-4., -2.], [-1.5, .5], [1., 0.], [3., 5.]]],
+                              dtype=torch.float64, requires_grad=True)
+        area = prior_child_area_from_logits(logits)
+        expected = logits.new_tensor([[-2., -.5, .5, 2.]]).exp()
+        self.assertTrue(torch.equal(area, expected))
+        self.assertTrue((area > 0).all())
+        gradient, = torch.autograd.grad(area.sum(), logits)
+        self.assertTrue(gradient.isfinite().all())
+        self.assertTrue((gradient[:, 1:3] > 0).all())
+        self.assertEqual(gradient[:, [0, 3]].count_nonzero().item(), 0)
+        interior = logits[:, 1:3]
+        base = prior_child_area_from_logits(interior)
+        shifted = prior_child_area_from_logits(interior + .3)
+        self.near(base / base.sum(1), shifted / shifted.sum(1), 1e-15)
+        with self.assertRaises(ValueError):
+            prior_child_area_from_logits(logits.detach().masked_fill(logits < 0, float("nan")))
+
+    def test_source_validation_temperature_beats_both_endpoints(self):
+        side = torch.tensor([3., -2., 4., 7.], dtype=torch.float64)
+        logits = side[:, None, None] * side.new_tensor([[[1., -1.], [-1., 1.]]])
+        left = torch.tensor([[81, 19], [29, 71], [86, 14], [75, 60]])
+        counts = torch.stack((left, 100 - left), dim=1)
+        root = torch.full_like(side[:, None].expand(-1, 2), 100.)
+        area = side.new_tensor([[1., 1.], [1., 1.], [1., 1.], [2., 1.]])
+        anchors = torch.ones(2, dtype=torch.bool)
+        support = torch.tensor([True, True, True, False])
+        args = counts, root, logits, area, anchors
+        alpha, nll = calibrate_allocation_temperature(*args, grid=(0., .25, .5, 1.), parent_supported=support)
+        self.assertEqual(alpha, .25)
+        for baseline in (0., 1.):
+            _, baseline_nll = calibrate_allocation_temperature(*args, grid=(baseline,), parent_supported=support)
+            self.assertLess(nll, baseline_nll)
+
+        probabilities = (alpha * logits).softmax(1)
+        probabilities[-1] = (area[-1] / area[-1].sum())[:, None]
+        multinomial = torch.distributions.Multinomial(total_count=100, probs=probabilities.mT)
+        self.assertAlmostEqual(nll, -multinomial.log_prob(counts.mT.double()).sum(1).mean().item(), places=11)
+
+    @unittest.skipUnless(torch.cuda.is_available(), "CUDA is unavailable")
+    def test_cuda_packed_solver_matches_cpu_values_and_gradients(self):
+        sizes = torch.tensor([1, 3, 4])
+        ptr = torch.cat((sizes.new_zeros(1), sizes.cumsum(0)))
+        parent_id = torch.arange(sizes.numel()).repeat_interleave(sizes)
+        mass = self.draw(3, 4).exp()
+        logits = self.draw(parent_id.numel(), 4)
+        budget = torch.cat([self.draw(size).softmax(0) * total for size, total in zip(sizes.tolist(), mass.sum(1))])
+        upstream = self.draw(parent_id.numel())
+        order = torch.arange(parent_id.numel()).roll(2)
+
+        def evaluate(device, order, child_ptr):
+            args = tuple(x.to(device).requires_grad_() for x in (logits[order], mass, budget[order]))
+            prices = solve_balanced_prices_packed(*args, parent_id[order], child_ptr)
+            self.assertEqual(prices.device, args[0].device)
+            gradients = torch.autograd.grad(prices @ upstream[order].to(device), args)
+            return prices.cpu(), *(gradient.cpu() for gradient in gradients)
+
+        for permutation, child_ptr in ((parent_id.argsort(stable=True), ptr), (order, None)):
+            for actual, expected in zip(evaluate("cuda:0", permutation, child_ptr),
+                                        evaluate("cpu", permutation, child_ptr)):
+                torch.testing.assert_close(actual, expected, atol=1e-10, rtol=1e-10)
 
     def test_p1_conserves_parent_masses_and_learned_anchor_budgets(self):
         field = ConservativeGeneAllocationField(3, 2, 3, learn_budgets=True).double()

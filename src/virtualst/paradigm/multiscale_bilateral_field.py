@@ -116,6 +116,115 @@ def build_bilateral_morphology_kernel(
     return kernel, operator(destinations, two_hop)
 
 
+def build_physical_bilateral_kernel(
+    coords: Tensor,
+    features: Tensor,
+    *,
+    sigma_phys: float = 250.0,
+    max_radius: float = 450.0,
+    max_k: int = 18,
+    min_k: int = 6,
+    sigma_feat: float | None = None,
+    self_weight: float = 1.0,
+) -> tuple[Tensor, Tensor]:
+    """Return row-stochastic sparse COO operators K and K^2 for one slide.
+
+    Assumptions & Choices
+    ---------------------
+    Item                  | Choice
+    ----------------------|---------------------------------------------------
+    Coordinate scale      | Micrometers for median spacing of 20 to 500.
+                          | Zero median spacing uses the configured scale.
+    Spatial ties          | Keep the CPU tree's order among returned ties.
+    Morphology bandwidth  | Detached median over retained squared distances.
+                          | Use 1% of the positive median when at least half
+                          | are zero, and 1 when all retained distances are zero.
+    """
+    from scipy.spatial import cKDTree
+
+    if (coords.ndim != 2 or features.ndim != 2 or coords.size(0) != features.size(0)
+            or min(coords.shape) == 0 or features.size(1) == 0 or max_k < 0 or min_k < 0):
+        raise ValueError("Expected nonempty coords [N,S], features [N,D] and nonnegative neighbor counts")
+    if not torch.isfinite(coords).all():
+        raise ValueError("Coordinates must be finite")
+    if not features.is_floating_point() or not torch.isfinite(features).all():
+        raise ValueError("Morphology features must be finite floating-point values")
+    if not math.isfinite(sigma_phys) or sigma_phys <= 0:
+        raise ValueError("sigma_phys must be finite and positive")
+    if not math.isfinite(max_radius) or max_radius < 0:
+        raise ValueError("max_radius must be finite and nonnegative")
+    if not math.isfinite(self_weight) or self_weight <= 0:
+        raise ValueError("self_weight must be finite and positive")
+    if sigma_feat is not None and (not math.isfinite(sigma_feat) or sigma_feat <= 0):
+        raise ValueError("sigma_feat must be finite and positive")
+
+    n = features.size(0)
+    k = min(max_k, n - 1)
+    rows = torch.arange(n, device=features.device)
+    if k == 0:
+        identity = torch.sparse_coo_tensor(
+            torch.stack((rows, rows)), features.new_ones(n), (n, n), is_coalesced=True,
+        )
+        return identity, identity
+
+    points = coords.detach().to(device="cpu", dtype=torch.float64).numpy()
+    distances, neighbors = cKDTree(points).query(points, k=k + 1)
+    neighbors = torch.from_numpy(neighbors)
+    tree_rows = torch.arange(n, device="cpu")
+    distances = torch.from_numpy(distances).masked_fill(neighbors == tree_rows[:, None], torch.inf)
+    slots = distances.argsort(dim=1, stable=True)[:, :k]
+    distances = distances.gather(1, slots)
+    neighbors = neighbors.gather(1, slots).to(device=features.device, dtype=torch.long)
+
+    d_nn = float(distances[:, 0].median())
+    eff_sigma, eff_radius = sigma_phys, max_radius
+    if d_nn > 0 and not 20.0 <= d_nn <= 500.0:
+        eff_sigma, eff_radius = 1.25 * d_nn, 2.25 * d_nn
+    keep = distances <= eff_radius
+    nearest = torch.arange(k, device="cpu") < min(min_k, k)
+    keep = keep | (~keep.any(dim=1, keepdim=True) & nearest)
+    w_spatial = (-0.5 * (distances / eff_sigma).square()).exp().masked_fill(~keep, 0.)
+    keep = keep.to(features.device)
+
+    # Bound feature gathering even for slides with wide optical embeddings.
+    chunk_size = max(1, 2**20 // (k * features.size(1)))
+    metric = features if features.dtype in (torch.float32, torch.float64) else features.float()
+    metric = metric - metric.mean(0, keepdim=True)
+    distance2 = torch.cat([
+        (metric[neighbor] - metric[row, None]).square().sum(-1)
+        for row, neighbor in zip(rows.split(chunk_size), neighbors.split(chunk_size))
+    ])
+    if sigma_feat is None:
+        retained = distance2.detach()[keep]
+        positive = retained[retained > 0]
+        if not positive.numel():
+            sigma2 = distance2.new_tensor(1.)
+        else:
+            sigma2 = torch.where((retained == 0).sum() * 2 >= retained.numel(),
+                                 0.01 * positive.median(), retained.median())
+    else:
+        sigma2 = distance2.new_tensor(sigma_feat).square()
+    scaled_distance = distance2 / sigma2.clamp_min(torch.finfo(distance2.dtype).tiny)
+    w_morph = (-0.5 * scaled_distance).exp()
+    w_nb = (w_spatial.to(w_morph) * w_morph).masked_fill(~keep, 0.)
+    values = torch.cat((w_nb.new_full((n, 1), self_weight), w_nb), dim=1)
+    values = values / values.sum(1, keepdim=True)
+    neighbors = torch.cat((rows[:, None], neighbors), dim=1)
+
+    def operator(columns, weight):
+        row = rows[:, None].expand_as(columns)
+        live = weight != 0
+        return torch.sparse_coo_tensor(
+            torch.stack((row[live], columns[live])), weight[live].to(features.dtype), (n, n),
+        ).coalesce()
+
+    # Compose all two-hop paths with COO coalescing to preserve value gradients.
+    kernel = operator(neighbors, values)
+    destinations = neighbors[neighbors].flatten(1)
+    two_hop = (values[..., None] * values[neighbors]).flatten(1)
+    return kernel, operator(destinations, two_hop)
+
+
 def _smooth(kernel: Tensor, values: Tensor) -> Tensor:
     return torch.mm(kernel.to(device=values.device, dtype=values.dtype), values)
 

@@ -10,6 +10,7 @@ import torch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from virtualst.eval.v4_metrics import corr, graph_ssim, physical_edges
 from virtualst.paradigm import BilateralMultiscaleGeneField, ProtectedFineToCoarseRoot
+from virtualst.paradigm import build_physical_bilateral_kernel
 from virtualst.paradigm.multiscale_bilateral_field import build_bilateral_morphology_kernel
 
 
@@ -24,6 +25,111 @@ def tearDownModule():
 
 
 class BilateralTests(unittest.TestCase):
+    def test_physical_bilateral_kernel_matches_radius_across_100um_and_200um_grids(self):
+        dtype = torch.float64
+        for spacing in (100, 200):
+            with self.subTest(spacing=spacing):
+                axis = torch.arange(0, 1601, spacing, dtype=dtype)
+                coords = torch.cartesian_prod(axis, axis)
+                right = coords[:, 0] >= 800
+                features = torch.stack((right * .75, coords[:, 1] / 1600), dim=1).to(dtype)
+                distances = torch.cdist(coords, coords)
+                cross_boundary = right[:, None] != right[None, :]
+                in_radius = distances <= 450
+                off_diagonal = distances > 0
+                interior = (coords == coords.new_tensor([400, 800])).all(dim=1)
+
+                def evaluate(device):
+                    x = features.to(device).detach().requires_grad_()
+                    operators = build_physical_bilateral_kernel(coords, x)
+                    for operator in operators:
+                        self.assertEqual(operator.layout, torch.sparse_coo)
+                        self.assertEqual(operator.device, x.device)
+                        self.assertEqual(operator.dtype, dtype)
+                        self.assertTrue(operator.is_coalesced())
+                    gradients = tuple(
+                        torch.autograd.grad(operator.values().square().sum(), x, retain_graph=index == 0)[0]
+                        for index, operator in enumerate(operators)
+                    )
+                    for gradient in gradients:
+                        self.assertTrue(gradient.isfinite().all())
+                        self.assertGreater(gradient.abs().max().item(), 0.)
+                    return tuple(operator.to_dense().detach().cpu() for operator in operators), gradients
+
+                (k1, k2), gradients = evaluate("cpu")
+                self.assertEqual(int((k1[interior] > 0).sum()) - 1, 18)
+                self.assertFalse(k1[~in_radius].any())
+                boundary = (cross_boundary & (k1 > 0)).any(dim=1)
+                self.assertTrue(boundary.any())
+                leakage = k1.masked_fill(~cross_boundary, 0.).sum(1)
+                within = k1.masked_fill(cross_boundary | ~off_diagonal, 0.).sum(1)
+                self.assertTrue((leakage[boundary] < .05 * within[boundary]).all())
+                torch.testing.assert_close(k2, k1 @ k1, atol=1e-12, rtol=0)
+
+                shifted = build_physical_bilateral_kernel(coords, features + features.new_tensor([8., -4.]))
+                for dense, translated in zip((k1, k2), shifted):
+                    torch.testing.assert_close(dense, translated.to_dense(), atol=1e-12, rtol=0)
+                    torch.testing.assert_close(dense.sum(1), torch.ones_like(coords[:, 0]), atol=1e-12, rtol=0)
+
+                # Remove the neighbor cap's effect to check the full radial support.
+                flat = torch.zeros_like(features)
+                radial, _ = build_physical_bilateral_kernel(coords, flat, max_k=68)
+                radial = radial.to_dense()
+                self.assertTrue(torch.equal(radial > 0, in_radius))
+                self.assertAlmostEqual(distances[interior][radial[interior] > 0].max().item(), 200 * 5**.5)
+                expected = (-.5 * (distances[interior] / 250).square()).exp() * in_radius[interior]
+                torch.testing.assert_close(radial[interior], expected / expected.sum(), atol=1e-12, rtol=0)
+
+                if torch.cuda.is_available():
+                    cuda_operators, cuda_gradients = evaluate("cuda:0")
+                    for actual, expected in zip((*cuda_operators, *cuda_gradients), (k1, k2, *gradients)):
+                        torch.testing.assert_close(actual.cpu(), expected, atol=1e-12, rtol=0)
+
+    def test_physical_bilateral_kernel_falls_back_only_for_isolated_rows(self):
+        coords = torch.tensor([[0.], [100.], [200.], [700.]])
+        kernel, kernel2 = build_physical_bilateral_kernel(coords, torch.zeros_like(coords), max_radius=100, min_k=2)
+        dense = kernel.to_dense()
+        expected_support = torch.tensor([
+            [True, True, False, False],
+            [True, True, True, False],
+            [False, True, True, False],
+            [False, True, True, True],
+        ])
+        self.assertTrue(torch.equal(dense > 0, expected_support))
+        for operator in (kernel, kernel2):
+            torch.testing.assert_close(operator.to_dense().sum(1), torch.ones(4), atol=1e-6, rtol=0)
+        for points, kwargs in ((coords, {"max_k": 0}), (coords[:1], {})):
+            for operator in build_physical_bilateral_kernel(points, torch.zeros_like(points), **kwargs):
+                self.assertTrue(torch.equal(operator.to_dense(), torch.eye(len(points))))
+
+    def test_physical_bilateral_kernel_rescales_outside_physical_spacing_range(self):
+        coords = torch.arange(7, dtype=torch.float64)[:, None]
+        expected = (-.5 * ((coords[:, 0] - 3) / 1.25).square()).exp()
+        expected[[0, 6]] = 0.
+        for spacing in (1., 1000.):
+            with self.subTest(spacing=spacing):
+                kernel, _ = build_physical_bilateral_kernel(coords * spacing, torch.zeros_like(coords))
+                torch.testing.assert_close(kernel.to_dense()[3], expected / expected.sum(), atol=1e-12, rtol=0)
+
+    def test_physical_bilateral_kernel_excludes_self_among_tied_neighbors(self):
+        coords = torch.tensor([[0.], [0.], [0.], [0.], [100.]], dtype=torch.float64)
+        kernel, _ = build_physical_bilateral_kernel(coords, torch.zeros_like(coords), max_k=2, max_radius=0)
+        dense = kernel.to_dense()
+        torch.testing.assert_close(dense.diagonal()[:4], coords.new_full((4,), 1 / 3), atol=1e-12, rtol=0)
+        self.assertTrue(torch.equal((dense[:4] > 0).sum(1), torch.full((4,), 3)))
+        self.assertFalse(dense[:4, 4].any())
+
+    def test_physical_bilateral_kernel_rejects_invalid_inputs(self):
+        coords = torch.tensor([[0.], [100.]])
+        for kwargs in ({"max_k": -1}, {"min_k": -1}, {"max_radius": -1.}, {"sigma_phys": 0.},
+                       {"sigma_feat": 0.}, {"self_weight": float("inf")}):
+            with self.subTest(kwargs=kwargs), self.assertRaises(ValueError):
+                build_physical_bilateral_kernel(coords, coords, **kwargs)
+        for points, features in ((coords * float("nan"), coords), (coords, coords.long()),
+                                 (coords, coords * float("inf")), (coords[:0], coords[:0])):
+            with self.assertRaises(ValueError):
+                build_physical_bilateral_kernel(points, features)
+
     def test_donor_weights_equalize_uneven_spot_counts(self):
         pattern = torch.tensor([-1., 1.], dtype=torch.float64)
 

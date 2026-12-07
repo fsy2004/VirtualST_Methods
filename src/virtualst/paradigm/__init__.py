@@ -20,7 +20,11 @@ from .alpha_balanced_field import (
     prior_child_area_from_logits,
     solve_balanced_prices_packed,
 )
-from .multiscale_bilateral_field import BilateralMultiscaleGeneField, ProtectedFineToCoarseRoot
+from .multiscale_bilateral_field import (
+    BilateralMultiscaleGeneField,
+    ProtectedFineToCoarseRoot,
+    build_physical_bilateral_kernel,
+)
 
 __all__ = [
     "observation_and_geometry",
@@ -32,6 +36,7 @@ __all__ = [
     "ResidualGeneQueryScorer",
     "BilateralMultiscaleGeneField",
     "ProtectedFineToCoarseRoot",
+    "build_physical_bilateral_kernel",
     "budget_kl_penalty",
     "calibrate_allocation_hyperparams",
     "calibrate_allocation_temperature",

@@ -1,11 +1,9 @@
 """End-to-end contracts for the cloud runner and the persisted result schema."""
-import ast
 import importlib.util
 import json
 import math
 import os
 from pathlib import Path
-import py_compile
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
@@ -45,15 +43,28 @@ class SourceChecks(unittest.TestCase):
         with patch.object(runner, "np", np, create=True):
             np.testing.assert_array_equal(runner.knn(grid, 6), expected)
 
+    @unittest.skipIf("numpy" in MISSING, "NumPy required for spatial block scoring")
+    def test_parent_scores_pool_observations_within_each_block(self):
+        import numpy as np
+
+        with patch.object(runner, "np", np, create=True):
+            accumulator = runner.ParentScores(3)
+            accumulator.add("Within_PCC", np.array([[.1, .8], [.4, .6], [.9, .2]]),
+                            np.array([[True, False], [True, True], [True, False]]), np.array([0, 0, 1]))
+            accumulator.add("Within_PCC", np.array([[.3, .9]]), np.array([[True, False]]), np.array([1]))
+            self.assertAlmostEqual(accumulator.block_summary(0)["Within_PCC"], 1.1 / 3)
+            self.assertAlmostEqual(accumulator.block_summary(1)["Within_PCC"], .6)
+            self.assertIsNone(accumulator.block_summary(2)["Within_PCC"])
+            self.assertEqual(accumulator.weights["Within_PCC"], 5)
+
     def test_compile_without_repository_artifacts(self):
         files = (SCRIPT, Path(__file__))
-        with TemporaryDirectory() as tmp:
-            for file in files:
-                with self.subTest(file=file.name):
-                    ast.parse(file.read_text(encoding="utf-8"), filename=str(file))
-                    py_compile.compile(str(file), cfile=str(Path(tmp) / (file.stem + ".pyc")), doraise=True)
-                    for line in file.read_text(encoding="utf-8").splitlines():
-                        self.assertEqual(line, line.rstrip())
+        for file in files:
+            with self.subTest(file=file.name):
+                source = file.read_text(encoding="utf-8")
+                compile(source, str(file), "exec")
+                for line in source.splitlines():
+                    self.assertEqual(line, line.rstrip())
         if (REPO / ".git").exists():
             proc = subprocess.run(["git", "diff", "--check", "--", *map(str, files)], cwd=REPO,
                                   capture_output=True, text=True)
@@ -84,6 +95,34 @@ class SourceChecks(unittest.TestCase):
             self.assertNotIn("Traceback", proc.stderr)
             self.assertTrue((output / "REPORT.md").is_file())
             self.assertEqual(load_report(output / "benchmark.json")["stages"], {})
+
+    @unittest.skipIf(any(dep in MISSING for dep in ("numpy", "scipy")), "NumPy and SciPy required")
+    def test_paired_comparison_and_report(self):
+        pairs = {}
+        for n, delta in enumerate((1., 2., -3., 4., float("nan"))):
+            pairs[str(n)] = {runner.SPOT_FIELD: {"total_mse": 10 + delta, "ARI": .5, "NMI": None},
+                             "DualFM_Ridge": {"total_mse": 10., "ARI": .5, "NMI": .6}}
+        pairs["missing"] = {"DualFM_Ridge": {"total_mse": 11.}}
+        stats = runner.paired_comparison(pairs, runner.SPOT_FIELD, "DualFM_Ridge",
+                                         ("total_mse", "ARI", "NMI"), {"total_mse"}, 17, 200)
+        row = stats["total_mse"]
+        self.assertEqual((row["mean_delta"], row["wins"], row["ties"], row["losses"], row["n"]),
+                         (1., 1, 0, 3, 4))
+        self.assertLessEqual(row["ci95"][0], row["mean_delta"])
+        self.assertGreaterEqual(row["ci95"][1], row["mean_delta"])
+        self.assertEqual(row["p_value"], .625)
+        self.assertEqual((stats["ARI"]["ties"], stats["ARI"]["ci95"], stats["ARI"]["p_value"]), (5, [0., 0.], None))
+        self.assertEqual((stats["NMI"]["n"], stats["NMI"]["ci95"], stats["NMI"]["p_value"]), (0, None, None))
+        reversed_order = dict(reversed(list(pairs.items())))
+        self.assertEqual(stats, runner.paired_comparison(reversed_order, runner.SPOT_FIELD, "DualFM_Ridge",
+                         ("total_mse", "ARI", "NMI"), {"total_mse"}, 17, 200))
+        rendered = runner.render_report({"status": "complete", "elapsed_s": 0.,
+            "provenance": {"commit": "fixture", "seed": 17, "synthetic": True}, "preflight": {"issues": []},
+            "stages": {"spot_pareto": {"elapsed_s": 0., "cohorts": {"P08": {
+                "donors": 5, "macro": {}, "same_split_archive": {}, "pareto_front": [],
+                "paired_stats": {"DualFM_Ridge": stats}}}}}})
+        self.assertIn("| Baseline | Metric | Mean Δ | 95% CI | Wilcoxon p | Wins/N | Ties | Losses |", rendered)
+        self.assertIn("| 0.625 | 1/4 | 0 | 3 |", rendered)
 
 
 @unittest.skipIf(MISSING, "Missing runner dependencies: " + ", ".join(MISSING))
@@ -180,7 +219,7 @@ class RunnerChecks(unittest.TestCase):
             torch.testing.assert_close((source * weights).sum(0) / weights.sum(), source.new_zeros(5), atol=1e-6, rtol=0)
             torch.testing.assert_close((source.square() * weights).sum(0) / weights.sum(), source.new_ones(5))
 
-    def test_full_width_dual_and_frequency_decomposition(self):
+    def test_full_width_rkhs_matches_dense_gram_and_exactly_nests_dualfm_ridge(self):
         np, torch = runner.np, runner.torch
         rng = torch.Generator().manual_seed(2026)
         width = runner.FEATURE_CHUNK + 3
@@ -192,29 +231,75 @@ class RunnerChecks(unittest.TestCase):
         means = runner.spot_feature_means([*fit, q], optical, "cpu")
         data = runner.source_graphs(fit, [q], optical, means)
         y = {s.name: torch.rand(3, 2, generator=rng) for s in fit}
-        within, low, high = runner.frequency_targets(fit, y, data)
-        for s in fit:
-            torch.testing.assert_close(low[s.name] + high[s.name], within[s.name])
-        for component, target in (("within", within), ("low", low), ("high", high)):
+        within = runner.within_targets(fit, y)
+        weights = [(mass / 3) ** .5 for mass in (.25, .25, .5)]
+        rhs = torch.cat([within[s.name].double() * w for s, w in zip(fit, weights)])
+        grams, crosses = {}, {}
+        for component in ("within", "low", "high"):
             rows = {s.name: torch.cat([z for _, z in data.blocks(s.name, component)], dim=1)
                     for s in (*fit, q)}
-            weights = [(mass / 3) ** .5 for mass in (.25, .25, .5)]
             weighted_x = torch.cat([(rows[s.name] * w).half().double() for s, w in zip(fit, weights)])
-            rhs = torch.cat([target[s.name].double() * w for s, w in zip(fit, weights)])
-            gram = weighted_x @ weighted_x.T / width
-            cross = rows[q.name].half().double() @ weighted_x.T / width
-            for alpha, predicted in runner.spot_dual_path(fit, [q], data, target, component, (.01, .1)).items():
-                expected = cross @ torch.linalg.solve(gram + alpha * torch.eye(len(gram), dtype=gram.dtype), rhs)
-                torch.testing.assert_close(predicted[q.name].double(), expected, atol=1e-6, rtol=1e-5)
+            grams[component] = weighted_x @ weighted_x.T / width
+            crosses[component] = rows[q.name].half().double() @ weighted_x.T / width
+        ridge_key = (.01, 0., 0.)
+        settings = (ridge_key, (.1, 0., 0.), (.01, .5, .5), (.1, 1., .5))
+        with patch.object(runner, "channel_average_gram", wraps=runner.channel_average_gram) as gram_fn:
+            path, _ = runner.multiscale_path(fit, [q], data, within, settings)
+        self.assertEqual(gram_fn.call_count, 6)  # Three train Grams and three query Grams.
+        for alpha, low, high in settings:
+            gram = grams["within"] + low * grams["low"] + high * grams["high"]
+            cross = crosses["within"] + low * crosses["low"] + high * crosses["high"]
+            expected = cross @ torch.linalg.solve(gram + alpha * torch.eye(len(gram), dtype=gram.dtype), rhs)
+            torch.testing.assert_close(path[alpha, low, high][q.name].double(), expected, atol=1e-6, rtol=0)
+        ridge, _ = runner.multiscale_path(fit, [q], data, within, (ridge_key,))
+        mean, shifts = runner.spot_level_path(fit, [q], means, y, (.01,))
+        level = mean + shifts[.01][q.name]
+        torch.testing.assert_close(level + ridge[ridge_key][q.name], level + path[ridge_key][q.name],
+                                   atol=1e-6, rtol=0)
+
+    def test_e3_matched_46080_width_and_descriptor_control(self):
+        np, torch = runner.np, runner.torch
+        rng = torch.Generator().manual_seed(41)
+        coords = np.array([[0., 0.], [0., 100.], [100., 0.], [100., 100.]])
+        fit = [SimpleNamespace(name=n, patient=n, physical=coords) for n in ("a", "b")]
+        q = SimpleNamespace(name="q", patient="q", physical=coords)
+        optical = {s.name: (torch.randn(4, 46080, generator=rng).half(),
+                            torch.randn(4, 5, generator=rng).numpy()) for s in (*fit, q)}
+        means = runner.spot_feature_means([*fit, q], optical, "cpu")
+        data = runner.source_graphs(fit, [q], optical, means)
+        descriptor = torch.randn(9, 3, generator=rng)
+        seen = np.arange(len(descriptor)) % 2 == 0
+        targets = {s.name: torch.rand(4, int(seen.sum()), generator=rng) for s in fit}
+        linear, field = (.01, 0., 0.), (.01, .5, .5)
+        with (patch.object(runner, "spot_pca", side_effect=AssertionError("PCA used by E3 RKHS")),
+              patch.object(runner, "rkhs_rows", wraps=runner.rkhs_rows) as packing):
+            mean, programs, projection, _ = runner.e3_rkhs_paths(fit, [q], data, targets, descriptor[seen], (linear, field))
+        self.assertEqual(len(data.scale), 46080)
+        self.assertEqual([call.args[2] for call in packing.call_args_list], ["within", "low", "high"] * 2)
+        for call in packing.call_args_list:
+            self.assertIs(call.args[1], data)
+        centered = {n: y @ projection.T for n, y in runner.within_targets(fit, targets).items()}
+        ridge, _ = runner.multiscale_path(fit, [q], data, centered, (linear,))
+        torch.testing.assert_close(programs[linear][q.name], ridge[linear][q.name], atol=0, rtol=0)
+        shuffled, permutation = runner.shuffled_e3_descriptors(descriptor, seen, seed=42)
+        self.assertCountEqual(permutation, np.flatnonzero(~seen))
+        self.assertNotEqual(permutation, np.flatnonzero(~seen).tolist())
+        self.assertEqual(permutation, runner.shuffled_e3_descriptors(descriptor, seen, seed=42)[1])
+        torch.testing.assert_close(shuffled[seen], descriptor[seen], atol=0, rtol=0)
+        torch.testing.assert_close(shuffled[~seen], descriptor[permutation], atol=0, rtol=0)
+        original = runner.query_e3_program(programs[field][q.name], mean, descriptor)
+        control = runner.query_e3_program(programs[field][q.name], mean, shuffled)
+        torch.testing.assert_close(control[:, seen], original[:, seen], atol=0, rtol=0)
+        torch.testing.assert_close(control[:, ~seen], original[:, permutation], atol=1e-6, rtol=0)
 
     def test_e3_readout_is_invariant_across_gene_block_boundary(self):
         torch = runner.torch
         rng = torch.Generator().manual_seed(2026)
-        low, high = (torch.randn(12, 7, generator=rng) for _ in range(2))
+        within = torch.randn(12, 7, generator=rng)
         bias = torch.randn(7, generator=rng)
         descriptor = torch.randn(113, 7, generator=rng)
-        pred = runner.query_e3_bilateral(low, high, bias, descriptor[:63])
-        expanded = runner.query_e3_bilateral(low, high, bias, descriptor)
+        pred = runner.query_e3_program(within, bias, descriptor[:63])
+        expanded = runner.query_e3_program(within, bias, descriptor)
         torch.testing.assert_close(pred, expanded[:, :63], atol=0, rtol=0)
 
     def test_highres_full_width_and_allocation_calibration_match_prediction(self):
@@ -355,7 +440,11 @@ class RunnerChecks(unittest.TestCase):
             for row in pareto["cohorts"].values():
                 self.assertTrue(row["pareto_front"])
                 self.assertEqual(set(row["macro"]), {"DualFM_Ridge", "DualFM_RidgeSmooth", "DualFM_MLP",
-                                                     "Paradigm_v2.3_Bilateral"})
+                                                     "Paradigm_v2.4_MultiScaleRKHS"})
+                self.assertEqual(set(row["paired_stats"]), {"DualFM_Ridge", "DualFM_RidgeSmooth", "DualFM_MLP"})
+                for comparison in row["paired_stats"].values():
+                    self.assertEqual(set(comparison), set(runner.SPOT_PAIRED_METRICS))
+                    self.assertEqual(comparison["total_mse"]["n"], row["donors"])
                 for values in row["macro"].values():
                     self.numeric(values, ["total_mse", "top250_hvg_pcc", "graph_ssim", "SVR", "BGR",
                                           "signed_edge_r", "ARI", "NMI"])
@@ -363,20 +452,29 @@ class RunnerChecks(unittest.TestCase):
                 self.assertTrue(set(row["fit_patients"]).isdisjoint(row["query_patients"]))
                 for key in ("ridge_penalty", "level_ridge_penalty"):
                     self.assertIn(row["selected"]["DualFM_Ridge"][key], runner.SMOKE_DUAL_GRID)
-                self.assertEqual(len(row["inner_cv"][runner.SPOT_FIELD]), 48)
-                self.numeric(row["selected"]["Paradigm_v2.3_Bilateral"], ["ridge_low", "ridge_high"])
+                self.assertEqual(len(row["inner_cv"][runner.SPOT_FIELD]), 12)
+                field = row["selected"]["Paradigm_v2.4_MultiScaleRKHS"]
+                self.numeric(field, ["alpha", "beta_low", "beta_high", "shift_retention"])
+                self.assertTrue(field["eligible"])
 
             e3 = report["stages"]["e3_cross_organ"]
             self.assertTrue(set(e3["seen_genes"]).isdisjoint(e3["held_genes"]))
             self.assertEqual(len(e3["held_genes"]), round(.3 * len(e3["panel"])))
             self.assertEqual(set(e3["cohorts"]), set(runner.COHORTS))
+            self.assertCountEqual([e3["panel"][i] for i in e3["descriptor_control"]["source_panel_indices"]],
+                                  e3["held_genes"])
             for row in e3["partitions"].values():
+                self.assertEqual(len(row["inner_cv"][runner.E3_FIELD]), 4)
+                self.assertEqual(len(row["inner_cv"][runner.E3_LINEAR]), 2)
+                for arm in (runner.E3_FIELD, runner.E3_LINEAR):
+                    self.assertEqual(row["selected"][arm]["descriptor_ridge"], 2.)
+                self.assertEqual(row["sampling"]["arm"], runner.E3_FIELD)
                 self.assertGreater(row["sampling"]["informative_population"], 0)
                 self.assertGreater(row["sampling"]["uniform_estimator_variance"], 0)
                 self.assertLessEqual(row["sampling"]["informative_estimator_variance"],
                                      row["sampling"]["uniform_estimator_variance"])
                 for cohort in row["cohorts"].values():
-                    self.assertEqual(cohort["invariants"]["arm"], "Paradigm_v2.3_BilateralE3")
+                    self.assertEqual(cohort["invariants"]["arm"], "Paradigm_v2.4_MultiScaleE3")
                     self.assertEqual(cohort["invariants"]["e3_insertion_max_delta"], 0.0)
                     for key in ("cross_ratio_max_delta", "probe_cross_ratio_max_delta", "depth_cross_ratio_max_delta"):
                         self.assertLess(cohort["invariants"][key], 1e-12)
@@ -387,7 +485,13 @@ class RunnerChecks(unittest.TestCase):
                 self.assertEqual(set(conditions), {"native", "shifted"})
                 for group in conditions.values():
                     self.assertEqual(set(group["macro"]), {"LinearRidgeGenePrior", "Alpha_v1_Bilinear",
-                                                            "Alpha_v1_Nonlinear", "Paradigm_v2.3_BilateralE3"})
+                                                             "Alpha_v1_Nonlinear", "Paradigm_v2.4_MultiScaleE3",
+                                                             "ShuffledDescriptor_Control"})
+                    self.assertEqual(set(group["paired_stats"]), {"LinearRidgeGenePrior", "Alpha_v1_Nonlinear",
+                                                                  "ShuffledDescriptor_Control"})
+                    for comparison in group["paired_stats"].values():
+                        self.assertEqual(set(comparison), set(runner.E3_PAIRED_METRICS))
+                        self.assertEqual(comparison["total_mse"]["n"], group["donors"])
                     for values in group["macro"].values():
                         self.numeric(values, ["total_mse", "top250_hvg_pcc", "graph_ssim"])
 
@@ -413,14 +517,24 @@ class RunnerChecks(unittest.TestCase):
                     comparisons = {"Alpha_v1"} if name in runner.XENIUM else {"Alpha_v1_FixedBudget"}
                     self.assertEqual(set(group["scores"]), comparisons | {"Alpha_v2.3_Unified", "Uniform_Split",
                                                                           "DirectChildMLP", "UnbalancedDirectSoftmax"})
+                    self.assertEqual(set(group["paired_stats"]), comparisons | {"DirectChildMLP", "UnbalancedDirectSoftmax"})
+                    self.assertEqual(group["scored_parents"],
+                                     sum(block["scored_parents"] for block in group["spatial_blocks"].values()))
+                    for baseline, comparison in group["paired_stats"].items():
+                        blocks = {key: block["scores"] for key, block in group["spatial_blocks"].items()}
+                        expected = runner.paired_comparison(blocks, runner.ALLOCATION_FIELD, baseline,
+                                                            runner.HIGHRES_PAIRED_METRICS, {"Multinomial_NLL"},
+                                                            report["provenance"]["seed"], 200)
+                        self.assertEqual(comparison, expected)
                     for values in group["scores"].values():
                         self.numeric(values, ["Within_PCC", "Polarity", "Multinomial_NLL", "Graph_SSIM",
                                               "SVR", "Parent_MSE", "Parent_PCC", "Max_Conservation_Err"])
                         self.assertLess(values["Max_Conservation_Err"], 1e-5)
             rendered = (output / "REPORT.md").read_text(encoding="utf-8")
-            for marker in ("# Paradigm v2.3", "Assumptions & Choices", "spot_pareto", "e3_cross_organ",
+            for marker in ("# Paradigm v2.4", "Assumptions & Choices", "spot_pareto", "e3_cross_organ",
                            "highres_p1", "Regime_A", "Regime_B", "Max_Conservation_Err", "registration audit",
-                           "Temperature", "Row relaxation"):
+                           "Temperature", "Row relaxation", "Inner source-donor selections", "Wilcoxon p",
+                           "4×4 parent-lattice blocks"):
                 self.assertIn(marker, rendered)
             self.assertFalse(list(output.glob("*.tmp")))
 

@@ -191,6 +191,144 @@ class ParadigmV22Tests(unittest.TestCase):
             self.assertTrue(parameter.grad.isfinite().all())
             self.assertGreater(parameter.grad.abs().sum().item(), 0)
 
+    def test_nonlinear_budget_head_initializes_to_area_and_learns(self):
+        legacy = BalancedAllocationField(2, 2, 2, learn_budgets=True)
+        self.assertIsInstance(legacy.budget_head, nn.Linear)
+        self.assertIsNone(legacy.budget_head.bias)
+        field = BalancedAllocationField(2, 2, 2, learn_budgets=True, hidden_dim=64).double()
+        head = field.budget_head
+        self.assertEqual(tuple(type(layer) for layer in head), (nn.Linear, nn.LayerNorm, nn.GELU, nn.Linear))
+        self.assertEqual(head[0].out_features, 64)
+        self.assertEqual(head[-1].weight.count_nonzero().item(), 0)
+        self.assertEqual(head[-1].bias.count_nonzero().item(), 0)
+        leading = head(self.draw(2, 3, 4, 2))
+        self.assertEqual(leading.shape, (2, 3, 4, 1))
+        self.assertEqual(leading.count_nonzero().item(), 0)
+
+        children, genes = self.draw(1, 3, 2), self.draw(4, 2)
+        allocation = field(self.mass, children, self.area, genes, self.anchors, self.support)
+        anchor_budget = allocation[..., self.anchors].sum(-1)
+        expected = self.area / self.area.sum(1, keepdim=True)
+        expected = expected * self.mass[..., self.anchors].sum(-1, keepdim=True)
+        torch.testing.assert_close(anchor_budget, expected, atol=1e-12, rtol=0)
+        anchor_budget[0, 0].backward()
+        self.assertTrue(all(p.grad is not None and p.grad.isfinite().all() for p in head.parameters()))
+        self.assertGreater(head[-1].weight.grad.abs().sum().item(), 0)
+
+    def test_seen_residual_learns_and_leaves_fifty_unseen_genes_isolated(self):
+        field = BalancedAllocationField(2, 2, 2, hidden_dim=64, seen_genes=8).double()
+        children, genes = self.draw(1, 3, 2), self.draw(8, 2)
+        anchors = torch.arange(8) % 2 == 0
+        masses = self.draw(1, 8).exp()
+        query = torch.arange(8)
+        mapping = query.roll(3)
+        prior = self.draw(1, 3, 8)
+        head = field.seen_residual_head
+        self.assertEqual(tuple(type(layer) for layer in head), (nn.Linear, nn.LayerNorm, nn.GELU, nn.Linear))
+        self.assertEqual(head[-1].weight.count_nonzero().item(), 0)
+        self.assertEqual(head[-1].bias.count_nonzero().item(), 0)
+        linear = BalancedAllocationField(2, 2, 2, seen_genes=8).seen_residual_head
+        self.assertIsInstance(linear, nn.Linear)
+        self.assertEqual(linear.weight.count_nonzero().item(), 0)
+        self.assertEqual(linear.bias.count_nonzero().item(), 0)
+        zero_residual = field.compute_raw_logits(children, genes, anchors, prior, torch.full_like(query, -1))
+        self.assertTrue(torch.equal(field.compute_raw_logits(children, genes, anchors, prior), zero_residual))
+
+        opts = dict(local_prior_logits=prior, seen_gene_index=mapping)
+        base = field(masses, children, self.area, genes, anchors, self.support, **opts)
+        (base[..., anchors] * self.draw(1, 3, 4)).sum().backward()
+        self.assertGreater(head[-1].weight.grad.abs().sum().item(), 0)
+        with torch.no_grad():
+            head[-1].weight.copy_(.2 * self.draw(8, 64))
+
+        default = field.compute_raw_logits(children, genes, anchors, prior)
+        explicit = field.compute_raw_logits(children, genes, anchors, prior, query)
+        self.assertTrue(torch.equal(default, explicit))
+        extended_genes = torch.cat((genes, self.draw(50, 2)))
+        extended_masses = torch.cat((masses, self.draw(1, 50).exp()), dim=1)
+        extended_anchors = torch.cat((anchors, torch.zeros(50, dtype=torch.bool)))
+        extended_mapping = torch.cat((mapping, torch.full((50,), -1)))
+        extended_prior = torch.cat((prior, self.draw(1, 3, 50)), dim=-1)
+        raw = field.compute_raw_logits(children, extended_genes, extended_anchors, extended_prior, extended_mapping)
+        descriptor_only = field.compute_raw_logits(children, extended_genes, extended_anchors, extended_prior)
+        self.assertTrue(torch.equal(raw[..., 8:], descriptor_only[..., 8:]))
+        self.assertGreater((raw[..., :8] - descriptor_only[..., :8]).abs().max().item(), 0)
+
+        for gamma in (0., .25, .5, 1.):
+            with self.subTest(gamma=gamma):
+                opts = dict(return_prices=True, row_relaxation=gamma, temperature=.8)
+                base, prices = field(
+                    masses, children, self.area, genes, anchors, self.support,
+                    local_prior_logits=prior, seen_gene_index=mapping, **opts,
+                )
+                extended, extended_prices = field(
+                    extended_masses, children, self.area, extended_genes, extended_anchors, self.support,
+                    local_prior_logits=extended_prior, seen_gene_index=extended_mapping, **opts,
+                )
+                self.assertTrue(torch.equal(prices.view(torch.int64), extended_prices.view(torch.int64)))
+                self.assertTrue(torch.equal(base.contiguous().view(torch.int64),
+                                            extended[..., :8].contiguous().view(torch.int64)))
+                packed, packed_prices = field.forward_packed(
+                    extended_masses, children[0], self.area[0], extended_genes, extended_anchors, self.support,
+                    torch.zeros(3, dtype=torch.long), local_prior_logits=extended_prior[0],
+                    seen_gene_index=extended_mapping, **opts,
+                )
+                self.assertTrue(torch.equal(extended[0], packed))
+                self.assertTrue(torch.equal(extended_prices[0], packed_prices))
+
+    @torch.no_grad()
+    def test_temperature_scales_density_and_matches_calibration_nll(self):
+        field = self.local_logit_field()
+        field.budget_head = nn.Linear(2, 1, bias=False, dtype=torch.float64)
+        field.budget_head.weight.copy_(self.raw.new_tensor([[4., -3.]]))
+        children = self.raw.new_tensor([[[2., 0.], [0., 0.], [-2., 0.]]])
+        area = self.raw.new_tensor([[20., 0.5, 0.125]])
+        genes = self.draw(4, 2)
+        counts = self.raw.new_tensor([[[4., 6., 8., 4.], [4., 6., 8., 4.], [4., 6., 8., 4.]]])
+        mass = counts.sum(1)
+        raw = field.compute_raw_logits(children, genes, self.anchors, self.raw)
+        effective_area = area * field.budget_head(children).squeeze(-1).exp()
+        self.assertGreater((effective_area.max() / effective_area.min()).item(), 1e9)
+        uniform = (mass[:, None] / children.size(1)).expand_as(counts)
+        for t in (0., .25, .8, 1.):
+            for gamma in (0., .25, .5, 1.):
+                with self.subTest(temperature=t, relaxation=gamma):
+                    predicted, prices = field(
+                        mass, children, area, genes, self.anchors, self.support, local_prior_logits=self.raw,
+                        temperature=t, row_relaxation=gamma, return_prices=True,
+                    )
+                    if t == 0.:
+                        self.assertLess((predicted - uniform).abs().max().item(), 1e-13)
+                        self.assertEqual(prices.count_nonzero().item(), 0)
+                    probabilities = predicted / mass[:, None]
+                    multinomial = torch.distributions.Multinomial(probs=probabilities.mT, validate_args=False)
+                    expected_nll = -multinomial.log_prob(counts.mT).sum(1).mean().item()
+                    _, _, nll = calibrate_allocation_hyperparams(
+                        counts, mass, raw, effective_area, self.anchors, temp_grid=(t,), relaxation_grid=(gamma,),
+                    )
+                    self.assertLess(abs(nll - expected_nll), 1e-12)
+        t, gamma, nll = calibrate_allocation_hyperparams(counts, mass, raw, effective_area, self.anchors)
+        self.assertEqual((t, gamma), (0., 0.))
+        _, legacy_nll = calibrate_allocation_temperature(counts, mass, raw, effective_area, self.anchors, grid=(0.,))
+        self.assertGreater(legacy_nll, nll)
+        self.assertEqual((0., 1., legacy_nll), calibrate_allocation_hyperparams(
+            counts, mass, raw, effective_area, self.anchors, (0.,), (1.,), scale_area_with_temp=False,
+        ))
+
+    def test_calibration_zero_temperature_uniform_over_active_children(self):
+        counts = self.raw.new_tensor([[[7., 4.], [0., 0.], [7., 4.]], [[0., 0.], [12., 8.], [0., 0.]]])
+        area = self.raw.new_tensor([[100., 0., 1.], [0., 8., 0.]])
+        raw = self.draw(2, 3, 2)
+        anchors = torch.ones(2, dtype=torch.bool)
+        uniform = torch.distributions.Multinomial(probs=area.new_tensor([.5, .5]), validate_args=False)
+        expected = -uniform.log_prob(counts[0, [0, 2]].T).sum().item() / 2
+        for mask in (area > 0, area[..., None] > 0):
+            t, gamma, nll = calibrate_allocation_hyperparams(
+                counts, counts.sum(1), raw, area, anchors, active_mask=mask,
+            )
+            self.assertEqual((t, gamma), (0., 0.))
+            self.assertLess(abs(nll - expected), 1e-12)
+
     def test_calibration_selects_relaxed_and_hard_density(self):
         anchor_mask = torch.tensor([True, True])
         counts = self.raw.new_tensor([[[85., 70.], [15., 30.]]])

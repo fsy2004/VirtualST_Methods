@@ -1,4 +1,4 @@
-"""Run the frozen-input Paradigm v2.2 benchmark on AutoDL or a local fixture."""
+"""Run the frozen-input Paradigm v2.3 benchmark on AutoDL or a local fixture."""
 from __future__ import annotations
 
 import argparse
@@ -39,25 +39,31 @@ REFERENCES = ("S0_SingleFM_Midnight_Ridge", "S1_DualFM_MultiScale_Ridge", "S2_Pa
               "S3_Bilateral_UStat", "S4_TabPFN_InContext_Slope_BoundaryFix", "S5_PURE_Plus_M4_GraphSSIM_VREx_Refiner",
               "TRIPLEX_DualFM", "DeepSpot_DualFM", "PaperMIST_MSE_PCC")
 RIDGE_GRID = (1., 10., 100., 1000.)
-BILATERAL_GRID = (10., 100., 500.)
-SPOT_FIELD = "Paradigm_v2.2_Bilateral"
-E3_FIELD = "Paradigm_v2.2_BilateralE3"
-ALLOCATION_FIELD = "Alpha_v2.2_SemiRelaxed"
+DUAL_GRID = (1e-4, 1e-3, 1e-2, 1e-1)
+SMOKE_DUAL_GRID = (1e-3, 1e-2)
+FEATURE_CHUNK = 4096
+SPOT_FIELD = "Paradigm_v2.3_Bilateral"
+E3_FIELD = "Paradigm_v2.3_BilateralE3"
+ALLOCATION_FIELD = "Alpha_v2.3_Unified"
 TRAIN_RELAXATION = .25
 ASSUMPTIONS = {
     "Spot splits and score scale": "Job 2 seed 42, five patient folds and all-STNet external refit. "
         "Frozen ordered HVG250 and nested HVG50, native log1p(CP10k), score only measured genes "
         "and positive native libraries. Slide then donor macro. MSE and PCC columns follow Job 3A.",
     "Optical inputs": "Concatenate CLS, the mean of 16 spatial tokens and the cached token SD "
-        "for every spot view, layer and encoder (46,080 features). Use source-weighted scaling, seeded "
-        "source-only randomized PCA to at most 512 components when wider, and source-weighted component scaling. "
-        "The PCA solve uses CPU when the GPU lacks space for its dense source and thin workspaces. "
+        "for every spot view, layer and encoder (46,080 FP16 CPU features). Center within each slide "
+        "and scale by source donor-weighted within-slide SD floored at .01. Use centered Midnight terminal "
+        "CLS from the smallest FOV for the bilateral graph. The spot MLP and E3 controls use seeded "
+        "source-only randomized PCA up to 512 components with source-weighted component scaling. "
         "HD and Xenium concatenate cached terminal CLS and spatial token means and SDs for both encoders (2,816 features).",
-    "Spot fitting": "Patient-equal then section-equal then spot-equal weighting. Source-only "
-        "standardization and two source-donor inner folds. Tune ridge over 1, 10, 100 and 1,000. "
-        "Bilateral K has six neighbors. Tune each bilateral penalty over 10, 100 and 500, shift retention "
-        "over 0, .5 and 1, and detail gain over .5, 1 and 1.5. Both use the same donor-macro objective "
-        "of range-scaled MSE and deficits in PCC, graph SSIM and signed edge r. Smoke uses ridge 10.",
+    "Spot fitting": "Patient-equal then section-equal then spot-equal weights sum to one for dual ridge. "
+        "Use channel-averaged full-width Gram matrices (FP64 for slide means and FP32 from FP16 spot rows) "
+        "and two inner source-donor folds. A shared slide-level "
+        "ridge on H&E means uses donor-macro slide-mean MSE for selection. Fit the spot MLP on within-slide "
+        "targets and add the shared level estimate. Bilateral K uses six neighbors plus self and fits K Y_within "
+        "and (I-K) Y_within independently. Tune dual penalties over .0001, .001, .01 and .1 (smoke .001 and .01), "
+        "shift retention over 0, .5 and 1, and detail gain over .5, 1, 1.5 and 2. Spot within-branch selection "
+        "uses donor-macro range-scaled MSE and deficits in PCC, graph SSIM and signed edge r.",
     "Spot metrics": "Job 3A 6-NN graph and source quantile range for SSIM and signed edge r. "
         "SVR is the predicted to observed within-section spatial variance ratio, summarized over "
         "variable genes. BGR is the predicted to observed boundary-gradient RMS ratio. "
@@ -68,9 +74,11 @@ ASSUMPTIONS = {
         "only. Held-slide evaluation also uses the measured seen-panel denominator. Independent "
         "donor-state atlas pseudobulk log1p(CP10k) and shared SVD coordinates. "
         "Meylan is atlas-guided transfer with independent ccRCC profiles. All arms share descriptors.",
-    "E3 calibration and shift": "Tune bilateral penalties by seen-gene donor-macro MSE in the same "
-        "inner split scheme and use the bilateral output directly. Descriptor ridge is 2. "
-        "Audit informative-table variance at null odds on source H&E-neighbor pairs. Shift multiplies "
+    "E3 calibration and shift": "Project seen-gene frequency targets and the donor-weighted global gene "
+        "mean with descriptor ridge 2. Tune both full-width bilateral penalties by seen-gene donor-macro MSE. "
+        "The PCA linear control retains ridge 10 and initializes the two allocation controls. "
+        "Audit informative-table variance at null odds on source H&E-neighbor pairs and test cross-ratios "
+        "on the first eight disjoint sibling pairs per query slide. Shift multiplies "
         "gene efficiencies and spot exposures over 20-fold and ten-fold ranges, then removes entries to at least 84% zeros.",
     "High-resolution support": "HD counts use contiguous 4x4 native 16 µm children. Oliveira "
         "16 µm targets sum complete 2x2 native 8 µm bins. Regime A learns allocation from "
@@ -79,16 +87,17 @@ ASSUMPTIONS = {
         "source partition. Fit a shared 64 µm parent root from H&E in both regimes.",
     "High-resolution fitting": "Top 32 source-variable genes on the reference atlas and source "
         "assay intersection. Select parent ridge over 1, 10, 100 and 1,000 by source-validation log1p count MSE "
-        "(smoke 10 and 100). Use AdamW at .003, clipped optical logits for the area prior, row relaxation .25 "
-        "during training and budget KL weight .01. Minimize pooled source-validation multinomial NLL over "
-        "temperature 0, .25, .5, .8 and 1 and relaxation 0, .25, .5 and 1 (smoke 0, .5 and 1 for both).",
+        "(smoke 10 and 100). Use AdamW at .003 with weight decay .01 for every learned arm. Use unit "
+        "child areas and training row relaxation .25. Only Regime A uses optical logits and budget KL weight .005. "
+        "Minimize pooled source-validation multinomial NLL over temperature 0, .25, .5, .75 and 1 and "
+        "relaxation 0, .25, .5 and 1 (smoke 0, .5 and 1 for both). Scale total logits and effective area together.",
     "High-resolution scoring": "All allocation arms share predicted parent mass. Within PCC, "
         "polarity, SSIM and SVR use within-parent gene fractions on positive native totals. "
         "Multinomial NLL uses fixed native margins. Parent MSE and PCC use log1p panel counts. "
         "Visium HD scores complete blocks, Xenium scores occupied 55 µm footprint children "
         "with native cells assigned by fixed-affine centroid. Report biopsy aliases explicitly.",
     "Training budgets": "Real spot MLP trains 30 epochs, the E3 nonlinear comparison trains 12 steps "
-        "with 16 spots from one sampled source slide per donor, and HD/Xenium allocation trains three complete source epochs. "
+        "with 16 spots from one sampled source slide per donor, and each HD/Xenium learned arm trains six source epochs. "
         "Synthetic runs use reduced feature widths, gene panels and optimization schedules.",
 }
 
@@ -116,7 +125,7 @@ def write_json(path, value):
 
 
 def imports():
-    global np, torch, ad, h5py, sparse, cKDTree, F, assay_io, metrics, pg, obs
+    global np, torch, ad, h5py, sparse, cKDTree, F, assay_io, metrics, pg, obs, slide_weights
     import anndata as ad
     import h5py
     import numpy as np
@@ -124,6 +133,7 @@ def imports():
     from scipy.spatial import cKDTree
     import torch
     from torch.nn import functional as F
+    from virtualst.baselines.dualfm_ridge import slide_weights
     from virtualst.data import dualfm_assays as assay_io
     from virtualst.eval import v4_metrics as metrics
     from virtualst import paradigm as pg
@@ -385,7 +395,7 @@ def preflight(args, stages):
     try:
         imports()
     except Exception as exc:
-        issues.append({"asset": "Paradigm v2.2 imports", "optional": False,
+        issues.append({"asset": "Paradigm v2.3 imports", "optional": False,
                        "error": f"{type(exc).__name__}: {exc}"})
         return report, state
     cuda = torch.cuda.is_available()
@@ -575,66 +585,209 @@ def ridge_predict(model, x):
 
 
 def knn(xy, k):
-    # Stable ties equal the archived spot metrics; the high-res path uses a lattice.
-    from virtualst.baselines.models import neighbors
-    return neighbors(np.asarray(xy, dtype=np.float64), k)
+    # Match the archived stable coordinate ties while bounding the distance workspace.
+    xy = np.asarray(xy, dtype=np.float64)
+    neighbors = np.empty((len(xy), min(k, max(0, len(xy) - 1))), dtype=np.intp)
+    for start in range(0, len(xy), 256):
+        diff = xy[start:start + 256, None] - xy[None]
+        distances = np.einsum("ijk,ijk->ij", diff, diff)
+        local = np.arange(len(diff))
+        distances[local, start + local] = np.inf
+        order = np.argsort(distances, axis=1, kind="stable")
+        neighbors[start:start + len(diff)] = order[:, :neighbors.shape[1]]
+    return neighbors
 
 
-def source_graphs(fit, queries, optical, device, max_pca_dim=512, *, seed=2026):
+def feature_slices(width):
+    for start in range(0, width, FEATURE_CHUNK):
+        yield slice(start, min(start + FEATURE_CHUNK, width))
+
+
+def spot_feature_means(slides, optical, device):
+    means = {}
+    for s in slides:
+        x = optical[s.name][0]
+        means[s.name] = torch.cat([x[:, cols].to(device, torch.float32).mean(0)
+                                   for cols in feature_slices(x.shape[1])])
+    return means
+
+
+@dataclass
+class DestainedSpots:
+    optical: dict
+    means: dict
+    scale: torch.Tensor
+    kernels: dict
+
+    def blocks(self, name, component):
+        x = self.optical[name][0]
+        for cols in feature_slices(x.shape[1]):
+            z = x[:, cols].to(self.scale, copy=True).sub_(self.means[name][cols]).div_(self.scale[cols])
+            if component != "within":
+                low = torch.sparse.mm(self.kernels[name], z)
+                z = low if component == "low" else z.sub_(low)
+            yield cols, z
+
+
+def source_graphs(fit, queries, optical, means):
     assert_disjoint((s.patient for s in fit), (s.patient for s in queries))
-    vectors = {s.name: optical[s.name][0] for s in (*fit, *queries)}
-    weights = row_weights(fit, vectors, device)
-    fit_weights = weights.split([len(vectors[s.name]) for s in fit])
-    width = vectors[fit[0].name].shape[1]
-    mean = weights.new_zeros(width)
-    for s, w in zip(fit, fit_weights):
-        mean.add_(vectors[s.name].to(mean).T.mv(w[:, 0]))
-    total = weights.sum()
-    mean.div_(total)
-    variance = torch.zeros_like(mean)
-    for s, w in zip(fit, fit_weights):
-        centered = vectors[s.name].to(mean, copy=True).sub_(mean)
-        variance.add_(centered.square_().T.mv(w[:, 0]))
-    del centered
-    scale = (variance / total).sqrt_().clamp_min_(1e-5)
+    scale = torch.empty_like(means[fit[0].name])
+    weights = slide_weights(fit)
+    for cols in feature_slices(len(scale)):
+        variance = torch.zeros_like(scale[cols])
+        for s, mass in zip(fit, weights):
+            rows = optical[s.name][0][:, cols].to(scale, copy=True).sub_(means[s.name][cols])
+            variance.add_(rows.square_().mean(0), alpha=mass)
+        scale[cols] = variance.sqrt_().clamp_min_(.01)
+    kernels = {}
+    for s in (*fit, *queries):
+        morphology = torch.as_tensor(optical[s.name][1], device=scale.device)
+        kernels[s.name], _ = pg.multiscale_bilateral_field.build_bilateral_morphology_kernel(
+            torch.as_tensor(s.physical, dtype=torch.float64), morphology - morphology.mean(0))
+    return DestainedSpots(optical, means, scale, kernels)
 
-    def project_rows(value):
-        # Convert FP16 on transfer and release the wide per-slide workspace after projection.
-        rows = value.to(mean, copy=True).sub_(mean).div_(scale)
-        return rows if axes is None else rows @ axes
 
+def spot_pca(fit, queries, data, *, seed, max_dim=512):
+    weights = row_weights(fit, {s.name: data.optical[s.name][0] for s in fit}, data.scale.device)
+    n, width = len(weights), len(data.scale)
     axes = None
-    if width > max_pca_dim:
-        dim = min(max_pca_dim, len(weights) - 1, width)
-        pca_device = mean.device
-        # Randomized PCA needs a dense source matrix and thin workspaces. Use CPU when
-        # the selected GPU cannot accommodate the solve alongside the per-slide buffers.
-        if pca_device.type == "cuda":
-            required = 4 * (len(weights) * width + 4 * (len(weights) + width) * dim
-                            + max(len(vectors[s.name]) for s in fit) * width)
-            if required > torch.cuda.mem_get_info(pca_device)[0]:
-                torch.cuda.empty_cache()
-                if required > torch.cuda.mem_get_info(pca_device)[0]:
-                    pca_device = torch.device("cpu")
-        weighted = torch.empty((len(weights), width), device=pca_device, dtype=torch.float32)
+    if width > max_dim:
+        dim = min(max_dim, n - 1)
+        device = data.scale.device
+        if device.type == "cuda":
+            # The dense source matrix and randomized-SVD workspaces are temporary.
+            required = 4 * (n * width + 6 * (n + width) * dim)
+            if required > torch.cuda.mem_get_info(device)[0]:
+                device = torch.device("cpu")
+        weighted = torch.empty((n, width), device=device, dtype=torch.float32)
         offset = 0
-        for s, w in zip(fit, fit_weights):
-            end = offset + len(w)
-            weighted[offset:end].copy_(project_rows(vectors[s.name]).mul_(w.sqrt()))
+        for s in fit:
+            end = offset + len(data.optical[s.name][0])
+            w = weights[offset:end].sqrt()
+            for cols, block in data.blocks(s.name, "within"):
+                weighted[offset:end, cols].copy_(block.mul_(w))
             offset = end
         torch.manual_seed(seed)
         _, _, basis = torch.pca_lowrank(weighted, q=dim, center=False, niter=2)
         del weighted
-        axes = basis.to(mean)
+        axes = basis.to(data.scale.device)
+    projected = {}
+    for s in (*fit, *queries):
+        if axes is None:
+            projected[s.name] = torch.cat([z for _, z in data.blocks(s.name, "within")], dim=1)
+        else:
+            x = data.scale.new_zeros((len(data.optical[s.name][0]), axes.shape[1]))
+            for cols, z in data.blocks(s.name, "within"):
+                x.addmm_(z, axes[cols])
+            projected[s.name] = x
+    center, spread = standardizer(torch.cat([projected[s.name] for s in fit]), weights)
+    for x in projected.values():
+        x.sub_(center).div_(spread)
+    return projected, weights
 
-    xs = {name: project_rows(value) for name, value in vectors.items()}
-    if axes is not None:
-        center, spread = standardizer(torch.cat([xs[s.name] for s in fit]), weights)
-        for rows in xs.values():
-            rows.sub_(center).div_(spread)
-    kernels = {s.name: pg.multiscale_bilateral_field.build_bilateral_morphology_kernel(
-        torch.as_tensor(s.physical), xs[s.name])[1] for s in (*fit, *queries)}
-    return xs, kernels, weights
+
+def channel_average_gram(rows):
+    n, width = rows.shape
+    if rows.dtype == torch.float64:
+        return (rows @ rows.T) / width
+    # Column-major storage lets Cholesky use the Gram without a layout copy.
+    gram = rows.new_zeros((n, n), dtype=torch.float32).T
+    # Narrow fixtures can use the same FP32 GEMM path on CPU and older CUDA builds.
+    half_gemm = rows.is_cuda and width > FEATURE_CHUNK
+    for cols in feature_slices(width):
+        block = rows[:, cols].contiguous()
+        if not half_gemm:
+            block = block.float()
+        for start in range(0, n, 1024):
+            stop = min(start + 1024, n)
+            left = block[start:stop]
+            right = block[:stop]
+            if half_gemm:
+                cross = torch.mm(left, right.T, out_dtype=torch.float32)
+            else:
+                cross = left @ right.T
+            gram[start:stop, :stop].add_(cross, alpha=1 / width)
+            gram[:start, start:stop].copy_(gram[start:stop, :start].T)
+    return gram
+
+
+def dual_coefficients(rows, rhs, penalties):
+    """Solve the exact dual and collapse each readout to a full-width coefficient."""
+    gram = channel_average_gram(rows)
+    diagonal = gram.diagonal().clone()
+    coefficients = {}
+    for penalty in penalties:
+        gram.diagonal().copy_(diagonal + penalty)
+        factor, info = torch.linalg.cholesky_ex(gram)
+        if int(info):
+            raise FloatingPointError(f"Dual ridge Cholesky failed at penalty {penalty}")
+        dual = torch.cholesky_solve(rhs.to(gram.dtype), factor)
+        del factor
+        coef = dual.new_empty((rows.shape[1], rhs.shape[1]))
+        for cols in feature_slices(len(coef)):
+            coef[cols] = (rows[:, cols].T.to(dual.dtype) @ dual) / len(coef)
+        coefficients[penalty] = coef
+    del gram
+    if rows.device.type == "cuda":
+        torch.cuda.empty_cache()
+    return coefficients
+
+
+def spot_dual_path(fit, query, data, y, component, penalties):
+    n = sum(len(y[s.name]) for s in fit)
+    rows = data.scale.new_empty((n, len(data.scale)), dtype=torch.float16)
+    weighted_y = []
+    offset = 0
+    for s, mass in zip(fit, slide_weights(fit)):
+        target = y[s.name]
+        weight = (mass / len(target)) ** .5
+        end = offset + len(target)
+        for cols, z in data.blocks(s.name, component):
+            rows[offset:end, cols].copy_(z.mul_(weight))
+        weighted_y.append(target * weight)
+        offset = end
+    coefficients = dual_coefficients(rows, torch.cat(weighted_y), penalties)
+    del rows
+    if data.scale.device.type == "cuda":
+        torch.cuda.empty_cache()
+    coef = torch.cat(list(coefficients.values()), dim=1)
+    estimates = {penalty: {} for penalty in penalties}
+    for s in query:
+        pred = coef.new_zeros((len(data.optical[s.name][0]), coef.shape[1]))
+        for cols, z in data.blocks(s.name, component):
+            pred.addmm_(z.half().float(), coef[cols])
+        for penalty, result in zip(penalties, pred.split(y[fit[0].name].shape[1], dim=1)):
+            estimates[penalty][s.name] = result.contiguous()
+    return estimates
+
+
+def spot_level_path(fit, query, means, y, penalties):
+    x = torch.stack([means[s.name] for s in fit]).double()
+    targets = torch.stack([y[s.name].mean(0) for s in fit]).double()
+    weights = x.new_tensor(slide_weights(fit))
+    x_bar, y_bar = weights @ x, weights @ targets
+    x.sub_(x_bar)
+    scale = (weights @ x.square()).sqrt_().clamp_min_(.01)
+    sqrt_w = weights.sqrt()[:, None]
+    rows = x.div_(scale).mul_(sqrt_w)
+    coefs = dual_coefficients(rows, (targets - y_bar) * sqrt_w, penalties)
+    query_x = (torch.stack([means[s.name] for s in query]).double() - x_bar) / scale
+    return y_bar.float(), {p: dict(zip((s.name for s in query), (query_x @ coef).float()))
+                           for p, coef in coefs.items()}
+
+
+def frequency_targets(fit, y, data, projection=None):
+    within, low, high = {}, {}, {}
+    for s in fit:
+        name = s.name
+        target = y[name] - y[name].mean(0)
+        # Match the target frequency to exactly the same operator used on the features.
+        smooth = torch.sparse.mm(data.kernels[name], target)
+        detail = target - smooth
+        within[name] = target
+        low[name] = smooth if projection is None else smooth @ projection.T
+        high[name] = detail if projection is None else detail @ projection.T
+    return within, low, high
 
 
 def target_reference(fit, y, weights):
@@ -674,34 +827,6 @@ def spot_scores(pred, truth, graph, mean, ranges, top50, seed, *, domains=True):
     return scores, by_gene
 
 
-def predict_components(model, shift_model, x, kernel, ranges):
-    smooth, detail = model._split(x, kernel, model.feature_mean, model.feature_scale)
-    fine = model.high(detail)
-    return (model.low(smooth), fine - fine.mean(0),
-            ridge_predict(shift_model, x.mean(0, keepdim=True)).clamp(-3 * ranges, 3 * ranges))
-
-
-def fit_bilateral(fit, y, xs, kernels, ridge_low, ridge_high, descriptor=None):
-    x = xs[fit[0].name]
-    model = pg.BilateralMultiscaleGeneField(
-        x.shape[1], y[fit[0].name].shape[1], descriptor_dim=None if descriptor is None else descriptor.shape[1],
-        seen_residual=descriptor is not None).to(x.device)
-    model.fit_ridge([(xs[s.name], y[s.name], kernels[s.name]) for s in fit],
-                    gene_descriptors=descriptor, descriptor_ridge=2. if descriptor is not None else None,
-                    ridge_low=ridge_low, ridge_high=ridge_high, slide_donors=[s.patient for s in fit])
-    return model
-
-
-def fixed_field(fit, y, xs, kernels, ridge_low, ridge_high):
-    model = fit_bilateral(fit, y, xs, kernels, ridge_low, ridge_high)
-    # Predict between-section offsets from optical section means. Freeze independently of held sections.
-    raw = torch.stack([xs[s.name].mean(0) for s in fit])
-    truth = torch.stack([y[s.name].mean(0) for s in fit]) - model.low.bias.detach()
-    counts = Counter(s.patient for s in fit)
-    weights = raw.new_tensor([[1 / counts[s.patient]] for s in fit])
-    return model, ridge_fit(raw, truth, weights, penalty=1.)
-
-
 def train_spot_mlp(x, y, weights, epochs, seed):
     torch.manual_seed(seed)
     model = torch.nn.Sequential(torch.nn.Linear(x.shape[1], 128), torch.nn.GELU(),
@@ -717,12 +842,15 @@ def train_spot_mlp(x, y, weights, epochs, seed):
     return model.eval()
 
 
-def tuning_score(pred, y, graph, reference):
-    mean, ranges = reference
-    scores, _ = spot_scores(pred.cpu().numpy(), y.cpu().numpy(), graph, mean, ranges,
-                            np.arange(len(mean)) < 50, 0, domains=False)
-    return (scores["total_mse"] / float(np.mean(ranges ** 2))
-            + .25 * sum(1. - (scores[k] or 0.) for k in ("top250_hvg_pcc", "graph_ssim", "signed_edge_r")))
+def tuning_score(pred, y, graph, ranges):
+    valid = np.ptp(y, axis=0) > 0
+    pcc = metrics.corr(pred, y)[valid].mean() if valid.any() else 0.
+    i, j = graph.boundary.T
+    dy = y[i] - y[j]
+    edge_valid = np.any(dy != 0, axis=0)
+    edge = metrics.corr(pred[i] - pred[j], dy, centered=False)[edge_valid].mean() if edge_valid.any() else 0.
+    ssim = metrics.graph_ssim(pred, y, graph.windows, ranges).mean()
+    return float(np.square(pred - y).mean() / np.square(ranges).mean() + .25 * (3 - pcc - ssim - edge))
 
 
 def inner_spot_splits(fit, seed):
@@ -733,42 +861,64 @@ def inner_spot_splits(fit, seed):
         yield [s for s in fit if s.patient in inner], [s for s in fit if s.patient in val]
 
 
-def tune_field(args, fit, source, optical, final_panel, device):
-    ridge_grid = (10.,) if args.smoke_synthetic else RIDGE_GRID
-    bilateral_grid = (10.,) if args.smoke_synthetic else BILATERAL_GRID
-    gains = tuple(product((0., .5, 1.), (.5, 1., 1.5)))
-    ridge_scores, field_scores = defaultdict(list), defaultdict(list)
+def tune_field(args, fit, source, optical, means, final_panel, device):
+    penalties = SMOKE_DUAL_GRID if args.smoke_synthetic else DUAL_GRID
+    gains = tuple(product((0., .5, 1.), (.5, 1., 1.5, 2.)))
+    level_scores, ridge_scores, field_scores = defaultdict(list), defaultdict(list), defaultdict(list)
+    folds = []
     for train, valid in inner_spot_splits(fit, args.seed):
         panel = final_panel if args.smoke_synthetic else assay_io.rank_hvg([source[s.name] for s in train])
-        xs, kernels, weights = source_graphs(train, valid, optical, device, seed=args.seed)
         y = spot_targets([*train, *valid], source, panel, device)
-        x_fit, y_fit = (torch.cat([values[s.name] for s in train]) for values in (xs, y))
-        reference = target_reference(train, y, weights)
-        ranges = x_fit.new_tensor(reference[1])
-        graphs = {s.name: metrics.physical_edges(knn(s.xy, 6), optical[s.name][1]) for s in valid}
+        y_bar, offsets = spot_level_path(train, valid, means, y, penalties)
+        for penalty, offset in offsets.items():
+            donors = defaultdict(list)
+            for s in valid:
+                error = y_bar + offset[s.name] - y[s.name].mean(0)
+                donors[s.patient].append(float(error.square().mean()))
+            level_scores[penalty].extend(float(np.mean(values)) for values in donors.values())
+        folds.append((train, valid, y, y_bar, offsets))
+    level_trace = [{"level_ridge_penalty": p, "slide_mean_mse": float(np.mean(values))}
+                   for p, values in level_scores.items()]
+    level_penalty = min(level_trace, key=lambda row: row["slide_mean_mse"])["level_ridge_penalty"]
+    for train, valid, y, y_bar, offsets in folds:
+        data = source_graphs(train, valid, optical, means)
+        within, low, high = frequency_targets(train, y, data)
+        linear = spot_dual_path(train, valid, data, within, "within", penalties)
+        smooth = spot_dual_path(train, valid, data, low, "low", penalties)
+        detail = spot_dual_path(train, valid, data, high, "high", penalties)
+        weights = row_weights(train, y, device)
+        _, ranges = target_reference(train, y, weights)
+        valid_data = {s.name: (y[s.name].cpu().numpy().astype(np.float64),
+                               metrics.physical_edges(knn(s.xy, 6), optical[s.name][1])) for s in valid}
+        y_bar = y_bar.cpu().numpy()
+        offset = {n: x.cpu().numpy() for n, x in offsets[level_penalty].items()}
+        linear, smooth, detail = ({p: {n: x.cpu().numpy() for n, x in predictions.items()}
+                                   for p, predictions in path.items()} for path in (linear, smooth, detail))
 
         def donor_objectives(predictions):
             donors = defaultdict(list)
             for s, pred in zip(valid, predictions):
-                donors[s.patient].append(tuning_score(pred, y[s.name], graphs[s.name], reference))
+                truth, graph = valid_data[s.name]
+                donors[s.patient].append(tuning_score(pred.astype(np.float64), truth, graph, ranges))
             return [float(np.mean(scores)) for scores in donors.values()]
 
-        with torch.no_grad():
-            for penalty, ridge in ridge_path(x_fit, y_fit, weights, ridge_grid):
-                ridge_scores[penalty].extend(donor_objectives(ridge_predict(ridge, xs[s.name]) for s in valid))
-            for low_penalty, high_penalty in product(bilateral_grid, repeat=2):
-                model, shift = fixed_field(train, y, xs, kernels, low_penalty, high_penalty)
-                components = [predict_components(model, shift, xs[s.name], kernels[s.name], ranges) for s in valid]
-                for retention, gain in gains:
-                    field_scores[low_penalty, high_penalty, retention, gain].extend(donor_objectives(
-                        low + retention * offset + gain * detail for low, detail, offset in components))
+        for penalty in penalties:
+            ridge_scores[penalty].extend(donor_objectives(
+                y_bar + offset[s.name] + linear[penalty][s.name] for s in valid))
+        for lp, hp in product(penalties, repeat=2):
+            for retention, gain in gains:
+                field_scores[lp, hp, retention, gain].extend(donor_objectives(
+                    y_bar + retention * offset[s.name] + smooth[lp][s.name] + gain * detail[hp][s.name]
+                    for s in valid))
     trace = {
-        "DualFM_Ridge": [{"ridge_penalty": p, "objective": float(np.mean(scores))}
-                         for p, scores in ridge_scores.items()],
+        "slide_level": level_trace,
+        "DualFM_Ridge": [{"ridge_penalty": p, "level_ridge_penalty": level_penalty,
+                          "objective": float(np.mean(scores))} for p, scores in ridge_scores.items()],
         SPOT_FIELD: [{"ridge_low": low, "ridge_high": high, "shift_retention": s, "detail_gain": d,
-                      "objective": float(np.mean(scores))} for (low, high, s, d), scores in field_scores.items()],
+                      "level_ridge_penalty": level_penalty, "objective": float(np.mean(scores))}
+                     for (low, high, s, d), scores in field_scores.items()],
     }
-    best = {arm: min(rows, key=lambda row: row["objective"]) for arm, rows in trace.items()}
+    best = {arm: min(trace[arm], key=lambda row: row["objective"]) for arm in ("DualFM_Ridge", SPOT_FIELD)}
     return best, trace
 
 
@@ -828,30 +978,38 @@ def spot_pareto(args, state, optical):
     source = {s.name: spot_assay(args, state, s) for s in state.spots["STNet"]}
     result = {"partitions": {}, "errors": {}}
     scored = defaultdict(list)
+    means = spot_feature_means([s for group in state.spots.values() for s in group], optical, state.device)
     for idx, (name, fit, groups, panel, _) in enumerate(plans):
         print(f"spot_pareto {name}", flush=True)
         query = [s for group in groups.values() for s in group]
-        best, tuning = tune_field(args, fit, source, optical, panel, state.device)
-        xs, kernels, weights = source_graphs(fit, query, optical, state.device, seed=args.seed)
+        best, tuning = tune_field(args, fit, source, optical, means, panel, state.device)
+        data = source_graphs(fit, query, optical, means)
         y = spot_targets(fit, source, panel, state.device)
-        stacked_x = torch.cat([xs[s.name] for s in fit])
-        stacked_y = torch.cat([y[s.name] for s in fit])
-        ridge = ridge_fit(stacked_x, stacked_y, weights, penalty=best["DualFM_Ridge"]["ridge_penalty"])
-        neural = train_spot_mlp(stacked_x, stacked_y, weights, 1 if args.smoke_synthetic else 30, args.seed + idx)
+        within, low, high = frequency_targets(fit, y, data)
+        ridge = best["DualFM_Ridge"]
         field = best[SPOT_FIELD]
-        model, shift = fixed_field(fit, y, xs, kernels, field["ridge_low"], field["ridge_high"])
+        a, b, c = ridge["ridge_penalty"], field["ridge_low"], field["ridge_high"]
+        linear = spot_dual_path(fit, query, data, within, "within", (a,))[a]
+        smooth = spot_dual_path(fit, query, data, low, "low", (b,))[b]
+        detail = spot_dual_path(fit, query, data, high, "high", (c,))[c]
+        level_penalty = ridge["level_ridge_penalty"]
+        y_bar, level = spot_level_path(fit, query, means, y, (level_penalty,))
+        offsets = level[level_penalty]
+        xs, weights = spot_pca(fit, query, data, seed=args.seed)
+        stacked_x = torch.cat([xs[s.name] for s in fit])
+        stacked_y = torch.cat([within[s.name] for s in fit])
+        neural = train_spot_mlp(stacked_x, stacked_y, weights, 1 if args.smoke_synthetic else 30, args.seed + idx)
         reference = target_reference(fit, y, weights)
-        ranges = stacked_x.new_tensor(reference[1])
         predictions = {}
         with torch.no_grad():
             for s in query:
-                x = xs[s.name]
-                low, detail, offset = predict_components(model, shift, x, kernels[s.name], ranges)
-                linear = ridge_predict(ridge, x)
-                estimates = {"DualFM_Ridge": linear, "DualFM_RidgeSmooth": smooth_spot(linear, s.physical),
-                             "DualFM_MLP": neural(x), SPOT_FIELD:
-                             low + field["shift_retention"] * offset + field["detail_gain"] * detail}
-                predictions[s.name] = {key: value.cpu().numpy() for key, value in estimates.items()}
+                n = s.name
+                level = y_bar + offsets[n]
+                pred = level + linear[n]
+                estimates = {"DualFM_Ridge": pred, "DualFM_RidgeSmooth": smooth_spot(pred, s.physical),
+                             "DualFM_MLP": level + neural(xs[n]), SPOT_FIELD:
+                             y_bar + field["shift_retention"] * offsets[n] + smooth[n] + field["detail_gain"] * detail[n]}
+                predictions[n] = {key: value.cpu().numpy() for key, value in estimates.items()}
         rows = {}
         for cohort, group in groups.items():
             try:
@@ -994,36 +1152,51 @@ def e3_common_panel(args, state):
     return panel, mask, descriptors, {"atlases": [item[2] for item in atlases], "overlap": len(common)}
 
 
-def tune_e3_bilateral(args, fit, counts_seen, optical, descriptor):
-    penalties = (10.,) if args.smoke_synthetic else BILATERAL_GRID
+def e3_targets(slides, counts_seen, descriptor):
+    return {s.name: descriptor.new_tensor(panel_logcp(counts_seen[s.name])) for s in slides}
+
+
+def e3_bilateral_paths(fit, query, data, targets, descriptor, low_grid, high_grid):
+    projection = torch.linalg.solve(descriptor.T @ descriptor
+                                    + 2 * torch.eye(descriptor.shape[1], device=descriptor.device), descriptor.T)
+    y_bar = descriptor.new_tensor(slide_weights(fit)) @ torch.stack([targets[s.name].mean(0) for s in fit])
+    _, low, high = frequency_targets(fit, targets, data, projection)
+    smooth = spot_dual_path(fit, query, data, low, "low", low_grid)
+    detail = spot_dual_path(fit, query, data, high, "high", high_grid)
+    return y_bar @ projection.T, smooth, detail, projection
+
+
+def query_e3_bilateral(low, high, intercept, descriptor):
+    # Fixed-width contractions preserve existing columns even when descriptors are appended.
+    score = pg.alpha_balanced_field._gene_scores
+    return score(low + high, descriptor) + score(intercept, descriptor)
+
+
+def tune_e3_bilateral(args, fit, counts_seen, optical, means, descriptor):
+    penalties = SMOKE_DUAL_GRID if args.smoke_synthetic else DUAL_GRID
     scores = defaultdict(list)
-    index = torch.arange(len(descriptor), device=descriptor.device)
     for train, valid in inner_spot_splits(fit, args.seed):
-        xs, kernels, _ = source_graphs(train, valid, optical, descriptor.device, seed=args.seed)
-        targets = {s.name: xs[s.name].new_tensor(panel_logcp(counts_seen[s.name])) for s in (*train, *valid)}
-        with torch.no_grad():
-            for low, high in product(penalties, repeat=2):
-                field = fit_bilateral(train, targets, xs, kernels, low, high, descriptor)
-                donors = defaultdict(list)
-                for s in valid:
-                    pred = field(xs[s.name], kernels[s.name], descriptor, seen_gene_index=index)
-                    donors[s.patient].append((pred - targets[s.name]).square().mean().item())
-                scores[low, high].extend(float(np.mean(values)) for values in donors.values())
+        data = source_graphs(train, valid, optical, means)
+        targets = e3_targets([*train, *valid], counts_seen, descriptor)
+        intercept, smooth, detail, _ = e3_bilateral_paths(
+            train, valid, data, targets, descriptor, penalties, penalties)
+        for low, high in product(penalties, repeat=2):
+            donors = defaultdict(list)
+            for s in valid:
+                pred = query_e3_bilateral(smooth[low][s.name], detail[high][s.name], intercept, descriptor)
+                donors[s.patient].append(float((pred - targets[s.name]).square().mean()))
+            scores[low, high].extend(float(np.mean(values)) for values in donors.values())
     trace = [{"ridge_low": low, "ridge_high": high, "seen_mse": float(np.mean(values))}
              for (low, high), values in scores.items()]
     return min(trace, key=lambda config: config["seen_mse"]), trace
 
 
-def e3_fit(args, fit, counts_seen, xs, kernels, weights, descriptor, ridge_low, ridge_high):
+def e3_fit(args, fit, counts_seen, xs, weights, u, targets, projection):
     x = torch.cat([xs[s.name] for s in fit])
     device = x.device
-    u = descriptor
-    targets = {s.name: x.new_tensor(panel_logcp(counts_seen[s.name])) for s in fit}
-    y = torch.cat(list(targets.values()))
-    projection = torch.linalg.solve(u.T @ u + 2 * torch.eye(u.shape[1], device=device), u.T)
+    y = torch.cat([targets[s.name] for s in fit])
     linear = ridge_fit(x, y @ projection.T, weights)
     dim = u.shape[1]
-    bilateral = fit_bilateral(fit, targets, xs, kernels, ridge_low, ridge_high, u)
     alpha = pg.alpha_balanced_field
     fixed = alpha.ConservativeGeneAllocationField(x.shape[1], x.shape[1], dim).to(device)
     nonlinear = alpha.ConservativeGeneAllocationField(x.shape[1], x.shape[1], dim,
@@ -1052,7 +1225,7 @@ def e3_fit(args, fit, counts_seen, xs, kernels, weights, descriptor, ridge_low, 
         optimizer.zero_grad(set_to_none=True)
         (learned - truth).square().mean().backward()
         optimizer.step()
-    return SimpleNamespace(linear=linear, bilateral=bilateral, fixed=fixed.eval(), nonlinear=nonlinear.eval()), {
+    return SimpleNamespace(linear=linear, fixed=fixed.eval(), nonlinear=nonlinear.eval()), {
                            "informative_population": table_count,
                            "uniform_estimator_variance": float(variances[0]),
                            "informative_estimator_variance": float(variances[1]),
@@ -1075,40 +1248,36 @@ def e3_allocate(field, base, x, pairs, u, anchors):
     return result.log()
 
 
-def e3_predict(fitted, s, x, kernel, u, seen, *, audit):
+def e3_predict(fitted, s, x, components, u, seen):
     alpha = pg.alpha_balanced_field
     device = x.device
     anchors = torch.as_tensor(seen, device=device, dtype=torch.bool)
-    index = torch.full((len(u),), -1, dtype=torch.long, device=device)
-    index[anchors] = torch.arange(int(anchors.sum()), device=device)
     pairs = opt_pairs(s.physical)
     with torch.no_grad():
         linear = alpha._gene_scores(ridge_predict(fitted.linear, x), u)
-        original = fitted.bilateral(x, kernel, u, seen_gene_index=index)
+        original = query_e3_bilateral(*components, u)
         scores = {"LinearRidgeGenePrior": linear, "Alpha_v1_Bilinear":
                   e3_allocate(fitted.fixed, linear, x, pairs, u, anchors),
                   "Alpha_v1_Nonlinear": e3_allocate(fitted.nonlinear, linear, x, pairs, u, anchors),
                   E3_FIELD: original}
-        if audit:
-            extra = torch.sin(torch.arange(50 * u.shape[1], dtype=u.dtype, device=device)).reshape(50, -1)
-            expanded = torch.cat((u, extra))
-            extended_index = F.pad(index, (0, 50), value=-1)
-            inserted = fitted.bilateral(x, kernel, expanded, seen_gene_index=extended_index)
-            insertion = float((inserted[:, :len(u)] - original).abs().max())
-            if not len(pairs):
-                raise ValueError(f"{s.name}: insertion and cross-ratio audit needs siblings")
-            matrix = original[pairs[:8]].double().exp()
-            probe = torch.logspace(0, np.log10(20.), len(u), device=device, dtype=torch.float64)
-            depth = matrix.new_tensor([1., 10.])[None, :, None]
-            shifted = matrix * probe * depth
-            delta = float((alpha.sibling_cross_ratio(matrix) - alpha.sibling_cross_ratio(shifted)).abs().max())
-            if insertion != 0. or delta >= 1e-12:
-                raise FloatingPointError(f"E3 invariance failure: insertion={insertion}, cross-ratio={delta}")
-            certificate = {"arm": E3_FIELD, "e3_insertion_max_delta": insertion, "cross_ratio_max_delta": delta,
-                           "insertion_genes": 50, "probe_fold": 20., "depth_fold": 10.}
-        else:
-            certificate = None
-    return {arm: x.cpu().numpy() for arm, x in scores.items()}, certificate
+        extra = torch.sin(torch.arange(50 * u.shape[1], dtype=u.dtype, device=device)).reshape(50, -1)
+        inserted = query_e3_bilateral(*components, torch.cat((u, extra)))
+        insertion = float((inserted[:, :len(u)] - original).abs().max())
+        if not len(pairs):
+            raise ValueError(f"{s.name}: insertion and cross-ratio audit needs siblings")
+        matrix = original[pairs[:8]].double().exp()
+        probe = torch.logspace(0, np.log10(20.), len(u), device=device, dtype=torch.float64)
+        depth = matrix.new_tensor([1., 10.])[None, :, None]
+        ratio = alpha.sibling_cross_ratio(matrix)
+        probe_delta, depth_delta, delta = (float((ratio - alpha.sibling_cross_ratio(shifted)).abs().max())
+                                           for shifted in (matrix * probe, matrix * depth, matrix * probe * depth))
+        if insertion != 0. or max(delta, probe_delta, depth_delta) >= 1e-12:
+            raise FloatingPointError(f"E3 invariance failure: insertion={insertion}, cross-ratio={delta}, "
+                                     f"probe={probe_delta}, depth={depth_delta}")
+        certificate = {"arm": E3_FIELD, "e3_insertion_max_delta": insertion, "cross_ratio_max_delta": delta,
+                       "probe_cross_ratio_max_delta": probe_delta, "depth_cross_ratio_max_delta": depth_delta,
+                       "insertion_genes": 50, "probe_fold": 20., "depth_fold": 10.}
+    return {arm: value.cpu().numpy() for arm, value in scores.items()}, certificate
 
 
 def shifted_counts(counts, seed):
@@ -1159,6 +1328,7 @@ def e3_cross_organ(args, state, optical):
     pooled = defaultdict(list)
     seen_panel = np.asarray(panel)[seen]
     seen_cache = {}
+    means = spot_feature_means([s for group in state.spots.values() for s in group], optical, state.device)
     for idx, (name, fit, groups, _, _) in enumerate(state.plans[0]):
         print(f"e3_cross_organ {name}", flush=True)
         query = [s for group in groups.values() for s in group]
@@ -1170,19 +1340,27 @@ def e3_cross_organ(args, state, optical):
                 seen_cache[s.name] = values
         source_seen = {s.name: seen_cache[s.name] for s in fit}
         u_seen = descriptor[seen]
-        best, tuning = tune_e3_bilateral(args, fit, source_seen, optical, u_seen)
-        xs, kernels, weights = source_graphs(fit, query, optical, state.device, seed=args.seed)
-        model, audit = e3_fit(args, fit, source_seen, xs, kernels, weights, u_seen,
-                              best["ridge_low"], best["ridge_high"])
+        best, tuning = tune_e3_bilateral(args, fit, source_seen, optical, means, u_seen)
+        data = source_graphs(fit, query, optical, means)
+        targets = e3_targets(fit, source_seen, u_seen)
+        lp, hp = best["ridge_low"], best["ridge_high"]
+        intercept, smooth, detail, projection = e3_bilateral_paths(
+            fit, query, data, targets, u_seen, (lp,), (hp,))
+        xs, weights = spot_pca(fit, query, data, seed=args.seed)
+        model, audit = e3_fit(args, fit, source_seen, xs, weights, u_seen, targets, projection)
         partition = {"sampling": audit, "fit_patients": sorted({s.patient for s in fit}),
                      "selected": best, "inner_cv": tuning, "cohorts": {}}
         for cohort, slides in groups.items():
             try:
-                estimates, certificate = {}, None
+                estimates, certificates = {}, []
                 for s in slides:
-                    estimates[s.name], invariant = e3_predict(model, s, xs[s.name], kernels[s.name],
-                                                              descriptor, seen, audit=certificate is None)
-                    certificate = invariant if certificate is None else certificate
+                    components = smooth[lp][s.name], detail[hp][s.name], intercept
+                    estimates[s.name], invariant = e3_predict(model, s, xs[s.name], components, descriptor, seen)
+                    certificates.append(invariant)
+                certificate = {**certificates[0], "audited_slides": len(certificates)}
+                for key in ("e3_insertion_max_delta", "cross_ratio_max_delta",
+                            "probe_cross_ratio_max_delta", "depth_cross_ratio_max_delta"):
+                    certificate[key] = max(row[key] for row in certificates)
                 rows = defaultdict(list)
                 for i, s in enumerate(slides):
                     for condition, row in e3_score(args, state, s, panel, seen, estimates[s.name],
@@ -1378,7 +1556,7 @@ def allocation_models(width, genes, descriptor, device, *, xenium):
     alpha = pg.alpha_balanced_field
     d = descriptor.shape[1]
     candidate = pg.BalancedAllocationField(width, width, d, hidden_dim=64, learn_budgets=True,
-                                           row_relaxation=TRAIN_RELAXATION,
+                                           seen_genes=genes, row_relaxation=TRAIN_RELAXATION,
                                            query_scorer=pg.ResidualGeneQueryScorer(d, 16, canonicalize=True))
     models = {ALLOCATION_FIELD: candidate.to(device),
               ("Alpha_v1" if xenium else "Alpha_v1_FixedBudget"):
@@ -1398,91 +1576,99 @@ def optical_prior(root, x):
     return (raw - raw.mean(dim=1, keepdim=True)).clamp(-2., 2.)
 
 
-def highres_predictions(models, root, x, u, temperature=1., row_relaxation=None):
+def highres_inputs(root, x, u, use_optical_prior):
     area = x.new_ones(x.shape[:2], dtype=torch.float64)
     mass = root_mass(root, x)
     anchors = torch.ones(len(u), dtype=torch.bool, device=x.device)
     supported = torch.ones(len(x), dtype=torch.bool, device=x.device)
-    prior = optical_prior(root, x)
-    balanced_area = area * pg.prior_child_area_from_logits(prior)
+    local = optical_prior(root, x) if use_optical_prior else None
+    seen_index = torch.arange(len(u), device=x.device)
+    return mass, area, anchors, supported, local, seen_index
+
+
+def highres_predictions(models, root, x, u, temperature=1., row_relaxation=None, *, use_optical_prior=False):
+    mass, area, anchors, supported, local, seen_index = highres_inputs(root, x, u, use_optical_prior)
     estimates = {"Uniform_Split": mass[:, None].expand(-1, x.shape[1], -1) / x.shape[1]}
     for name, model in models.items():
         if name == ALLOCATION_FIELD:
-            if temperature != 1.:
-                logits = model.query_scorer(model.child_program(x), u, anchors).double()
-                # The field adds its own score. Apply temperature to the complete raw logits.
-                local = (prior + logits) * temperature - logits
-            else:
-                local = prior
-            estimates[name] = model(mass, x, balanced_area, u, anchors, supported,
-                                    local_prior_logits=local, row_relaxation=row_relaxation)
+            estimates[name] = model(mass, x, area, u, anchors, supported, local_prior_logits=local,
+                                    row_relaxation=row_relaxation, temperature=temperature,
+                                    seen_gene_index=seen_index)
         elif name.startswith("Alpha_v1"):
             estimates[name] = model.allocate_children(mass, x, area, u, anchors, supported)
         else:
             raw = model(x).double()
             logits = (torch.expm1(raw.clamp(0., 14.)) + .0001).log() if name == "DirectChildMLP" else raw
             estimates[name] = mass[:, None] * logits.softmax(dim=1)
-    return estimates, mass, balanced_area
+    return estimates, mass, local
 
 
-def allocation_fit(args, root, u, groups, mean, scale, *, xenium):
+def allocation_fit(args, root, u, groups, mean, scale, *, xenium, use_optical_prior=False):
     """Train on source groups and calibrate on spatially separate source parents."""
     x0 = groups[0][0]
     models = allocation_models(x0.shape[-1], len(u), u, x0.device, xenium=xenium)
     optimizers = {name: torch.optim.AdamW(model.parameters(), lr=.003, weight_decay=.01)
                   for name, model in models.items()}
-    steps = 1 if args.smoke_synthetic else 3
+    epochs = 1 if args.smoke_synthetic else 6
     rng = np.random.default_rng(args.seed)
-    for _ in range(steps):
+    for _ in range(epochs):
         for x, children, y, fit in groups:
             for ids in np.array_split(rng.permutation(np.flatnonzero(fit)), max(1, (fit.sum() + 63) // 64)):
                 if not len(ids):
                     continue
                 bx, counts = (x[children[ids]] - mean) / scale, y[ids]
-                predictions, _, area = highres_predictions(models, root, bx, u)
+                predictions, _, prior = highres_predictions(models, root, bx, u,
+                                                            use_optical_prior=use_optical_prior)
                 for name, model in models.items():
                     if name == "DirectChildMLP":
                         loss = (model(bx) - counts.log1p()).square().mean()
                     else:
                         probability = predictions[name] / predictions[name].sum(dim=1, keepdim=True)
                         loss = -(counts * probability.log()).sum() / counts.sum().clamp_min(1)
-                    if name == ALLOCATION_FIELD:
-                        loss = loss + .01 * pg.budget_kl_penalty(model.budget_head(bx).squeeze(-1), area)
+                    if name == ALLOCATION_FIELD and prior is not None:
+                        loss = loss + .005 * pg.budget_kl_penalty(
+                            model.budget_head(bx).squeeze(-1), pg.prior_child_area_from_logits(prior))
                     optimizer = optimizers[name]
                     optimizer.zero_grad(set_to_none=True)
                     loss.backward()
                     optimizer.step()
     candidate = models[ALLOCATION_FIELD]
-    temperatures = (0., .5, 1.) if args.smoke_synthetic else (0., .25, .5, .8, 1.)
+    temperatures = (0., .5, 1.) if args.smoke_synthetic else (0., .25, .5, .75, 1.)
     relaxations = (0., .5, 1.) if args.smoke_synthetic else (0., .25, .5, 1.)
-    energies = dict.fromkeys(product(temperatures, relaxations), 0.)
-    n_val = 0
-    anchors = torch.ones(len(u), dtype=torch.bool, device=x0.device)
+    temperature, relaxation, nll, n_val = calibrate_highres(
+        candidate, root, u, groups, mean, scale, use_optical_prior, temperatures, relaxations)
+    return models, {"temperature": temperature, "row_relaxation": relaxation, "source_validation_nll": nll,
+                    "source_validation_parents": n_val, "training_epochs": epochs,
+                    "uses_optical_prior": use_optical_prior}
+
+
+def calibrate_highres(candidate, root, u, groups, mean, scale, use_optical_prior, temperatures, relaxations):
+    # The validation set needs only counts, fitted logits, budgets and parent masses.
+    # Pool variable-size Xenium sibling sets using the calibrator's child support mask.
+    max_children = max(children.shape[1] for _, children, _, _ in groups)
+    batches = []
     with torch.no_grad():
         for x, children, y, fit in groups:
             for rows in np.array_split(np.flatnonzero(~fit), max(1, ((~fit).sum() + 63) // 64)):
                 if not len(rows):
                     continue
                 bx = (x[children[rows]] - mean) / scale
-                prior = optical_prior(root, bx)
-                logits = candidate.query_scorer(candidate.child_program(bx), u, anchors).double() + prior
-                log_area = (pg.prior_child_area_from_logits(prior).log()
-                            + candidate.budget_head(bx).squeeze(-1).double())
-                area = log_area.softmax(dim=1)
-                masses = root_mass(root, bx)
-                counts = y[rows]
-                # Singleton grids expose each batch mean for a single pooled selection.
-                for t, r in energies:
-                    _, _, nll = pg.alpha_balanced_field.calibrate_allocation_hyperparams(
-                        counts, masses, logits, area, anchors, temp_grid=(t,), relaxation_grid=(r,))
-                    energies[t, r] += nll * len(rows)
-                n_val += len(rows)
-    if not n_val:
+                mass, area, anchors, _, local, seen_index = highres_inputs(root, bx, u, use_optical_prior)
+                logits = candidate.compute_raw_logits(bx, u, anchors, local_prior_logits=local,
+                                                      seen_gene_index=seen_index)
+                area = area * candidate.budget_head(bx).squeeze(-1).double().exp()
+                pad = max_children - bx.shape[1]
+                active = torch.arange(max_children, device=u.device) < bx.shape[1]
+                batches.append((F.pad(y[rows], (0, 0, 0, pad)), mass, F.pad(logits, (0, 0, 0, pad)),
+                                F.pad(area, (0, pad), value=1.), active[None, :, None].expand(len(rows), -1, -1)))
+    if not batches:
         raise ValueError("No independent source child targets for allocation calibration")
-    temperature, relaxation = min(energies, key=energies.get)
-    return models, {"temperature": temperature, "row_relaxation": relaxation,
-                    "source_validation_nll": energies[temperature, relaxation] / n_val,
-                    "source_validation_parents": n_val}
+    counts, masses, logits, areas, support = (torch.cat(parts) for parts in zip(*batches))
+    del batches
+    temperature, relaxation, nll = pg.alpha_balanced_field.calibrate_allocation_hyperparams(
+        counts, masses, logits, areas, anchors, temp_grid=temperatures, relaxation_grid=relaxations,
+        active_mask=None if bool(support.all()) else support, scale_area_with_temp=True)
+    return temperature, relaxation, nll, len(counts)
 
 
 def pool_highres(optical, children):
@@ -1534,7 +1720,8 @@ def hd_source(args, state, source, optical, atlas):
     coarse = coarse_children[mega_ids]
     print("highres_p1 fitting HD Regime A from aggregated 64 µm labels", flush=True)
     models_a, record_a = allocation_fit(
-        args, root, u, [(parent_pixels, coarse, coarse_counts[coarse], use_mega[mega_ids])], mean, scale, xenium=False)
+        args, root, u, [(parent_pixels, coarse, coarse_counts[coarse], use_mega[mega_ids])],
+        mean, scale, xenium=False, use_optical_prior=True)
 
     # Open the 16 µm output array after the Regime A models and calibration are frozen.
     adopted = np.r_[fit_ids, val_ids]
@@ -1698,7 +1885,8 @@ def score_highres(args, item, optical, context, models, crosswalk):
                 for rows in np.array_split(children, max(1, (len(children) + 95) // 96)):
                     x = (optical[rows] - mean) / scale
                     raw_pred, masses, _ = highres_predictions(
-                        arms, root, x, u, calibration["temperature"], calibration["row_relaxation"])
+                        arms, root, x, u, calibration["temperature"], calibration["row_relaxation"],
+                        use_optical_prior=calibration["uses_optical_prior"])
                     if regime == "Xenium":
                         ratio = (raw_pred[ALLOCATION_FIELD] / raw_pred["Uniform_Split"]).log()
                         audit_contrast[rows] = (ratio[..., 0] - ratio[..., 1]).cpu().numpy()
@@ -2052,7 +2240,7 @@ def markdown_table(rows, metrics_to_print):
 
 
 def render_report(report):
-    lines = ["# Paradigm v2.2 cloud benchmark", "",
+    lines = ["# Paradigm v2.3 cloud benchmark", "",
              f"**{report['status']}** · {report['provenance']['commit']} · "
              f"seed {report['provenance']['seed']} · {report['elapsed_s']:.2f} seconds", ""]
     if report["provenance"]["synthetic"]:

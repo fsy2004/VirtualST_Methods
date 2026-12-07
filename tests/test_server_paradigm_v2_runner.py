@@ -11,6 +11,7 @@ import sys
 from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 import unittest
+from unittest.mock import patch
 
 sys.dont_write_bytecode = True
 REPO = Path(__file__).resolve().parents[1]
@@ -32,6 +33,18 @@ def load_report(path):
 
 
 class SourceChecks(unittest.TestCase):
+    @unittest.skipIf("numpy" in MISSING, "NumPy required for integer coordinates")
+    def test_integer_coordinate_knn_matches_stable_dense_order(self):
+        import numpy as np
+
+        grid = np.indices((19, 17)).reshape(2, -1).T
+        delta = grid[:, None] - grid
+        distances = np.square(delta).sum(2).astype(float)
+        np.fill_diagonal(distances, np.inf)
+        expected = np.argsort(distances, axis=1, kind="stable")[:, :6]
+        with patch.object(runner, "np", np, create=True):
+            np.testing.assert_array_equal(runner.knn(grid, 6), expected)
+
     def test_compile_without_repository_artifacts(self):
         files = (SCRIPT, Path(__file__))
         with TemporaryDirectory() as tmp:
@@ -107,7 +120,7 @@ class RunnerChecks(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "split differs"):
             runner.partition_spots(slides, broken)
 
-    def test_spot_summaries_and_source_only_pca_with_integer_coordinates(self):
+    def test_spot_destaining_and_integer_coordinate_regression(self):
         np, torch = runner.np, runner.torch
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -136,16 +149,73 @@ class RunnerChecks(unittest.TestCase):
             self.assertEqual((features.dtype, features.device.type), (torch.float16, "cpu"))
             np.testing.assert_array_equal(features.numpy(), np.concatenate(summaries, axis=1))
             fit = [slides[f"STfixture{i}"] for i in range(3)]
-            xs, _, weights = runner.source_graphs(fit, [query], optical, "cpu", max_pca_dim=5, seed=19)
-            changed = {**optical, query.name: (features + 100., optical[query.name][1])}
-            xs_changed, _, _ = runner.source_graphs(fit, [query], changed, "cpu", max_pca_dim=5, seed=19)
+            queries = [slides[runner.EXTERNAL[c][0]] for c in ("P08", "Meylan")]
+            all_slides = [*fit, *queries]
+            means = runner.spot_feature_means(all_slides, optical, "cpu")
+            data = runner.source_graphs(fit, queries, optical, means)
+            xs, weights = runner.spot_pca(fit, queries, data, max_dim=5, seed=19)
+            changed = dict(optical)
+            for slide in queries:
+                raw, morph = optical[slide.name]
+                changed[slide.name] = (raw.float() + torch.linspace(-2., 2., raw.shape[1]),
+                                       morph + np.linspace(-2., 2., morph.shape[1], dtype=np.float32))
+            changed_means = runner.spot_feature_means(all_slides, changed, "cpu")
+            shifted = runner.source_graphs(fit, queries, changed, changed_means)
+            xs_changed, _ = runner.spot_pca(fit, queries, shifted, max_dim=5, seed=19)
             for slide in fit:
-                torch.testing.assert_close(xs[slide.name], xs_changed[slide.name], atol=0., rtol=0.)
-            self.assertFalse(torch.allclose(xs[query.name], xs_changed[query.name]))
-            self.assertEqual(xs[query.name].shape[1], 5)
-            source = torch.cat([xs[slide.name] for slide in fit])
-            torch.testing.assert_close((source * weights).sum(0) / weights.sum(), source.new_zeros(5), atol=1e-6, rtol=0.)
+                torch.testing.assert_close(xs[slide.name], xs_changed[slide.name], atol=0, rtol=0)
+            torch.testing.assert_close(data.scale, shifted.scale, atol=0, rtol=0)
+            for slide in queries:
+                n = slide.name
+                self.assertFalse(torch.allclose(means[n], changed_means[n]))
+                self.assertEqual(xs[n].shape[1], 5)
+                torch.testing.assert_close(xs[n], xs_changed[n], atol=1e-5, rtol=1e-5)
+                torch.testing.assert_close(data.kernels[n].to_dense(), shifted.kernels[n].to_dense())
+                for component in ("within", "low", "high"):
+                    a = torch.cat([z for _, z in data.blocks(n, component)], dim=1)
+                    b = torch.cat([z for _, z in shifted.blocks(n, component)], dim=1)
+                    self.assertEqual(a.shape[1], optical[n][0].shape[1])
+                    torch.testing.assert_close(a, b, atol=1e-5, rtol=1e-5)
+            source = torch.cat([xs[s.name] for s in fit])
+            torch.testing.assert_close((source * weights).sum(0) / weights.sum(), source.new_zeros(5), atol=1e-6, rtol=0)
             torch.testing.assert_close((source.square() * weights).sum(0) / weights.sum(), source.new_ones(5))
+
+    def test_full_width_dual_and_frequency_decomposition(self):
+        np, torch = runner.np, runner.torch
+        rng = torch.Generator().manual_seed(2026)
+        width = runner.FEATURE_CHUNK + 3
+        fit = [SimpleNamespace(name=f"s{i}", patient=donor, physical=np.array([[0, 0], [1, 0], [0, 1]]))
+               for i, donor in enumerate(("a", "a", "b"))]
+        q = SimpleNamespace(name="q", patient="q", physical=fit[0].physical)
+        optical = {s.name: (torch.randn(3, width, generator=rng).half(),
+                            torch.randn(3, 4, generator=rng).numpy()) for s in (*fit, q)}
+        means = runner.spot_feature_means([*fit, q], optical, "cpu")
+        data = runner.source_graphs(fit, [q], optical, means)
+        y = {s.name: torch.rand(3, 2, generator=rng) for s in fit}
+        within, low, high = runner.frequency_targets(fit, y, data)
+        for s in fit:
+            torch.testing.assert_close(low[s.name] + high[s.name], within[s.name])
+        for component, target in (("within", within), ("low", low), ("high", high)):
+            rows = {s.name: torch.cat([z for _, z in data.blocks(s.name, component)], dim=1)
+                    for s in (*fit, q)}
+            weights = [(mass / 3) ** .5 for mass in (.25, .25, .5)]
+            weighted_x = torch.cat([(rows[s.name] * w).half().double() for s, w in zip(fit, weights)])
+            rhs = torch.cat([target[s.name].double() * w for s, w in zip(fit, weights)])
+            gram = weighted_x @ weighted_x.T / width
+            cross = rows[q.name].half().double() @ weighted_x.T / width
+            for alpha, predicted in runner.spot_dual_path(fit, [q], data, target, component, (.01, .1)).items():
+                expected = cross @ torch.linalg.solve(gram + alpha * torch.eye(len(gram), dtype=gram.dtype), rhs)
+                torch.testing.assert_close(predicted[q.name].double(), expected, atol=1e-6, rtol=1e-5)
+
+    def test_e3_readout_is_invariant_across_gene_block_boundary(self):
+        torch = runner.torch
+        rng = torch.Generator().manual_seed(2026)
+        low, high = (torch.randn(12, 7, generator=rng) for _ in range(2))
+        bias = torch.randn(7, generator=rng)
+        descriptor = torch.randn(113, 7, generator=rng)
+        pred = runner.query_e3_bilateral(low, high, bias, descriptor[:63])
+        expanded = runner.query_e3_bilateral(low, high, bias, descriptor)
+        torch.testing.assert_close(pred, expanded[:, :63], atol=0, rtol=0)
 
     def test_highres_full_width_and_allocation_calibration_match_prediction(self):
         np, torch = runner.np, runner.torch
@@ -171,20 +241,47 @@ class RunnerChecks(unittest.TestCase):
         anchors = torch.ones(len(u), dtype=torch.bool)
         counts = x.new_tensor([[[2, 1, 7], [0, 3, 1]], [[1, 2, 2], [1, 0, 3]]]).double()
         with torch.no_grad():
-            candidate.budget_head.weight.fill_(.1)
-            prior = runner.optical_prior(root, x)
-            logits = candidate.query_scorer(candidate.child_program(x), u, anchors).double() + prior
-            area = runner.pg.prior_child_area_from_logits(prior) * candidate.budget_head(x).squeeze(-1).double().exp()
-            for temp, relax in ((.5, 0.), (.5, .5), (1., 1.)):
-                estimates, mass, _ = runner.highres_predictions(models, root, x, u, temp, relax)
-                _, _, nll = runner.pg.alpha_balanced_field.calibrate_allocation_hyperparams(
-                    counts, mass, logits, area, anchors, temp_grid=(temp,), relaxation_grid=(relax,))
-                pred = estimates[runner.ALLOCATION_FIELD]
-                torch.testing.assert_close(pred.sum(1), mass)
-                probabilities = (pred / mass[:, None]).mT
-                multinomial = torch.distributions.Multinomial(probs=probabilities, validate_args=False)
-                measured = -multinomial.log_prob(counts.mT).sum(1).mean()
-                self.assertAlmostEqual(nll, measured.item(), places=10)
+            candidate.budget_head[-1].weight.fill_(.1)
+            # Make the seen-gene contribution observable so parity includes it.
+            seen_parameters = list(candidate.seen_residual_head.parameters())
+            seen_parameters[-2].fill_(.02)
+            seen_index = torch.arange(len(u))
+            base_area = torch.ones(x.shape[:2], dtype=torch.float64)
+            effective_area = base_area * candidate.budget_head(x).squeeze(-1).double().exp()
+            for use_prior in (False, True):
+                prior = runner.optical_prior(root, x) if use_prior else None
+                logits = candidate.compute_raw_logits(x, u, anchors, local_prior_logits=prior,
+                                                      seen_gene_index=seen_index)
+                for temp, relax in ((0., 0.), (0., 1.), (.25, .25), (.5, 0.), (.75, .5), (1., 1.)):
+                    estimates, mass, local = runner.highres_predictions(
+                        models, root, x, u, temp, relax, use_optical_prior=use_prior)
+                    if use_prior:
+                        torch.testing.assert_close(local, prior)
+                    else:
+                        self.assertIsNone(local)
+                    _, _, nll = runner.pg.alpha_balanced_field.calibrate_allocation_hyperparams(
+                        counts, mass, logits, effective_area, anchors, temp_grid=(temp,),
+                        relaxation_grid=(relax,), scale_area_with_temp=True)
+                    pred = estimates[runner.ALLOCATION_FIELD]
+                    torch.testing.assert_close(pred.sum(1), mass)
+                    probabilities = (pred / mass[:, None]).mT
+                    multinomial = torch.distributions.Multinomial(probs=probabilities, validate_args=False)
+                    measured = -multinomial.log_prob(counts.mT).sum(1).mean()
+                    self.assertLess(abs(nll - measured.item()), 1e-12)
+
+            # Xenium calibration pools different observed sibling counts in a single grid search.
+            children = np.array([[0, 1], [2, 3]])
+            pixels = x.flatten(0, 1)
+            groups = [(pixels, children, counts, np.array([True, False])),
+                      (pixels, children[:, :1], counts[:, :1], np.array([False, True]))]
+            t, r, nll, parents = runner.calibrate_highres(
+                candidate, root, u, groups, 0., 1., False, (0., .5, 1.), (0., .5, 1.))
+            self.assertEqual(parents, 2)
+            predictions, mass, _ = runner.highres_predictions(models, root, x[1:], u, t, r)
+            probs = (predictions[runner.ALLOCATION_FIELD] / mass[:, None]).mT
+            multinomial = torch.distributions.Multinomial(probs=probs, validate_args=False)
+            measured = -multinomial.log_prob(counts[1:].mT).sum().item() / parents
+            self.assertLess(abs(nll - measured), 1e-12)
 
     def test_native_index_and_coarse_counts_have_identical_mass(self):
         np = runner.np
@@ -258,14 +355,16 @@ class RunnerChecks(unittest.TestCase):
             for row in pareto["cohorts"].values():
                 self.assertTrue(row["pareto_front"])
                 self.assertEqual(set(row["macro"]), {"DualFM_Ridge", "DualFM_RidgeSmooth", "DualFM_MLP",
-                                                     "Paradigm_v2.2_Bilateral"})
+                                                     "Paradigm_v2.3_Bilateral"})
                 for values in row["macro"].values():
                     self.numeric(values, ["total_mse", "top250_hvg_pcc", "graph_ssim", "SVR", "BGR",
                                           "signed_edge_r", "ARI", "NMI"])
             for row in pareto["partitions"].values():
                 self.assertTrue(set(row["fit_patients"]).isdisjoint(row["query_patients"]))
-                self.assertEqual(row["selected"]["DualFM_Ridge"]["ridge_penalty"], 10.)
-                self.numeric(row["selected"]["Paradigm_v2.2_Bilateral"], ["ridge_low", "ridge_high"])
+                for key in ("ridge_penalty", "level_ridge_penalty"):
+                    self.assertIn(row["selected"]["DualFM_Ridge"][key], runner.SMOKE_DUAL_GRID)
+                self.assertEqual(len(row["inner_cv"][runner.SPOT_FIELD]), 48)
+                self.numeric(row["selected"]["Paradigm_v2.3_Bilateral"], ["ridge_low", "ridge_high"])
 
             e3 = report["stages"]["e3_cross_organ"]
             self.assertTrue(set(e3["seen_genes"]).isdisjoint(e3["held_genes"]))
@@ -277,9 +376,10 @@ class RunnerChecks(unittest.TestCase):
                 self.assertLessEqual(row["sampling"]["informative_estimator_variance"],
                                      row["sampling"]["uniform_estimator_variance"])
                 for cohort in row["cohorts"].values():
-                    self.assertEqual(cohort["invariants"]["arm"], "Paradigm_v2.2_BilateralE3")
+                    self.assertEqual(cohort["invariants"]["arm"], "Paradigm_v2.3_BilateralE3")
                     self.assertEqual(cohort["invariants"]["e3_insertion_max_delta"], 0.0)
-                    self.assertLess(cohort["invariants"]["cross_ratio_max_delta"], 1e-12)
+                    for key in ("cross_ratio_max_delta", "probe_cross_ratio_max_delta", "depth_cross_ratio_max_delta"):
+                        self.assertLess(cohort["invariants"][key], 1e-12)
                     self.assertTrue(set(row["fit_patients"]).isdisjoint(cohort["query_patients"]))
                     for slide in cohort["conditions"]["shifted"]:
                         self.assertGreaterEqual(slide["zero_fraction"], .84 - 1e-15)
@@ -287,7 +387,7 @@ class RunnerChecks(unittest.TestCase):
                 self.assertEqual(set(conditions), {"native", "shifted"})
                 for group in conditions.values():
                     self.assertEqual(set(group["macro"]), {"LinearRidgeGenePrior", "Alpha_v1_Bilinear",
-                                                            "Alpha_v1_Nonlinear", "Paradigm_v2.2_BilateralE3"})
+                                                            "Alpha_v1_Nonlinear", "Paradigm_v2.3_BilateralE3"})
                     for values in group["macro"].values():
                         self.numeric(values, ["total_mse", "top250_hvg_pcc", "graph_ssim"])
 
@@ -298,8 +398,11 @@ class RunnerChecks(unittest.TestCase):
             self.assertEqual(len(highres["joint_registration"]["profiled_fisher_by_donor"]), 2)
             for source in highres["sources"].values():
                 self.assertIn(source["ridge_penalty"], (10., 100.))
-            for calibration in (highres["sources"]["HD"]["Regime_A"], highres["sources"]["HD"]["Regime_B"],
-                                highres["sources"]["Xenium"]):
+            for calibration, use_prior in ((highres["sources"]["HD"]["Regime_A"], True),
+                                           (highres["sources"]["HD"]["Regime_B"], False),
+                                           (highres["sources"]["Xenium"], False)):
+                self.assertEqual(calibration["training_epochs"], 1)
+                self.assertIs(calibration["uses_optical_prior"], use_prior)
                 self.assertIn(calibration["temperature"], (0., .5, 1.))
                 self.assertIn(calibration["row_relaxation"], (0., .5, 1.))
                 self.numeric(calibration, ["source_validation_nll"])
@@ -308,14 +411,14 @@ class RunnerChecks(unittest.TestCase):
                 for group in row["regimes"].values():
                     self.assertGreater(group["scored_parents"], 0)
                     comparisons = {"Alpha_v1"} if name in runner.XENIUM else {"Alpha_v1_FixedBudget"}
-                    self.assertEqual(set(group["scores"]), comparisons | {"Alpha_v2.2_SemiRelaxed", "Uniform_Split",
+                    self.assertEqual(set(group["scores"]), comparisons | {"Alpha_v2.3_Unified", "Uniform_Split",
                                                                           "DirectChildMLP", "UnbalancedDirectSoftmax"})
                     for values in group["scores"].values():
                         self.numeric(values, ["Within_PCC", "Polarity", "Multinomial_NLL", "Graph_SSIM",
                                               "SVR", "Parent_MSE", "Parent_PCC", "Max_Conservation_Err"])
                         self.assertLess(values["Max_Conservation_Err"], 1e-5)
             rendered = (output / "REPORT.md").read_text(encoding="utf-8")
-            for marker in ("# Paradigm v2.2", "Assumptions & Choices", "spot_pareto", "e3_cross_organ",
+            for marker in ("# Paradigm v2.3", "Assumptions & Choices", "spot_pareto", "e3_cross_organ",
                            "highres_p1", "Regime_A", "Regime_B", "Max_Conservation_Err", "registration audit",
                            "Temperature", "Row relaxation"):
                 self.assertIn(marker, rendered)

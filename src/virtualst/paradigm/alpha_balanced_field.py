@@ -8,6 +8,8 @@ Panel and support    | Caller supplies fixed anchor roles and Boolean support.
 Parameterization     | Softplus root total; optional residual query and H&E prior.
 Child budgets        | Area prior by default. Enable learned budgets only
                      | where source fine observations support their scale.
+Seen-gene residual   | Caller maps query columns to a frozen learned panel.
+                     | An omitted mapping implies panel order at full width.
 Precision and gauge  | FP64 prices, budget-whitened contrasts, zero-sum prices,
                      | per-child relative residual tolerance 2e-12 for hard OT.
 Row relaxation       | Hard OT by default. Interior gamma uses the KL dual
@@ -21,6 +23,10 @@ Density prior        | Exponentiate the child gene mean clipped to +/-2 by defau
 Temperature          | Source validation only. Mean full multinomial NLL per
                      | parent, summed across genes. First grid pair wins ties,
                      | iterating over temperatures before relaxations.
+                     | v2.3 scales scores and effective area together. At
+                     | zero each active sibling gets the same mass fraction.
+Calibration masks    | Existing parent/gene support shapes take precedence.
+                     | [P,C,1] explicitly identifies a child mask.
 Root log-mass bounds | [-40, 40] in BalancedAllocationField. The historical
                      | ConservativeGeneAllocationField retains an FP32-safe
                      | upper limit of 88 for existing high-mass queries.
@@ -571,6 +577,11 @@ def _anchor_prices(logits: Tensor, root_mass: Tensor, share: Tensor, anchors: Te
     return prices, priced
 
 
+def _scale_allocation_inputs(logits: Tensor, log_area: Tensor, temperature: float) -> tuple[Tensor, Tensor]:
+    # Work in log space to apply clamp_min(1e-30).pow(temperature) to the area.
+    return temperature * logits, temperature * log_area.clamp_min(math.log(1e-30))
+
+
 @torch.no_grad()
 def calibrate_allocation_temperature(
     counts: Tensor, root_mass: Tensor, logits: Tensor, child_area: Tensor, anchor_mask: Tensor, *,
@@ -581,11 +592,13 @@ def calibrate_allocation_temperature(
     Counts and logits are [P, C, G], root masses [P, G], and areas [P, C].
     Support [P], [P, 1], or [P, G] follows the allocation field: unsupported
     genes use the area share. The score is full multinomial NLL, summed over
-    genes and averaged over parents. Grid order breaks ties.
+    genes and averaged over parents. Grid order breaks ties. The legacy grid
+    scales logits only and holds the child area fixed.
     """
     scales = (0., .1, .2, .3, .4, .5, .65, .8, 1., 1.25) if grid is None else grid
     alpha, _, nll = calibrate_allocation_hyperparams(
         counts, root_mass, logits, child_area, anchor_mask, scales, (1.,), parent_supported,
+        scale_area_with_temp=False,
     )
     return alpha, nll
 
@@ -596,11 +609,14 @@ def calibrate_allocation_hyperparams(
     temp_grid: Sequence[float] = (0.0, 0.25, 0.5, 0.8, 1.0),
     relaxation_grid: Sequence[float] = (0.0, 0.25, 0.5, 1.0),
     active_mask: Tensor | None = None,
+    scale_area_with_temp: bool = True,
 ) -> tuple[float, float, float]:
     """Select (inverse temperature, row relaxation, NLL) on source-validation counts.
 
-    The optional Boolean active_mask has shape [P], [P, 1], or [P, G] and
-    follows the allocation field's parent or gene support contract.
+    Pass effective area including any learned density. Boolean active_mask
+    accepts parent/gene support [P], [P, 1], [P, G], or child support [P, C, 1].
+    [P, C] also selects child support when it differs from the legacy shapes.
+    Inactive children have zero probability and must have zero counts.
     """
     counts, root_mass, logits = child_counts, parent_mass, raw_logits
     if logits.ndim != 3 or min(logits.shape) == 0 or not logits.is_floating_point():
@@ -614,18 +630,23 @@ def calibrate_allocation_hyperparams(
     counts, root_mass, logits, child_area = (
         x.to(device=logits.device, dtype=torch.float64) for x in (counts, root_mass, logits, child_area)
     )
-    if (not all(x.isfinite().all() for x in (counts, root_mass, logits, child_area))
-            or (counts < 0).any() or (root_mass <= 0).any() or (child_area <= 0).any()):
-        raise ValueError("Expected finite logits, nonnegative counts and positive root masses and areas")
     anchors = _anchor_indices(anchor_mask.to(logits.device), genes)
-    if active_mask is None:
-        support = torch.ones_like(root_mass, dtype=torch.bool)
-    else:
-        if active_mask.dtype != torch.bool or active_mask.shape not in (
-            (parents,), (parents, 1), (parents, genes)
-        ):
-            raise ValueError("Support must be Boolean with shape [P], [P, 1] or [P, G]")
-        support = active_mask.to(logits.device).reshape(parents, -1).expand(parents, genes)
+    support = torch.ones_like(root_mass, dtype=torch.bool)
+    child_mask = None
+    if active_mask is not None:
+        if active_mask.dtype != torch.bool:
+            raise ValueError("active_mask must be Boolean")
+        active = active_mask.to(logits.device)
+        if active.shape in ((parents,), (parents, 1), (parents, genes)):
+            support = active.reshape(parents, -1).expand(parents, genes)
+        elif active.shape in ((parents, children), (parents, children, 1)):
+            child_mask = active.reshape(parents, children)
+        else:
+            raise ValueError("active_mask must have shape [P], [P, 1], [P, G], [P, C] or [P, C, 1]")
+    active_area = child_area if child_mask is None else child_area[child_mask]
+    if (not all(x.isfinite().all() for x in (counts, root_mass, logits, active_area))
+            or (counts < 0).any() or (root_mass <= 0).any() or (active_area <= 0).any()):
+        raise ValueError("Expected finite logits, nonnegative counts and positive root masses and active areas")
     scales = tuple(float(alpha) for alpha in temp_grid)
     if not scales or any(not math.isfinite(alpha) or alpha < 0 for alpha in scales):
         raise ValueError("grid must contain finite nonnegative inverse temperatures")
@@ -633,20 +654,48 @@ def calibrate_allocation_hyperparams(
     if not relaxations:
         raise ValueError("relaxation_grid must be nonempty")
 
-    log_share = child_area.log().log_softmax(1)
-    share = log_share.exp()
+    if child_mask is None:
+        rows = torch.arange(parents, device=logits.device)
+        blocks = [(rows, counts, root_mass, logits, child_area.log(), support)]
+    else:
+        if not child_mask.any(1).all() or (counts[~child_mask] > 0).any():
+            raise ValueError("Each parent needs active children and zero counts on inactive children")
+        # Solve only over positive-area siblings, grouped by their support.
+        blocks = []
+        patterns, groups = child_mask.unique(dim=0, return_inverse=True)
+        for group, pattern in enumerate(patterns):
+            rows = (groups == group).nonzero(as_tuple=True)[0]
+            cols = pattern.nonzero(as_tuple=True)[0]
+            ij = rows[:, None], cols
+            blocks.append((rows, counts[ij], root_mass[rows], logits[ij], child_area[ij].log(), support[rows]))
+
     count_offset = ((counts + 1).lgamma().sum(1) - (counts.sum(1) + 1).lgamma()).sum(1)
     results = []
     for alpha in scales:
-        scaled = alpha * logits
-        for gamma in relaxations:
-            prices, priced = _anchor_prices(scaled, root_mass, share, anchors, support, gamma)
-            scores = scaled if gamma == 1 else scaled + log_share[..., None]
-            log_prob = (scores + prices[..., None]).mT.contiguous().log_softmax(-1).mT
-            log_prob = torch.where(priced[:, None], log_prob, log_share[..., None])
-            log_prob = log_prob.masked_fill(counts == 0, 0.)
-            nll = (count_offset - (counts * log_prob).sum(dim=(1, 2))).mean().item()
-            results.append((alpha, gamma, nll))
+        if scale_area_with_temp and alpha == 0:
+            # Uniform scores and budgets solve every relaxation with zero prices.
+            log_children = math.log(children) if child_mask is None else child_mask.sum(1).double().log()
+            nll = (count_offset + counts.sum(dim=(1, 2)) * log_children).mean().item()
+            results.append((alpha, relaxations[0], nll))
+            continue
+
+        nll = count_offset.expand(len(relaxations), -1).clone()
+        for rows, block_counts, mass, raw, log_area, block_support in blocks:
+            if scale_area_with_temp:
+                scaled, log_budget = _scale_allocation_inputs(raw, log_area, alpha)
+            else:
+                scaled, log_budget = alpha * raw, log_area
+            log_share = log_budget.log_softmax(1)
+            share = log_share.exp()
+            for i, gamma in enumerate(relaxations):
+                budget_share = log_budget.softmax(1) if scale_area_with_temp and gamma == 1 else share
+                prices, priced = _anchor_prices(scaled, mass, budget_share, anchors, block_support, gamma)
+                scores = scaled if gamma == 1 else scaled + log_share[..., None]
+                log_prob = (scores + prices[..., None]).mT.contiguous().log_softmax(-1).mT
+                log_prob = torch.where(priced[:, None], log_prob, log_share[..., None])
+                log_prob = log_prob.masked_fill(block_counts == 0, 0.)
+                nll[i, rows] -= (block_counts * log_prob).sum(dim=(1, 2))
+        results.extend((alpha, gamma, score) for gamma, score in zip(relaxations, nll.mean(1).tolist()))
     return min(results, key=lambda result: result[2])
 
 
@@ -664,7 +713,9 @@ class ConservativeGeneAllocationField(nn.Module):
     """A1 root predictor and A2 refinement on caller-supplied H&E features."""
 
     _root_log_mass_max = 88.0
+    _scale_area_by_default = False
     row_relaxation = 1.0
+    seen_genes = 0
 
     def __init__(self, parent_dim: int, child_dim: int, gene_dim: int, *,
                  program_dim: int | None = None, learn_budgets: bool = False,
@@ -715,11 +766,46 @@ class ConservativeGeneAllocationField(nn.Module):
             log_mass = log_total + (score.double() - log_normalizer)
             return log_mass.clamp(-40.0, self._root_log_mass_max).exp().to(dtype)
 
+    def compute_raw_logits(self, H_child: Tensor, gene_descriptors: Tensor, anchor_mask: Tensor,
+                           local_prior_logits: Tensor | None = None,
+                           seen_gene_index: Tensor | None = None) -> Tensor:
+        """Compute unscaled descriptor, local prior and mapped panel logits."""
+        program = self.child_program(H_child)
+        if isinstance(self.query_scorer, ResidualGeneQueryScorer) and self.query_scorer.canonicalize:
+            logits = self.query_scorer(program, gene_descriptors, anchor_mask).double()
+        else:
+            scorer = _gene_scores if self.query_scorer is None else self.query_scorer
+            logits = scorer(program, gene_descriptors).double()
+        if local_prior_logits is not None:
+            logits = logits + self.prior_weight * local_prior_logits.double()
+        if self.seen_genes <= 0:
+            return logits
+        if seen_gene_index is None:
+            if logits.size(-1) != self.seen_genes:
+                return logits
+            seen_gene_index = torch.arange(self.seen_genes, device=H_child.device)
+        if seen_gene_index.shape != logits.shape[-1:] or seen_gene_index.dtype not in (
+            torch.int8, torch.int16, torch.int32, torch.int64, torch.uint8,
+        ):
+            raise ValueError("seen_gene_index must be an integer tensor with shape [G]")
+        seen_gene_index = seen_gene_index.to(device=H_child.device, dtype=torch.long)
+        columns = (seen_gene_index >= 0).nonzero(as_tuple=True)[0]
+        if columns.numel() == 0:
+            return logits
+        mapped = seen_gene_index.index_select(0, columns)
+        if (mapped >= self.seen_genes).any():
+            raise ValueError("seen_gene_index entries must be below seen_genes")
+        residual = self.seen_residual_head(H_child).index_select(-1, mapped)
+        updated = logits.index_select(-1, columns) + residual.to(logits.dtype)
+        return logits.index_copy(-1, columns, updated)
+
     def allocate_children(self, m_parent: Tensor, H_child: Tensor, areas_child: Tensor,
                           u_genes: Tensor, anchor_mask: Tensor, support_mask: Tensor, *,
                           return_prices: bool = False,
                           local_prior_logits: Tensor | None = None,
-                          row_relaxation: float | None = None) -> Tensor | tuple[Tensor, Tensor]:
+                          row_relaxation: float | None = None,
+                          seen_gene_index: Tensor | None = None,
+                          temperature: float = 1.0) -> Tensor | tuple[Tensor, Tensor]:
         """Return child masses [P,C,G] and optionally prices [P,C].
 
         H_child is [P,C,Dc], areas_child is positive [P,C], and u_genes is
@@ -728,8 +814,13 @@ class ConservativeGeneAllocationField(nn.Module):
         A parent without supported anchors uses the common share for every gene.
         Returned prices are zero on bypassed parents and for singleton splits.
         row_relaxation overrides the field's constructor setting for this call.
+        seen_gene_index [G] maps query columns to the optional learned panel.
+        temperature scales the total logits and the log effective area.
         """
         gamma = self.row_relaxation if row_relaxation is None else _check_row_relaxation(row_relaxation)
+        temperature = float(temperature)
+        if not math.isfinite(temperature) or temperature < 0:
+            raise ValueError("temperature must be finite and nonnegative")
         parents, genes = m_parent.shape
         children = H_child.size(1)
         anchors = _anchor_indices(anchor_mask, genes)
@@ -750,32 +841,37 @@ class ConservativeGeneAllocationField(nn.Module):
             inherited = m_parent[:, None]
             return (inherited, m_parent.new_zeros((parents, 1))) if return_prices else inherited
 
+        dtype = torch.promote_types(m_parent.dtype, torch.float32)
+        if temperature == 0:
+            uniform = (m_parent.double() / children).to(dtype)
+            uniform = uniform[:, None].expand(-1, children, -1).contiguous()
+            if return_prices:
+                return uniform, uniform.new_zeros((parents, children), dtype=torch.float64)
+            return uniform
+
         log_budget = areas_child.to(torch.float64).log()
         if self.budget_head is not None:
             log_budget = log_budget + self.budget_head(H_child).squeeze(-1)
+        logits = self.compute_raw_logits(H_child, u_genes, anchor_mask, local_prior_logits, seen_gene_index)
+        if self._scale_area_by_default or temperature != 1.0:
+            logits, log_budget = _scale_allocation_inputs(logits, log_budget, temperature)
         log_share = None if gamma == 1 else log_budget.log_softmax(dim=1)
         share = log_budget.softmax(dim=1) if log_share is None else log_share.exp()
-        program = self.child_program(H_child)
-        if isinstance(self.query_scorer, ResidualGeneQueryScorer) and self.query_scorer.canonicalize:
-            logits = self.query_scorer(program, u_genes, anchor_mask).double()
-        else:
-            scorer = _gene_scores if self.query_scorer is None else self.query_scorer
-            logits = scorer(program, u_genes).double()
-        if local_prior_logits is not None:
-            logits = logits + self.prior_weight * local_prior_logits.double()
         prices, priced = _anchor_prices(logits, m_parent, share, anchors, support, gamma)
         scores = logits if log_share is None else logits + log_share[..., None]
         adjusted = (scores + prices[..., None]).transpose(1, 2).contiguous()
         priced_share = adjusted.softmax(dim=-1).transpose(1, 2)
         fractions = torch.where(priced[:, None], priced_share, share[..., None])
-        child_mass = (m_parent[:, None] * fractions).to(torch.promote_types(m_parent.dtype, torch.float32))
+        child_mass = (m_parent[:, None] * fractions).to(dtype)
         return (child_mass, prices) if return_prices else child_mass
 
     def forward_packed(self, m_parent: Tensor, H_child: Tensor, areas_child: Tensor,
                        u_genes: Tensor, anchor_mask: Tensor, support_mask: Tensor, parent_id: Tensor,
                        child_ptr: Tensor | None = None, *, return_prices: bool = False,
                        local_prior_logits: Tensor | None = None,
-                       row_relaxation: float | None = None) -> Tensor | tuple[Tensor, Tensor]:
+                       row_relaxation: float | None = None,
+                       seen_gene_index: Tensor | None = None,
+                       temperature: float = 1.0) -> Tensor | tuple[Tensor, Tensor]:
         """Allocate [N,G] child masses (and optional [N] prices) from packed H&E."""
         if H_child.ndim != 2 or areas_child.shape != (H_child.size(0),):
             raise ValueError("Expected H_child [N,D] and areas_child [N]")
@@ -787,7 +883,7 @@ class ConservativeGeneAllocationField(nn.Module):
             result = self.allocate_children(
                 m_parent[rows], H_child[indices], areas_child[indices], u_genes,
                 anchor_mask, support_mask[rows], return_prices=return_prices, local_prior_logits=prior,
-                row_relaxation=row_relaxation,
+                row_relaxation=row_relaxation, seen_gene_index=seen_gene_index, temperature=temperature,
             )
             packed_indices.append(indices.flatten())
             if return_prices:
@@ -809,24 +905,41 @@ class BalancedAllocationField(ConservativeGeneAllocationField):
     """Conservative hard or KL-semi-relaxed refinement with bounded root masses."""
 
     _root_log_mass_max = 40.0
+    _scale_area_by_default = True
 
     def __init__(self, parent_dim: int, child_dim: int, gene_dim: int, *,
                  program_dim: int | None = None, learn_budgets: bool = False,
                  query_scorer: NonlinearGeneQueryScorer | ResidualGeneQueryScorer | None = None,
                  prior_weight: float = 1.0, learn_prior_weight: bool = False,
-                 hidden_dim: int | None = None, row_relaxation: float = 1.0):
+                 hidden_dim: int | None = None, row_relaxation: float = 1.0, seen_genes: int = 0):
         super().__init__(parent_dim, child_dim, gene_dim, program_dim=program_dim, learn_budgets=learn_budgets,
                          query_scorer=query_scorer, prior_weight=prior_weight, learn_prior_weight=learn_prior_weight)
         self.row_relaxation = _check_row_relaxation(row_relaxation)
+        self.seen_genes = seen_genes
         if hidden_dim is not None:
             if hidden_dim <= 0:
                 raise ValueError("hidden_dim must be positive")
-            output_dim = self.child_program.out_features
-            self.child_program = nn.Sequential(
-                nn.Linear(child_dim, hidden_dim),
-                nn.LayerNorm(hidden_dim),
-                nn.GELU(),
-                nn.Linear(hidden_dim, output_dim),
-            )
+            self.child_program = self._child_mlp(child_dim, hidden_dim, self.child_program.out_features)
+            if learn_budgets:
+                self.budget_head = self._child_mlp(child_dim, hidden_dim, 1)
+                nn.init.zeros_(self.budget_head[-1].weight)
+                nn.init.zeros_(self.budget_head[-1].bias)
+        if seen_genes > 0:
+            if hidden_dim is None:
+                self.seen_residual_head = readout = nn.Linear(child_dim, seen_genes)
+            else:
+                self.seen_residual_head = self._child_mlp(child_dim, hidden_dim, seen_genes)
+                readout = self.seen_residual_head[-1]
+            nn.init.zeros_(readout.weight)
+            nn.init.zeros_(readout.bias)
+
+    @staticmethod
+    def _child_mlp(child_dim: int, hidden_dim: int, output_dim: int) -> nn.Sequential:
+        return nn.Sequential(
+            nn.Linear(child_dim, hidden_dim),
+            nn.LayerNorm(hidden_dim),
+            nn.GELU(),
+            nn.Linear(hidden_dim, output_dim),
+        )
 
     forward = ConservativeGeneAllocationField.allocate_children

@@ -1,0 +1,2152 @@
+"""Run the frozen-input Paradigm v2.1 benchmark on AutoDL or a local fixture."""
+from __future__ import annotations
+
+import argparse
+from collections import Counter, defaultdict
+from contextlib import contextmanager
+from dataclasses import dataclass, replace
+from hashlib import sha256
+from importlib import import_module, metadata as importlib_metadata
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+from tempfile import NamedTemporaryFile, TemporaryDirectory
+from time import monotonic
+from types import SimpleNamespace
+from zipfile import ZipFile
+
+# Running the benchmark must not create bytecode beside protected inputs.
+sys.dont_write_bytecode = True
+REPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO / "src"))
+
+STAGES = ("spot_pareto", "e3_cross_organ", "highres_p1")
+COHORTS = ("STNet", "P08", "HER2ST", "Meylan")
+EXTERNAL = {
+    "P08": tuple(f"P{i:02d}_Vis" for i in range(1, 9)),
+    "HER2ST": ("A1", "B1", "C1", "D1"),
+    "Meylan": ("INT1", "INT2", "INT3", "INT20"),
+}
+HD = ("oliveira_p1", "oliveira_p2", "visium_hd_crc", "visium_hd_11mm_tma")
+XENIUM = ("xenium_breast_rep1", "xenium_breast_rep2", "xenium_lung")
+ENCODERS = ("midnight", "phikon")
+WIDTHS = (1536, 1024)
+ATLASES = ("wu2021", "crc", "ccrcc")
+REFERENCES = ("TRIPLEX_DualFM", "DeepSpot_DualFM", "PaperMIST_MSE_PCC", "S3_Bilateral_UStat")
+TEMPERATURES = (0., .25, .5, .8, 1., 1.25)
+ASSUMPTIONS = {
+    "Spot splits and score scale": "Job 2 seed 42, five patient folds and all-STNet external refit. "
+        "Frozen ordered HVG250 and nested HVG50, native log1p(CP10k), score only measured genes "
+        "and positive native libraries. Slide then donor macro. MSE and PCC columns follow Job 3A.",
+    "Optical inputs": "Three spot fields of view, two encoders and two layers. Use a fixed signed "
+        "projection of CLS, all 16 regional token pools and token SD in each view. HD and Xenium "
+        "use terminal CLS plus spatial token means and SDs. All active arms share the stage inputs. "
+        "Archived arms retain their original full-width features and share the scoring split and panels.",
+    "Spot fitting": "Patient-equal then section-equal then spot-equal weighting. Source-only "
+        "standardization, ridge penalty 10, two source-donor inner folds. Bilateral K has six "
+        "neighbors, and retains 0, .5 or 1 of the between-section shift and 0, 1 or 1.5 of detail. "
+        "Select by donor-macro standardized MSE and deficits in PCC, graph SSIM and signed edge r.",
+    "Spot metrics": "Job 3A 6-NN graph and source quantile range for SSIM and signed edge r. "
+        "SVR is the predicted to observed within-section spatial variance ratio, summarized over "
+        "variable genes. BGR is the predicted to observed boundary-gradient RMS ratio. "
+        "KMeans uses up to four domains on the scored expression matrices, with frozen seed.",
+    "E3 exposure": "A 30% seeded mask on the top 250 atlas-variable genes in the "
+        "atlas and STNet measurement-ID intersection, "
+        "before reading expression for fitting. Source training normalization uses the seen panel "
+        "only. Held-slide evaluation also uses the measured seen-panel denominator. Independent "
+        "donor-state atlas pseudobulk log1p(CP10k) and shared SVD coordinates. "
+        "Meylan is atlas-guided transfer with independent ccRCC profiles. All arms share descriptors.",
+    "E3 calibration and shift": "Source-only readout fit. Bilateral descriptor ridge 2, "
+        "residual odds loss over disjoint H&E-neighbor pairs and an unbiased informative-table "
+        "sum. Shift multiplies gene efficiencies and spot exposures over 20-fold and ten-fold "
+        "ranges, then removes entries to at least 84% zeros. Report native and shifted cases.",
+    "High-resolution support": "HD counts use contiguous 4x4 native 16 µm children. Oliveira "
+        "16 µm targets sum complete 2x2 native 8 µm bins. Regime A learns allocation from "
+        "four-by-four groups of 64 µm pooled children and transfers to 16 µm. Regime B uses "
+        "Oliveira P1's native child labels. Entire 256 µm neighborhoods are assigned to one "
+        "source partition. Fit a shared 64 µm parent root from H&E in both regimes.",
+    "High-resolution fitting": "Top 32 source-variable genes on the reference atlas and source "
+        "assay intersection. Log1p raw panel count parent ridge (penalty 10), AdamW at .003, "
+        "physical area prior modulated by clipped coarse logits, learned budget KL weight .05, "
+        "and source-only conditional multinomial temperature selection.",
+    "High-resolution scoring": "All allocation arms share predicted parent mass. Within PCC, "
+        "polarity, SSIM and SVR use within-parent gene fractions on positive native totals. "
+        "Multinomial NLL uses fixed native margins. Parent MSE and PCC use log1p panel counts. "
+        "Visium HD scores complete blocks, Xenium scores occupied 55 µm footprint children "
+        "with native cells assigned by fixed-affine centroid. Report biopsy aliases explicitly.",
+    "Training budgets": "Real spot MLP trains 30 epochs, E3 query scorers 12 steps on fixed "
+        "source-balanced batches, and HD/Xenium allocation trains three complete source epochs. "
+        "Synthetic runs use reduced feature widths, gene panels and optimization schedules.",
+}
+
+
+def read_json(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def atomic_text(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with NamedTemporaryFile("w", encoding="utf-8", newline="\n", suffix=".tmp",
+                            prefix=path.stem + ".", dir=path.parent, delete=False) as temp:
+        temporary = Path(temp.name)
+        try:
+            temp.write(value)
+            temp.close()
+            temporary.replace(path)
+        finally:
+            temp.close()
+            temporary.unlink(missing_ok=True)
+
+
+def write_json(path, value):
+    atomic_text(path, json.dumps(value, ensure_ascii=False, allow_nan=False, indent=2) + "\n")
+
+
+def imports():
+    global np, torch, ad, h5py, sparse, cKDTree, F, assay_io, metrics, pg, obs
+    import anndata as ad
+    import h5py
+    import numpy as np
+    from scipy import sparse
+    from scipy.spatial import cKDTree
+    import torch
+    from torch.nn import functional as F
+    from virtualst.data import dualfm_assays as assay_io
+    from virtualst.eval import v4_metrics as metrics
+    from virtualst import paradigm as pg
+    from virtualst.paradigm import observation_and_geometry as obs
+
+
+@contextmanager
+def open_mmap(path):
+    arr = np.load(path, mmap_mode="r", allow_pickle=False)
+    try:
+        yield arr
+    finally:
+        handle = getattr(arr, "_mmap", None)
+        if handle is not None:
+            handle.close()
+
+
+@dataclass(frozen=True)
+class Spot:
+    cohort: str
+    name: str
+    patient: str
+    ids: object
+    xy: object
+    mpp: float
+    native_tsv: Path | None = None
+
+    @property
+    def physical(self):
+        return self.xy * self.mpp
+
+
+def sparse_shape(path):
+    with ZipFile(path) as z:
+        for name in ("indices.npy", "indptr.npy", "data.npy", "format.npy"):
+            z.getinfo(name)
+        with z.open("shape.npy") as entry:
+            return tuple(map(int, np.load(entry, allow_pickle=False)))
+
+
+def spot_slide(work, cohort, name, smoke):
+    path = work / "features" / cohort / name
+    assay = work / "assays" / cohort / name
+    receipt = read_json(path / "receipt.json")
+    ids = np.load(path / "ids.npy", allow_pickle=False)
+    xy = np.load(path / "xy.npy", allow_pickle=False)
+    n = len(ids)
+    if (receipt["cohort"] != cohort or receipt["slide"] != name or receipt["spots"] != n
+            or receipt["fov_um"] != [112, 336, 560] or xy.shape != (n, 2)
+            or n < 2 or len(set(ids)) != n or not np.isfinite(xy).all()
+            or not np.isfinite(receipt["mpp"]) or receipt["mpp"] <= 0):
+        raise ValueError(f"{path}: invalid spot feature receipt or identities")
+    geom = {"STNet": work / "alignment" / f"{name}.npz",
+            "HER2ST": work / "her2st" / name / "geometry.npz"}.get(cohort)
+    native_tsv = None
+    if geom is not None:
+        with np.load(geom, allow_pickle=False) as align:
+            if (not np.array_equal(ids, align["ids"]) or not np.array_equal(xy, align["xy"])
+                    or receipt["patient"] != str(align["patient"].item())
+                    or align["grid"].shape != (n, 2)):
+                raise ValueError(f"{geom}: geometry does not match the feature row order")
+            if cohort == "HER2ST":
+                native_tsv = geom.parent / str(align["count"].item())
+    shapes = {}
+    for encoder, width in zip(ENCODERS, WIDTHS):
+        with open_mmap(path / f"{encoder}.npy") as data:
+            if (data.dtype != np.float16 or data.ndim != 5 or data.shape[:4] != (n, 3, 2, 18)
+                    or (not smoke and data.shape[-1] != width) or data.shape[-1] == 0):
+                raise ValueError(f"{path}: invalid {encoder} spot features {data.shape}/{data.dtype}")
+            shapes[encoder] = data.shape
+    # Job 3A scores HER2ST directly from its registered native TSV if Job 2 did not materialize it.
+    if cohort == "HER2ST" and not assay.exists():
+        import pandas as pd
+        header = pd.read_csv(native_tsv, sep="\t", nrows=0).columns
+        known = pd.read_csv(native_tsv, sep="\t", usecols=[0], dtype=str).iloc[:, 0]
+        if len(header) < 2 or not known.is_unique or not known.isin(ids).all():
+            raise ValueError(f"{native_tsv}: inconsistent native HER2ST barcode or feature header")
+        shapes["assay"] = (n, len(header) - 1)
+        shapes["assay_source"] = str(native_tsv)
+    else:
+        with np.load(assay / "meta.npz", allow_pickle=False) as meta:
+            if (not np.array_equal(ids, meta["ids"]) or meta["depth"].shape != (n,)
+                    or meta["genes"].ndim != 1 or len(set(meta["genes"])) != len(meta["genes"])
+                    or not np.isfinite(meta["depth"]).all() or (meta["depth"] < 0).any()
+                    or sparse_shape(assay / "counts.npz") != (n, len(meta["genes"]))):
+                raise ValueError(f"{assay}: inconsistent assay shape, depth or barcode order")
+            shapes["assay"] = (n, len(meta["genes"]))
+        native_tsv = None
+    return Spot(cohort, name, receipt["patient"], ids, xy, receipt["mpp"], native_tsv), shapes
+
+
+def partition_spots(slides, rows, *, first_fold=1):
+    """Validate frozen fold identities against Job 2 and hold out each donor once."""
+    from virtualst.baselines.models import grouped_folds
+
+    expected = grouped_folds([s.patient for s in slides], 5, 42)
+    if len(rows) != len(expected):
+        raise ValueError("Expected five STNet fold records")
+    parts = []
+    for index, (row, (train, held)) in enumerate(zip(rows, expected), first_fold):
+        if (row["fold"] != index or set(row["train_patients"]) != set(train)
+                or set(row["held_patients"]) != set(held)
+                or len(row["train_patients"]) != len(train) or len(row["held_patients"]) != len(held)):
+            raise ValueError(f"fold{index}: frozen patient split differs from Job 2 seed 42")
+        parts.append(([s for s in slides if s.patient in train],
+                      [s for s in slides if s.patient in held]))
+    return parts
+
+
+def assert_disjoint(fit, query):
+    overlap = set(fit) & set(query)
+    if overlap:
+        raise ValueError(f"Patient leakage: {sorted(overlap)}")
+
+
+def spot_plan(args, slides):
+    work = args.work_root / "dualfm_multiscale"
+    archive_path = REPO / "results/server_copir_dualfm_v2.json"
+    archive = read_json(archive_path) if archive_path.is_file() and not args.smoke_synthetic else {}
+    rows = [read_json(work / "benchmark" / f"fold{i}.json") for i in range(1, 6)]
+    external = read_json(work / "benchmark/external.json")["result"]
+    train = slides["STNet"]
+    parts = partition_spots(train, rows)
+    plans = [(f"fold{i}", fit, {"STNet": held}, row["panel"], row.get("inner_panel"))
+             for i, ((fit, held), row) in enumerate(zip(parts, rows), 1)]
+    plans.append(("external", train, {k: v for k, v in slides.items() if k != "STNet"},
+                  external["panel"], None))
+    for name, fit, queries, panel, _ in plans:
+        if len(set(panel)) != len(panel) or not panel or (not args.smoke_synthetic and len(panel) != 250):
+            raise ValueError(f"{name}: invalid frozen gene panel")
+        for query in queries.values():
+            assert_disjoint((s.patient for s in fit), (s.patient for s in query))
+    if archive:
+        # Job 3A stores split indices 0..4 while Job 2 files and receipts are 1..5.
+        partition_spots(train, archive["folds"], first_fold=0)
+        panels = [row["panel"] for row in archive["folds"]] + [archive["external_refit"]["panel"]]
+        if any(panel != plan[3] for panel, plan in zip(panels, plans)):
+            raise ValueError(f"{archive_path}: archived panels differ from the server partitions")
+    return plans, archive
+
+
+def data_path(args, recorded):
+    value = Path(recorded)
+    # Rebase recorded POSIX paths even when this runner is launched on Windows.
+    for prefix in ("/root/autodl-tmp/VirtualST_Methods/work/tmp/", "work/tmp/"):
+        if recorded.startswith(prefix):
+            return args.work_root / recorded.removeprefix(prefix)
+    if recorded.startswith("/root/autodl-tmp/"):
+        return args.data_root / recorded.removeprefix("/root/autodl-tmp/")
+    return value if value.is_absolute() else args.data_root / value
+
+
+def check_10x(path):
+    with h5py.File(path) as file:
+        matrix = file["matrix"]
+        shape = tuple(map(int, matrix["shape"][:]))
+        n_genes, n_rows = shape
+        features = matrix["features"]
+        if (matrix["barcodes"].shape != (n_rows,) or matrix["indptr"].shape != (n_rows + 1,)
+                or matrix["indices"].shape != matrix["data"].shape
+                or any(features[k].shape != (n_genes,) for k in ("id", "name", "feature_type"))):
+            raise ValueError(f"{path}: invalid 10x matrix dimensions")
+    return shape
+
+
+def highres_slide(args, name, inventory, ledger):
+    from virtualst.server.geometry_warp import GEOMETRY_VERSION, transform_points
+    import pyarrow.parquet as pq
+
+    path = args.work_root / "job3/highres" / name
+    info = read_json(path / "receipt.json")
+    specimen = ledger["slides"][name]
+    if (info != inventory["slides"][name] or info["geometry"] != GEOMETRY_VERSION
+            or info["name"] != name or not all(specimen.get(k) for k in ("donor", "tissue", "accession"))):
+        raise ValueError(f"{path}: mismatched high-resolution cache receipt")
+    grid, xy, affine = (np.load(path / f"{key}.npy", allow_pickle=False) for key in ("grid", "xy", "patch_to_he"))
+    n = info["spots"]
+    if (n < 2 or grid.shape != (n, 2) or grid.dtype.kind not in "iu"
+            or np.unique(grid, axis=0).shape != grid.shape or xy.shape != (n, 2)
+            or affine.shape != (n, 3, 3)
+            or not np.allclose(transform_points(affine, [[.5, .5]])[:, 0], xy, rtol=0, atol=.01)):
+        raise ValueError(f"{path}: inconsistent high-resolution row identities")
+    features = {}
+    for encoder, width, size in zip(ENCODERS, WIDTHS, (16, 14)):
+        for suffix, expected in (("cls", (n, width)), ("tokens", (n, size, size, 64))):
+            key = f"{encoder}_{suffix}"
+            with open_mmap(path / f"{key}.npy") as data:
+                if (list(data.shape) != info["shapes"][key] or data.dtype != np.float16
+                        or data.shape[0] != n or (not args.smoke_synthetic and data.shape != expected)
+                        or data.ndim != len(expected) or min(data.shape) == 0):
+                    raise ValueError(f"{path}: invalid {key} shape {data.shape}/{data.dtype}")
+                features[key] = data.shape
+    family = "xenium" if name in XENIUM else "hd"
+    width_um = float(info["footprint_um"])
+    if family == "hd":
+        if width_um != 16 or info["native_input_bin_um"] != (8 if name.startswith("oliveira") else 16):
+            raise ValueError(f"{path}: unexpected native HD resolution")
+        expected = transform_points(info["parent_colrow_to_he"], grid[:, ::-1])
+        if not np.allclose(expected, xy, rtol=0, atol=1e-7):
+            raise ValueError(f"{path}: HD lattice does not reproduce H&E coordinates")
+        raw = tuple(data_path(args, info[k]) for k in ("matrix", "positions"))
+        features["raw_matrix"] = check_10x(raw[0])
+        if raw[1].suffix == ".gz":
+            import gzip
+            with gzip.open(raw[1], "rb") as file:
+                schema = pq.read_schema(file)
+        else:
+            schema = pq.read_schema(raw[1])
+        columns = {"barcode", "array_row", "array_col", "pxl_col_in_fullres", "pxl_row_in_fullres", "in_tissue"}
+        if not columns <= set(schema.names):
+            raise ValueError(f"{raw[1]}: missing native HD position columns")
+    else:
+        if width_um != 55:
+            raise ValueError(f"{path}: unexpected Xenium footprint width")
+        he_to_um = np.diag([info["xenium_pixel_um"], info["xenium_pixel_um"], 1.])
+        he_to_um = he_to_um @ np.asarray(info["he_to_xenium_px"])
+        expected = np.asarray(info["origin_xy_um"]) + width_um * (grid[:, ::-1] + .5)
+        if not np.allclose(transform_points(he_to_um, xy), expected, rtol=0, atol=1e-7):
+            raise ValueError(f"{path}: fixed Xenium affine does not reproduce assay coordinates")
+        catalog = read_json(REPO / "DATA_MANIFEST.json")["autodl_job3_high_resolution"]
+        raw = args.data_root / catalog["xenium"][name]
+        features["raw_matrix"] = check_10x(raw / "cell_feature_matrix.h5")
+        for file, fields in (
+            ("cells.parquet", {"cell_id", "x_centroid", "y_centroid"}),
+            ("cell_boundaries.parquet", {"cell_id", "vertex_x", "vertex_y"}),
+        ):
+            if not fields <= set(pq.read_schema(raw / file).names):
+                raise ValueError(f"{raw / file}: missing Xenium parquet columns")
+    return SimpleNamespace(name=name, donor=str(specimen["donor"]), family=family, raw=raw,
+                           grid=grid, info=info, path=path), features
+
+
+def preflight(args, stages):
+    issues, assets = [], {}
+    state = SimpleNamespace(spots={}, highres={})
+    versions = {}
+    dependencies = ("numpy", "torch", "scipy", "shapely", "h5py", "anndata", "pandas", "sklearn",
+                    "pyarrow", "tifffile")
+    for name in dependencies:
+        try:
+            package = import_module(name)
+            if name == "shapely" and "highres_p1" in stages and not hasattr(package, "linearrings"):
+                raise ImportError("Shapely must provide vectorized linearrings for Xenium boundaries")
+            dist_name = {"sklearn": "scikit-learn"}.get(name, name)
+            try:
+                versions[name] = importlib_metadata.version(dist_name)
+            except importlib_metadata.PackageNotFoundError:
+                versions[name] = getattr(package, "__version__", "available")
+        except Exception as exc:
+            issues.append({"asset": name, "optional": False, "error": str(exc)})
+    report = {"dependencies": versions, "assets": assets, "issues": issues}
+    if issues:
+        return report, state
+    try:
+        imports()
+    except Exception as exc:
+        issues.append({"asset": "Paradigm v2.1 imports", "optional": False,
+                       "error": f"{type(exc).__name__}: {exc}"})
+        return report, state
+    cuda = torch.cuda.is_available()
+    report["cuda_available"] = cuda
+    if cuda:
+        report["gpu"] = torch.cuda.get_device_name(0)
+    if args.device == "cuda" and not cuda:
+        issues.append({"asset": "cuda:0", "optional": False, "error": "CUDA was requested and is unavailable"})
+    state.device = torch.device("cuda:0" if cuda and args.device != "cpu" else "cpu")
+    report["device"] = str(state.device)
+
+    def check(label, load, optional=False):
+        try:
+            return load()
+        except Exception as exc:
+            issues.append({"asset": str(label), "optional": optional,
+                           "error": f"{type(exc).__name__}: {exc}"})
+            return None
+
+    job4 = args.work_root / "job4"
+    if "spot_pareto" in stages or "e3_cross_organ" in stages:
+        work = args.work_root / "dualfm_multiscale"
+        for cohort in COHORTS:
+            def load_cohort():
+                names = EXTERNAL.get(cohort)
+                if names is None:
+                    names = sorted(p.stem for p in (work / "alignment").glob("*.npz"))
+                    if len(names) != (5 if args.smoke_synthetic else 67):
+                        raise ValueError(f"{work / 'alignment'}: unexpected STNet slide inventory ({len(names)})")
+                loaded = [spot_slide(work, cohort, name, args.smoke_synthetic) for name in names]
+                cohort_slides, shapes = zip(*loaded)
+                counts = (len({s.patient for s in cohort_slides}), sum(len(s.ids) for s in cohort_slides))
+                if cohort == "STNet" and not args.smoke_synthetic and counts != (23, 30187):
+                    raise ValueError(f"STNet patient/spot inventory differs from Job 2: {counts}")
+                assets[cohort] = {"donors": counts[0], "spots": counts[1], "slides": dict(zip(names, shapes))}
+                state.spots[cohort] = cohort_slides
+            check(work / "features" / cohort, load_cohort)
+        if "STNet" in state.spots:
+            state.plans = check(work / "benchmark", lambda: spot_plan(args, state.spots))
+        state.hgnc = check(args.work_root / "job3/hgnc.tsv", lambda: hgnc_map(args))
+    if "e3_cross_organ" in stages or "highres_p1" in stages:
+        state.ledger = check(job4 / "cohort_manifest.json", lambda: read_json(job4 / "cohort_manifest.json"))
+        state.guided = check(job4 / "cohort_manifest_atlas_guided.json",
+                             lambda: read_json(job4 / "cohort_manifest_atlas_guided.json"))
+        state.crosswalk = check(job4 / "symbol_to_ensembl.json",
+                                lambda: read_json(job4 / "symbol_to_ensembl.json"))
+        state.atlases = {}
+        if state.guided is not None:
+            expected_atlases = set()
+            if "e3_cross_organ" in stages:
+                expected_atlases.update(("wu2021", "ccrcc"))
+            if "highres_p1" in stages:
+                expected_atlases.update(("wu2021", "crc"))
+            for atlas in sorted(expected_atlases):
+                path = job4 / f"atlas_{atlas}.h5ad"
+                shape = check(path, lambda: atlas_header(path, state.guided))
+                if shape is not None:
+                    assets[path.name] = shape
+                    state.atlases[atlas] = path
+    if "highres_p1" in stages:
+        base = args.work_root / "job3/highres"
+        inventory = check(base / "inventory.json", lambda: read_json(base / "inventory.json"))
+        geometry = check(base / "geometry.json", lambda: read_json(base / "geometry.json"))
+        if inventory is not None and geometry is not None and state.ledger is not None:
+            if (inventory.get("status") != "complete" or geometry.get("status") != "complete"
+                    or set(inventory.get("slides", {})) != set(HD + XENIUM)
+                    or set(geometry.get("slides", {})) != set(HD + XENIUM)):
+                issues.append({"asset": str(base), "optional": False, "error": "Expected seven geometry receipts"})
+            for name in HD + XENIUM:
+                out = check(base / name, lambda: highres_slide(args, name, inventory, state.ledger),
+                            optional=(name == "visium_hd_11mm_tma"))
+                if out is not None:
+                    state.highres[name], assets[name] = out
+            donors = {name: item.donor for name, item in state.highres.items()}
+            for left, right in (("oliveira_p2", "visium_hd_crc"), XENIUM[:2]):
+                if left in donors and right in donors and donors[left] != donors[right]:
+                    issues.append({"asset": str(base), "optional": False,
+                                   "error": f"{left} and {right} must share their recorded donor"})
+    return report, state
+
+
+def hgnc_map(args):
+    import pandas as pd
+
+    path = args.work_root / "job3/hgnc.tsv"
+    table = pd.read_csv(path, sep="\t", dtype=str, usecols=["symbol", "ensembl_gene_id", "status"])
+    table = table.loc[table.status.eq("Approved")].dropna()
+    if not args.smoke_synthetic and len(table) < 19000:
+        raise ValueError(f"{path}: incomplete HGNC table")
+    table = table[~table.symbol.duplicated(keep=False) & ~table.ensembl_gene_id.duplicated(keep=False)]
+    return dict(zip(table.symbol, table.ensembl_gene_id))
+
+
+def atlas_entry(path, ledger):
+    return next(row for row in ledger["atlases"] if Path(row["path"]).name == path.name)
+
+
+def atlas_header(path, ledger):
+    info = atlas_entry(path, ledger)
+    table = ad.read_h5ad(path, backed="r")
+    try:
+        if not {info["donor_column"], info["state_column"], info["n_cells_column"]} <= set(table.obs):
+            raise ValueError(f"{path}: donor/state/count metadata missing")
+        if info["gene_id_column"] not in table.var or not min(table.shape):
+            raise ValueError(f"{path}: invalid Ensembl inventory")
+        if info["counts_layer"] != "X" and info["counts_layer"] not in table.layers:
+            raise ValueError(f"{path}: registered counts layer missing")
+        if set(table.obs[info["donor_column"]].astype(str)) != set(info["source_donors"]):
+            raise ValueError(f"{path}: atlas donor inventory differs from manifest")
+        return table.shape
+    finally:
+        table.file.close()
+
+
+class OpticalProjection:
+    """Seeded blockwise projection shared across every partition of a stage."""
+
+    def __init__(self, args, device):
+        self.device = device
+        self.seed = args.seed
+        self.width = 4 if args.smoke_synthetic else 24
+        self.axes = {}
+
+    def __call__(self, rows, channel):
+        key = (channel, rows.shape[-1])
+        if key not in self.axes:
+            rng = np.random.default_rng(self.seed + channel)
+            signs = rng.integers(0, 2, (key[1], self.width), dtype=np.int8)
+            self.axes[key] = torch.as_tensor(signs * 2 - 1, device=self.device).float() / key[1] ** .5
+        return torch.as_tensor(rows, device=self.device).float() @ self.axes[key]
+
+
+def spot_features(slide, args, project):
+    path = args.work_root / "dualfm_multiscale/features" / slide.cohort / slide.name
+    blocks, morphology = [], None
+    for channel, encoder in enumerate(ENCODERS):
+        with open_mmap(path / f"{encoder}.npy") as cache:
+            if morphology is None:
+                morphology = np.asarray(cache[:, 0, 1, 0], dtype=np.float32)
+            blocks.append(torch.cat([project(np.array(rows).reshape(len(rows), 3, -1), channel).flatten(1)
+                                     for rows in np.array_split(cache, (len(cache) + 63) // 64)]))
+    values = torch.cat(blocks, dim=1)
+    if not values.isfinite().all():
+        raise ValueError(f"{path}: nonfinite optical features")
+    return values, morphology
+
+
+def spot_assay(args, state, slide):
+    if slide.native_tsv is None:
+        assay = assay_io.load_assay(slide, args.work_root / "dualfm_multiscale/assays")
+    else:
+        raw = SimpleNamespace(**vars(slide), assay=slide.native_tsv)
+        assay = assay_io.read_native(raw)
+    if slide.cohort == "HER2ST":
+        genes = np.asarray([state.hgnc.get(g, g) for g in assay.genes])
+        if len(set(genes)) != len(genes):
+            raise ValueError(f"{slide.name}: ambiguous HGNC mapping")
+        assay = replace(assay, genes=genes)
+    return assay
+
+
+def row_weights(slides, values):
+    per_donor = Counter(s.patient for s in slides)
+    weights = [values[s.name].new_full((len(values[s.name]), 1), 1 / (len(values[s.name]) * per_donor[s.patient]))
+               for s in slides]
+    joined = torch.cat(weights)
+    return joined * (len(joined) / joined.sum())
+
+
+def standardizer(x, weights):
+    mean = (x * weights).sum(0) / weights.sum()
+    scale = (((x - mean).square() * weights).sum(0) / weights.sum()).sqrt().clamp_min(1e-5)
+    return mean, scale
+
+
+def ridge_fit(x, y, weights, penalty=10.):
+    x, y, weights = x.double(), y.double(), weights.double()
+    mean_x = (x * weights).sum(0) / weights.sum()
+    mean_y = (y * weights).sum(0) / weights.sum()
+    weighted = (x - mean_x) * weights.sqrt()
+    gram = weighted.T @ weighted
+    gram.diagonal().add_(penalty)
+    slopes = torch.cholesky_solve(weighted.T @ ((y - mean_y) * weights.sqrt()),
+                                 torch.linalg.cholesky(gram))
+    return (mean_y - mean_x @ slopes).float(), slopes.float()
+
+
+def ridge_predict(model, x):
+    intercept, slopes = model
+    return x @ slopes + intercept
+
+
+def knn(xy, k):
+    # Stable ties equal the archived spot metrics; the high-res path uses a lattice.
+    from virtualst.baselines.models import neighbors
+    return neighbors(xy, k)
+
+
+def source_graphs(fit, queries, optical):
+    vectors = {s.name: optical[s.name][0] for s in (*fit, *queries)}
+    raw = torch.cat([vectors[s.name] for s in fit])
+    weights = row_weights(fit, vectors)
+    mean, scale = standardizer(raw, weights)
+    xs = {key: (value - mean) / scale for key, value in vectors.items()}
+    kernels = {s.name: pg.multiscale_bilateral_field.build_bilateral_morphology_kernel(
+        torch.as_tensor(s.physical), xs[s.name])[1] for s in (*fit, *queries)}
+    return xs, kernels, weights
+
+
+def target_reference(fit, y, weights):
+    joined = torch.cat([y[s.name] for s in fit])
+    mean = (joined * weights).sum(0) / weights.sum()
+    bounds = torch.quantile(joined, joined.new_tensor([.01, .99]), dim=0)
+    return mean.cpu().numpy(), (bounds[1] - bounds[0]).clamp_min(1).cpu().numpy()
+
+
+def variance_ratio(pred, truth, axis=0):
+    var = np.var(truth, axis=axis)
+    valid = var > 1e-15
+    if not valid.any():
+        return None
+    return float((np.var(pred, axis=axis)[valid] / var[valid]).mean())
+
+
+def spot_scores(pred, truth, graph, mean, ranges, top50, seed, *, domains=True):
+    scores, by_gene = metrics.slide_metrics(pred, truth, graph, mean, ranges, top50)
+    scores["SVR"] = variance_ratio(pred, truth)
+    i, j = graph.boundary.T
+    denominator = np.square(truth[i] - truth[j]).mean()
+    scores["BGR"] = float(np.sqrt(np.square(pred[i] - pred[j]).mean() / denominator)) if denominator > 0 else None
+    if domains:
+        from sklearn.cluster import KMeans
+        from sklearn.metrics import adjusted_rand_score, normalized_mutual_info_score
+        from threadpoolctl import threadpool_limits
+
+        clusters = min(4, len(truth), len(np.unique(truth, axis=0)))
+        with threadpool_limits(limits=1):
+            prototype = KMeans(n_clusters=clusters, n_init=5, random_state=seed)
+            true_domain = prototype.fit_predict(truth)
+            distinct = min(clusters, len(np.unique(pred, axis=0)))
+            pred_domain = KMeans(n_clusters=distinct, n_init=5, random_state=seed).fit_predict(pred)
+        scores.update(ARI=float(adjusted_rand_score(true_domain, pred_domain)),
+                      NMI=float(normalized_mutual_info_score(true_domain, pred_domain)))
+    return scores, by_gene
+
+
+def predict_components(model, shift_model, x, kernel, ranges):
+    smooth, detail = model._split(x, kernel, model.feature_mean, model.feature_scale)
+    fine = model.high(detail)
+    return (model.low(smooth), fine - fine.mean(0),
+            ridge_predict(shift_model, x.mean(0, keepdim=True)).clamp(-3 * ranges, 3 * ranges))
+
+
+def fixed_field(fit, y, xs, kernels):
+    x = xs[fit[0].name]
+    model = pg.BilateralMultiscaleGeneField(x.shape[1], y[fit[0].name].shape[1]).to(x.device)
+    model.fit_ridge([(xs[s.name], y[s.name], kernels[s.name]) for s in fit],
+                    ridge_low=10., ridge_high=10., slide_donors=[s.patient for s in fit])
+    # Predict between-section offsets from optical section means. Freeze independently of held sections.
+    raw = torch.stack([xs[s.name].mean(0) for s in fit])
+    truth = torch.stack([y[s.name].mean(0) for s in fit]) - model.low.bias.detach()
+    counts = Counter(s.patient for s in fit)
+    weights = raw.new_tensor([[1 / counts[s.patient]] for s in fit])
+    return model, ridge_fit(raw, truth, weights, penalty=1.)
+
+
+def train_spot_mlp(x, y, weights, epochs, seed):
+    torch.manual_seed(seed)
+    model = torch.nn.Sequential(torch.nn.Linear(x.shape[1], 128), torch.nn.GELU(),
+                                torch.nn.Linear(128, y.shape[1])).to(x.device)
+    optimizer = torch.optim.AdamW(model.parameters(), lr=.001, weight_decay=.01)
+    generator = torch.Generator(device=x.device).manual_seed(seed)
+    for _ in range(epochs):
+        for ix in torch.randperm(len(x), generator=generator, device=x.device).split(1024):
+            error = (model(x[ix]) - y[ix]).square()
+            optimizer.zero_grad(set_to_none=True)
+            (error * weights[ix]).mean().backward()
+            optimizer.step()
+    return model.eval()
+
+
+def tuning_score(pred, y, slide, optical, reference):
+    graph = metrics.physical_edges(knn(slide.xy, 6), optical[slide.name][1])
+    mean, ranges = reference
+    scores, _ = spot_scores(pred.cpu().numpy(), y.cpu().numpy(), graph, mean, ranges,
+                            np.arange(len(mean)) < 50, 0, domains=False)
+    return (scores["total_mse"] / float(np.mean(ranges ** 2))
+            + .25 * sum(1. - (scores[k] or 0.) for k in ("top250_hvg_pcc", "graph_ssim", "signed_edge_r")))
+
+
+def tune_field(args, fit, source, optical, final_panel):
+    from virtualst.baselines.models import grouped_folds
+    grid = [(shift, detail) for shift in (0., .5, 1.) for detail in (0., 1., 1.5)]
+    fold_scores = defaultdict(list)
+    for inner, val in grouped_folds([s.patient for s in fit], 2, args.seed):
+        assert_disjoint(inner, val)
+        train = [s for s in fit if s.patient in inner]
+        valid = [s for s in fit if s.patient in val]
+        panel = final_panel if args.smoke_synthetic else assay_io.rank_hvg([source[s.name] for s in train])
+        xs, kernels, weights = source_graphs(train, valid, optical)
+        y = spot_targets([*train, *valid], source, panel, xs[train[0].name].device)
+        model, shift = fixed_field(train, y, xs, kernels)
+        reference = target_reference(train, y, weights)
+        ranges = xs[train[0].name].new_tensor(reference[1])
+        with torch.no_grad():
+            components = {s.name: predict_components(model, shift, xs[s.name], kernels[s.name], ranges)
+                          for s in valid}
+            for config in grid:
+                donors = defaultdict(list)
+                for s in valid:
+                    low, detail, offset = components[s.name]
+                    pred = low + config[0] * offset + config[1] * detail
+                    donors[s.patient].append(tuning_score(pred, y[s.name], s, optical, reference))
+                fold_scores[config].extend(float(np.mean(scores)) for scores in donors.values())
+    trace = [{"shift_retention": s, "detail_gain": d, "objective": float(np.mean(fold_scores[s, d]))}
+             for s, d in grid]
+    best = min(trace, key=lambda row: row["objective"])
+    return best, trace
+
+
+def spot_targets(slides, source, panel, device):
+    values = {}
+    for slide in slides:
+        y, available = assay_io.target(source[slide.name], panel)
+        if not available.all():
+            raise ValueError(f"{slide.name}: missing training-panel genes")
+        values[slide.name] = torch.as_tensor(y, device=device)
+    return values
+
+
+def smooth_spot(x, xy):
+    indices = torch.as_tensor(knn(xy, 6), device=x.device)
+    return (x + x[indices].sum(1)) / (indices.shape[1] + 1)
+
+
+def score_spot_partition(args, state, query, panel, predictions, reference, optical):
+    rows = []
+    for slide in query:
+        assay = spot_assay(args, state, slide)
+        y, measured = assay_io.target(assay, panel)
+        good = assay.depth > 0
+        if not measured.any() or good.sum() < 2:
+            raise ValueError(f"{slide.name}: insufficient assayed support")
+        graph = metrics.physical_edges(knn(slide.xy[good], 6), optical[slide.name][1][good])
+        scores, genes = {}, {}
+        for arm, pred in predictions[slide.name].items():
+            scores[arm], genes[arm] = spot_scores(pred[good][:, measured], y[good], graph,
+                                                  reference[0][measured], reference[1][measured],
+                                                  (np.arange(len(panel)) < 50)[measured], args.seed)
+        rows.append({"slide": slide.name, "patient": slide.patient, "scores": scores, "by_gene": genes,
+                     "audit": assay_io.assay_audit(assay), "genes": np.asarray(panel)[measured].tolist()})
+    return rows
+
+
+def macro(rows):
+    by_donor = metrics.average_records(rows)
+    return {"donors": len(by_donor), "macro": metrics.macro_scores(by_donor), "patients": by_donor}
+
+
+def non_dominated(scores):
+    directions = {"total_mse": -1, "top250_hvg_pcc": 1, "graph_ssim": 1, "signed_edge_r": 1,
+                  "ARI": 1, "NMI": 1, "SVR": -1, "BGR": -1}
+    def metric_vector(row):
+        return [directions[k] * (abs(row[k] - 1.) if k in ("SVR", "BGR") else row[k])
+                for k in directions]
+    points = {arm: np.asarray(metric_vector(row)) for arm, row in scores.items()
+              if all(row.get(k) is not None for k in directions)}
+    return [arm for arm, point in points.items()
+            if not any((other >= point).all() and (other > point).any() for other in points.values())]
+
+
+def spot_pareto(args, state, optical):
+    plans, archive = state.plans
+    source = {s.name: spot_assay(args, state, s) for s in state.spots["STNet"]}
+    result = {"partitions": {}, "errors": {}}
+    scored = defaultdict(list)
+    for idx, (name, fit, groups, panel, _) in enumerate(plans):
+        print(f"spot_pareto {name}", flush=True)
+        query = [s for group in groups.values() for s in group]
+        best, tuning = tune_field(args, fit, source, optical, panel)
+        xs, kernels, weights = source_graphs(fit, query, optical)
+        y = spot_targets(fit, source, panel, state.device)
+        stacked_x = torch.cat([xs[s.name] for s in fit])
+        stacked_y = torch.cat([y[s.name] for s in fit])
+        ridge = ridge_fit(stacked_x, stacked_y, weights)
+        neural = train_spot_mlp(stacked_x, stacked_y, weights, 1 if args.smoke_synthetic else 30, args.seed + idx)
+        model, shift = fixed_field(fit, y, xs, kernels)
+        reference = target_reference(fit, y, weights)
+        ranges = stacked_x.new_tensor(reference[1])
+        predictions = {}
+        with torch.no_grad():
+            for s in query:
+                x = xs[s.name]
+                low, detail, offset = predict_components(model, shift, x, kernels[s.name], ranges)
+                linear = ridge_predict(ridge, x)
+                estimates = {"DualFM_Ridge": linear, "DualFM_RidgeSmooth": smooth_spot(linear, s.physical),
+                             "DualFM_MLP": neural(x), "Paradigm_v2.1_Bilateral":
+                             low + best["shift_retention"] * offset + best["detail_gain"] * detail}
+                predictions[s.name] = {key: value.cpu().numpy() for key, value in estimates.items()}
+        rows = {}
+        for cohort, group in groups.items():
+            try:
+                rows[cohort] = score_spot_partition(args, state, group, panel, predictions, reference, optical)
+                scored[cohort].extend(rows[cohort])
+            except Exception as exc:
+                result["errors"][f"{name}/{cohort}"] = f"{type(exc).__name__}: {exc}"
+        result["partitions"][name] = {"fit_patients": sorted({s.patient for s in fit}),
+                                       "query_patients": sorted({s.patient for s in query}),
+                                       "panel": panel, "selected": best, "inner_cv": tuning, "scores": rows}
+    result["cohorts"] = {name: macro(rows) for name, rows in scored.items()}
+    for name, record in result["cohorts"].items():
+        record["pareto_front"] = non_dominated(record["macro"])
+        previous = archive.get("scores", {}).get(name, {}).get("macro", {})
+        record["same_split_archive"] = {arm: previous[arm] for arm in REFERENCES if arm in previous}
+    return result
+
+
+def atlas_pseudobulk(path, ledger, donors):
+    from virtualst.data.dualfm_assays import _ensembl
+
+    info = atlas_entry(path, ledger)
+    assert_disjoint(info["source_donors"], donors)
+    table = ad.read_h5ad(path, backed="r")
+    try:
+        genes = _ensembl(table.var[info["gene_id_column"]].astype(str))
+        if len(set(genes)) != len(genes):
+            raise ValueError(f"{path}: ambiguous atlas genes")
+        labels = zip(table.obs[info["donor_column"]].astype(str),
+                     table.obs[info["state_column"]].astype(str))
+        groups = {}
+        inverse = np.array([groups.setdefault(key, len(groups)) for key in labels])
+        summary = np.zeros((len(groups), len(genes)), dtype=np.float64)
+        data = table.X if info["counts_layer"] == "X" else table.layers[info["counts_layer"]]
+        for start in range(0, len(inverse), 2048):
+            end = min(start + 2048, len(inverse))
+            group = sparse.csr_matrix((np.ones(end - start), (inverse[start:end], np.arange(end - start))),
+                                      shape=(len(groups), end - start))
+            aggregate = group @ data[start:end]
+            summary += aggregate.toarray() if sparse.issparse(aggregate) else aggregate
+        if (summary < 0).any() or not np.isfinite(summary).all():
+            raise ValueError(f"{path}: expected finite nonnegative atlas counts")
+        summary = np.log1p(summary * (1e4 / summary.sum(1, keepdims=True).clip(1)))
+        return genes, summary, {"file": str(path), "accession": info["accession"],
+                                "donors": sorted(info["source_donors"]), "pseudobulks": len(groups)}
+    finally:
+        table.file.close()
+
+
+def atlas_programs(atlases, panel, seed, device):
+    from sklearn.utils.extmath import randomized_svd
+
+    profiles = []
+    for genes, values, _ in atlases:
+        lookup = {name: i for i, name in enumerate(genes)}
+        part = values[:, [lookup[g] for g in panel]].copy()
+        # Remove state-average offsets within each reference. Each atlas contributes equal energy scale.
+        profiles.append((part - part.mean(0)) / np.sqrt(len(part)))
+    joined = np.concatenate(profiles).T
+    size = min(12, *joined.shape)
+    coordinates, singular, _ = randomized_svd(joined, size, random_state=seed, n_iter=5)
+    scores = coordinates * singular
+    scores /= scores.std(0).clip(1e-6) * np.sqrt(size)
+    scores = np.column_stack((np.ones(len(panel)), np.clip(scores, -4, 4)))
+    return torch.as_tensor(scores, dtype=torch.float32, device=device), joined.var(1)
+
+
+def panel_counts(assay, panel):
+    columns, available = assay_io.gene_positions(assay, panel)
+    matrix = assay.counts[:, columns].toarray()
+    return matrix, available
+
+
+def panel_logcp(counts):
+    return np.log1p(counts * (1e4 / counts.sum(-1, keepdims=True).clip(1)))
+
+
+def opt_pairs(xy):
+    near = knn(xy, 6)
+    visited = np.zeros(len(xy), dtype=bool)
+    pairs = []
+    for i in np.lexsort((xy[:, 0], xy[:, 1])):
+        if not visited[i]:
+            j = next((j for j in near[i] if not visited[j]), None)
+            if j is not None:
+                pairs.append((i, j))
+                visited[[i, j]] = True
+    return np.asarray(pairs, dtype=np.int64).reshape(-1, 2)
+
+
+def informative_batch(counts, pairs, rng, max_pairs):
+    budget = 12
+    generator = torch.Generator().manual_seed(int(rng.integers(2**31)))
+    rows, genes, tables, weights = [], [], [], []
+    order = rng.permutation(len(pairs))[:max_pairs]
+    for pos, (a, b) in enumerate(pairs[order]):
+        pair, factor = obs.sample_informative_odds_tables(counts[a], counts[b], max_tables=budget,
+                                                          generator=generator)
+        if len(pair):
+            rows.extend([pos] * len(pair))
+            genes.append(pair)
+            tables.append(counts[[a, b]][:, pair].permute(1, 0, 2))
+            weights.extend([factor] * len(pair))
+    if not tables:
+        return None
+    return pairs[order], torch.tensor(rows), torch.cat(genes), torch.cat(tables), torch.tensor(weights)
+
+
+def odds_variances(counts, pairs):
+    """Finite-population variance of two unbiased estimators of the same loss sum."""
+    all_pairs = torch.triu_indices(counts.shape[1], counts.shape[1], 1).T
+    variances = np.zeros(2)
+    informative = 0
+    for a, b in pairs[:8]:
+        live, _ = obs.sample_informative_odds_tables(counts[a], counts[b],
+                                                     max_tables=len(all_pairs))
+        if not len(live):
+            continue
+        tables = counts[[a, b]][:, live].permute(1, 0, 2)
+        # This audit enumerates exact NLLs at the fixed null odds, including zeros for degenerate tables.
+        loss = obs.UnifiedObservationLoss.conditional_odds(tables, log_odds=torch.zeros(len(live))).nll
+        informative += len(live)
+        budget = min(12, len(all_pairs))
+        size = len(all_pairs)
+        mean = loss.sum() / size
+        var = ((loss - mean).square().sum() + (size - len(live)) * mean.square()) / max(1, size - 1)
+        variances[0] += float(size**2 * (1 - budget / size) * var / budget)
+        if len(live) > budget:
+            variances[1] += float(len(live)**2 * (1 - budget / len(live)) * loss.var() / budget)
+    return variances, informative
+
+
+def e3_common_panel(args, state):
+    from threadpoolctl import threadpool_limits
+
+    atlases = [atlas_pseudobulk(state.atlases[key], state.guided,
+                               {s.patient for group in state.spots.values() for s in group})
+               for key in ("wu2021", "ccrcc")]
+    work = args.work_root / "dualfm_multiscale/assays/STNet"
+    eligible = set.intersection(*(set(atlas[0]) for atlas in atlases))
+    for slide in state.spots["STNet"]:
+        with np.load(work / slide.name / "meta.npz", allow_pickle=False) as meta:
+            eligible.intersection_update(meta["genes"].tolist())
+    common = sorted(eligible)
+    if len(common) < 6:
+        raise ValueError("Insufficient common atlas and native STNet gene identifiers")
+    # Rank using atlas expression only. The spatial caches supply only measured-feature identifiers.
+    score = np.zeros(len(common))
+    for genes, values, _ in atlases:
+        lookup = {gene: i for i, gene in enumerate(genes)}
+        score += values[:, [lookup[g] for g in common]].var(0)
+    ranked = np.argsort(-score, kind="stable")[:250]
+    panel = [common[i] for i in ranked]
+    mask = np.ones(len(panel), dtype=bool)
+    mask[np.random.default_rng(args.seed).choice(len(panel), round(.30 * len(panel)), replace=False)] = False
+    with threadpool_limits(limits=1 if args.smoke_synthetic else 4):
+        descriptors, _ = atlas_programs(atlases, panel, args.seed, state.device)
+    return panel, mask, descriptors, {"atlases": [item[2] for item in atlases], "overlap": len(common)}
+
+
+def e3_fit(args, fit, counts_seen, xs, kernels, weights, descriptor):
+    x = torch.cat([xs[s.name] for s in fit])
+    device = x.device
+    u = descriptor
+    targets, counts = {}, {}
+    for s in fit:
+        values = counts_seen[s.name]
+        targets[s.name] = torch.as_tensor(panel_logcp(values), dtype=x.dtype, device=device)
+        counts[s.name] = torch.from_numpy(values.astype(np.int64))
+    y = torch.cat(list(targets.values()))
+    projection = torch.linalg.solve(u.T @ u + 2 * torch.eye(u.shape[1], device=device), u.T)
+    linear = ridge_fit(x, y @ projection.T, weights)
+    dim = u.shape[1]
+    bilateral = pg.BilateralMultiscaleGeneField(x.shape[1], n_genes=len(u), descriptor_dim=dim,
+                                               seen_residual=True).to(device)
+    bilateral.fit_ridge([(xs[s.name], targets[s.name], kernels[s.name]) for s in fit],
+                        gene_descriptors=u, descriptor_ridge=2., ridge_low=10., ridge_high=10.,
+                        slide_donors=[s.patient for s in fit])
+    alpha = pg.alpha_balanced_field
+    fixed = alpha.ConservativeGeneAllocationField(x.shape[1], x.shape[1], dim).to(device)
+    nonlinear = alpha.ConservativeGeneAllocationField(x.shape[1], x.shape[1], dim,
+                                                      query_scorer=pg.NonlinearGeneQueryScorer(dim, 16)).to(device)
+    refined = pg.BalancedAllocationField(x.shape[1], x.shape[1], dim, query_scorer=
+                                         pg.ResidualGeneQueryScorer(dim, 16, canonicalize=True)).to(device)
+    with torch.no_grad():
+        fixed.child_program.weight.copy_(linear[1].T)
+        nonlinear.child_program.weight.copy_(linear[1].T)
+        refined.child_program.weight.copy_(.1 * linear[1].T)
+    optimizer = torch.optim.AdamW(nonlinear.parameters(), lr=.003)
+    refine_optimizer = torch.optim.AdamW(refined.parameters(), lr=.003)
+    rng = np.random.default_rng(args.seed)
+    by_donor = defaultdict(list)
+    odds_examples, variances = [], np.zeros(2)
+    table_count = 0
+    base_scores = {}
+    for s in fit:
+        by_donor[s.patient].append(s.name)
+        pairs = opt_pairs(s.physical)
+        example = informative_batch(counts[s.name], pairs, rng, 4 if args.smoke_synthetic else 16)
+        if example is not None:
+            n = s.name
+            with torch.no_grad():
+                base_scores[n] = bilateral(xs[n], kernels[n], u,
+                                            seen_gene_index=torch.arange(len(u), device=device))
+            odds_examples.append((n, example))
+            if table_count == 0:
+                estimates, number = odds_variances(counts[n], pairs)
+                variances += estimates
+                table_count += number
+    if not odds_examples or not table_count:
+        raise ValueError("No informative source E3 odds tables")
+    examples = dict(odds_examples)
+    live_donors = {d: [n for n in names if n in examples] for d, names in by_donor.items()}
+    live_donors = {d: names for d, names in live_donors.items() if names}
+    anchors = torch.ones(len(u), dtype=torch.bool, device=device)
+    steps = 1 if args.smoke_synthetic else 12
+    for _ in range(steps):
+        donors = sorted(live_donors)
+        selected = [rng.choice(live_donors[d]) for d in donors]
+        # Bound the sampled optical and odds workspace independently of the atlas size.
+        sampled = [(n, rng.integers(len(xs[n]), size=16)) for n in selected]
+        batch = torch.cat([xs[n][idx] for n, idx in sampled])
+        truth = torch.cat([targets[n][idx] for n, idx in sampled])
+        learned = nonlinear.query_scorer(nonlinear.child_program(batch), u)
+        optimizer.zero_grad(set_to_none=True)
+        (learned - truth).square().mean().backward()
+        optimizer.step()
+        # Accumulate an equal-donor objective without holding multiple donor graphs.
+        refine_optimizer.zero_grad(set_to_none=True)
+        for name in selected:
+            pairs, row_index, gene_index, tables, inverse_probability = examples[name]
+            child = xs[name][pairs]
+            logits = refined.query_scorer(refined.child_program(child), u, anchors)
+            logits = logits + base_scores[name][pairs]
+            row_index, gene_index = row_index.to(device), gene_index.to(device)
+            delta = logits[row_index, 0] - logits[row_index, 1]
+            log_odds = delta.gather(1, gene_index[:, :1]) - delta.gather(1, gene_index[:, 1:])
+            loss = obs.UnifiedObservationLoss.conditional_odds(tables, log_odds=log_odds[:, 0]).nll
+            weighted = (loss * inverse_probability.to(device)).sum() / (len(pairs) * len(u) * (len(u) - 1) / 2)
+            (weighted / len(selected)).backward()
+        refine_optimizer.step()
+    return SimpleNamespace(linear=linear, bilateral=bilateral, fixed=fixed.eval(), nonlinear=nonlinear.eval(),
+                           refined=refined.eval()), {"informative_population": table_count,
+                           "uniform_estimator_variance": float(variances[0]),
+                           "informative_estimator_variance": float(variances[1]),
+                           "variance_reduction_factor": float(variances[0] / variances[1]) if variances[1] else None,
+                           "informative_estimator_zero_variance": bool(variances[1] == 0)}
+
+
+def e3_allocate(field, base, x, pairs, u, anchors):
+    masses = base.clamp(-8, 10).double().exp()
+    result = masses.clone()
+    for rows in np.array_split(pairs, max(1, (len(pairs) + 63) // 64)):
+        if not len(rows):
+            continue
+        children = x[rows]
+        root = masses[rows].sum(1)
+        area = root.new_ones((len(rows), 2))
+        support = torch.ones(len(rows), dtype=torch.bool, device=x.device)
+        logits = base[rows] if isinstance(field, pg.BalancedAllocationField) else None
+        predicted = field.allocate_children(root, children, area, u, anchors, support, local_prior_logits=logits)
+        result[rows] = predicted
+    return result.log()
+
+
+def e3_predict(fitted, s, x, kernel, u, seen, *, audit):
+    alpha = pg.alpha_balanced_field
+    device = x.device
+    anchors = torch.as_tensor(seen, device=device, dtype=torch.bool)
+    index = torch.full((len(u),), -1, dtype=torch.long, device=device)
+    index[anchors] = torch.arange(int(anchors.sum()), device=device)
+    pairs = opt_pairs(s.physical)
+    with torch.no_grad():
+        linear = alpha._gene_scores(ridge_predict(fitted.linear, x), u)
+        field = fitted.bilateral(x, kernel, u, seen_gene_index=index)
+        scores = {"LinearRidgeGenePrior": linear, "Alpha_v1_Bilinear":
+                  e3_allocate(fitted.fixed, linear, x, pairs, u, anchors),
+                  "Alpha_v1_Nonlinear": e3_allocate(fitted.nonlinear, linear, x, pairs, u, anchors),
+                  "Paradigm_v2.1_BilateralE3": e3_allocate(fitted.refined, field, x, pairs, u, anchors)}
+        if audit:
+            # Appends cross the scorer's tiled query boundary and cannot alter anchor prices.
+            extra = torch.sin(torch.arange(50 * u.shape[1], dtype=u.dtype, device=device)).reshape(50, -1)
+            expanded = torch.cat((u, extra))
+            extended_index = F.pad(index, (0, 50), value=-1)
+            extended_anchors = F.pad(anchors, (0, 50), value=False)
+            appended = fitted.bilateral(x, kernel, expanded, seen_gene_index=extended_index)
+            inserted = e3_allocate(fitted.refined, appended, x, pairs, expanded, extended_anchors)
+            original = scores["Paradigm_v2.1_BilateralE3"]
+            insertion = float((inserted[:, :len(u)] - original).abs().max())
+            if not len(pairs):
+                raise ValueError(f"{s.name}: insertion and cross-ratio audit needs siblings")
+            matrix = original[pairs[:8]].exp()
+            probe = torch.logspace(0, np.log10(20.), len(u), device=device, dtype=torch.float64)
+            depth = matrix.new_tensor([1., 10.])[None, :, None]
+            shifted = matrix * probe * depth
+            delta = float((alpha.sibling_cross_ratio(matrix) - alpha.sibling_cross_ratio(shifted)).abs().max())
+            if insertion != 0. or delta >= 1e-12:
+                raise FloatingPointError(f"E3 invariance failure: insertion={insertion}, cross-ratio={delta}")
+            certificate = {"e3_insertion_max_delta": insertion, "cross_ratio_max_delta": delta,
+                           "insertion_genes": 50, "probe_fold": 20., "depth_fold": 10.}
+        else:
+            certificate = None
+    return {arm: x.cpu().numpy() for arm, x in scores.items()}, certificate
+
+
+def shifted_counts(counts, seed):
+    rng = np.random.default_rng(seed)
+    p = np.geomspace(1., 20., counts.shape[1])[rng.permutation(counts.shape[1])]
+    d = np.geomspace(1., 10., len(counts))[rng.permutation(len(counts))]
+    result = rng.poisson(counts * p * d[:, None])
+    nonzero = np.flatnonzero(result)
+    keep = min(len(nonzero), int(.16 * result.size))
+    result.ravel()[rng.permutation(nonzero)[keep:]] = 0
+    return result
+
+
+def e3_score(args, state, s, panel, seen, raw, optical, rng_seed):
+    assay = spot_assay(args, state, s)
+    counts, available = panel_counts(assay, panel)
+    held = ~seen[available]
+    if not held.any():
+        raise ValueError(f"{s.name}: no measured held E3 genes")
+    rows = {}
+    for label, target in (("native", counts), ("shifted", shifted_counts(counts, rng_seed))):
+        anchor_depth = target[:, ~held].sum(1)
+        valid = anchor_depth > 0
+        if valid.sum() < 2:
+            raise ValueError(f"{s.name}: fewer than two scored libraries for {label}")
+        graph = metrics.physical_edges(knn(s.xy[valid], 6), optical[s.name][1][valid])
+        truth = np.log1p(target[valid][:, held] * (1e4 / anchor_depth[valid, None]))
+        selected = np.asarray(panel)[available][held]
+        predictions, gene_metrics = {}, {}
+        for arm, values in raw.items():
+            predictions[arm], gene_metrics[arm] = spot_scores(
+                values[valid][:, available][:, held], truth, graph,
+                np.zeros(len(selected)), np.full(len(selected), np.log1p(1e4)),
+                np.ones(len(selected), dtype=bool), args.seed, domains=False)
+        rows[label] = {"slide": s.name, "patient": s.patient, "scores": predictions,
+                       "genes": selected.tolist(), "by_gene": gene_metrics,
+                       "zero_fraction": float(np.mean(target == 0)),
+                       "scored_spots": int(valid.sum()),
+                       "target_anchor_library_quantiles": np.quantile(anchor_depth, [0, .5, .99, 1]).tolist()}
+    return rows
+
+
+def e3_cross_organ(args, state, optical):
+    panel, seen, descriptor, reference = e3_common_panel(args, state)
+    result = {"panel": panel, "seen_genes": np.asarray(panel)[seen].tolist(),
+              "held_genes": np.asarray(panel)[~seen].tolist(), "reference": reference,
+              "partitions": {}, "errors": {}}
+    pooled = defaultdict(list)
+    seen_panel = np.asarray(panel)[seen]
+    seen_cache = {}
+    for idx, (name, fit, groups, _, _) in enumerate(state.plans[0]):
+        print(f"e3_cross_organ {name}", flush=True)
+        query = [s for group in groups.values() for s in group]
+        xs, kernels, weights = source_graphs(fit, query, optical)
+        for s in fit:
+            if s.name not in seen_cache:
+                values, available = panel_counts(spot_assay(args, state, s), seen_panel)
+                if not available.all():
+                    raise ValueError(f"{s.name}: missing source E3 anchor")
+                seen_cache[s.name] = values
+        source_seen = {s.name: seen_cache[s.name] for s in fit}
+        model, audit = e3_fit(args, fit, source_seen, xs, kernels, weights, descriptor[seen])
+        partition = {"sampling": audit, "fit_patients": sorted({s.patient for s in fit}), "cohorts": {}}
+        for cohort, slides in groups.items():
+            try:
+                estimates, certificate = {}, None
+                for s in slides:
+                    estimates[s.name], invariant = e3_predict(model, s, xs[s.name], kernels[s.name],
+                                                              descriptor, seen, audit=certificate is None)
+                    certificate = invariant if certificate is None else certificate
+                rows = defaultdict(list)
+                for i, s in enumerate(slides):
+                    for condition, row in e3_score(args, state, s, panel, seen, estimates[s.name],
+                                                    optical, args.seed + 100 * idx + i).items():
+                        rows[condition].append(row)
+                for condition, values in rows.items():
+                    pooled[cohort, condition].extend(values)
+                partition["cohorts"][cohort] = {"invariants": certificate, "conditions": dict(rows),
+                                                "query_patients": sorted({s.patient for s in slides})}
+            except Exception as exc:
+                result["errors"][f"{name}/{cohort}"] = f"{type(exc).__name__}: {exc}"
+        result["partitions"][name] = partition
+    result["cohorts"] = {}
+    for (cohort, condition), values in pooled.items():
+        result["cohorts"].setdefault(cohort, {})[condition] = macro(values)
+    return result
+
+
+def grid_key(grid):
+    grid = np.asarray(grid, dtype=np.int64)
+    if grid.size and ((grid < 0).any() or (grid >= 2**31).any()):
+        raise ValueError("Assay row/column values must be nonnegative 31-bit integers")
+    return (grid[:, 0] << 32) | grid[:, 1]
+
+
+def grid_join(haystack, needles):
+    keys = grid_key(haystack)
+    order = np.argsort(keys)
+    padded = np.r_[keys[order], np.iinfo(np.int64).max]
+    wanted = grid_key(needles)
+    index = np.searchsorted(padded, wanted)
+    return np.where(padded[index] == wanted, np.r_[order, -1][index], -1)
+
+
+def native_index(item, crosswalk):
+    """Native barcode order and physical footprint for each raw matrix row."""
+    if item.family == "hd":
+        from virtualst.data.dualfm_highres import read_hd
+
+        matrix, positions = item.raw
+        pitch = item.info["native_input_bin_um"]
+        native, _ = read_hd(matrix, positions, pitch)
+        indices = grid_join(item.grid, native // (16 // pitch))
+        visits = np.bincount(indices[indices >= 0], minlength=len(item.grid))
+        if not (visits == (16 // pitch) ** 2).all():
+            raise ValueError(f"{item.name}: incomplete or duplicate raw HD bins in a cached footprint")
+    else:
+        import pandas as pd
+        import shapely
+
+        matrix = item.raw / "cell_feature_matrix.h5"
+        with h5py.File(matrix) as handle:
+            barcodes = handle["matrix/barcodes"][:].astype(str)
+        cells = pd.read_parquet(item.raw / "cells.parquet", columns=["cell_id", "x_centroid", "y_centroid"])
+        cells["cell_id"] = cells["cell_id"].astype(str)
+        xy = cells.set_index("cell_id", verify_integrity=True).loc[barcodes].to_numpy()
+        origin = np.asarray(item.info["origin_xy_um"])
+        native = np.floor((xy - origin) / item.info["footprint_um"]).astype(np.int64)[:, ::-1]
+        indices = grid_join(item.grid, native)
+        vertices = pd.read_parquet(item.raw / "cell_boundaries.parquet",
+                                   columns=["cell_id", "vertex_x", "vertex_y"])
+        eligible = np.where(indices >= 0)[0]
+        as_barcode = pd.Series(eligible, index=barcodes[eligible])
+        joined = vertices["cell_id"].astype(str).map(as_barcode)
+        usable = joined.notna().to_numpy()
+        row = joined[usable].to_numpy(dtype=np.int64)
+        _, inverse, counts = np.unique(row, return_inverse=True, return_counts=True)
+        good = counts[inverse] >= 3
+        row = row[good]
+        unique, inv = np.unique(row, return_inverse=True)
+        if not len(unique):
+            raise ValueError(f"{item.name}: no matched Xenium polygons")
+        order = np.argsort(inv, kind="stable")
+        points = vertices.loc[usable, ["vertex_x", "vertex_y"]].to_numpy()[good][order]
+        polygons = shapely.polygons(shapely.linearrings(points, indices=inv[order]))
+        good = shapely.is_valid(polygons) & (shapely.area(polygons) > 0)
+        keep = np.zeros(len(indices), dtype=bool)
+        keep[unique[good]] = True
+        indices[~keep] = -1
+    with h5py.File(matrix) as handle:
+        features = handle["matrix/features"]
+        ids, labels = (features[key][:].astype(str) for key in ("id", "name"))
+        genes = np.asarray([g.split(".")[0] if g.startswith("ENSG") else crosswalk.get(label, "")
+                            for g, label in zip(ids, labels)])
+        genes[features["feature_type"][:].astype(str) != "Gene Expression"] = ""
+    measured = genes[genes != ""]
+    if len(set(measured)) != len(measured):
+        raise ValueError(f"{matrix}: ambiguous stable Ensembl columns")
+    return SimpleNamespace(matrix=matrix, indices=indices, genes=genes)
+
+
+def native_panel_counts(native, panel, footprint_to_output, n_output):
+    """Stream 10x CSC barcode ranges. Accumulate only selected genes and output rows."""
+    lookup = {gene: i for i, gene in enumerate(panel)}
+    to_column = np.asarray([lookup.get(gene, -1) for gene in native.genes])
+    available = np.isin(panel, native.genes)
+    counts = np.zeros((n_output, len(panel)), dtype=np.int64)
+    mapped = np.full(len(native.indices), -1, dtype=np.int64)
+    valid = native.indices >= 0
+    mapped[valid] = footprint_to_output[native.indices[valid]]
+    with h5py.File(native.matrix) as handle:
+        mat = handle["matrix"]
+        indptr = mat["indptr"][:].astype(np.int64)
+        for start in range(0, len(mapped), 4096):
+            end = min(start + 4096, len(mapped))
+            if not (mapped[start:end] >= 0).any():
+                continue
+            first, last = indptr[start], indptr[end]
+            gene = to_column[mat["indices"][first:last]]
+            row = np.repeat(mapped[start:end], np.diff(indptr[start:end + 1]))
+            include = (gene >= 0) & (row >= 0)
+            values = mat["data"][first:last][include]
+            if not (np.isfinite(values).all() and (values >= 0).all() and (values == np.floor(values)).all()):
+                raise ValueError(f"{native.matrix}: native counts must be finite nonnegative integers")
+            # Multiple raw bins and/or cells can contribute to the same optical child.
+            np.add.at(counts, (row[include], gene[include]), values.astype(np.int64))
+    return counts, available
+
+
+def groups_on_grid(grid, side=4, *, complete):
+    """Return parents bucketed by occupied child count, ordered by lattice coordinates."""
+    roots, inverse, sizes = np.unique(grid // side, axis=0, return_inverse=True, return_counts=True)
+    ordered = np.lexsort((grid[:, 1], grid[:, 0], inverse))
+    offsets = np.r_[0, np.cumsum(sizes)]
+    buckets = {}
+    for n in sorted(set(sizes)):
+        if (complete and n != side**2) or (not complete and n < 2):
+            continue
+        live = np.flatnonzero(sizes == n)
+        buckets[int(n)] = (roots[live], ordered[offsets[live, None] + np.arange(n)])
+    if not buckets:
+        raise ValueError(f"No admissible {side}x{side} parent blocks")
+    return buckets
+
+
+def highres_features(item, project):
+    blocks = []
+    for channel, encoder in enumerate(ENCODERS, 2):
+        with (open_mmap(item.path / f"{encoder}_cls.npy") as cls,
+              open_mmap(item.path / f"{encoder}_tokens.npy") as token):
+            projected = []
+            for start in range(0, len(cls), 256):
+                end = min(len(cls), start + 256)
+                patch = np.asarray(token[start:end], dtype=np.float32).reshape(end - start, -1, token.shape[-1])
+                features = np.column_stack((cls[start:end], patch.mean(1), patch.std(1)))
+                projected.append(project(features, channel))
+            blocks.append(torch.cat(projected))
+    joined = torch.cat(blocks, dim=1)
+    if not joined.isfinite().all():
+        raise ValueError(f"{item.name}: nonfinite high-resolution optical features")
+    return joined
+
+
+def fit_validation_masks(roots, rng, *, spatial_blocks):
+    outer = roots // 4 if spatial_blocks else roots
+    blocks, indices = np.unique(outer, axis=0, return_inverse=True)
+    if len(blocks) < 2:
+        raise ValueError("Source section has fewer than two eligible spatial validation blocks")
+    val = rng.choice(len(blocks), max(1, len(blocks) // 5), replace=False)
+    return ~np.isin(indices, val)
+
+
+def highres_panel(args, atlas, native, mapping, n_outputs, eligible_rows):
+    genes, profiles, _ = atlas
+    eligible = np.where(np.isin(genes, native.genes))[0]
+    if len(eligible) < 4:
+        raise ValueError("Insufficient source assay and atlas gene overlap")
+    order = eligible[np.argsort(-profiles[:, eligible].var(0), kind="stable")[:96]]
+    candidates = genes[order].tolist()
+    counts, _ = native_panel_counts(native, candidates, mapping, n_outputs)
+    source = counts[eligible_rows]
+    quality = np.log1p(source).var(0)
+    supported = np.argsort(-quality, kind="stable")
+    selected = supported[quality[supported] > 0][:32]
+    if len(selected) < 4:
+        raise ValueError("Fewer than four source-variable high-resolution genes")
+    return [candidates[j] for j in selected], counts[:, selected]
+
+
+def capped(rows, limit, rng):
+    if 0 < limit < len(rows):
+        return np.sort(rng.choice(rows, limit, replace=False))
+    return rows
+
+
+def allocation_models(width, genes, descriptor, device, *, xenium):
+    alpha = pg.alpha_balanced_field
+    d = descriptor.shape[1]
+    candidate = pg.BalancedAllocationField(width, width, d, learn_budgets=True,
+                                           query_scorer=pg.ResidualGeneQueryScorer(d, 16, canonicalize=True))
+    models = {"Alpha_v2.1_Unified": candidate.to(device),
+              ("Alpha_v1" if xenium else "Alpha_v1_FixedBudget"):
+              alpha.ConservativeGeneAllocationField(width, width, d).to(device)}
+    if not xenium:
+        for name in ("DirectChildMLP", "UnbalancedDirectSoftmax"):
+            models[name] = torch.nn.Sequential(torch.nn.Linear(width, 64), torch.nn.GELU(),
+                                               torch.nn.Linear(64, genes)).to(device)
+    return models
+
+
+def root_mass(root, x):
+    return torch.expm1(ridge_predict(root, x.mean(1)).double().clamp(.0001, 14.))
+
+
+def optical_prior(root, x):
+    raw = ridge_predict(root, x).double()
+    return (raw - raw.mean(dim=1, keepdim=True)).clamp(-2., 2.)
+
+
+def highres_predictions(models, root, x, u, temperature=1.):
+    area = x.new_ones(x.shape[:2], dtype=torch.float64)
+    mass = root_mass(root, x)
+    anchors = torch.ones(len(u), dtype=torch.bool, device=x.device)
+    supported = torch.ones(len(x), dtype=torch.bool, device=x.device)
+    prior = optical_prior(root, x)
+    balanced_area = area * pg.prior_child_area_from_logits(prior)
+    estimates = {"Uniform_Split": mass[:, None].expand(-1, x.shape[1], -1) / x.shape[1]}
+    for name, model in models.items():
+        if name == "Alpha_v2.1_Unified":
+            if temperature != 1.:
+                logits = model.query_scorer(model.child_program(x), u, anchors).double()
+                local = prior * temperature + logits * (temperature - 1.)
+            else:
+                local = prior
+            estimates[name] = model(mass, x, balanced_area, u, anchors, supported, local_prior_logits=local)
+        elif name.startswith("Alpha_v1"):
+            estimates[name] = model.allocate_children(mass, x, area, u, anchors, supported)
+        else:
+            raw = model(x).double()
+            logits = (torch.expm1(raw.clamp(0., 14.)) + .0001).log() if name == "DirectChildMLP" else raw
+            estimates[name] = mass[:, None] * logits.softmax(dim=1)
+    return estimates, mass, balanced_area
+
+
+def allocation_fit(args, root, u, groups, *, xenium):
+    """Train on source groups and calibrate on spatially separate source parents."""
+    x0 = groups[0][0]
+    models = allocation_models(x0.shape[-1], len(u), u, x0.device, xenium=xenium)
+    optimizers = {name: torch.optim.AdamW(model.parameters(), lr=.003, weight_decay=.01)
+                  for name, model in models.items()}
+    steps = 1 if args.smoke_synthetic else 3
+    rng = np.random.default_rng(args.seed)
+    for _ in range(steps):
+        for x, y, fit in groups:
+            for ids in np.array_split(rng.permutation(np.flatnonzero(fit)), max(1, (fit.sum() + 63) // 64)):
+                if not len(ids):
+                    continue
+                bx, counts = x[ids], y[ids]
+                predictions, _, area = highres_predictions(models, root, bx, u)
+                for name, model in models.items():
+                    if name == "DirectChildMLP":
+                        loss = (model(bx) - counts.log1p()).square().mean()
+                    else:
+                        probability = predictions[name] / predictions[name].sum(dim=1, keepdim=True)
+                        loss = -(counts * probability.log()).sum() / counts.sum().clamp_min(1)
+                    if name == "Alpha_v2.1_Unified":
+                        loss = loss + .05 * pg.budget_kl_penalty(model.budget_head(bx).squeeze(-1), area)
+                    optimizer = optimizers[name]
+                    optimizer.zero_grad(set_to_none=True)
+                    loss.backward()
+                    optimizer.step()
+    candidate = models["Alpha_v2.1_Unified"]
+    energies = np.zeros(len(TEMPERATURES))
+    n_val = 0
+    with torch.no_grad():
+        for x, y, fit in groups:
+            for rows in np.array_split(np.flatnonzero(~fit), max(1, ((~fit).sum() + 63) // 64)):
+                if not len(rows):
+                    continue
+                bx = x[rows]
+                prior = optical_prior(root, bx)
+                anchors = torch.ones(len(u), dtype=torch.bool, device=x.device)
+                logits = candidate.query_scorer(candidate.child_program(bx), u, anchors).double() + prior
+                area = pg.prior_child_area_from_logits(prior) * candidate.budget_head(bx).squeeze(-1).double().exp()
+                masses = root_mass(root, bx)
+                for i, t in enumerate(TEMPERATURES):
+                    _, nll = pg.calibrate_allocation_temperature(y[rows], masses, logits, area, anchors, grid=(t,))
+                    energies[i] += nll * len(rows)
+                n_val += len(rows)
+    if not n_val:
+        raise ValueError("No independent source child targets for temperature calibration")
+    best = int(np.argmin(energies))
+    return models, TEMPERATURES[best], {"temperature": TEMPERATURES[best],
+                                        "source_validation_nll": float(energies[best] / n_val),
+                                        "source_validation_parents": int(n_val)}
+
+
+def hd_source(args, state, source, optical, atlas):
+    rng = np.random.default_rng(args.seed)
+    roots, children = groups_on_grid(source.grid, complete=True)[16]
+    mega, coarse_children = groups_on_grid(roots, complete=True)[16]
+    # Split source 256 µm lattice blocks before gene ranking, normalization or calibration.
+    use_mega = fit_validation_masks(mega, rng, spatial_blocks=False)
+    mpi = grid_join(mega, roots // 4)
+    fitting = np.zeros(len(roots), dtype=bool)
+    fitting[mpi >= 0] = use_mega[mpi[mpi >= 0]]
+    # Incomplete macro-block neighborhoods can train the root without entering clean validation blocks.
+    fitting[mpi < 0] = True
+    mapping = np.full(len(source.grid), -1)
+    mapping[children] = np.arange(len(roots))[:, None]
+    native = native_index(source, state.crosswalk)
+    panel, coarse_counts = highres_panel(args, atlas, native, mapping, len(roots), fitting)
+    x_parents = optical[children].mean(1)
+    fit_ids = capped(np.flatnonzero(fitting), args.max_hd_parents, rng)
+    mean, scale = standardizer(x_parents[fit_ids], x_parents.new_ones((len(fit_ids), 1)))
+    standard = (optical - mean) / scale
+    parent_pixels = (x_parents - mean) / scale
+    device = optical.device
+    coarse_counts = torch.as_tensor(coarse_counts, device=device, dtype=torch.float32)
+    root = ridge_fit(parent_pixels[fit_ids], coarse_counts[fit_ids].log1p(),
+                     parent_pixels.new_ones((len(fit_ids), 1)))
+    u, _ = atlas_programs([atlas], panel, args.seed, device)
+    mega_ids = np.r_[capped(np.flatnonzero(use_mega), args.max_hd_parents, rng),
+                     capped(np.flatnonzero(~use_mega), args.max_hd_parents, rng)]
+    coarse = coarse_children[mega_ids]
+    print("highres_p1 fitting HD Regime A from aggregated 64 µm labels", flush=True)
+    models_a, t_a, record_a = allocation_fit(
+        args, root, u, [(parent_pixels[coarse], coarse_counts[coarse], use_mega[mega_ids])], xenium=False)
+
+    # Open the 16 µm output array only after every Regime A model and temperature is frozen.
+    adopted = np.r_[fit_ids, capped(np.flatnonzero(~fitting), args.max_hd_parents, rng)]
+    fine_mapping = np.full(len(source.grid), -1)
+    fine_mapping[children[adopted].flatten()] = np.arange(children[adopted].size)
+    fine_counts, _ = native_panel_counts(native, panel, fine_mapping, children[adopted].size)
+    y = torch.as_tensor(fine_counts.reshape(len(adopted), 16, -1), device=device, dtype=torch.float32)
+    print("highres_p1 fitting HD Regime B from Oliveira P1 16 µm labels", flush=True)
+    models_b, t_b, record_b = allocation_fit(args, root, u,
+        [(standard[children[adopted]], y, fitting[adopted])], xenium=False)
+    return (panel, root, u, mean, scale), {"Regime_A": (models_a, t_a), "Regime_B": (models_b, t_b)}, {
+        "source": source.name, "fit_donor": source.donor, "fit_donors": 1, "atlas": atlas[2],
+        "coarse_fit_parents": int(use_mega[mega_ids].sum()), "fine_fit_parents": len(fit_ids),
+        "source_16um_counts": {"shape": y.shape, "zero_fraction": float((y == 0).float().mean()),
+                                "library_quantiles": np.quantile(fine_counts.sum(1), [0, .5, .99, 1]).tolist()},
+        "Regime_A": record_a, "Regime_B": record_b,
+    }
+
+
+def xenium_source(args, state, source, optical, atlas):
+    buckets = groups_on_grid(source.grid, complete=False)
+    roots = np.concatenate([parent for parent, _ in buckets.values()])
+    fitting = fit_validation_masks(roots, np.random.default_rng(args.seed), spatial_blocks=True)
+    mapping = np.full(len(source.grid), -1)
+    fitting_tiles = np.zeros(len(source.grid), dtype=bool)
+    offset = 0
+    for root_grid, child in buckets.values():
+        mapping[child] = np.arange(offset, offset + len(root_grid))[:, None]
+        fitting_tiles[child[fitting[offset:offset + len(root_grid)]]] = True
+        offset += len(root_grid)
+    native = native_index(source, state.crosswalk)
+    panel, parent_y = highres_panel(args, atlas, native, mapping, len(roots), fitting)
+    device = optical.device
+    features = torch.cat([optical[child].mean(1) for _, child in buckets.values()])
+    mean, scale = standardizer(features[fitting], features.new_ones((int(fitting.sum()), 1)))
+    y = torch.as_tensor(parent_y[fitting], device=device, dtype=torch.float32).log1p()
+    root = ridge_fit((features[fitting] - mean) / scale, y, y.new_ones((len(y), 1)))
+    fine_y, _ = native_panel_counts(native, panel, np.arange(len(source.grid)), len(source.grid))
+    standard = (optical - mean) / scale
+    u, _ = atlas_programs([atlas], panel, args.seed, device)
+    groups, offset = [], 0
+    for _, child in buckets.values():
+        groups.append((standard[child], torch.as_tensor(fine_y[child], device=device, dtype=torch.float32),
+                       fitting[offset:offset + len(child)]))
+        offset += len(child)
+    models, temperature, record = allocation_fit(args, root, u, groups, xenium=True)
+    record.update(source=source.name, fit_donor=source.donor, fit_donors=1, atlas=atlas[2],
+                  fit_parents=int(fitting.sum()), source_assayed_tiles=int(fitting_tiles.sum()),
+                  source_zero_fraction=float(np.mean(fine_y[fitting_tiles] == 0)))
+    return (panel, root, u, mean, scale), {"Xenium": (models, temperature)}, record
+
+
+class ParentScores:
+    def __init__(self):
+        self.sums = defaultdict(float)
+        self.weights = defaultdict(int)
+        self.conservation = 0.
+        self.parent_pred, self.parent_target = [], []
+
+    def add(self, name, values, mask):
+        self.sums[name] += float(values[mask].sum())
+        self.weights[name] += int(np.count_nonzero(mask))
+
+    def update(self, pred, truth, root, available, coords):
+        self.conservation = max(self.conservation, float(np.abs(pred.sum(1) - root).max()))
+        pred, truth, root = pred[:, :, available], truth[:, :, available], root[:, available]
+        totals = truth.sum(1)
+        valid = totals > 0
+        p = pred / root[:, None, :]
+        q = truth / totals[:, None, :].clip(1)
+        shape = p.shape
+        variable = valid & (q.var(1) > 1e-15)
+        self.add("Within_PCC", metrics.corr(p, q, axis=1), variable)
+        self.add("SVR", np.divide(p.var(1), q.var(1), out=np.zeros_like(totals, dtype=float), where=variable),
+                 variable)
+        real_direction = np.sign(q - 1 / shape[1])
+        self.add("Polarity", (np.sign(p - 1 / shape[1]) == real_direction), valid[:, None, :] & (real_direction != 0))
+        from scipy.special import gammaln
+        nll = -(truth * np.log(p.clip(np.finfo(float).tiny))).sum(1)
+        nll += gammaln(truth + 1).sum(1) - gammaln(totals + 1)
+        self.add("Multinomial_NLL", nll, valid)
+        # Two-hop physical 6-NN windows within each complete or occupied neighborhood.
+        d2 = np.square(coords[:, :, None] - coords[:, None, :]).sum(-1)
+        adj = np.zeros(d2.shape, dtype=bool)
+        np.put_along_axis(adj, np.argsort(d2, axis=-1, kind="stable")[:, :, :min(7, shape[1])], True, axis=-1)
+        adj |= adj.transpose(0, 2, 1)
+        windows = (adj.astype(np.uint8) @ adj.astype(np.uint8)) > 0
+        windows = windows / windows.sum(2, keepdims=True)
+        mx, my = windows @ p, windows @ q
+        vx = np.maximum(windows @ p**2 - mx**2, 0)
+        vy = np.maximum(windows @ q**2 - my**2, 0)
+        covariance = windows @ (p * q) - mx * my
+        ssim = ((2 * mx * my + .0001) / (mx**2 + my**2 + .0001)
+                * (2 * covariance + .0009) / (vx + vy + .0009)).mean(1)
+        self.add("Graph_SSIM", ssim, valid)
+        self.parent_pred.append(np.log1p(root))
+        self.parent_target.append(np.log1p(totals))
+
+    def summarize(self):
+        pred, truth = np.concatenate(self.parent_pred), np.concatenate(self.parent_target)
+        variable = truth.var(0) > 1e-15
+        r = metrics.corr(pred, truth)
+        scores = {name: self.sums[name] / count if count else None for name, count in self.weights.items()}
+        scores.update(Parent_MSE=float(np.mean((pred - truth)**2)),
+                      Parent_PCC=float(r[variable].mean()) if variable.any() else None,
+                      Max_Conservation_Err=self.conservation)
+        if self.conservation >= 1e-5:
+            raise FloatingPointError(f"Parent mass conservation failed: {self.conservation}")
+        return scores, {"parent_pcc": [float(v) if ok else None for v, ok in zip(r, variable)],
+                        "parent_mse": np.mean((pred - truth)**2, axis=0).tolist()}
+
+
+def physical_warp(item, log_contrast):
+    """Profile a within-neighborhood optical contrast against six local affine warp modes."""
+    keys = np.flatnonzero(np.isfinite(log_contrast))
+    grid = item.grid[keys]
+    xy = grid[:, ::-1].astype(float) * item.info["footprint_um"]
+    indices = cKDTree(xy).query(xy, k=min(7, len(xy)))[1]
+    step = xy[indices[:, 1:]] - xy[:, None]
+    values = log_contrast[keys]
+    delta = values[indices[:, 1:]] - values[:, None]
+    grad = (np.linalg.pinv(step, rcond=1e-8) @ delta[..., None])[..., 0]
+    rel = xy - xy.mean(0)
+    gx, gy = grad.T
+    design = np.column_stack((gx, gy, gx * rel[:, 0], gx * rel[:, 1], gy * rel[:, 0], gy * rel[:, 1]))
+    target = values[:, None]
+    info = obs.schur_profiled_fisher(torch.from_numpy(target), torch.from_numpy(design),
+                                    torch.ones(len(xy), dtype=torch.float64), dense_weight=False)
+    return info, {"observations": len(xy), "profiled_information": info.tolist(),
+                  "affine_nuisance_rank": int(np.linalg.matrix_rank(design)),
+                  "unprofiled_information": float((target**2).sum()),
+                  "he_to_xenium_px": item.info["he_to_xenium_px"]}
+
+
+def score_highres(args, item, optical, context, models, crosswalk):
+    panel, root, u, mean, scale = context
+    groups = groups_on_grid(item.grid, complete=item.family == "hd")
+    rng = np.random.default_rng(args.seed)
+    indices = {}
+    for n, (_, children) in groups.items():
+        selected = capped(np.arange(len(children)), args.max_hd_parents if item.family == "hd" else 0, rng)
+        indices[n] = children[selected]
+    used = np.unique(np.concatenate([rows.ravel() for rows in indices.values()]))
+    output = np.full(len(item.grid), -1)
+    output[used] = np.arange(len(used))
+    x_all = (optical - mean) / scale
+    native = native_index(item, crosswalk)
+    counts, available = native_panel_counts(native, panel, output, len(used))
+    if not available.any() or not counts[:, available].any():
+        raise ValueError(f"{item.name}: no positive measured panel counts")
+    coverage = np.bincount(native.indices[native.indices >= 0], minlength=len(item.grid)) > 0
+    # Keep every optical child in a prediction. Scores require a native assay observation.
+    audit_contrast = np.full(len(item.grid), np.nan)
+    report = {}
+    for regime, (arms, temperature) in models.items():
+        score = defaultdict(ParentScores)
+        scored_parents, predicted_parents = 0, 0
+        with torch.no_grad():
+            for children in indices.values():
+                for rows in np.array_split(children, max(1, (len(children) + 95) // 96)):
+                    raw_pred, masses, _ = highres_predictions(arms, root, x_all[rows], u, temperature)
+                    if regime == "Xenium":
+                        ratio = (raw_pred["Alpha_v2.1_Unified"] / raw_pred["Uniform_Split"]).log()
+                        audit_contrast[rows] = (ratio[..., 0] - ratio[..., 1]).cpu().numpy()
+                    covered = coverage[rows].all(1)
+                    predicted_parents += len(rows)
+                    scored_parents += int(covered.sum())
+                    root_array = masses.cpu().numpy()
+                    for arm, mass in raw_pred.items():
+                        pred = mass.cpu().numpy()
+                        accumulator = score[arm]
+                        accumulator.conservation = max(accumulator.conservation,
+                                                       float(np.abs(pred.sum(1) - root_array).max()))
+                        if covered.any():
+                            lr = rows[covered]
+                            accumulator.update(pred[covered], counts[output[lr]], root_array[covered],
+                                               available, item.grid[lr])
+        if not scored_parents:
+            raise ValueError(f"{item.name}: no parents have complete native scoring support")
+        scores, per_gene = {}, {}
+        for arm, accumulator in score.items():
+            scores[arm], per_gene[arm] = accumulator.summarize()
+        report[regime] = {"predicted_parents": predicted_parents, "scored_parents": scored_parents,
+                          "scores": scores, "per_gene": per_gene}
+    truth = counts[:, available]
+    result = {"donor": item.donor, "measured_genes": np.asarray(panel)[available].tolist(),
+              "native_targets": {"shape": truth.shape, "zero_fraction": float(np.mean(truth == 0)),
+                                 "library_quantiles": np.quantile(truth.sum(1), [0, .5, .99, 1]).tolist()},
+              "regimes": report}
+    information = None
+    if item.family == "xenium":
+        information, result["registration"] = physical_warp(item, audit_contrast)
+    return result, information
+
+
+def highres_p1(args, state):
+    project = OpticalProjection(args, state.device)
+    donors = {item.donor for item in state.highres.values()}
+    result = {"sources": {}, "cohorts": {}, "errors": {}}
+    grams = defaultdict(list)
+    for family, names, name_atlas, fit_source in (
+        ("HD", HD, "crc", hd_source), ("Xenium", XENIUM, "wu2021", xenium_source),
+    ):
+        try:
+            source = state.highres[names[0]]
+            independent = [state.highres[k].donor for k in names[1:] if k in state.highres
+                           and k != "xenium_breast_rep2"]
+            assert_disjoint([source.donor], independent)
+            atlas = atlas_pseudobulk(state.atlases[name_atlas], state.guided, donors)
+            context, models, source_report = fit_source(
+                args, state, source, highres_features(source, project), atlas)
+            result["sources"][family] = source_report
+        except Exception as exc:
+            result["errors"][names[0]] = f"{type(exc).__name__}: {exc}"
+            continue
+        for name in names[1:]:
+            if name not in state.highres:
+                continue
+            try:
+                print(f"highres_p1 scoring {name}", flush=True)
+                item = state.highres[name]
+                score, gram = score_highres(args, item, highres_features(item, project), context, models,
+                                            state.crosswalk)
+                score["source_relationship"] = ("technical_replicate" if item.donor == source.donor else
+                                                 "unresolved_array" if name == HD[-1] else "held_donor")
+                result["cohorts"][name] = score
+                if gram is not None:
+                    grams[item.donor].append(gram)
+            except Exception as exc:
+                result["errors"][name] = f"{type(exc).__name__}: {exc}"
+    if grams:
+        averaged = torch.stack([torch.stack(grams[donor]).mean(0) for donor in sorted(grams)])
+        basis = torch.eye(averaged.shape[-1], dtype=averaged.dtype)
+        result["joint_registration"] = {"donors": sorted(grams), "profiled_fisher_by_donor": averaged.tolist(),
+            "min_information": .1, "min_donors": 2, "identified": obs.joint_subspace_identifiability(
+                averaged, basis, min_info=.1, min_donors=2)}
+    result["held_donor_macro"] = {}
+    for regime in ("Regime_A", "Regime_B", "Xenium"):
+        rows = [{"patient": cohort["donor"], "scores": cohort["regimes"][regime]["scores"]}
+                for cohort in result["cohorts"].values()
+                if cohort["source_relationship"] == "held_donor" and regime in cohort["regimes"]]
+        if rows:
+            result["held_donor_macro"][regime] = macro(rows)
+    return result
+
+
+def write_tenx(path, ids, genes, counts):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    x = sparse.csr_matrix(counts, dtype=np.int32)
+    with h5py.File(path, "w") as handle:
+        matrix = handle.create_group("matrix")
+        for name, data in (("data", x.data), ("indices", x.indices), ("indptr", x.indptr),
+                           ("shape", x.shape[::-1]), ("barcodes", np.asarray(ids, dtype="S"))):
+            matrix.create_dataset(name, data=data)
+        features = matrix.create_group("features")
+        features.create_dataset("id", data=np.asarray(genes, dtype="S"))
+        features.create_dataset("name", data=np.asarray(genes, dtype="S"))
+        features.create_dataset("feature_type", data=np.asarray(["Gene Expression"] * len(genes), dtype="S"))
+
+
+def synthetic_signal(grid, rng, effects):
+    y, x = np.asarray(grid).T
+    latent = np.column_stack((np.sin(x / 2.5), np.cos(y / 3.2), np.sin((x + y) / 5.3)))
+    rates = np.exp((latent @ effects).clip(-2, 2)) * rng.uniform(.6, 1.5, size=(len(x), 1))
+    counts = rng.poisson(2 * rates)
+    counts[rng.random(counts.shape) < .45] = 0
+    return latent, counts
+
+
+def synthetic_spots(args, genes, rng, effects):
+    from virtualst.baselines.models import grouped_folds
+
+    work = args.work_root / "dualfm_multiscale"
+    names = tuple(f"STfixture{i}" for i in range(5))
+    donors = tuple(f"STpatient{i}" for i in range(5))
+    grid = np.indices((6, 6)).reshape(2, -1).T
+    for cohort, roster in {"STNet": names, **EXTERNAL}.items():
+        for i, name in enumerate(roster):
+            patient = donors[i] if cohort == "STNet" else name.split("_")[0]
+            ids = np.asarray([f"{name}_{j}" for j in range(len(grid))])
+            xy = grid[:, ::-1].astype(float) * 100 + i
+            latent, counts = synthetic_signal(grid + i, rng, effects)
+            misses = [ids[0]] if cohort == "HER2ST" else []
+            if misses:
+                counts[0] = 0
+            assay = work / "assays" / cohort / name
+            assay.mkdir(parents=True)
+            assay_ids = [f"gene{i}" for i in range(len(genes))] if cohort == "HER2ST" else genes
+            np.savez(assay / "meta.npz", ids=ids, genes=assay_ids, depth=counts.sum(1),
+                     missing_spots=np.asarray(misses, dtype=str))
+            sparse.save_npz(assay / "counts.npz", sparse.csr_matrix(counts), compressed=False)
+            feature = work / "features" / cohort / name
+            feature.mkdir(parents=True)
+            np.save(feature / "ids.npy", ids)
+            np.save(feature / "xy.npy", xy)
+            for encoder in ENCODERS:
+                values = (latent[:, None, None, None, :] +
+                          rng.normal(0, .1, (len(ids), 3, 2, 18, 3))).astype(np.float16)
+                np.save(feature / f"{encoder}.npy", values)
+            receipt = {"cohort": cohort, "slide": name, "patient": patient, "spots": len(ids),
+                       "mpp": .8, "calibration": {}, "fov_um": [112, 336, 560],
+                       "revisions": dict.fromkeys(ENCODERS, "fixture")}
+            write_json(feature / "receipt.json", receipt)
+            geometry = {"STNet": work / "alignment" / f"{name}.npz",
+                        "HER2ST": work / "her2st" / name / "geometry.npz"}.get(cohort)
+            if geometry is not None:
+                geometry.parent.mkdir(parents=True, exist_ok=True)
+                np.savez(geometry, ids=ids, xy=xy, grid=grid, patient=patient,
+                         image=f"{name}.jpg", count=f"{name}.tsv", coords=f"{name}.csv")
+    for i, (fit, held) in enumerate(grouped_folds(donors, 5, 42), 1):
+        write_json(work / "benchmark" / f"fold{i}.json", {"fold": i, "train_patients": fit,
+                   "held_patients": held, "panel": genes, "inner_panel": genes, "slides": []})
+    write_json(work / "benchmark/external.json", {"result": {"panel": genes, "slides": {}}, "audits": {}})
+    path = args.work_root / "job3/hgnc.tsv"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("symbol\tensembl_gene_id\tstatus\n" +
+                    "".join(f"gene{i}\t{g}\tApproved\n" for i, g in enumerate(genes)), encoding="utf-8")
+
+
+def synthetic_highres(args, genes, rng, effects):
+    import gzip
+    import pandas as pd
+    from virtualst.server.geometry_warp import GEOMETRY_VERSION, patch_transforms
+
+    highres = args.work_root / "job3/highres"
+    catalog = read_json(REPO / "DATA_MANIFEST.json")["autodl_job3_high_resolution"]
+    sections, provenance, geometry = {}, {}, {}
+    for i, name in enumerate(HD + XENIUM):
+        xeno = name in XENIUM
+        side = 16 if name == "oliveira_p1" else 8
+        grid = np.indices((side, side)).reshape(2, -1).T
+        if name == "oliveira_p1":
+            grid = np.concatenate((grid, grid + 16))
+        if name == XENIUM[0]:
+            grid = np.concatenate((grid, grid + 16))
+        width = 55 if xeno else 16
+        origin = np.array([10., 20.]) if xeno else np.zeros(2)
+        donor = ("CRC_fixture_p2" if name in (HD[1], HD[2]) else
+                 "Breast_fixture" if name in XENIUM[:2] else name)
+        provenance[name] = {"donor": donor, "tissue": "breast" if xeno else "crc", "accession": name}
+        latent, counts = synthetic_signal(grid + i, rng, effects)
+        basis = np.eye(2) * (width / .2125 if xeno else width)
+        intercept = ((origin + width / 2) / .2125 if xeno else origin)
+        xy = grid[:, ::-1] @ basis.T + intercept
+        affine = patch_transforms(xy, basis)
+        path = highres / name
+        path.mkdir(parents=True)
+        for key, data in (("grid", grid), ("xy", xy), ("patch_to_he", affine)):
+            np.save(path / f"{key}.npy", data)
+        record = {"name": name, "geometry": GEOMETRY_VERSION, "spots": len(grid), "footprint_um": width,
+                  "shapes": {}, "feature_dtype": "float16", "token_sketch_width": 4, "token_sketch_seed": 42,
+                  "revisions": dict.fromkeys(ENCODERS, "fixture")}
+        for encoder in ENCODERS:
+            cls = (latent + rng.normal(0, .09, latent.shape)).astype(np.float16)
+            tokens = (latent[:, None, None, :] + rng.normal(0, .1, (len(grid), 3, 3, 3))).astype(np.float16)
+            for key, value in ((f"{encoder}_cls", cls), (f"{encoder}_tokens", tokens)):
+                np.save(path / f"{key}.npy", value)
+                record["shapes"][key] = list(value.shape)
+        if xeno:
+            raw = args.data_root / catalog["xenium"][name]
+            ids = [f"cell_{k}" for k in range(2 * len(grid))]
+            cell_xy = np.repeat(origin + (grid[:, ::-1] + .5) * width, 2, axis=0)
+            cell_xy[1::2] += 3.
+            write_tenx(raw / "cell_feature_matrix.h5", ids, genes, np.repeat(counts, 2, axis=0))
+            pd.DataFrame({"cell_id": ids, "x_centroid": cell_xy[:, 0],
+                          "y_centroid": cell_xy[:, 1]}).to_parquet(raw / "cells.parquet", index=False)
+            vertices = cell_xy[:, None] + np.array([[-1, -1], [1, -1], [1, 1], [-1, 1]])
+            pd.DataFrame({"cell_id": np.repeat(ids, 4), "vertex_x": vertices[..., 0].ravel(),
+                          "vertex_y": vertices[..., 1].ravel()}).to_parquet(raw / "cell_boundaries.parquet", index=False)
+            record.update(he_to_xenium_px=np.eye(3).tolist(), origin_xy_um=origin.tolist(),
+                          xenium_pixel_um=.2125, cell_count=len(ids), minimum_cells=2)
+        else:
+            pitch = 8 if name.startswith("oliveira") else 16
+            if pitch == 8:
+                relative = catalog[name]
+                stem = "GSM8594567_P1CRC" if name == HD[0] else "GSM8594568_P2CRC"
+                matrix_name = f"/root/autodl-tmp/{relative}/{stem}_filtered_feature_bc_matrix.h5"
+                positions_name = f"/root/autodl-tmp/{relative}/{stem}_tissue_positions.parquet.gz"
+                raw_grid = (2 * grid[:, None] + np.indices((2, 2)).reshape(2, -1).T).reshape(-1, 2)
+                counts = np.repeat(counts, 4, axis=0)
+            else:
+                relative = ("work/tmp/job3/hd_inputs/tma" if name == HD[-1]
+                            else "/root/autodl-tmp/" + catalog["native_crc"])
+                base = f"{relative}/binned_outputs/square_016um"
+                matrix_name = f"{base}/filtered_feature_bc_matrix.h5"
+                positions_name = f"{base}/spatial/tissue_positions.parquet"
+                raw_grid = grid
+            ids = [f"s_{pitch:03d}um_{r:05d}_{c:05d}-1" for r, c in raw_grid]
+            matrix, positions = (data_path(args, f) for f in (matrix_name, positions_name))
+            write_tenx(matrix, ids, genes, counts)
+            positions.parent.mkdir(parents=True, exist_ok=True)
+            table = pd.DataFrame({"barcode": ids, "array_row": raw_grid[:, 0], "array_col": raw_grid[:, 1],
+                                  "pxl_col_in_fullres": raw_grid[:, 1] * pitch,
+                                  "pxl_row_in_fullres": raw_grid[:, 0] * pitch, "in_tissue": 1})
+            if pitch == 8:
+                with gzip.open(positions, "wb") as file:
+                    file.write(table.to_parquet(index=False))
+            else:
+                table.to_parquet(positions, index=False)
+            transform = np.diag([16., 16., 1.])
+            record.update(native_input_bin_um=pitch, matrix=matrix_name, positions=positions_name,
+                          parent_colrow_to_he=transform.tolist(), orientation="fixture")
+        write_json(path / "receipt.json", record)
+        sections[name] = record
+        geometry[name] = {key: value for key, value in record.items() if key != "shapes"}
+    for file, data in (("geometry.json", geometry), ("inventory.json", sections)):
+        write_json(highres / file, {"status": "complete", "slides": data, "errors": {}})
+    return provenance
+
+
+def synthetic_atlases(args, genes, rng, sections):
+    import pandas as pd
+
+    work = args.work_root / "job4"
+    work.mkdir(parents=True, exist_ok=True)
+    entries = []
+    for key, tissue in zip(ATLASES, ("breast", "crc", "ccrcc")):
+        donors = [f"{key}_atlas_{i}" for i in range(4)]
+        states = [f"state_{j}" for j in range(6)]
+        metadata = pd.DataFrame([(d, s, 20) for d in donors for s in states],
+                                columns=["donor", "state", "n_cells"])
+        metadata.index = metadata.index.astype(str)
+        rates = rng.lognormal(2., 1., size=(len(states), len(genes)))
+        counts = rng.poisson(np.tile(rates, (len(donors), 1)))
+        table = ad.AnnData(X=sparse.csr_matrix(counts), obs=metadata,
+                           var=pd.DataFrame({"ensembl": genes}, index=genes))
+        path = work / f"atlas_{key}.h5ad"
+        table.write_h5ad(path)
+        entries.append({"path": f"/root/autodl-tmp/VirtualST_Methods/work/tmp/job4/{path.name}",
+                        "tissue": tissue, "accession": f"fixture_{key}", "source_donors": donors,
+                        "counts_layer": "X", "gene_id_column": "ensembl", "donor_column": "donor",
+                        "n_cells_column": "n_cells", "state_column": "state"})
+    write_json(work / "symbol_to_ensembl.json", {f"gene{i}": name for i, name in enumerate(genes)})
+    write_json(work / "cohort_manifest.json", {"atlases": entries[:2], "slides": sections,
+                                               "reference_scope": "strict_zero_shot"})
+    write_json(work / "cohort_manifest_atlas_guided.json", {"atlases": entries, "slides": sections,
+                                                            "reference_scope": "atlas_guided"})
+
+
+def make_synthetic(args, stages):
+    rng = np.random.default_rng(args.seed)
+    genes = [f"ENSG{i:011d}" for i in range(1, 19)]
+    effects = rng.normal(0, .65, (3, len(genes)))
+    if "spot_pareto" in stages or "e3_cross_organ" in stages:
+        synthetic_spots(args, genes, rng, effects)
+    sections = synthetic_highres(args, genes, rng, effects) if "highres_p1" in stages else {}
+    if "e3_cross_organ" in stages or "highres_p1" in stages:
+        synthetic_atlases(args, genes, rng, sections)
+
+
+def stage_hardware(device):
+    details = {"device": str(device), "pytorch": torch.__version__, "cuda_runtime": torch.version.cuda}
+    if device.type == "cuda":
+        free, total = torch.cuda.mem_get_info(device)
+        details.update(gpu=torch.cuda.get_device_name(device), total_bytes=total, free_bytes=free,
+                       allocated_bytes=torch.cuda.memory_allocated(device),
+                       reserved_bytes=torch.cuda.memory_reserved(device),
+                       peak_allocated_bytes=torch.cuda.max_memory_allocated(device),
+                       peak_reserved_bytes=torch.cuda.max_memory_reserved(device))
+    return details
+
+
+class DriverTelemetry:
+    """Optional node-level driver samples alongside the PyTorch process counters."""
+
+    def __init__(self, enabled):
+        import shutil
+        import threading
+
+        self.binary = shutil.which("nvidia-smi") if enabled else None
+        self.samples = []
+        self.messages = []
+        self.stop = threading.Event()
+        self.thread = threading.Thread(target=self.collect, daemon=True)
+        self.start = monotonic()
+
+    def __enter__(self):
+        if self.binary:
+            self.thread.start()
+        return self
+
+    def __exit__(self, *_):
+        self.stop.set()
+        if self.binary:
+            self.thread.join(timeout=4)
+
+    def collect(self):
+        while not self.stop.is_set():
+            try:
+                fields = "index,driver_version,memory.used,memory.total,utilization.gpu,temperature.gpu"
+                report = subprocess.run([self.binary, "--query-gpu=" + fields, "--format=csv,noheader,nounits"],
+                                        capture_output=True, text=True, check=True, timeout=3)
+                self.samples.append({"elapsed_s": monotonic() - self.start,
+                                     "devices": [line.split(", ") for line in report.stdout.strip().splitlines()]})
+            except (OSError, subprocess.SubprocessError) as exc:
+                self.messages.append(type(exc).__name__)
+                return
+            self.stop.wait(3)
+
+    def receipt(self):
+        return {"columns": ["index", "driver_version", "used_mib", "total_mib", "utilization_pct", "temperature_c"],
+                "samples": self.samples, "errors": self.messages}
+
+
+def markdown_table(rows, metrics_to_print):
+    columns = ["Arm", *[label for label, _ in metrics_to_print]]
+    head = ["| " + " | ".join(columns) + " |", "| " + " | ".join(["---"] * len(columns)) + " |"]
+    for name, values in rows.items():
+        numbers = [values.get(key) for _, key in metrics_to_print]
+        cells = ["—" if value is None else f"{value:.5g}" for value in numbers]
+        head.append("| " + " | ".join([name, *cells]) + " |")
+    return head
+
+
+def render_report(report):
+    lines = ["# Paradigm v2.1 cloud benchmark", "",
+             f"**{report['status']}** · {report['provenance']['commit']} · "
+             f"seed {report['provenance']['seed']} · {report['elapsed_s']:.2f} seconds", ""]
+    if report["provenance"]["synthetic"]:
+        lines += ["Synthetic cache exercise. Results describe the fixture.", ""]
+    lines += ["## Assumptions & Choices", "", "| Item | Choice |", "| --- | --- |"]
+    lines += [f"| {key} | {value} |" for key, value in ASSUMPTIONS.items()]
+    spot_columns = [("MSE", "total_mse"), ("HVG50 PCC", "top50_hvg_pcc"), ("PCC", "top250_hvg_pcc"),
+                    ("Graph SSIM", "graph_ssim"), ("SVR", "SVR"), ("BGR", "BGR"),
+                    ("Signed EdgeR", "signed_edge_r"), ("ARI", "ARI"), ("NMI", "NMI")]
+    fine_columns = [(name, name) for name in ("Within_PCC", "Polarity", "Multinomial_NLL", "Graph_SSIM",
+                    "SVR", "Parent_MSE", "Parent_PCC", "Max_Conservation_Err")]
+    for name, result in report["stages"].items():
+        lines += ["", f"## {name}", "", f"Wall time {result['elapsed_s']:.2f} seconds.", ""]
+        if name == "spot_pareto":
+            for cohort, record in result.get("cohorts", {}).items():
+                lines += [f"### {cohort} · {record['donors']} donors", ""]
+                rows = {**record["macro"], **record["same_split_archive"]}
+                lines += markdown_table(rows, spot_columns)
+                lines += ["", "Pareto front (live arms) · " + ", ".join(record["pareto_front"]), ""]
+        elif name == "e3_cross_organ":
+            for cohort, conditions in result.get("cohorts", {}).items():
+                for condition, summary in conditions.items():
+                    lines += [f"### {cohort} · {condition} · {summary['donors']} donors", ""]
+                    lines += markdown_table(summary["macro"], spot_columns[:-2]) + [""]
+            audit_rows = {}
+            for part, row in result.get("partitions", {}).items():
+                for cohort, sub in row["cohorts"].items():
+                    audit_rows[f"{part}/{cohort}"] = {**sub["invariants"], **row["sampling"]}
+            if audit_rows:
+                lines += ["### E3 audits", ""] + markdown_table(audit_rows, [
+                    ("50-gene insertion Δ", "e3_insertion_max_delta"), ("Cross-ratio Δ", "cross_ratio_max_delta"),
+                    ("Informative variance", "informative_estimator_variance"),
+                    ("Variance reduction", "variance_reduction_factor")]) + [""]
+                lines += ["Variance uses exact source-table NLL at null odds. A zero informative "
+                          "variance with positive uniform variance gives an infinite reduction.", ""]
+        else:
+            for cohort, record in result.get("cohorts", {}).items():
+                for regime, group in record["regimes"].items():
+                    lines += [f"### {cohort} · {regime} · {record['source_relationship']}", "",
+                              f"Native support for {group['scored_parents']:,} of {group['predicted_parents']:,} parents.", ""]
+                    lines += markdown_table(group["scores"], fine_columns) + [""]
+            if "joint_registration" in result:
+                joint = result["joint_registration"]
+                lines += ["### Fixed-affine registration audit", "",
+                          f"Joint subspace identified across {len(joint['donors'])} donor groups · {joint['identified']}.", ""]
+        lines += [f"- {label} · {str(error).replace(chr(10), ' ')}"
+                  for label, error in result.get("errors", {}).items()]
+    if report["preflight"]["issues"]:
+        lines += ["", "## Preflight findings", ""]
+        lines += [f"- {'Optional' if issue['optional'] else 'Required'} · {issue['asset']} · {issue['error']}"
+                  for issue in report["preflight"]["issues"]]
+    return "\n".join(lines) + "\n"
+
+
+def arguments(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--stage", choices=("preflight", *STAGES, "all"), default="preflight")
+    parser.add_argument("--device", choices=("auto", "cuda", "cpu"), default="auto")
+    parser.add_argument("--work-root", type=Path, default=REPO / "work/tmp",
+                        help="Directory containing dualfm_multiscale, job3 and job4")
+    parser.add_argument("--data-root", type=Path, default=REPO.parent,
+                        help="Directory containing helix_s0 and helix_s1")
+    parser.add_argument("--output-dir", type=Path, default=REPO / "results/paradigm_v2_server")
+    parser.add_argument("--smoke-synthetic", action="store_true")
+    parser.add_argument("--seed", type=int, default=2026)
+    parser.add_argument("--max-hd-parents", type=int, default=0,
+                        help="Cap eligible HD groups for a quick run; zero uses all")
+    args = parser.parse_args(argv)
+    if args.max_hd_parents < 0 or not 0 <= args.seed < 2**32:
+        parser.error("Expected a nonnegative HD cap and a seed in [0, 2**32)")
+    return args
+
+
+def commit_hash():
+    try:
+        return subprocess.run(["git", "rev-parse", "HEAD"], cwd=REPO, capture_output=True,
+                              text=True, check=True, timeout=3).stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        return "unavailable"
+
+
+def run(args, stages, started, original):
+    probe, state = preflight(args, stages)
+    failed = any(not issue["optional"] for issue in probe["issues"])
+    probe["status"] = "failed" if failed else "complete"
+    write_json(args.output_dir / "preflight.json", probe)
+    report = {"status": probe["status"], "provenance": {"commit": commit_hash(), "seed": args.seed,
+              "runner_sha256": sha256(Path(__file__).read_bytes()).hexdigest(),
+              "synthetic": args.smoke_synthetic, "arguments": original, "work_root": str(args.work_root),
+              "data_root": str(args.data_root)}, "assumptions": ASSUMPTIONS, "preflight": probe,
+              "stages": {}}
+
+    def publish(status):
+        report["status"] = status
+        report["elapsed_s"] = monotonic() - started
+        write_json(args.output_dir / "benchmark.json", report)
+        atomic_text(args.output_dir / "REPORT.md", render_report(report))
+
+    if failed:
+        for issue in probe["issues"]:
+            print(f"{issue['asset']}: {issue['error']}", file=sys.stderr)
+        publish("failed")
+        return 1
+    if args.stage == "preflight":
+        publish("complete")
+        return 0
+
+    torch.manual_seed(args.seed)
+    if args.smoke_synthetic:
+        torch.set_num_threads(1)
+    optical = {}
+    has_failures = False
+    with DriverTelemetry(state.device.type == "cuda" and not args.smoke_synthetic) as telemetry:
+        for name in stages:
+            stage_time = monotonic()
+            if state.device.type == "cuda":
+                torch.cuda.reset_peak_memory_stats(state.device)
+            before = stage_hardware(state.device)
+            try:
+                if name in ("spot_pareto", "e3_cross_organ"):
+                    if not optical:
+                        project = OpticalProjection(args, state.device)
+                        optical = {slide.name: spot_features(slide, args, project)
+                                   for group in state.spots.values() for slide in group}
+                    result = {"spot_pareto": spot_pareto, "e3_cross_organ": e3_cross_organ}[name](args, state, optical)
+                else:
+                    optical.clear()
+                    result = highres_p1(args, state)
+            except Exception as exc:
+                import traceback
+                traceback.print_exc()
+                result = {"errors": {name: f"{type(exc).__name__}: {exc}"}}
+            errors = result.get("errors", {})
+            optional_only = bool(errors) and set(errors) == {HD[-1]}
+            result["status"] = "partial" if errors else "complete"
+            for key, error in errors.items():
+                print(f"{name}/{key}: {error}", file=sys.stderr)
+            has_failures |= bool(errors) and not optional_only
+            if state.device.type == "cuda":
+                torch.cuda.synchronize(state.device)
+            result["hardware"] = {"start": before, "end": stage_hardware(state.device)}
+            result["elapsed_s"] = monotonic() - stage_time
+            report["stages"][name] = result
+            write_json(args.output_dir / (name + ".json"), result)
+            publish("running")
+    report["driver_telemetry"] = telemetry.receipt()
+    partial = has_failures or bool(probe["issues"]) or any(row.get("errors") for row in report["stages"].values())
+    publish("partial" if partial else "complete")
+    return int(has_failures)
+
+
+def main(argv=None):
+    started = monotonic()
+    args = arguments(argv)
+    original = {key: str(value) if isinstance(value, Path) else value for key, value in vars(args).items()}
+    stages = STAGES if args.stage in ("all", "preflight") else (args.stage,)
+    if not args.smoke_synthetic:
+        return run(args, stages, started, original)
+    # Keep fixture caches independent of both the repository and externally supplied real inputs.
+    os.environ.setdefault("OMP_NUM_THREADS", "1")
+    os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
+    try:
+        imports()
+    except ImportError:
+        return run(args, stages, started, original)
+    torch.set_num_threads(1)
+    with TemporaryDirectory(prefix="paradigm-v2-fixture-") as temp:
+        args.work_root, args.data_root = Path(temp) / "work/tmp", Path(temp)
+        make_synthetic(args, stages)
+        return run(args, stages, started, original)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

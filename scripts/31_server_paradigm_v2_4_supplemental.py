@@ -489,12 +489,15 @@ def alpha_predictions(fit, optical, shuffled, audit=False):
         predictions[SHUFFLED] = allocate(fit, ALPHA, model, x, ordered_mass, shuffled[order], ordered_a,
                                         ordered_idx, c["temperature"], c["row_relaxation"])[..., restore]
         if audit:
-            seen_only = allocate(fit, ALPHA, model, x, fit.mass(x, d[a]), d[a], a[a], idx[a],
+            seen_mass = fit.mass(x, d[a])
+            if float((mass[..., a] - seen_mass).abs().max()) > 1e-12:
+                raise FloatingPointError("E3 parent mass drifted beyond FP64 GEMM tolerance")
+            seen_only = allocate(fit, ALPHA, model, x, mass[..., a], d[a], a[a], idx[a],
                                  c["temperature"], c["row_relaxation"])
             difference = float((predictions[ALPHA][..., a] - seen_only).abs().max())
-            if difference != 0.:
+            if difference > 1e-12:
                 raise FloatingPointError(f"Alpha E3 anchor insertion changed mass by {difference}")
-            if not torch.equal(predictions[ALPHA][..., a], predictions[SHUFFLED][..., a]):
+            if float((predictions[ALPHA][..., a] - predictions[SHUFFLED][..., a]).abs().max()) > 1e-12:
                 raise FloatingPointError("Shuffling the E3 descriptors changed seen allocations")
     return predictions, mass, difference
 
@@ -762,7 +765,9 @@ def cell_roi(item, crosswalk, limit):
         raise ValueError(f"{item.name}: ambiguous Xenium barcodes or stable gene IDs")
     cells = pd.read_parquet(item.raw / "cells.parquet", columns=["cell_id", "x_centroid", "y_centroid"])
     cells["cell_id"] = cells["cell_id"].astype(str)
-    xy = cells.set_index("cell_id", verify_integrity=True).loc[barcodes].to_numpy(dtype=np.float64)
+    if not cells["cell_id"].is_unique:
+        raise ValueError(f"{item.name}: duplicate cell_id in cells.parquet")
+    xy = cells.set_index("cell_id").loc[barcodes].to_numpy(dtype=np.float64)
     if not np.isfinite(xy).all():
         raise ValueError(f"{item.name}: nonfinite cell coordinates")
     tiles = cell_tile_lookup(item, xy)

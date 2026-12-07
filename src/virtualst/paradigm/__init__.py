@@ -15,6 +15,7 @@ from . import alpha_balanced_field, beta_cell_niche_field, multiscale_bilateral_
 from .alpha_balanced_field import BalancedAllocationField, NonlinearGeneQueryScorer, ResidualGeneQueryScorer
 from .alpha_balanced_field import (
     budget_kl_penalty,
+    calibrate_allocation_hyperparams,
     calibrate_allocation_temperature,
     prior_child_area_from_logits,
     solve_balanced_prices_packed,
@@ -32,6 +33,7 @@ __all__ = [
     "BilateralMultiscaleGeneField",
     "ProtectedFineToCoarseRoot",
     "budget_kl_penalty",
+    "calibrate_allocation_hyperparams",
     "calibrate_allocation_temperature",
     "prior_child_area_from_logits",
     "solve_balanced_prices_packed",

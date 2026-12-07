@@ -30,6 +30,7 @@ def select_genes(names, observed, score, train, size=250):
 
 
 def neighbors(xy, k=18):
+    xy = np.asarray(xy, dtype=np.float64)
     diff = xy[:, None, :] - xy[None, :, :]
     distances = np.einsum("ijk,ijk->ij", diff, diff)
     np.fill_diagonal(distances, np.inf)

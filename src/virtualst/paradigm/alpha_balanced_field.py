@@ -46,7 +46,7 @@ def _whitened_contrasts(budget: Tensor) -> Tensor:
     return basis / sqrt_budget[..., None]
 
 
-def _contrast_spectrum(probability: Tensor, mass: Tensor, contrasts: Tensor) -> tuple[Tensor, Tensor]:
+def _contrast_projected(probability: Tensor, mass: Tensor, contrasts: Tensor) -> Tensor:
     # The diagonal of diag(E[P]) - E[PP^T] equals the negative sum of
     # off-diagonals. Use that identity to retain rare edges in saturated rows.
     weighted = probability * mass[:, None].sqrt()
@@ -54,7 +54,35 @@ def _contrast_spectrum(probability: Tensor, mass: Tensor, contrasts: Tensor) -> 
     hessian.diagonal(dim1=-2, dim2=-1).zero_()
     hessian = hessian - torch.diag_embed(hessian.sum(-1))
     projected = contrasts.mT @ hessian @ contrasts
-    return torch.linalg.eigh((projected + projected.mT) * 0.5)
+    return (projected + projected.mT) * 0.5
+
+
+def _contrast_spectrum(probability: Tensor, mass: Tensor, contrasts: Tensor) -> tuple[Tensor, Tensor]:
+    return torch.linalg.eigh(_contrast_projected(probability, mass, contrasts))
+
+
+def _solve_contrast_newton(probability: Tensor, mass: Tensor, contrasts: Tensor, rhs: Tensor, eps: float) -> Tensor:
+    """Solve reduced whitened SPD system via fast batched Cholesky, falling back to eigh if singular."""
+    sym = _contrast_projected(probability, mass, contrasts)
+    rhs_proj = contrasts.mT @ rhs[..., None]
+    chol, info = torch.linalg.cholesky_ex(sym)
+    bad = info != 0
+    if not bad.any():
+        solved = torch.cholesky_solve(rhs_proj, chol)
+        if torch.isfinite(solved).all():
+            return _zero_sum((contrasts @ solved).squeeze(-1))
+        bad = ~torch.isfinite(solved).all(dim=(-2, -1))
+    # Fallback to exact spectral regularization only for singular / near-disconnected parents.
+    out = contrasts.new_empty(rhs.shape)
+    good = ~bad
+    if good.any():
+        solved_good = torch.cholesky_solve(rhs_proj[good], chol[good])
+        out[good] = _zero_sum((contrasts[good] @ solved_good).squeeze(-1))
+    eigenvalues, modes = torch.linalg.eigh(sym[bad])
+    floor = eps * eigenvalues[:, -1:].clamp_min(1)
+    inverse = eigenvalues.clamp_min(floor).reciprocal()
+    out[bad] = _contrast_direction(contrasts[bad], modes, inverse, rhs[bad])
+    return out
 
 
 def _zero_sum(value: Tensor) -> Tensor:
@@ -144,12 +172,9 @@ class BalancedChildPriceSolver(torch.autograd.Function):
             if done.all():
                 continue
 
-            eigenvalues, modes = _contrast_spectrum(probability, mass, contrasts)
-            floor = eps * eigenvalues[:, -1:].clamp_min(1)
-            inverse = eigenvalues.clamp_min(floor).reciprocal()
             # Keep tiny-row residuals accurate when subtracting near-equal margins.
             residual = torch.where(row_log_ratio.abs() < 0.5, budget * row_log_ratio.expm1(), residual)
-            displacement = _contrast_direction(contrasts, modes, inverse, -_zero_sum(residual))
+            displacement = _solve_contrast_newton(probability, mass, contrasts, -_zero_sum(residual), eps)
             divisor = (displacement.abs().amax(1) / step_limit).clamp_min(1)
             displacement = displacement / divisor[:, None]
             slope = (residual * displacement).sum(-1)

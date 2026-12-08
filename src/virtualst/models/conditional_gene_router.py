@@ -2,6 +2,7 @@
 
 from copy import deepcopy
 from dataclasses import dataclass
+from math import isfinite
 from typing import Hashable
 
 import torch
@@ -26,9 +27,9 @@ class ConditionalGeneRouter(nn.Module):
 
     Bank IDs and descriptors are persisted. To query a new descriptor outside
     the bank, pass it via `descriptors=`. During fitting the anchor mean follows
-    the current hypernetwork on the fixed source bank. Seal the trained reference
-    with `freeze_reference()` to persist the final mean and freeze all routing
-    weights. This should follow a stage-2 fit with the optical budget frozen.
+    the current decoder (including any ridge prior) on the fixed source bank.
+    Seal the trained reference with `freeze_reference()` to persist the final
+    mean and freeze all routing weights after stage-2 fitting.
     """
 
     def __init__(self, gene_ids, gene_descriptors, subspace: ObservableSubspace, *, hidden_dim=64):
@@ -53,13 +54,23 @@ class ConditionalGeneRouter(nn.Module):
         self.register_buffer("anchor_weights", weights / weight_sum)
         self.register_buffer("anchor_mean_raw", mean)
         self.register_buffer("_reference_frozen", torch.tensor(False, device=bank.device))
+        self.register_buffer("prior_weight", None, persistent=False)
+        self.register_buffer("prior_anchor_mean_desc", None, persistent=False)
+        self.register_buffer("prior_scale", U.new_tensor(1.), persistent=False)
+        self.register_buffer("residual_scale", U.new_tensor(1.), persistent=False)
+        self.register_buffer("has_linear_prior", torch.zeros_like(self._reference_frozen), persistent=False)
         self.set_extra_state({"gene_ids": tuple(gene_ids), "anchor_ids": tuple(subspace.anchor_ids),
                               "descriptor_metadata": subspace.descriptor_metadata})
         self.register_load_state_dict_post_hook(self._restore_reference)
 
     def get_extra_state(self):
-        return {"gene_ids": self.gene_ids, "anchor_ids": self.anchor_ids,
-                "descriptor_metadata": deepcopy(self.descriptor_metadata)}
+        state = {"gene_ids": self.gene_ids, "anchor_ids": self.anchor_ids,
+                 "descriptor_metadata": deepcopy(self.descriptor_metadata)}
+        # Keep legacy checkpoint keys and store the optional buffers together.
+        if self.prior_weight is not None:
+            state["linear_prior"] = (self.prior_weight, self.prior_anchor_mean_desc,
+                                     self.prior_scale, self.residual_scale)
+        return state
 
     def set_extra_state(self, state):
         self.gene_ids, self.anchor_ids = tuple(state["gene_ids"]), tuple(state["anchor_ids"])
@@ -71,6 +82,36 @@ class ConditionalGeneRouter(nn.Module):
                 or any(gene not in self._gene_index for gene in self.anchor_ids)):
             raise ValueError("Anchors must be unique, ordered IDs in the descriptor bank")
         self._anchor_positions = tuple(self._gene_index[gene] for gene in self.anchor_ids)
+        prior = state.get("linear_prior")
+        if prior is None:
+            self.prior_weight = self.prior_anchor_mean_desc = None
+            self.prior_scale.fill_(1.)
+            self.residual_scale.fill_(1.)
+            self.has_linear_prior.fill_(False)
+        else:
+            self._install_linear_prior(*prior)
+
+    @torch.no_grad()
+    def set_linear_prior(self, weight_matrix, anchor_desc_mean, *, prior_scale=1.0, residual_scale=1.0):
+        """Install frozen [descriptor, coefficient] ridge weights and source centering."""
+        self._install_linear_prior(weight_matrix, anchor_desc_mean, prior_scale, residual_scale)
+        if self._reference_frozen:
+            self.anchor_mean_raw.copy_(self._fit_anchor_mean())
+
+    def _install_linear_prior(self, weight_matrix, anchor_desc_mean, prior_scale, residual_scale):
+        weight = torch.as_tensor(weight_matrix, device=self.U.device, dtype=torch.float64)
+        mean = torch.as_tensor(anchor_desc_mean, device=self.U.device, dtype=torch.float64)
+        prior_scale, residual_scale = float(prior_scale), float(residual_scale)
+        width = self.descriptor_bank.size(1)
+        if (weight.shape != (width, self.U.size(0)) or mean.shape != (width,)
+                or not torch.isfinite(weight).all() or not torch.isfinite(mean).all()
+                or not all(isfinite(s) and s >= 0 for s in (prior_scale, residual_scale))):
+            raise ValueError("Expected finite ridge weights, source descriptor mean and nonnegative scales")
+        self.prior_weight = weight.detach().clone(memory_format=torch.contiguous_format)
+        self.prior_anchor_mean_desc = mean.detach().clone(memory_format=torch.contiguous_format)
+        self.prior_scale = weight.new_tensor(prior_scale)
+        self.residual_scale = weight.new_tensor(residual_scale)
+        self.has_linear_prior.fill_(True)
 
     def _restore_reference(self, module, incompatible_keys):
         self.hypernetwork.requires_grad_(not bool(self._reference_frozen))
@@ -79,8 +120,13 @@ class ConditionalGeneRouter(nn.Module):
         ref = self.hypernetwork[0].weight
         with torch.autocast(device_type=ref.device.type, enabled=False):
             # Give every gene the same shape and storage alignment for BLAS.
-            row = descriptor.to(ref).clone(memory_format=torch.contiguous_format)
-            return self.hypernetwork(row).double()
+            row = descriptor.clone(memory_format=torch.contiguous_format)
+            res = self.hypernetwork(row.to(ref)).double()
+            # A materialized weight is the flag's equivalent without a GPU sync.
+            if self.prior_weight is None:
+                return res
+            prior = (row.double() - self.prior_anchor_mean_desc.double()) @ self.prior_weight.double()
+            return self.prior_scale * prior + self.residual_scale * res
 
     def _fit_anchor_mean(self):
         raw = torch.stack([self._raw(self.descriptor_bank[i]) for i in self._anchor_positions])
@@ -114,7 +160,7 @@ class ConditionalGeneRouter(nn.Module):
         if not len(descriptors):
             return U.new_empty((0, U.size(0)))
         mean = self.anchor_mean_raw.double() if self._reference_frozen else self._fit_anchor_mean()
-        return torch.stack([U @ (U.mT @ (self._raw(descriptor) - mean)) for descriptor in descriptors])
+        return torch.stack([U @ (U.mT @ (self._raw(row) - mean)) for row in descriptors])
 
     def forward(self, Phi_R, w_R, gene_ids=None, *, descriptors=None):
         """Map [parent, cell, coefficient] basis to [parent, cell, gene].

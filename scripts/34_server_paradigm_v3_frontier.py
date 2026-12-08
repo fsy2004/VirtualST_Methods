@@ -299,9 +299,10 @@ def assay_counts(raw, store, layout, mode, panel, *, native8=False, held=()):
 
 
 def load_optics(args, name, device, stage):
+    preload = getattr(args, "preload_ram", not args.smoke_synthetic)
     wave.progress(stage, name, "all", "loading native tokens", device, args.started,
-                  preload_ram=not args.smoke_synthetic)
-    store = wave.highres_store(args.job, name, preload_ram=not args.smoke_synthetic)
+                  preload_ram=preload)
+    store = wave.highres_store(args.job, name, preload_ram=preload)
     return wave.RegionOptics(store, device, stage_on_gpu=not args.smoke_synthetic)
 
 
@@ -356,14 +357,14 @@ def optical_children(optics, windows, mode, encoder=None, *, direct=False):
 
 
 class AllocationHead(nn.Module):
-    def __init__(self, arm, genes, mode, smoke):
+    def __init__(self, arm, genes, mode, smoke, *, halo_mode="affine"):
         super().__init__()
         self.arm, self.mode = arm, mode
         self.backbone = None
         if arm in P1_ARMS[3:]:
             self.backbone = NativeTokenPyramid(token_width=2 if smoke else 48,
                                                cls_width=2 if smoke else 32,
-                                               use_halo=arm == P1_ARMS[-1])
+                                               use_halo=arm == P1_ARMS[-1], halo_mode=halo_mode)
             width = self.backbone.out_dim
             if mode != "xenium" and arm != "PixNetStyleDenseHead":
                 for branch in (self.backbone.midnight, self.backbone.phikon):
@@ -425,7 +426,8 @@ def batches(args, optics, mode, layout):
         mode, optics.device, args.smoke_synthetic))
 
 
-def fit_allocation(args, optics, name, mode, layout, val, counts, panel, arms, stage):
+def fit_allocation(args, optics, name, mode, layout, val, counts, panel, arms, stage,
+                   *, head_factory=AllocationHead, calibrated=(P1_ARMS[-1],)):
     device = optics.device
     train_batches = list(batches(args, optics, mode, layout[~val]))
     validation_batches = list(batches(args, optics, mode, layout[val]))
@@ -440,7 +442,7 @@ def fit_allocation(args, optics, name, mode, layout, val, counts, panel, arms, s
         if arm == "Uniform_Split":
             continue
         seed_model(args.seed, name, mode, arm)
-        model = AllocationHead(arm, len(panel), mode, args.smoke_synthetic).to(device)
+        model = head_factory(arm, len(panel), mode, args.smoke_synthetic).to(device)
         opt = torch.optim.AdamW(model.parameters(), lr=.003, weight_decay=.01,
                                 fused=device.type == "cuda")
         schedule = torch.optim.lr_scheduler.CosineAnnealingLR(
@@ -465,7 +467,7 @@ def fit_allocation(args, optics, name, mode, layout, val, counts, panel, arms, s
         model.eval().requires_grad_(False)
         if hasattr(model, "field"):
             model.field.freeze_budget()
-        if arm == P1_ARMS[-1]:
+        if arm in calibrated:
             with torch.no_grad():
                 candidates = wave.tensor(wave.P1_TEMPERATURES, device).reshape(-1, 1, 1, 1, 1)
                 score = candidates.new_zeros(len(candidates))
@@ -626,15 +628,16 @@ def signed_rank(left, right):
     return (float(wilcoxon(delta).pvalue) if np.any(delta) else 1.), int(len(delta))
 
 
-def superres_stage(args, device, panel, fits, root_model):
+def superres_stage(args, device, panel, fits, root_model, *, predictions=None, full_arm=P1_ARMS[-1]):
     stage = STAGES[0]
     name = "oliveira_p2"
     optics = load_optics(args, name, device, stage)
     rc, layout = wave.highres_groups(optics.store, "fine")
     root = mass_prediction(root_model, summary_features(args, optics, "fine", layout).mean(1))
     xy = aperture_geometry(optics, layout, "fine", True)
-    predictions = {mode: list(optical_predictions(args, optics, name, "fine", layout, *fits[mode],
-                                                  root, P1_ARMS, stage)) for mode in ("coarse", "fine")}
+    if predictions is None:
+        predictions = {mode: list(optical_predictions(args, optics, name, "fine", layout, *fits[mode],
+                                                      root, P1_ARMS, stage)) for mode in ("coarse", "fine")}
     raw = open_assay(args, name, optics, native8=True)
     truth, measured, support = assay_counts(raw, optics.store, layout, "fine", panel, native8=True)
     if not support.all() or not measured.any():
@@ -683,11 +686,11 @@ def superres_stage(args, device, panel, fits, root_model):
                 if band in octave_names:
                     octave.append(dict(**base, band=band, PCC=float(values["pcc"].mean())))
         for (parent, child, arm), (row, blocks) in paired.items():
-            full = paired[parent, child, P1_ARMS[-1]][1]
+            full = paired[parent, child, full_arm][1]
             for field in ("Within_PCC", "Multinomial_NLL", "Graph_SSIM"):
                 p, count = signed_rank(np.array([x[field] for x in full], dtype=float),
                                        np.array([x[field] for x in blocks], dtype=float))
-                row[f"{field}_full_vs_arm_Wilcoxon_p"] = p if arm != P1_ARMS[-1] else None
+                row[f"{field}_full_vs_arm_Wilcoxon_p"] = p if arm != full_arm else None
                 row["paired_macro_blocks"] = count
     output = args.output_dir / "tables"
     wave.write_csv(output / "table_v3_native_8um.csv", rows)
@@ -717,9 +720,11 @@ def areas_for(h, mode):
     return h.new_full(h.shape[:2], side ** 2, dtype=torch.float64)
 
 
-def informative_tables(counts, seed, limit):
+def informative_tables(counts, seed, limit, *, columns=None):
     """Draw the same adjacent-sibling 2x2 tables for every scoring arm."""
     n, children, genes = counts.shape
+    if columns is not None:
+        genes = len(columns)
     if genes < 2:
         return np.empty((0, 2, 2), dtype=np.int64), (np.empty(0, dtype=np.int64),) * 5
     side = int(np.sqrt(children))
@@ -733,8 +738,10 @@ def informative_tables(counts, seed, limit):
     sample = np.column_stack((parent, c[edge], d[edge], np.minimum(gene, other), np.maximum(gene, other)))
     _, first = np.unique(sample, axis=0, return_index=True)
     p, a, b, i, j = sample[np.sort(first)].T
-    tables = counts[p[:, None, None], np.stack((a, b), 1)[:, :, None],
-                    np.stack((i, j), 1)[:, None, :]]
+    pair = np.stack((i, j), 1)
+    if columns is not None:
+        pair = columns[pair]
+    tables = counts[p[:, None, None], np.stack((a, b), 1)[:, :, None], pair[:, None, :]]
     support = np.minimum(tables.sum(-1).min(-1), tables.sum(-2).min(-1))
     selected = np.flatnonzero((support > 0) & (support <= 128))[:limit]
     if len(selected) < max(16, limit // 8):
@@ -775,7 +782,7 @@ def low_rank(h):
     return (directions[:, -rank:] / eigenvalues[-rank:].sqrt()).float()
 
 
-def fit_router(args, source, mode, phi, counts, roles, anchors):
+def fit_router(args, source, mode, phi, counts, roles, anchors, *, prior=None):
     """Fit the Wave 1 router on a fit-only low-rank basis with contrast shrinkage."""
     device = phi.device
     rank = phi.shape[-1]
@@ -793,6 +800,10 @@ def fit_router(args, source, mode, phi, counts, roles, anchors):
     design = (phi[p, a] - phi[p, b]).double()
     centered = (phi - phi.mean(1, keepdim=True)).double()
     anchor_rows = wave.tensor([roles.bank.index(g) for g in anchors], device, torch.long)
+    descriptors = roles.descriptors[anchor_rows]
+    if prior is not None:
+        router.set_linear_prior(prior, descriptors.double().mean(0))
+        fixed = (descriptors.double() - router.prior_anchor_mean_desc) @ router.prior_weight
     tables = wave.tensor(tables, device, torch.long)
     opt = torch.optim.AdamW(router.parameters(), lr=.01, weight_decay=.05)
     steps = 4 if args.smoke_synthetic else 120
@@ -802,8 +813,10 @@ def fit_router(args, source, mode, phi, counts, roles, anchors):
         take = rng.choice(len(tables), min(256, len(tables)), replace=False)
         regularize = rng.choice(len(phi), min(128, len(phi)), replace=False)
         opt.zero_grad(set_to_none=True)
-        coef = router.hypernetwork(roles.descriptors[anchor_rows]).double()
+        coef = router.hypernetwork(descriptors).double()
         coef = coef - coef.mean(0)
+        if prior is not None:
+            coef = coef + fixed
         omega = (design[take] * (coef[i[take]] - coef[j[take]])).sum(-1)
         exact = UnifiedObservationLoss.conditional_odds(tables[take], log_odds=omega)
         contrast = centered[regularize] @ coef.mT
@@ -952,7 +965,8 @@ def transfer_root(roles, root):
 
 
 @torch.no_grad()
-def e3_predictions(args, optics, name, layout, mode, fit, roles, root, summary):
+def e3_predictions(args, optics, name, layout, mode, fit, roles, root, summary, *,
+                   additional=None, destination=None):
     device = optics.device
     seen = len(roles.seen)
     total_mass = mass_prediction(root, summary.mean(1))
@@ -964,7 +978,22 @@ def e3_predictions(args, optics, name, layout, mode, fit, roles, root, summary):
     perm = derangement(roles.strata_values[seen:], args.seed)
     held_mass = total_mass[:, seen:]
     anchor_mask = torch.arange(len(roles.bank), device=device) < seen
-    output = {arm: np.empty((*h.shape[:2], len(roles.held)), dtype=np.float64) for arm in E3_ARMS}
+    other = {}
+    for arm, (router, tau) in (additional or {}).items():
+        extra_audit = audit_insertion(router, phi[:2], budget[:2], roles, tau, mode == "xenium")
+        probe = roles.held[:min(len(roles.held), 32)]
+        order = torch.arange(len(probe) - 1, -1, -1, device=device)
+        a = routed_share(router, phi[:2], budget[:2], tau, probe)
+        b = routed_share(router, phi[:2], budget[:2], tau, probe[::-1])[..., order]
+        if not torch.equal(a, b):
+            raise AssertionError("E3 query permutation changed existing outputs")
+        audit.update(extra_audit, permutation_torch_equal=True)
+        other[arm] = (router.coefficients(roles.held), tau)
+    shape = (*h.shape[:2], len(roles.held))
+    output = {arm: (np.empty(shape, dtype=np.float64) if destination is None else
+                    np.lib.format.open_memmap(destination / f"{arm}.npy", mode="w+",
+                                              dtype=np.float64, shape=shape))
+              for arm in (*E3_ARMS, *other)}
     audit["matched_parent_mass_relative_error"] = 0.
     # Wave 1 spatial windows bound working memory. Alpha chunks its gene interactions internally.
     for rows, _ in batches(args, optics, mode, layout):
@@ -977,6 +1006,8 @@ def e3_predictions(args, optics, name, layout, mode, fit, roles, root, summary):
                                             roles.descriptors, anchor_mask,
                                             torch.ones(len(x), device=device, dtype=torch.bool))
         parts[E3_ARMS[3]] = (alpha[..., seen:] / held_mass[rows, None, :]).log()
+        parts.update({arm: coefficient_share(weights, phi[rows], budget[rows], tau)
+                      for arm, (weights, tau) in other.items()})
         for arm, log_share in parts.items():
             mass = held_mass[rows]
             computed = (mass[:, None] * log_share.exp()).sum(1)
@@ -992,23 +1023,22 @@ def e3_predictions(args, optics, name, layout, mode, fit, roles, root, summary):
     return output, audit
 
 
-def score_e3(args, name, mode, counts, measured, roles, fitted, prediction, audit):
+def score_e3(args, name, mode, counts, measured, roles, fitted, prediction, audit, *, arm_metadata=None):
     rows, gene_rows = [], []
     sizes = (len(roles.held),) if mode == "xenium" else (50, 150, 300)
     for size in sizes:
         selected = np.flatnonzero(measured[:size])
-        truth = counts[..., selected]
         table_limit = 256 if args.smoke_synthetic else 4096
-        tables, index = informative_tables(truth, args.seed + 2, table_limit)
+        tables, index = informative_tables(counts, args.seed + 2, table_limit, columns=selected)
         shared_nll = None
-        for arm in E3_ARMS:
+        for arm in prediction:
             target = prediction[arm]
             odds = fixed_margin_scores(target, tables, (*index[:3], selected[index[3]], selected[index[4]]))
             nll = odds["Conditional_NLL"]
             if arm == E3_ARMS[0]:
                 shared_nll = nll
             # Bound the larger cohorts' temporary dense arrays by a gene block.
-            gene_parts = [scores_per_gene(np.exp(target[..., selected[cols]]), truth[..., cols])
+            gene_parts = [scores_per_gene(np.exp(target[..., selected[cols]]), counts[..., selected[cols]])
                           for cols in wave.slices(len(selected), 16)]
             genes = ({key: np.concatenate([p[key] for p in gene_parts]) for key in gene_parts[0]}
                      if gene_parts else None)
@@ -1026,6 +1056,7 @@ def score_e3(args, name, mode, counts, measured, roles, fitted, prediction, audi
                 row.update(Conditional_NLL_delta_vs_shared=nll - shared_nll,
                            strictly_better_than_shared=nll < shared_nll)
             rows.append(row)
+            row.update((arm_metadata or {}).get(arm, {}))
             if genes is not None:
                 gene_rows.extend(dict(slide=name, donor=donor, regime=REGIME[mode], arm=arm,
                                       query_size=size, gene=roles.held[g],
@@ -1147,7 +1178,8 @@ def boundary_scores(roi, pitch, symbols):
     return records
 
 
-def export_slide_rois(args, device, name, symbols, panel, models, temperature, root_model, mode):
+def export_slide_rois(args, device, name, symbols, panel, models, temperature, root_model, mode, *,
+                      sealed_predictions=None):
     stage = STAGES[2]
     optics = load_optics(args, name, device, stage)
     _, layout = wave.highres_groups(optics.store, mode)
@@ -1181,9 +1213,13 @@ def export_slide_rois(args, device, name, symbols, panel, models, temperature, r
                                        support.ravel(), width, pitch)
         take = in_roi(xy, bounds).any(1)
         region = layout[take]
-        root = mass_prediction(root_model, summary_features(args, optics, mode, region).mean(1))
-        predictions = optical_predictions(args, optics, name, mode, region, models, temperature,
-                                          root, ROI_ARMS, stage)
+        if sealed_predictions is None:
+            root = mass_prediction(root_model, summary_features(args, optics, mode, region).mean(1))
+            predictions = optical_predictions(args, optics, name, mode, region, models, temperature,
+                                              root, ROI_ARMS, stage)
+        else:
+            predictions = ((arm, pred[take], drift, relative)
+                           for arm, pred, drift, relative in sealed_predictions)
         maps = {"ground_truth": truth[take].reshape(-1, len(panel))}
         for arm, prediction, _, _ in predictions:
             artist = "DirectSoftmax" if arm == "UnbalancedDirectSoftmax" else arm

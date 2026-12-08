@@ -25,19 +25,25 @@ class OpticalField:
 
 
 class HaloConv(nn.Module):
-    """Masked axial parent convolution and a directional affine lift to subcells."""
+    """Masked axial parent convolution with affine or tile-constant output."""
 
-    def __init__(self, width):
+    def __init__(self, width, halo_mode: str = "affine"):
         super().__init__()
+        if halo_mode not in ("affine", "coarse_bias"):
+            raise ValueError(f"Unknown halo_mode: {halo_mode}")
+        self.halo_mode = halo_mode
         self.conv = nn.Conv2d(width, width, 3, padding=1, bias=False)
-        self.lift = nn.Linear(width, 3 * width, bias=False)
+        self.lift = nn.Linear(width, width if halo_mode == "coarse_bias" else 3 * width, bias=False)
         self.register_buffer("stencil", torch.tensor([[0, 1, 0], [1, 1, 1], [0, 1, 0]]))
 
     def forward(self, parent_mean, tissue_mask, unit_xy):
         grid = parent_mean.new_zeros((*tissue_mask.shape, parent_mean.size(-1)))
         grid[tissue_mask] = parent_mean
         context = F.conv2d(grid.permute(2, 0, 1)[None], self.conv.weight * self.stencil, padding=1)
-        bias, slope_x, slope_y = self.lift(context[0].permute(1, 2, 0)[tissue_mask]).chunk(3, dim=-1)
+        tiles = self.lift(context[0].permute(1, 2, 0)[tissue_mask])
+        if self.halo_mode == "coarse_bias":
+            return tiles[:, None].expand(-1, unit_xy.size(1), -1)
+        bias, slope_x, slope_y = tiles.chunk(3, dim=-1)
         return (bias[:, None] + slope_x[:, None] * (unit_xy[..., :1] - .5)
                 + slope_y[:, None] * (unit_xy[..., 1:] - .5))
 
@@ -52,7 +58,8 @@ class NativeTokenPyramid(nn.Module):
     """Sample both native grids at physical points and return core features only."""
 
     def __init__(self, *, token_width=32, cls_width=16, cls_dims=(1536, 1024),
-                 spatial_sigma_um=8., boundary_sigma=1., use_halo=True):
+                 spatial_sigma_um=8., boundary_sigma=1., use_halo=True,
+                 halo_mode: str = "affine", subcell_damping: float = 0.):
         super().__init__()
         if not spatial_sigma_um > 0 or not boundary_sigma > 0:
             raise ValueError("Bilateral scales must be positive")
@@ -62,7 +69,10 @@ class NativeTokenPyramid(nn.Module):
         self.phikon_cls = nn.Linear(cls_dims[1], cls_width)
         self.out_dim = 2 * (token_width + cls_width)
         self.message = nn.Linear(self.out_dim, self.out_dim, bias=False)
-        self.halo = HaloConv(self.out_dim)
+        self.halo = HaloConv(self.out_dim, halo_mode)
+        if not 0 <= subcell_damping <= 1:
+            raise ValueError("subcell_damping must be in [0, 1]")
+        self.subcell_damping = subcell_damping
         self.update = nn.Sequential(nn.Linear(3 * self.out_dim, self.out_dim), nn.SiLU(),
                                     nn.Linear(self.out_dim, self.out_dim))
         self.spatial_sigma_um, self.boundary_sigma = spatial_sigma_um, boundary_sigma
@@ -113,15 +123,30 @@ class NativeTokenPyramid(nn.Module):
         weights = (-.5 * (d2 + edge2)).masked_fill(~adjacent, -torch.inf).exp()
         weights = (weights / weights.sum(-1, keepdim=True).clamp_min(1e-30)).to(local)
         message = self.message(weights @ local - weights.sum(-1, keepdim=True) * local)
-        if self.use_halo:
+        decoupled = self.halo.halo_mode == "coarse_bias"
+        if self.use_halo or decoupled:
             tile_area = areas.sum(-1, keepdim=True)
             share = areas / torch.where(tile_area > 0, tile_area, 1.)
             mean = (local * share.to(local)[..., None]).sum(1)
+        if self.use_halo:
             tissue = torch.as_tensor(batch.tissue_mask, device=ref.device)
             context = self.halo(mean, tissue, unit.to(local))
         else:
             context = torch.zeros_like(local)
-        h = local + self.update(torch.cat((local, context, message), dim=-1))
+        if decoupled:
+            h = local + self.update(torch.cat((local, torch.zeros_like(local), message), dim=-1))
+            if self.subcell_damping:
+                average = (h * share.to(h)[..., None]).sum(1, keepdim=True)
+                h = torch.lerp(h, average, self.subcell_damping)
+            if self.use_halo:
+                zero = torch.zeros_like(mean)
+                # Apply the nonlinear context update once per tile so it cannot
+                # modulate native subcell contrast through the local features.
+                delta = (self.update(torch.cat((mean, context[:, 0], zero), dim=-1))
+                         - self.update(torch.cat((mean, zero, zero), dim=-1)))
+                h = h + delta[:, None]
+        else:
+            h = local + self.update(torch.cat((local, context, message), dim=-1))
         core = batch.core_mask[batch.tissue_mask]
         keep = torch.as_tensor(core, device=ref.device)
         ids = torch.as_tensor(batch.parent_index_grid[batch.core_mask], device=ref.device)

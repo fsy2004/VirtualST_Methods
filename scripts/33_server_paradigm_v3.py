@@ -1504,7 +1504,7 @@ def spot_variances(v2, fit, optical, means):
     return variances
 
 
-def spot_stage(args, v2, state, device):
+def spot_stage(args, v2, state, device, *, extra_predictions=None):
     slides = [s for group in state.spots.values() for s in group]
     if args.smoke_synthetic:
         optical = {s.name: v2.spot_features(s, args) for s in slides}
@@ -1574,13 +1574,21 @@ def spot_stage(args, v2, state, device):
         coverage[partition] = {"fit_donors": sorted({s.patient for s in fit}), "panel_size": len(panel),
                                "feature_width": len(data.scale), "ridge_penalty": penalty,
                                "level_penalty": level_penalty, "gram_device": str(data.scale.device)}
-        for slide in query:
+        def optical_readouts(slide):
             level = (y_bar + level_path[level_penalty][slide.name]).double()
             within_ridge = ridge_within(slide)
+            pieces = spot_components(evaluators[slide.name], within_ridge)
+            return level, within_ridge, pieces * gains[:, None]
+
+        sealed = extra_predictions(partition, fit, query, optical, y, optical_readouts) if extra_predictions else {}
+        for slide in query:
             evaluator = evaluators[slide.name]
-            pieces = spot_components(evaluator, within_ridge)
-            protected = ProtectedSpotLevel().predict(level, pieces * gains[:, None])
-            ridge_pred = ProtectedSpotLevel().predict(level, within_ridge[None])
+            if extra_predictions is None:
+                level, within_ridge, pieces = optical_readouts(slide)
+                readouts = {"DualFM_Ridge": ProtectedSpotLevel().predict(level, within_ridge[None]).cpu().numpy(),
+                            "ProtectedSpotLevel": ProtectedSpotLevel().predict(level, pieces).cpu().numpy()}
+            else:
+                readouts = sealed[slide.name]
             assay = v2.spot_assay(args, state, slide)
             target, measured = v2.assay_io.target(assay, panel)
             keep = assay.depth > 0
@@ -1593,7 +1601,6 @@ def spot_stage(args, v2, state, device):
             measured_octave = (evaluator if keep.all() else
                                OctaveScaleEvaluator(slide.physical[keep], tensor(np.ones(keep.sum()), device),
                                                     morph, sigma_opt=1.0, cutoffs_um=WIDTHS, exact_max_nodes=256))
-            readouts = {"DualFM_Ridge": ridge_pred.cpu().numpy(), "ProtectedSpotLevel": protected.cpu().numpy()}
             full_truth = target_measured.astype(np.float64)
             all_bias = {arm: float(np.square((pred[:, measured] - full_truth).mean(0)).mean())
                         for arm, pred in readouts.items()}
@@ -1822,7 +1829,7 @@ def cell_design(points, optical, project, seed, *, controls=True):
     return intrinsic, (real, fake, permuted), stats
 
 
-def cell_stage(args, v2, device):
+def cell_stage(args, v2, device, *, fit_extras=None, cell_metrics=None):
     job = {"inventory": str(args.inventory), "cache": str(args.work_root / "job3/highres")}
     source, *queries = XENIUM
     queries = [name for name in queries if args.donors[name] != args.donors[source]]
@@ -1850,6 +1857,7 @@ def cell_stage(args, v2, device):
     response = target - ridge_predict(intrinsic, x)
     scale = real[known].square().mean(0).sqrt().clamp_min(.01)
     niche = ridge((real / scale)[known], response[known], .1)
+    extra = fit_extras(xy, optical, x, target, known, intrinsic, niche, scale) if fit_extras else None
     rows = []
     for name in queries:
         ids, xy, optical, support, receipt = cell_input(args, v2, job, name, device)
@@ -1857,14 +1865,17 @@ def cell_stage(args, v2, device):
         x, exposures, audit = cell_design(xy, optical, projection, args.seed)
         if audit["rewire_changed_fraction"] < .25 or audit["degree_l1_drift"] or audit["delta_exposure_rms"] <= 0.:
             raise RuntimeError(f"{name}: weak or invalid local rewire ({audit})")
-        base = ridge_predict(intrinsic, x)
-        predictions = (base, *(base + ridge_predict(niche, n / scale) for n in exposures))
+        if extra is None:
+            base = ridge_predict(intrinsic, x)
+            predictions = dict(zip(CELL_ARMS, (base, *(base + ridge_predict(niche, n / scale) for n in exposures))))
+        else:
+            predictions = extra(xy, optical, x, exposures)
         raw, mapping, keep = cell_truth(args, v2, job, name, ids)
         reality, measured = aggregate_counts(count_args, raw, mapping, panel, len(ids))
         if not measured.any():
             raise ValueError(f"{name}: no measured genes in the source cell panel")
         truth = np.log1p(reality[keep][:, measured])
-        for arm, prediction in zip(CELL_ARMS, predictions):
+        for arm, prediction in predictions.items():
             pred = prediction[keep].cpu().numpy()[:, measured]
             live = np.ptp(truth, axis=0) > 0
             loss = float(np.square(pred - truth).mean())
@@ -1872,7 +1883,8 @@ def cell_stage(args, v2, device):
             rows.append(dict(slide=name, donor=args.donors[name], arm=arm, cells=int(keep.sum()),
                              measured_genes=int(measured.sum()), Log_MSE=loss, **receipt,
                              Gene_PCC=float(metrics.corr(pred, truth)[live].mean()) if live.any() else None,
-                             mask_coverage_min=float(support.min()), **(audit if arm == CELL_ARMS[2] else {})))
+                             mask_coverage_min=float(support.min()), **(audit if arm == CELL_ARMS[2] else {}),
+                             **(cell_metrics(pred, truth, xy[keep]) if cell_metrics else {})))
     controls = [row for row in rows if row["arm"] == CELL_ARMS[2]]
     return rows, {"source": source, "donor": args.donors[source], "source_counts": summary_counts(y[known]),
                   "mask_provenance": masks,
@@ -2065,15 +2077,14 @@ def prediction_inputs(plan, plan_path):
     return paths
 
 
-def predict_only(plan_path, device):
+def prediction_audit(plan_path, inputs, stages, fit_score_pid, predict, *, write_root=None):
     import h5py
 
     plan_path = plan_path.resolve()
     if plan_path.suffix.lower() != ".json":
         raise ValueError("Expected an optical prediction plan in JSON")
-    plan = load_json(plan_path)
     internal = plan_path.parent
-    inputs = prediction_inputs(plan, plan_path)
+    write_root = write_root or internal
     opened, blocked = set(), []
     sensitive = {".h5", ".h5ad", ".hdf5", ".loom", ".rds", ".mtx", ".parquet", ".npz", ".tsv",
                  ".pkl", ".pickle"}
@@ -2102,7 +2113,7 @@ def predict_only(plan_path, device):
         flags = values[2] if len(values) > 2 and isinstance(values[2], int) else 0
         writing = (bool(flags & (os.O_WRONLY | os.O_RDWR | os.O_CREAT))
                    or bool(mode and any(key in mode for key in "wax+")))
-        if path.is_relative_to(internal) and writing and path.suffix not in sensitive:
+        if writing and (path.is_relative_to(internal) or path.is_relative_to(write_root)) and path.suffix not in sensitive:
             return
         if path.suffix.lower() in data_suffix or (
             path.suffix.lower() == ".json" and path.is_relative_to(ROOT)
@@ -2112,22 +2123,34 @@ def predict_only(plan_path, device):
 
     h5py.File = reject_hdf5
     sys.addaudithook(hook)
-    for job in plan["jobs"]:
-        if job["kind"] == STAGES[0]:
-            predict_p1(job, device, internal)
-        else:
-            predict_e3(job, device, internal, plan["seed"])
-        if device.type == "cuda":
-            torch.cuda.empty_cache()
+    predict()
     import os
 
     save_json(internal / "prediction_audit.json",
-              {"predict_pid": os.getpid(), "fit_score_pid": plan["fit_score_pid"],
-               "stages": sorted({job["kind"] for job in plan["jobs"]}),
+              {"predict_pid": os.getpid(), "fit_score_pid": fit_score_pid,
+               "stages": sorted(stages),
                "rna_files_opened_in_predict": 0, "blocked_attempts": blocked,
                "optical_files_opened": sum(path.suffix == ".npy" for path in opened),
                "optical_files": sorted(str(path) for path in opened if path.suffix == ".npy"),
                "audit_boundary": "Python file-open allowlist and explicit h5py.File denial"})
+
+
+def predict_only(plan_path, device):
+    plan_path = plan_path.resolve()
+    plan = load_json(plan_path)
+    internal = plan_path.parent
+
+    def predict():
+        for job in plan["jobs"]:
+            if job["kind"] == STAGES[0]:
+                predict_p1(job, device, internal)
+            else:
+                predict_e3(job, device, internal, plan["seed"])
+            if device.type == "cuda":
+                torch.cuda.empty_cache()
+
+    prediction_audit(plan_path, prediction_inputs(plan, plan_path),
+                     {job["kind"] for job in plan["jobs"]}, plan["fit_score_pid"], predict)
 
 
 def run_predictions(args, jobs, device, internal):

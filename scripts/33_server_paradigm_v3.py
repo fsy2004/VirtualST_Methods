@@ -1587,13 +1587,14 @@ def spot_stage(args, v2, state, device):
             if not measured.any() or keep.sum() < 2:
                 raise ValueError(f"{slide.name}: insufficient assayed support")
             graph = graph_metrics(slide.physical[keep], optical[slide.name][1][keep])
-            truth = target[keep][:, measured].astype(np.float64)
+            target_measured = target[:, measured] if target.shape[1] == len(measured) else target
+            truth = target_measured[keep].astype(np.float64)
             morph = optical[slide.name][1][keep]
             measured_octave = (evaluator if keep.all() else
                                OctaveScaleEvaluator(slide.physical[keep], tensor(np.ones(keep.sum()), device),
                                                     morph, sigma_opt=1.0, cutoffs_um=WIDTHS, exact_max_nodes=256))
             readouts = {"DualFM_Ridge": ridge_pred.cpu().numpy(), "ProtectedSpotLevel": protected.cpu().numpy()}
-            full_truth = target[:, measured].astype(np.float64)
+            full_truth = target_measured.astype(np.float64)
             all_bias = {arm: float(np.square((pred[:, measured] - full_truth).mean(0)).mean())
                         for arm, pred in readouts.items()}
             delta = all_bias["ProtectedSpotLevel"] - all_bias["DualFM_Ridge"]

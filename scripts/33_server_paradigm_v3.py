@@ -438,7 +438,7 @@ def highres_raw(args, name, store, v2):
         matrix, positions = (v2.data_path(args, inventory[key]) for key in ("matrix", "positions"))
         pitch = inventory["native_input_bin_um"]
         grid, _ = read_hd(matrix, positions, pitch)
-        grid //= 16 // pitch
+        grid = np.asarray(grid, dtype=np.int64) // (16 // pitch)
         child = np.zeros(len(grid), dtype=np.int64)
     with h5py.File(matrix) as file:
         fields = file["matrix/features"]

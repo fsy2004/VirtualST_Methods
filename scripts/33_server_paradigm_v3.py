@@ -5,8 +5,10 @@ from __future__ import annotations
 
 import argparse
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
 import csv
+from datetime import datetime
 import hashlib
 import importlib.util
 import json
@@ -39,6 +41,7 @@ from virtualst.models.conservative_spatial_field import (
 )
 from virtualst.models.physical_bands import CellMaskNiche, OctaveScaleEvaluator, ProtectedSpotLevel
 from virtualst.paradigm.observation_and_geometry import UnifiedObservationLoss
+from virtualst.server.geometry_warp import polygon_token_areas
 from virtualst.server.highres_token_store import HighResTokenStore
 
 STAGES = ("v3_highres_p1", "v3_open_e3", "v3_spot_octave_p3", "v3_cell_mask_niche")
@@ -55,11 +58,22 @@ XENIUM = ("xenium_breast_rep1", "xenium_breast_rep2", "xenium_lung")
 WIDTHS = (32., 64., 128., 256., 512.)
 SPOT_WIDTHS = (0., 100., 200., 400.)
 GENE_CHUNK = 64
+REGION_STRIDES = {"coarse": 16, "fine": 4, "xenium": 1}
+MACRO_BLOCKS = {"coarse": 2, "fine": 4, "xenium": 8}
+P1_TEMPERATURES = (.25, .4, .55, .7, .85, 1., 1.25)
+CALIBRATED_ARMS = P1_ARMS[-2:]
 MARKERS = {"visium_hd_crc": ("EPCAM", "COL1A1"),
            **dict.fromkeys(XENIUM, ("EPCAM", "IL7R", "CD3D"))}
 ASSUMPTIONS = {
-    "Seed and optimization": "2026 by default. Source-only fixed ridge penalties and fixed Adam schedules. "
-                             "Smoke reduces steps and slide size and uses artificial expression.",
+    "Seed and optimization": "2026 by default. P1 uses 12 AdamW epochs with weight decay .01 and cosine "
+                             "decay from .003 to .0003. E3 uses 120 cosine-scheduled updates per objective "
+                             "with up to 256 source groups or informative tables per update. Smoke uses "
+                             "reduced models and steps with artificial expression.",
+    "P1 source validation": "Reserve the outer 20% of occupied source blocks ordered along the longer "
+                            "axis, with lattice coordinates breaking ties. The HD partition is shared "
+                            "between both regimes. Fit the panel, parent ridge, and heads on training counts. "
+                            "Select each candidate temperature by pooled source-validation multinomial NLL, "
+                            "breaking ties by grid order. Optical halo context can cross the split.",
     "Native support": "Fixed assay-frame cache geometry. Legacy cache occupancy is assay-selected. "
                       "CRC and P2 share one donor. TMA donor IDs are unresolved.",
     "P1 family and supervision": "HD Regime A fits 256-to-64 um source blocks and transfers to 64-to-16 um. "
@@ -78,8 +92,15 @@ ASSUMPTIONS = {
                             "full-width DualFM ridge with matched archived penalties when available, and FP64 zero-mean band projections. "
                             "For missing-library rows the protection audit uses all optical rows; "
                             "positive-library metrics also report the measured-support bias difference.",
-    "Cell geometry and controls": "H&E-registered nuclear and outer polygons, with optional assay ID linkage "
-                                  "for offline scoring. The real cell arm requires H&E mask exports. "
+    "Compute layout": "Measured P1 windows group 4x4 fine HD, 2x2 coarse HD or 8x8 Xenium parents "
+                      "with four windows per step on CUDA devices with at least 48 GiB. "
+                      "FP16 optical slides can also reside on those GPUs when their payload fits within "
+                      "40% of free VRAM. GPU convolutions and readouts use BF16 autocast when supported. "
+                      "cuDNN benchmarks up to two algorithms per shape.",
+    "Cell geometry and controls": "Prefer registered H&E exports with optional assay ID linkage. "
+                                  "Raw Xenium segmentation is an assay-derived geometry fallback. Missing "
+                                  "nuclei use cell polygons scaled by .55 about polygon centroids, retaining "
+                                  "valid nested masks. "
                                   "Uses exponential contacts, local degree-preserving swaps and area/density strata.",
 }
 
@@ -111,6 +132,22 @@ def slices(n, width=GENE_CHUNK):
 
 def tensor(value, device, dtype=torch.float64):
     return torch.as_tensor(value, dtype=dtype, device=device)
+
+
+def progress(stage, slide, arm, phase, device, started, **values):
+    stamp = datetime.now().astimezone().isoformat(timespec="seconds")
+    details = " ".join(f"{key}={val:.6g}" if isinstance(val, float) else f"{key}={val}"
+                       for key, val in values.items())
+    gb = torch.cuda.memory_allocated(device) / 1e9 if device.type == "cuda" else 0.
+    print(f"{stamp} [{stage}] [{slide}] [{arm}] {phase} {details} "
+          f"vram_GB={gb:.2f} elapsed={time.perf_counter() - started:.1f}s", flush=True)
+
+
+def optical_tensor(value, device):
+    if isinstance(value, torch.Tensor):
+        return value
+    host = torch.from_numpy(value)
+    return host.pin_memory().to(device, non_blocking=True) if device.type == "cuda" else host
 
 
 def summary_counts(values):
@@ -166,8 +203,15 @@ def octave_rows(evaluator, prediction, truth, **keys):
     return rows
 
 
-def highres_store(job, name):
-    return HighResTokenStore.from_manifest(job["inventory"], name, cache_root=job["cache"])
+TOKEN_ARRAYS = ("midnight_spatial", "phikon_spatial", "midnight_cls", "phikon_cls")
+
+
+def highres_store(job, name, *, preload_ram=False):
+    store = HighResTokenStore.from_manifest(job["inventory"], name, cache_root=job["cache"])
+    if preload_ram:
+        arrays = {key: np.array(getattr(store, key), copy=True, order="C") for key in TOKEN_ARRAYS}
+        store = replace(store, **arrays, provenance={**store.provenance, "mmap": False})
+    return store
 
 
 def highres_groups(store, mode):
@@ -175,7 +219,7 @@ def highres_groups(store, mode):
     ids = np.flatnonzero(store.tissue_mask)
     if mode == "xenium":
         return store.grid[ids], ids[:, None]
-    factor = 16 if mode == "coarse" else 4
+    factor = REGION_STRIDES[mode]
     rc = store.grid[ids]
     coarse, inverse, counts = np.unique(rc // factor, axis=0, return_inverse=True, return_counts=True)
     live = np.flatnonzero(counts == factor ** 2)
@@ -197,60 +241,119 @@ def child_groups(ids, mode):
     return ids.reshape(-1, 4, f, 4, f).transpose(0, 1, 3, 2, 4).reshape(-1, 16, f * f)
 
 
-def region_inputs(store, ids, mode, model, device, *, direct=False):
-    """Read a bounded core plus halo, then reduce onto 16 physical-child regions."""
-    native = model is not None
-    targets = np.unique(ids)
-    batch = store.read_window(targets, halo_parents=1 if native and model.use_halo else 0)
+class RegionOptics:
+    """Index spatial windows and optionally keep the active FP16 slide on CUDA."""
+
+    def __init__(self, store, device, *, stage_on_gpu=False):
+        self.store, self.device = store, device
+        self.arrays = tuple(getattr(store, key) for key in TOKEN_ARRAYS)
+        self.origin = store.grid.min(0) - 1
+        rc = store.grid - self.origin
+        self.grid = np.full(tuple(rc.max(0) + 2), -1, dtype=np.int64)
+        self.grid[tuple(rc[store.tissue_mask].T)] = np.flatnonzero(store.tissue_mask)
+        if stage_on_gpu and device.type == "cuda":
+            free, total = torch.cuda.mem_get_info(device)
+            if total >= 48 * 2**30 and sum(a.nbytes for a in self.arrays) <= .4 * free:
+                self.arrays = tuple(torch.from_numpy(a).to(device) for a in self.arrays)
+
+    def gather(self, ids, native):
+        arrays = self.arrays if native else self.arrays[:2]
+        index = tensor(ids, self.device, torch.long) if isinstance(arrays[0], torch.Tensor) else ids
+        return tuple(optical_tensor(array[index], self.device) for array in arrays)
+
+    def pack(self, windows, halo):
+        # An empty row between windows prevents arm-specific halo convolution
+        # from connecting different windows. Each window retains its own halo.
+        grids, cores = [], []
+        for ids in windows:
+            rc = self.store.grid[ids.ravel()] - self.origin
+            lower, upper = rc.min(0) - halo, rc.max(0) + halo + 1
+            grid = self.grid[lower[0]:upper[0], lower[1]:upper[1]]
+            core = np.zeros(grid.shape, dtype=bool)
+            core[tuple((rc - lower).T)] = True
+            grids.append(grid)
+            cores.append(core)
+        shape = (sum(len(g) + 1 for g in grids) - 1, max(g.shape[1] for g in grids))
+        index = np.full(shape, -1, dtype=np.int64)
+        core = np.zeros(shape, dtype=bool)
+        start = 0
+        for g, mask in zip(grids, cores):
+            stop = start + len(g)
+            index[start:stop, :g.shape[1]] = g
+            core[start:stop, :g.shape[1]] = mask
+            start = stop + 1
+        return index, core
+
+
+def region_inputs(optics, windows, mode, model, *, direct=False):
+    """Gather native FP16 in bulk and reduce on device to 16 physical children."""
+    device = optics.device
+    ids = np.concatenate(windows)
     cube = child_groups(ids, mode)
-    packed = batch.parent_index_grid[batch.tissue_mask]
-    core = batch.core_mask[batch.tissue_mask]
-    core_ids = packed[core]
-    pos = np.argsort(core_ids)
-    take = pos[np.searchsorted(core_ids[pos], cube)]
-    if native:
-        with torch.autocast(device_type=device.type, dtype=torch.bfloat16,
-                            enabled=device.type == "cuda" and torch.cuda.is_bf16_supported()):
-            h = model.encode(batch).h_a
-        if mode == "xenium":
-            return h.float()[take[:, 0, 0]]
-        return h.float().mean(1)[take].mean(2)
+    if model is None:
+        # The baselines only need core tokens, in the same order as the layout.
+        take = tensor(child_groups(np.arange(ids.size).reshape(ids.shape), mode), device, torch.long)
+        tokens = optics.gather(ids.ravel(), native=False)
+    else:
+        index, core = optics.pack(windows, int(model.use_halo))
+        tissue = index >= 0
+        core_ids = index[core]
+        order = np.argsort(core_ids)
+        take = tensor(order[np.searchsorted(core_ids[order], cube)], device, torch.long)
+        packed = index[tissue]
+        midnight, phikon, m_cls, p_cls = optics.gather(packed, native=True)
+        batch = SimpleNamespace(midnight_spatial=midnight, phikon_spatial=phikon,
+                                midnight_cls=m_cls, phikon_cls=p_cls,
+                                tissue_mask=tissue, core_mask=core, parent_index_grid=index,
+                                unit_to_um=optics.store.unit_to_um[packed])
+        h = model.encode(batch).h_a.float()
+        return h[take[:, 0, 0]] if mode == "xenium" else h.mean(1)[take].mean(2)
     moments = []
-    for tokens in (batch.midnight_spatial[core], batch.phikon_spatial[core]):
-        value = tokens.astype(np.float32)
+    for value in tokens:
+        value = value.float()
         if direct:
-            width = value.shape[1]
-            positions = np.floor((np.arange(4) + .5) * width / 4).astype(int)
-            samples = value[:, positions[:, None], positions[None, :], :].reshape(len(value), 16, 64)
-            item = np.concatenate((samples, samples - samples.mean(1, keepdims=True)), axis=-1)
+            positions = tensor(np.floor((np.arange(4) + .5) * value.shape[1] / 4),
+                               device, torch.long)
+            samples = value[:, positions[:, None], positions[None, :]].reshape(len(value), 16, 64)
+            item = torch.cat((samples, samples - samples.mean(1, keepdim=True)), dim=-1)
             moments.append(item[take[:, 0, 0]] if mode == "xenium" else item.mean(1)[take].mean(2))
         else:
-            moments.extend((value.mean((1, 2))[take].mean(2), value.std((1, 2))[take].mean(2)))
-    return tensor(np.concatenate(moments, axis=-1), device, torch.float32)
+            std, mean = torch.std_mean(value, dim=(1, 2), correction=0)
+            moments.extend((mean[take].mean(2), std[take].mean(2)))
+    return torch.cat(moments, dim=-1)
 
 
-def region_batches(store, mode, ids):
-    # Core blocks are individually bounded. Several Xenium tiles fit one window
-    # when they belong to the same 4x4 lattice block.
-    if mode != "xenium":
-        for index, group in enumerate(ids):
-            yield np.asarray([index]), group[None, :]
-        return
-    blocks = store.grid[ids[:, 0]] // 4
+def region_batches(store, mode, ids, batch_blocks=None, batch_windows=1):
+    batch_blocks = MACRO_BLOCKS[mode] if batch_blocks is None else batch_blocks
+    blocks = store.grid[ids[:, 0]] // (REGION_STRIDES[mode] * batch_blocks)
     order = np.lexsort((blocks[:, 1], blocks[:, 0]))
     breaks = np.flatnonzero(np.any(np.diff(blocks[order], axis=0), axis=1)) + 1
-    for index in np.split(order, breaks):
-        yield index, ids[index]
+    windows = np.split(order, breaks)
+    for chunk in slices(len(windows), batch_windows):
+        selected = windows[chunk]
+        yield np.concatenate(selected), tuple(ids[index] for index in selected)
+
+
+def region_settings(mode, device, smoke):
+    if smoke:
+        return {"batch_blocks": 4 if mode == "xenium" else 1, "batch_windows": 1}
+    large_gpu = device.type == "cuda" and torch.cuda.get_device_properties(device).total_memory >= 48 * 2**30
+    return {"batch_blocks": MACRO_BLOCKS[mode], "batch_windows": 4 if large_gpu else 1}
+
+
+def allocation_precision(device):
+    return torch.autocast(device_type=device.type, dtype=torch.bfloat16,
+                          enabled=device.type == "cuda" and torch.cuda.is_bf16_supported())
 
 
 class ParentAllocation(nn.Module):
     """Common optical inputs with distinct allocation readouts."""
 
-    def __init__(self, arm, genes, *, token_width=8):
+    def __init__(self, arm, genes, *, token_width=8, cls_width=4, hidden_width=32):
         super().__init__()
         self.arm = arm
         if arm in ("PixNetStyleDenseHead", "Paradigm_v3_NoHalo", "Paradigm_v3_Full"):
-            encoder = NativeTokenPyramid(token_width=token_width, cls_width=4,
+            encoder = NativeTokenPyramid(token_width=token_width, cls_width=cls_width,
                                          use_halo=arm == "Paradigm_v3_Full")
             width = encoder.out_dim
             if arm == "PixNetStyleDenseHead":
@@ -261,9 +364,9 @@ class ParentAllocation(nn.Module):
         else:
             width = 256
         if arm != "PixNetStyleDenseHead":
-            self.readout = (nn.Sequential(nn.Linear(width, 32), nn.SiLU(), nn.Linear(32, genes))
-                            if arm != "Paradigm_v3_NoHalo" and arm != "Paradigm_v3_Full"
-                            else nn.Linear(width, genes))
+            self.readout = (nn.Linear(width, genes) if arm in CALIBRATED_ARMS and hidden_width == 32 else
+                            nn.Sequential(nn.Linear(width, hidden_width), nn.SiLU(),
+                                          nn.Linear(hidden_width, genes)))
 
     @property
     def backbone(self):
@@ -300,6 +403,11 @@ def project_siblings(logits, mass, areas):
     return mass[:, None] * log_mass.mT.contiguous().softmax(-1).mT
 
 
+def xenium_raw_dir(args, name):
+    catalog = load_json(ROOT / "DATA_MANIFEST.json")["autodl_job3_high_resolution"]["xenium"]
+    return args.data_root / catalog[name]
+
+
 def highres_raw(args, name, store, v2):
     if args.smoke_synthetic:
         raw = Path(args.work_root) / "truth" / f"{name}.npz"
@@ -314,8 +422,7 @@ def highres_raw(args, name, store, v2):
     if name in XENIUM:
         import pandas as pd
 
-        catalog = load_json(ROOT / "DATA_MANIFEST.json")["autodl_job3_high_resolution"]["xenium"]
-        raw_dir = args.data_root / catalog[name]
+        raw_dir = xenium_raw_dir(args, name)
         matrix = raw_dir / "cell_feature_matrix.h5"
         with h5py.File(matrix) as file:
             ids = file["matrix/barcodes"][:].astype(str)
@@ -400,10 +507,10 @@ def region_counts(args, raw, groups, mode, panel, n_tiles):
     return counts.reshape(len(groups), 16, len(panel)), measured
 
 
-def region_moments(store, groups, mode, device):
-    out = torch.empty((len(groups), 16, 256), device=device, dtype=torch.float32)
-    for rows, ids in region_batches(store, mode, groups):
-        out[rows] = region_inputs(store, ids, mode, None, device)
+def region_moments(optics, groups, mode, settings, *, direct=False):
+    out = torch.empty((len(groups), 16, 256), device=optics.device, dtype=torch.float32)
+    for rows, windows in region_batches(optics.store, mode, groups, **settings):
+        out[rows] = region_inputs(optics, windows, mode, None, direct=direct)
     return out
 
 
@@ -427,6 +534,86 @@ def p1_panel(args, v2, raw, store, layout, mode, markers):
     return panel[:32]
 
 
+def source_validation(store, layouts, first_mode):
+    stride = 8 if first_mode == "xenium" else 16
+    anchor = np.unique(store.grid[layouts[first_mode][:, 0]] // stride, axis=0)
+    if len(anchor) < 2:
+        raise ValueError("P1 requires at least two occupied source spatial blocks for calibration")
+    axis = int(np.argmax(np.ptp(anchor, axis=0)))
+    across = 1 - axis
+    order = np.lexsort((anchor[:, across], anchor[:, axis]))
+    n_val = min(len(anchor) - 1, max(1, round(.2 * len(anchor))))
+    edge, tie = anchor[order[-n_val], [axis, across]]
+    validation = {}
+    for mode, layout in layouts.items():
+        block = store.grid[layout[:, 0]] // stride
+        validation[mode] = ((block[:, axis] > edge)
+                            | ((block[:, axis] == edge) & (block[:, across] >= tie)))
+        if not validation[mode].any() or validation[mode].all():
+            raise ValueError(f"{mode}: empty source training or validation partition")
+    return validation
+
+
+@torch.no_grad()
+def calibrate_p1(model, optics, layout, mode, truth, settings):
+    device = optics.device
+    grid = tensor(P1_TEMPERATURES, device)
+    target = truth.double()
+    parent = target.sum(1)
+    constant = (target.add(1).lgamma().sum(1) - parent.add(1).lgamma()).sum()
+    nll = torch.zeros_like(grid)
+    for rows, windows in region_batches(optics.store, mode, layout, **settings):
+        with allocation_precision(device):
+            features = region_inputs(optics, windows, mode, model.backbone)
+            logits = model.log_density(features, slice(None))
+        log_share = (logits[None] / grid[:, None, None, None]).log_softmax(dim=2)
+        nll -= (target[rows] * log_share).sum(dim=(1, 2, 3))
+    values = (nll + constant).cpu().tolist()
+    if not np.isfinite(values).all():
+        raise FloatingPointError("Nonfinite P1 source-validation NLL")
+    best = min(range(len(values)), key=values.__getitem__)
+    return {"tau": P1_TEMPERATURES[best], "grid": list(P1_TEMPERATURES),
+            "pooled_multinomial_nll": values, "validation_molecules": int(parent.sum())}
+
+
+def train_p1_arm(args, model, optics, name, mode, layout, target, settings, precomputed):
+    device = optics.device
+    model.train()
+    epochs = 1 if args.smoke_synthetic else 12
+    optimizer = torch.optim.AdamW(model.parameters(), lr=.003, weight_decay=.01,
+                                  fused=device.type == "cuda" and not args.smoke_synthetic)
+    batches = list(region_batches(optics.store, mode, layout, **settings))
+    schedule = torch.optim.lr_scheduler.CosineAnnealingLR(
+        optimizer, T_max=max(1, epochs * len(batches) - 1), eta_min=.0003)
+    total = target.sum().clamp_min(1)
+    counts = target.double()
+    constant = (counts.add(1).lgamma().sum(1) - counts.sum(1).add(1).lgamma()).sum()
+    rng = np.random.default_rng(args.seed)
+    started = time.perf_counter()
+    for epoch in range(1, epochs + 1):
+        epoch_loss = target.new_zeros(())
+        order = range(len(batches)) if args.smoke_synthetic else rng.permutation(len(batches))
+        for step, batch_id in enumerate(order):
+            rows, windows = batches[batch_id]
+            optimizer.zero_grad(set_to_none=True)
+            with allocation_precision(device):
+                features = (precomputed[rows] if precomputed is not None else
+                            region_inputs(optics, windows, mode, model.backbone))
+                logits = model.log_density(features, slice(None))
+            counts_batch = target[rows]
+            cross_entropy = -(counts_batch * logits.float().log_softmax(dim=1)).sum()
+            (cross_entropy / counts_batch.sum().clamp_min(1)).backward()
+            optimizer.step()
+            if not args.smoke_synthetic and (epoch < epochs or step + 1 < len(batches)):
+                schedule.step()
+            epoch_loss += cross_entropy.detach()
+        loss = float((epoch_loss + constant) / total)
+        if not np.isfinite(loss):
+            raise FloatingPointError(f"{name}/{mode}/{model.arm}: nonfinite training NLL")
+        progress(STAGES[0], name, model.arm, f"epoch {epoch}/{epochs}", device, started,
+                 mode=mode, loss=loss, batches=len(batches))
+
+
 def fit_p1(args, v2, device, internal):
     inventory = args.inventory
     donors = args.donors
@@ -437,52 +624,75 @@ def fit_p1(args, v2, device, internal):
                "kind": STAGES[0], "family": family, "source": names[0], "queries": list(names[1:]),
                "donors": {name: donors[name] for name in names}}
         # Keep the registered replicate as a fit-donor diagnostic only.
-        store = highres_store(job, names[0])
+        progress(STAGES[0], names[0], "all", "loading", device, args.started, preload_ram=args.preload_ram)
+        store = highres_store(job, names[0], preload_ram=args.preload_ram)
+        optics = RegionOptics(store, device, stage_on_gpu=args.preload_ram)
         raw = highres_raw(args, names[0], store, v2)
-        layout_a = highres_groups(store, modes[0])[1]
+        layouts = {mode: highres_groups(store, mode)[1] for mode in modes}
+        validation = ({mode: np.zeros(len(layout), dtype=bool) for mode, layout in layouts.items()}
+                      if args.smoke_synthetic else source_validation(store, layouts, modes[0]))
+        layout_a = layouts[modes[0]][~validation[modes[0]]]
         markers = list(dict.fromkeys(marker_map[g] for name in names for g in MARKERS.get(name, ())))
         panel = p1_panel(args, v2, raw, store, layout_a, modes[0], markers)
         job["panel"] = panel
         job["optical_support"] = store.provenance["support_source"]
         job["source_counts"] = {}
+        job["source_validation"] = {}
+        job["temperature_calibration"] = {}
+        job["preload_ram"] = args.preload_ram
+        job["smoke"] = args.smoke_synthetic
+        capacity = ({} if args.smoke_synthetic else
+                    {"token_width": 48, "cls_width": 32, "hidden_width": 128})
         fitted = {}
         parent_fit = None
         for mode in modes:
-            _, layout = highres_groups(store, mode)
+            layout = layouts[mode]
+            val = validation[mode]
+            train = layout[~val]
+            settings = region_settings(mode, device, args.smoke_synthetic)
             y, _ = region_counts(args, raw, layout, mode, panel, len(store.grid))
-            job["source_counts"][mode] = summary_counts(y)
+            y_train = y[~val]
+            job["source_counts"][mode] = summary_counts(y_train)
+            if val.any():
+                job["source_validation"][mode] = summary_counts(y[val])
+            moments = region_moments(optics, train, mode, settings)
+            direct = region_moments(optics, train, mode, settings, direct=True)
             if parent_fit is None:
                 # Regime A may use its 64-um child totals to fit the root without
                 # exposing 16-um source labels prior to freezing that arm.
                 if mode == "coarse":
-                    roots = child_groups(layout, mode).reshape(-1, 16)
-                    root_features = region_moments(store, roots, "fine", device)
-                    root_y = y.reshape(-1, len(panel))
+                    root_features = moments.reshape(-1, 256)
+                    root_y = y_train.reshape(-1, len(panel))
                 else:
-                    root_features = region_moments(store, layout, mode, device)
-                    root_y = y.sum(1)
-                parent_fit = ridge(root_features.mean(1), tensor(np.log1p(root_y), device), .1)
-            y = tensor(y, device)
+                    root_features = moments.mean(1)
+                    root_y = y_train.sum(1)
+                parent_fit = ridge(root_features, tensor(np.log1p(root_y), device), .1)
+                del root_features
+            target = tensor(y_train, device, torch.float32)
+            held = tensor(y[val], device) if val.any() else None
+            if held is not None and not y[val].any():
+                raise ValueError(f"{names[0]} {mode}: P1 source validation panel has zero molecules")
             fitted[mode] = {}
+            job["temperature_calibration"][mode] = {}
             for arm in P1_ARMS[1:]:
-                model = ParentAllocation(arm, len(panel)).to(device)
-                optimizer = torch.optim.AdamW(model.parameters(), lr=.004, weight_decay=.01)
-                for _ in range(1 if args.smoke_synthetic else 6):
-                    for rows, ids in region_batches(store, mode, layout):
-                        features = region_inputs(store, ids, mode, model.backbone, device,
-                                                 direct=arm == "UnbalancedDirectSoftmax")
-                        target = y[rows]
-                        logits = model.log_density(features, slice(None))
-                        values = logits.softmax(dim=1)
-                        nll = UnifiedObservationLoss.multinomial(target.mT, values.mT).sum()
-                        optimizer.zero_grad()
-                        (nll / target.sum().clamp_min(1)).backward()
-                        optimizer.step()
+                model = ParentAllocation(arm, len(panel), **capacity).to(device)
+                features = {"UnbalancedDirectSoftmax": direct, "Paradigm_v2.4_Summary": moments}.get(arm)
+                train_p1_arm(args, model, optics, names[0], mode, train, target, settings, features)
+                if held is not None and arm in CALIBRATED_ARMS:
+                    record = calibrate_p1(model.eval(), optics, layout[val], mode, held, settings)
+                    job["temperature_calibration"][mode][arm] = record
+                    progress(STAGES[0], names[0], arm, "calibrated", device, args.started,
+                             mode=mode, tau=record["tau"], molecules=record["validation_molecules"])
                 fitted[mode][arm] = model.state_dict()
+            del moments, direct, features
         checkpoint = internal / f"p1_{family}.pt"
-        torch.save(_safe_checkpoint({"parent": parent_fit, "models": fitted}), checkpoint)
+        temperature = {mode: {arm: result["tau"] for arm, result in arms.items()}
+                       for mode, arms in job["temperature_calibration"].items()}
+        torch.save(_safe_checkpoint({"parent": parent_fit, "models": fitted, "capacity": capacity,
+                                     "temperature": temperature}), checkpoint)
         job["checkpoint"] = str(checkpoint)
         jobs.append(job)
+        del optics, store
     return jobs
 
 
@@ -491,8 +701,13 @@ def predict_p1(job, device, internal):
     saved = torch.load(job["checkpoint"], map_location=device, weights_only=True)
     panel = job["panel"]
     for name in job["queries"]:
-        store = highres_store(job, name)
+        started = time.perf_counter()
+        preload = job.get("preload_ram", False)
+        progress(STAGES[0], name, "all", "loading", device, started, preload_ram=preload)
+        store = highres_store(job, name, preload_ram=preload)
+        optics = RegionOptics(store, device, stage_on_gpu=preload)
         mode = "xenium" if job["family"] == "Xenium" else "fine"
+        settings = region_settings(mode, device, job.get("smoke", False))
         coords, groups = highres_groups(store, mode)
         xy = region_xy(store, groups, mode)
         folder = internal / name
@@ -502,34 +717,41 @@ def predict_p1(job, device, internal):
         np.save(folder / "xy.npy", xy, allow_pickle=False)
         mass_file = np.lib.format.open_memmap(folder / "parent_mass.npy", mode="w+", dtype="float64",
                                               shape=(len(groups), len(panel)))
-        for rows, ids in region_batches(store, mode, groups):
-            features = region_inputs(store, ids, mode, None, device)
-            mass_file[rows] = ridge_predict(saved["parent"], features.mean(1)).clamp(0., 25.).expm1().clamp_min(1e-8).cpu()
+        moments = region_moments(optics, groups, mode, settings)
+        direct = region_moments(optics, groups, mode, settings, direct=True)
+        parent = ridge_predict(saved["parent"], moments.mean(1)).clamp(0., 25.).expm1().clamp_min(1e-8)
+        mass_file[:] = parent.cpu()
         mass_file.flush()
+        batches = list(region_batches(store, mode, groups, **settings))
         for fit_mode, states in saved["models"].items():
             for arm in P1_ARMS:
                 model = None
                 if arm != P1_ARMS[0]:
-                    model = ParentAllocation(arm, len(panel)).to(device).eval()
+                    model = ParentAllocation(arm, len(panel), **saved.get("capacity", {})).to(device).eval()
                     model.load_state_dict(states[arm])
+                precomputed = {"UnbalancedDirectSoftmax": direct, "Paradigm_v2.4_Summary": moments}.get(arm)
+                tau = saved.get("temperature", {}).get(fit_mode, {}).get(arm, 1.)
                 target = np.lib.format.open_memmap(folder / f"{fit_mode}.{arm}.npy", mode="w+", dtype="float64",
                                                    shape=(len(groups), 16, len(panel)))
-                for rows, ids in region_batches(store, mode, groups):
-                    features = (region_inputs(store, ids, mode, model.backbone, device,
-                                              direct=arm == "UnbalancedDirectSoftmax") if model else None)
-                    mass = tensor(mass_file[rows], device)
+                for rows, windows in batches:
+                    mass = parent[rows]
                     physical_area = (55. / 4) ** 2 if mode == "xenium" else 16. ** 2
                     areas = mass.new_full((len(rows), 16), physical_area)
-                    for col in slices(len(panel)):
-                        logits = (model.log_density(features, col) if model else
-                                  mass.new_zeros((len(rows), 16, mass[:, col].shape[1])))
-                        target[rows, :, col] = project_siblings(logits, mass[:, col], areas).cpu()
+                    with allocation_precision(device):
+                        if model is None:
+                            logits = mass.new_zeros((len(rows), 16, len(panel)))
+                        else:
+                            features = (precomputed[rows] if precomputed is not None else
+                                        region_inputs(optics, windows, mode, model.backbone))
+                            logits = model.log_density(features, slice(None)) / tau
+                    target[rows] = project_siblings(logits, mass, areas).cpu()
                 target.flush()
                 del target
-        del mass_file
+                progress(STAGES[0], name, arm, "predicted", device, started, mode=fit_mode, tau=tau)
+        del mass_file, optics, store, moments, direct, precomputed
 
 
-def p1_scores(prediction, y, parent, xy):
+def p1_scores(prediction, y, parent, windows):
     totals = y.sum(1)
     observed = totals > 0
     norm = prediction.sum(1, keepdims=True)
@@ -539,13 +761,12 @@ def p1_scores(prediction, y, parent, xy):
                                              torch.from_numpy(p.swapaxes(1, 2))).numpy()
     centered_p = np.where(observed[:, None], p - 1 / 16, 0).reshape(-1, p.shape[-1])
     centered_q = np.where(observed[:, None], q - 1 / 16, 0).reshape(-1, q.shape[-1])
-    edges = graph_metrics(xy.reshape(-1, 2), np.zeros((xy.size // 2, 1)))
     error = np.abs(prediction.sum(1) - parent) / np.maximum(parent, 1.)
     log_parent, log_truth = np.log1p(parent), np.log1p(totals)
     return dict(Within_PCC=float(metrics.corr(centered_p, centered_q, centered=False).mean()),
                 Multinomial_NLL=float(nll[observed].mean()) if observed.any() else None,
                 Multinomial_NLL_per_molecule=float(nll.sum() / max(1, y.sum())),
-                Graph_SSIM=float(metrics.graph_ssim(centered_p, centered_q, edges.windows, 1.).mean()),
+                Graph_SSIM=float(metrics.graph_ssim(centered_p, centered_q, windows, 1.).mean()),
                 Parent_MSE=float(np.square(log_parent - log_truth).mean()),
                 Parent_PCC=float(metrics.corr(log_parent, log_truth).mean()),
                 max_parent_mass_relative_error=float(error.max()))
@@ -553,6 +774,8 @@ def p1_scores(prediction, y, parent, xy):
 
 def score_p1(args, jobs, internal, v2, device):
     rows, bands, boundary, paired, gene_scores = [], [], [], [], []
+    boundary_status = {}
+    target_counts = {}
     for job in jobs:
         for name in job["queries"]:
             store = highres_store(job, name)
@@ -565,12 +788,35 @@ def score_p1(args, jobs, internal, v2, device):
             if not measured.any():
                 raise ValueError(f"{name}: P1 panel has no measured overlap")
             y, m = truth[:, :, measured], parent[:, measured]
+            target_counts[name] = summary_counts(y)
             genes = np.asarray(job["panel"])[measured]
             area = (55. / 4) ** 2 if mode == "xenium" else 16. ** 2
             octaves = OctaveScaleEvaluator(xy.reshape(-1, 2), torch.full((xy.size // 2,), area, device=device),
                                            cutoffs_um=WIDTHS, exact_max_nodes=256)
             _, block_id = np.unique(coord // 4, axis=0, return_inverse=True)
-            blocks = {str(i): np.flatnonzero(block_id == i) for i in range(block_id.max() + 1)}
+            order = np.argsort(block_id, kind="stable")
+            breaks = np.flatnonzero(np.diff(block_id[order])) + 1
+            blocks = {str(i): group for i, group in enumerate(np.split(order, breaks))}
+            selections = {"all": slice(None), **blocks}
+            windows = {}
+            for block, selection in selections.items():
+                points = xy[selection].reshape(-1, 2)
+                windows[block] = graph_metrics(points, np.zeros((len(points), 1))).windows
+            annotation = args.boundary_dir / f"{name}.geojson"
+            signed = None
+            available = annotation.is_file()
+            boundary_status[name] = "manual_geojson" if available else "no_manual_geojson_skipped"
+            progress(STAGES[0], name, "boundary", "scoring", device, args.started,
+                     boundary_status=boundary_status[name])
+            if available and name in MARKERS:
+                from shapely import contains_xy, distance, points
+                from shapely.geometry import shape
+                from shapely.ops import unary_union
+
+                tissue = unary_union([shape(feat["geometry"]) for feat in load_json(annotation)["features"]])
+                coords = xy.reshape(-1, 2)
+                signed = distance(tissue.boundary, points(coords))
+                signed[contains_xy(tissue, coords[:, 0], coords[:, 1])] *= -1
             if job["donors"][name] == job["donors"][job["source"]]:
                 relationship = "technical_replicate"
             else:
@@ -582,9 +828,10 @@ def score_p1(args, jobs, internal, v2, device):
                 block_stats = defaultdict(dict)
                 for arm in P1_ARMS:
                     prediction = np.load(folder / f"{fit_mode}.{arm}.npy", mmap_mode="r")[:, :, measured]
-                    for block, selection in {"all": slice(None), **blocks}.items():
-                        score = p1_scores(prediction[selection], y[selection], m[selection], xy[selection])
-                        rows.append(dict(**keys, arm=arm, block=block, **score))
+                    tau = job["temperature_calibration"][fit_mode].get(arm, {}).get("tau", 1.)
+                    for block, selection in selections.items():
+                        score = p1_scores(prediction[selection], y[selection], m[selection], windows[block])
+                        rows.append(dict(**keys, arm=arm, block=block, tau=tau, **score))
                         if block != "all":
                             block_stats[block][arm] = score
                     pred_log = np.log1p(prediction.reshape(-1, len(genes)))
@@ -594,17 +841,7 @@ def score_p1(args, jobs, internal, v2, device):
                     per_gene_mse = np.square(pred_log - truth_log).mean(0)
                     for gene, error in zip(genes, per_gene_mse):
                         gene_scores.append(dict(**keys, arm=arm, gene=gene, Log_MSE=float(error)))
-                    # Registered pathology boundary annotations are frozen before scoring.
-                    annotation = args.boundary_dir / f"{name}.geojson"
-                    if name in MARKERS and annotation.is_file():
-                        from shapely import contains_xy, distance, points
-                        from shapely.geometry import shape
-                        from shapely.ops import unary_union
-
-                        tissue = unary_union([shape(feat["geometry"]) for feat in load_json(annotation)["features"]])
-                        coords = xy.reshape(-1, 2)
-                        signed = distance(tissue.boundary, points(coords))
-                        signed[contains_xy(tissue, coords[:, 0], coords[:, 1])] *= -1
+                    if signed is not None:
                         for marker in MARKERS[name]:
                             index = np.flatnonzero(genes == args.marker_map[marker])
                             if len(index) != 1:
@@ -629,8 +866,12 @@ def score_p1(args, jobs, internal, v2, device):
     if boundary:
         write_csv(args.output_dir / "fig_exports/p1_pathology_boundary_profiles.csv", boundary)
     return rows, bands, {"models": [{k: job[k] for k in ("family", "source", "queries", "panel",
-                                                         "optical_support", "source_counts")} for job in jobs],
+                                                         "optical_support", "source_counts",
+                                                         "source_validation", "temperature_calibration")}
+                                    for job in jobs],
                          "boundary_rows": len(boundary),
+                         "boundary_status": boundary_status,
+                         "target_counts": target_counts,
                          "boundary_annotations": {name: (args.boundary_dir / f"{name}.geojson").is_file()
                                                   for name in MARKERS if name != XENIUM[0]},
                          "descriptive_technical_replicates": [name for name in XENIUM[1:]
@@ -780,18 +1021,27 @@ def router_from_bank(panel, descriptors, seen, basis, metadata):
     return ConditionalGeneRouter(panel, descriptors, space, hidden_dim=24)
 
 
-def fit_router(phi, areas, counts, panel, descriptors, seen, *, seed, steps, metadata):
+def fit_router(phi, areas, counts, panel, descriptors, seen, *, seed, steps, metadata, smoke):
     """Fit and freeze shared optical budget before fitting fixed-margin odds."""
     device = phi.device
     field = ConservativeSpatialField(phi.shape[-1]).to(device)
     optimizer = torch.optim.AdamW(field.parameters(), lr=.04, weight_decay=.001)
+    schedule = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, max(steps - 1, 1), eta_min=.004)
     target = counts.sum(-1)
-    for _ in range(steps):
-        optimizer.zero_grad()
-        budget = (field.budget(phi) + areas.log()).softmax(-1)
-        loss = UnifiedObservationLoss.multinomial(target, budget).mean()
+    rng = np.random.default_rng(seed)
+    started = time.perf_counter()
+    for step in range(1, steps + 1):
+        optimizer.zero_grad(set_to_none=True)
+        rows = slice(None) if smoke or len(phi) <= 256 else rng.choice(len(phi), 256, replace=False)
+        budget = (field.budget(phi[rows]) + areas[rows].log()).softmax(-1)
+        loss = UnifiedObservationLoss.multinomial(target[rows], budget).mean()
         loss.backward()
         optimizer.step()
+        if not smoke and step < steps:
+            schedule.step()
+        if step == 1 or step == steps or step % 12 == 0:
+            progress(STAGES[1], "STNet", "SharedBudgetOnly", f"step {step}/{steps}", device,
+                     started, loss=float(loss.detach()))
     field.freeze_budget()
     # Each source spot is observed individually. Pool the optical design across
     # source siblings to determine which coefficient directions are observable.
@@ -805,18 +1055,39 @@ def fit_router(phi, areas, counts, panel, descriptors, seen, *, seed, steps, met
         raise ValueError("E3 source optics have no observable within-group feature directions")
     router = router_from_bank(panel, descriptors, seen, basis, metadata).to(device)
     y = counts.detach().cpu().numpy().astype(np.int64, copy=False)
-    rng = np.random.default_rng(seed)
     tables, index = e3_tables(y, rng, 512)
     if not len(tables):
         raise ValueError("E3 source has no informative fixed-margin tables")
     tables = tensor(tables, device, torch.int64)
     optimizer = torch.optim.AdamW(router.parameters(), lr=.025, weight_decay=.002)
-    for _ in range(steps):
-        optimizer.zero_grad()
-        contrast = router(phi, areas, panel[:seen])
-        loss = conditional_contrast_loss(tables, take_tables(contrast, index))
+    schedule = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, max(steps - 1, 1), eta_min=.0025)
+    p, c, d, left, right = (tensor(i, device, torch.long) for i in index)
+    weight = areas / areas.sum(-1, keepdim=True)
+    centered_phi = phi.double() - (phi.double() * weight[..., None]).sum(1, keepdim=True)
+    pair_design = centered_phi[p[:, None], torch.stack((c, d), dim=1)]
+    pair_genes = torch.stack((left, right), dim=1)
+    started = time.perf_counter()
+    for step in range(1, steps + 1):
+        optimizer.zero_grad(set_to_none=True)
+        if smoke:
+            contrast = router(phi, areas, panel[:seen])
+            loss = conditional_contrast_loss(tables, take_tables(contrast, index))
+        else:
+            rows = slice(None) if len(tables) <= 256 else rng.choice(len(tables), 256, replace=False)
+            # Fit all anchor coefficients together, then evaluate only the
+            # two-by-two contrasts supervised by each sampled source table.
+            raw = router.hypernetwork(router.descriptor_bank[:seen]).double()
+            contrast = raw - router.anchor_weights @ raw
+            coefficient = (contrast @ router.U) @ router.U.mT
+            fitted = pair_design[rows] @ coefficient[pair_genes[rows]].mT
+            loss = conditional_contrast_loss(tables[rows], fitted)
         loss.backward()
         optimizer.step()
+        if not smoke and step < steps:
+            schedule.step()
+        if step == 1 or step == steps or step % 12 == 0:
+            progress(STAGES[1], "STNet", "Paradigm_v3_ConditionalRouter", f"step {step}/{steps}",
+                     device, started, loss=float(loss.detach()))
     router.freeze_reference()
     return field, router, len(tables)
 
@@ -936,9 +1207,11 @@ def fit_e3(args, state, v2, device, internal):
     trained = {}
     for backbone in BACKBONES:
         sub = backbone_features(features, backbone)
-        iterations = 3 if args.smoke_synthetic else 36
+        iterations = 3 if args.smoke_synthetic else 120
+        progress(STAGES[1], "STNet", backbone, "fitting", device, args.started,
+                 groups=len(sub))
         field, router, informative = fit_router(sub, area, counts, panel, desc, seen, seed=args.seed,
-                                                steps=iterations, metadata=reference)
+                                                steps=iterations, metadata=reference, smoke=args.smoke_synthetic)
         normalized = torch.log1p(counts)
         response = normalized - normalized.mean(1, keepdim=True)
         descriptors = desc[:seen].double()
@@ -949,15 +1222,23 @@ def fit_e3(args, state, v2, device, internal):
         alpha = e3_alpha(sub.shape[-1], desc.shape[-1], seen).to(device)
         anchors = torch.ones(seen, device=device, dtype=torch.bool)
         opt = torch.optim.AdamW(alpha.parameters(), lr=.01)
-        for _ in range(iterations):
-            opt.zero_grad()
-            indices = rng.choice(len(sub), min(16, len(sub)), replace=False)
+        schedule = torch.optim.lr_scheduler.CosineAnnealingLR(opt, max(iterations - 1, 1), eta_min=.001)
+        batch_size = 16 if args.smoke_synthetic else 256
+        started = time.perf_counter()
+        for step in range(1, iterations + 1):
+            opt.zero_grad(set_to_none=True)
+            indices = rng.choice(len(sub), min(batch_size, len(sub)), replace=False)
             x, y, a = sub[indices], counts[indices], area[indices]
             fitted = alpha.allocate_children(y.sum(1).clamp_min(1), x, a, desc[:seen], anchors,
                                              torch.ones(len(x), device=device, dtype=torch.bool))
             loss = UnifiedObservationLoss.multinomial(y.mT, fitted.mT).sum() / y.sum().clamp_min(1)
             loss.backward()
             opt.step()
+            if not args.smoke_synthetic and step < iterations:
+                schedule.step()
+            if step == 1 or step == iterations or step % 12 == 0:
+                progress(STAGES[1], "STNet", "Alpha_v2.4_E3", f"step {step}/{iterations}",
+                         device, started, backbone=backbone, loss=float(loss.detach()))
         trained[backbone] = dict(field=field.state_dict(), router=router.state_dict(),
                                  alpha=alpha.state_dict(), linear=transfer, abundance=abundance,
                                  informative_tables=informative)
@@ -965,7 +1246,7 @@ def fit_e3(args, state, v2, device, internal):
     torch.save(_safe_checkpoint(dict(models=trained, scaler=scaler, descriptors=desc)), path)
     return {"kind": STAGES[1], "checkpoint": str(path), "panel": panel, "reference": reference,
             "anchors": seen, "queries": [spot_recipe(args, s) for s in queries],
-            "source_counts": summary_counts(counts.cpu().numpy())}
+            "source_counts": summary_counts(counts.cpu().numpy()), "smoke": args.smoke_synthetic}
 
 
 def _safe_checkpoint(obj):
@@ -1003,7 +1284,9 @@ def predict_e3(job, device, internal, seed):
         where = np.flatnonzero(strata == stratum)
         perm[where] = rng.permutation(where)
     audit = {}
+    batch_size = 8 if job.get("smoke", False) else 256
     for recipe in job["queries"]:
+        started = time.perf_counter()
         xy, x = e3_optical(recipe)
         idx = e3_groups(xy)
         slide = recipe["slide"]
@@ -1042,15 +1325,16 @@ def predict_e3(job, device, internal, seed):
             files = {arm: np.lib.format.open_memmap(folder / f"{backbone}.{arm}.npy",
                                                    mode="w+", dtype="float64",
                                                    shape=(*phi.shape[:2], len(held_ids))) for arm in E3_ARMS}
-            for block in slices(len(phi), 8):
+            for block in slices(len(phi), batch_size):
                 h, a = phi[block], area[block]
                 shared = (field.budget(h) + a.log()).log_softmax(1)[..., None]
+                routed = query_log_share(router, h, a, field, held_ids).cpu().numpy()
+                files[E3_ARMS[4]][block] = routed
+                files[E3_ARMS[1]][block] = routed[..., perm]
                 for col in slices(len(held_ids)):
                     descriptor = d[seen:][col]
                     width = len(descriptor)
                     files[E3_ARMS[0]][block, :, col] = shared.expand(-1, -1, width).cpu()
-                    files[E3_ARMS[1]][block, :, col] = query_log_share(router, h, a, field,
-                                                                       descriptors=d[seen:][perm[col]]).cpu()
                     slope = ridge_predict(model["linear"], descriptor)
                     linear = (h.double() @ slope.T).mT.contiguous().log_softmax(-1).mT
                     files[E3_ARMS[2]][block, :, col] = linear.cpu()
@@ -1061,10 +1345,10 @@ def predict_e3(job, device, internal, seed):
                     pred = alpha.allocate_children(parent, h, a, together, anchor_flag,
                                                    torch.ones(len(h), device=device, dtype=torch.bool))
                     files[E3_ARMS[3]][block, :, col] = (pred[..., seen:] / parent[:, None, seen:]).log().cpu()
-                    files[E3_ARMS[4]][block, :, col] = query_log_share(router, h, a, field, held_ids[col]).cpu()
             for file in files.values():
                 file.flush()
             del file, files
+            progress(STAGES[1], slide, backbone, "predicted", device, started, groups=len(phi))
     save_json(internal / "e3_insertion.json", audit)
 
 
@@ -1134,7 +1418,7 @@ def score_e3(args, state, v2, job, internal):
                   "insertion_torch_equal": all(v["insertion_torch_equal"] for v in audit.values())}
 
 
-def fit_spot_bands(fit, optical, y, ridge_within, device, smoke):
+def fit_spot_bands(fit, evaluators, y, ridge_within, device):
     """Fit gene-specific scalar gains on ridge fields, with fixed DC protection."""
     gains = tensor([1., 0., 0., 1.], device)[:, None]
     columns = len(next(iter(y.values()))[0])
@@ -1146,7 +1430,7 @@ def fit_spot_bands(fit, optical, y, ridge_within, device, smoke):
         donors[slide.patient] += 1
     for slide in fit:
         values = ridge_within[slide.name]
-        evaluator = spot_octave(slide, optical[slide.name][1], device, smoke)
+        evaluator = evaluators[slide.name]
         design = spot_components(evaluator, values)
         target = y[slide.name].double() - y[slide.name].double().mean(0)
         scale = 1 / (len(donors) * donors[slide.patient] * len(target))
@@ -1202,17 +1486,54 @@ def frozen_spot_parameters(args, partition, fit, query, panel):
     return record["selected"]["DualFM_Ridge"]
 
 
+def spot_ridge_workspace(n, width, chunk):
+    return 2 * n * width + 4 * (4 * n * n + 8 * n * chunk)
+
+
+def spot_variances(v2, fit, optical, means):
+    """Reuse each section's within-slide second moment across donor folds."""
+    variances = {}
+    for slide in fit:
+        x, _ = optical[slide.name]
+        mean = means[slide.name]
+        variances[slide.name] = torch.cat([
+            x[:, col].to(mean, copy=True).sub_(mean[col]).square_().mean(0)
+            for col in v2.feature_slices(len(mean))
+        ])
+    return variances
+
+
 def spot_stage(args, v2, state, device):
     slides = [s for group in state.spots.values() for s in group]
-    optical = {s.name: v2.spot_features(s, args) for s in slides}
+    if args.smoke_synthetic:
+        optical = {s.name: v2.spot_features(s, args) for s in slides}
+    else:
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            values = pool.map(lambda s: v2.spot_features(s, args), slides)
+            optical = {s.name: value for s, value in zip(slides, values)}
+    if device.type == "cuda" and args.preload_ram:
+        free, total = torch.cuda.mem_get_info(device)
+        payload = sum(value.numel() * value.element_size() for value, _ in optical.values())
+        n = sum(len(s.xy) for s in state.spots["STNet"])
+        width = next(iter(optical.values()))[0].shape[1]
+        workspace = spot_ridge_workspace(n, width, v2.FEATURE_CHUNK)
+        if total >= 48 * 2**30 and workspace + payload <= .8 * free:
+            optical = {k: (x.to(device), morphology) for k, (x, morphology) in optical.items()}
     means = v2.spot_feature_means(slides, optical, device)
+    variances = spot_variances(v2, state.spots["STNet"], optical, means)
+    evaluators = {s.name: spot_octave(s, optical[s.name][1], device, args.smoke_synthetic) for s in slides}
     source = {s.name: v2.spot_assay(args, state, s) for s in state.spots["STNet"]}
     rows, bands, coverage = [], [], {}
 
     for partition, fit, groups, panel, _ in spot_plans(args, state, v2):
+        started = time.perf_counter()
         query = [s for group in groups.values() for s in group]
         v2.assert_disjoint((s.patient for s in fit), (s.patient for s in query))
-        data = v2.source_graphs(fit, query, optical, means)
+        masses = v2.slide_weights(fit)
+        scale = torch.zeros_like(variances[fit[0].name])
+        for slide, mass in zip(fit, masses):
+            scale.add_(variances[slide.name], alpha=mass)
+        data = v2.DestainedSpots(optical, means, scale.sqrt_().clamp_min_(.01), {})
         y = v2.spot_targets(fit, source, panel, device)
         within = v2.within_targets(fit, y)
         if args.smoke_synthetic:
@@ -1223,9 +1544,9 @@ def spot_stage(args, v2, state, device):
                 best, _ = v2.tune_field(args, fit, source, optical, means, panel, device)
                 selected = best["DualFM_Ridge"]
             penalty, level_penalty = selected["alpha"], selected["level_ridge_penalty"]
-        weights = [(mass / len(y[s.name])) ** .5 for s, mass in zip(fit, v2.slide_weights(fit))]
+        weights = [(mass / len(y[s.name])) ** .5 for s, mass in zip(fit, masses)]
         n = sum(len(y[s.name]) for s in fit)
-        workspace = 2 * n * len(data.scale) + 4 * (4 * n * n + 8 * n * v2.FEATURE_CHUNK)
+        workspace = spot_ridge_workspace(n, len(data.scale), v2.FEATURE_CHUNK)
         if device.type == "cuda" and workspace > .8 * torch.cuda.mem_get_info(device)[0]:
             data = replace(data, means={name: value.cpu() for name, value in data.means.items()},
                            scale=data.scale.cpu(), kernels={})
@@ -1233,6 +1554,8 @@ def spot_stage(args, v2, state, device):
         rhs = torch.cat([within[s.name].to(data.scale) * w for s, w in zip(fit, weights)], dim=0)
         coef = v2.dual_coefficients(design, rhs, (penalty,))[penalty]
         del design, rhs
+        progress(STAGES[2], partition, "DualFM_Ridge", "fit", device, started,
+                 rows=n, gram_device=data.scale.device)
 
         def ridge_within(slide):
             predicted = torch.zeros((len(slide.xy), len(panel)), dtype=torch.float64, device=coef.device)
@@ -1242,7 +1565,7 @@ def spot_stage(args, v2, state, device):
 
         y_bar, level_path = v2.spot_level_path(fit, query, means, y, (level_penalty,))
         fit_fields = {s.name: ridge_within(s) for s in fit}
-        gains = fit_spot_bands(fit, optical, y, fit_fields, device, args.smoke_synthetic)
+        gains = fit_spot_bands(fit, evaluators, y, fit_fields, device)
         del fit_fields
         reference = np.concatenate([y[s.name].cpu().numpy() for s in fit])
         observed_range = np.maximum(1e-3, np.quantile(reference, .99, axis=0) - np.quantile(reference, .01, axis=0))
@@ -1253,7 +1576,7 @@ def spot_stage(args, v2, state, device):
         for slide in query:
             level = (y_bar + level_path[level_penalty][slide.name]).double()
             within_ridge = ridge_within(slide)
-            evaluator = spot_octave(slide, optical[slide.name][1], device, args.smoke_synthetic)
+            evaluator = evaluators[slide.name]
             pieces = spot_components(evaluator, within_ridge)
             protected = ProtectedSpotLevel().predict(level, pieces * gains[:, None])
             ridge_pred = ProtectedSpotLevel().predict(level, within_ridge[None])
@@ -1299,6 +1622,8 @@ def spot_stage(args, v2, state, device):
                 if arm == "ProtectedSpotLevel":
                     record["measured_support_delta_bias_mse"] = values["bias_mse"] - measured_bias["DualFM_Ridge"]
                 rows.append(record)
+                progress(STAGES[2], slide.name, arm, "scored", device, started, partition=partition,
+                         loss=float(values["total_mse"]))
     audit = max(abs(row["delta_bias_mse"]) for row in rows if row["cohort"] == "P08")
     return rows, bands, {"partitions": coverage, "p08_max_abs_delta_bias_mse": audit}
 
@@ -1333,47 +1658,67 @@ def polygon_data(path, ids):
     return {cell: Polygon(xy) for cell, xy in vertices.items() if len(xy) >= 3}
 
 
-def native_cell_features(store, centroids, masks, device):
+def native_cell_features(store, masks, device, workers):
     """Integrate both native token maps over every cell's complete physical mask."""
-    from shapely.geometry import Polygon
+    from shapely import area as polygon_area, intersection, polygons
     from shapely.strtree import STRtree
 
     corners = np.asarray([[0., 0.], [1., 0.], [1., 1.], [0., 1.]])
     affines = store.unit_to_um
-    boxes = [Polygon(polygon) for polygon in corners @ np.swapaxes(affines[:, :2, :2], -1, -2)
-             + affines[:, None, :2, 2]]
+    boxes = polygons(corners @ np.swapaxes(affines[:, :2, :2], -1, -2) + affines[:, None, :2, 2])
     tree = STRtree(boxes)
-    overlaps = tree.query([outer for _, outer in masks], predicate="intersects")
-    tile_to_cells = defaultdict(list)
-    for cell, tile in overlaps.T:
-        if store.tissue_mask[tile] and boxes[tile].intersection(masks[cell][1]).area > 0:
-            tile_to_cells[tile].append(cell)
-    values = torch.zeros((len(masks), 260), dtype=torch.float64, device=device)
-    covered = np.zeros(len(masks))
-    for tile, cells in tile_to_cells.items():
-        arrays = store.read_window(np.asarray([tile]), halo_parents=0)
-        mask = [masks[i] for i in cells]
-        xy = centroids[cells]
-        features = []
-        for tokens in (arrays.midnight_spatial[0], arrays.phikon_spatial[0]):
-            feat = CellMaskNiche.pool_native_tokens_to_cell_masks(
-                tensor(tokens, device, torch.float32), affines[tile], xy, mask)
-            features.append(feat[:, :128])
-        values[cells, :256] += torch.cat(features, dim=1)
-        values[cells, 256:260] = feat[:, 128:]
-        coverage = np.asarray([boxes[tile].intersection(outer).area for _, outer in mask])
-        covered[cells] += coverage
-    area = np.asarray([outer.area for _, outer in masks])
+    nuclei, outers = zip(*masks)
+    rings = [outer.difference(inner) for inner, outer in masks]
+    cells, tiles = tree.query(outers, predicate="intersects")
+    coverage = polygon_area(intersection(boxes[tiles], np.asarray(outers, dtype=object)[cells]))
+    valid = store.tissue_mask[tiles] & (coverage > 0)
+    cells, tiles = cells[valid], tiles[valid]
+    order = np.argsort(tiles, kind="stable")
+    cells, tiles = cells[order], tiles[order]
+    covered = np.bincount(cells, weights=coverage[valid][order], minlength=len(masks))
     if not np.any(covered > 0):
-        raise ValueError("No H&E mask intersects a registered tile")
-    return values, covered / area
+        raise ValueError("No cell mask intersects a registered optical tile")
+    inner_area, outer_area = (polygon_area(polys) for polys in (nuclei, outers))
+    ring_area = polygon_area(rings)
+    geometry = np.column_stack((inner_area, outer_area,
+                                [4 * np.pi * p.area / p.length**2 for p in nuclei],
+                                [4 * np.pi * p.area / p.length**2 for p in outers]))
+    values = torch.zeros((len(masks), 260), dtype=torch.float64, device=device)
+    values[:, 256:] = tensor(geometry, device)
+    arrays = store.midnight_spatial, store.phikon_spatial
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        for chunk in slices(len(cells), 512):
+            cell_rows = tensor(cells[chunk], device, torch.long)
+            selected, indices = np.unique(tiles[chunk], return_inverse=True)
+            index = tensor(indices, device, torch.long)
+            for model, array in enumerate(arrays):
+                width = array.shape[1]
+
+                def stencil(pair):
+                    cell, tile = pair
+                    return np.stack((polygon_token_areas(nuclei[cell], affines[tile], width) / inner_area[cell],
+                                     polygon_token_areas(rings[cell], affines[tile], width) / ring_area[cell]))
+
+                pairs = zip(cells[chunk], tiles[chunk])
+                overlaps = np.asarray(list(pool.map(stencil, pairs) if workers > 1 else map(stencil, pairs)))
+                tokens = optical_tensor(array[selected], device).double().flatten(1, 2)
+                pooled = (tensor(overlaps, device) @ tokens[index]).flatten(1)
+                values[:, model * 128:(model + 1) * 128].index_add_(0, cell_rows, pooled)
+    return values, covered / outer_area
+
+
+def cell_geometry_dir(args, name):
+    geometry = args.cell_mask_dir / name
+    if (geometry / "cells.parquet").is_file():
+        return geometry, "registered_he_masks"
+    return xenium_raw_dir(args, name), "raw_xenium_assay_segmentation"
 
 
 def cell_input(args, v2, job, name, device):
     import pandas as pd
 
-    store = highres_store(job, name)
-    geometry = args.cell_mask_dir / name
+    store = highres_store(job, name, preload_ram=args.preload_ram)
+    geometry, segmentation = cell_geometry_dir(args, name)
     frame = pd.read_parquet(geometry / "cells.parquet", columns=["cell_id", "x_centroid", "y_centroid"])
     ids = frame.cell_id.astype(str).to_numpy()
     points = frame[["x_centroid", "y_centroid"]].to_numpy(dtype=np.float64)
@@ -1384,20 +1729,32 @@ def cell_input(args, v2, job, name, device):
         distance = np.square(points - np.median(points, axis=0)).sum(1)
         keep = np.argsort(distance, kind="stable")[:args.max_cells]
         ids, points = ids[keep], points[keep]
-    inner, outer = (polygon_data(geometry / file, ids)
-                    for file in ("nucleus_boundaries.parquet", "cell_boundaries.parquet"))
+    outer = polygon_data(geometry / "cell_boundaries.parquet", ids)
+    nuclei = geometry / "nucleus_boundaries.parquet"
+    if nuclei.is_file():
+        inner = polygon_data(nuclei, ids)
+        nuclear_source = "nucleus_boundaries.parquet"
+    else:
+        from shapely.affinity import scale
+
+        inner = {key: scale(poly, xfact=.55, yfact=.55, origin="centroid")
+                 for key, poly in outer.items() if poly.is_valid}
+        nuclear_source = "inner_0.55_cell_polygon_proxy"
     eligible = np.asarray([i for i, cell in enumerate(ids) if cell in inner and cell in outer
                            and inner[cell].is_valid and outer[cell].is_valid
                            and outer[cell].covers(inner[cell]) and 0 < inner[cell].area < outer[cell].area])
     if len(eligible) < 24:
-        raise ValueError(f"{geometry}: too few valid nested H&E masks")
+        raise ValueError(f"{geometry}: too few valid nested cell masks")
     ids, points = ids[eligible], points[eligible]
     masks = [(inner[cell], outer[cell]) for cell in ids]
-    features, fraction = native_cell_features(store, points, masks, device)
+    features, fraction = native_cell_features(store, masks, device, 1 if args.smoke_synthetic else 8)
     keep = fraction >= 1 - 1e-9
     if keep.sum() < 24:
         raise ValueError(f"{name}: too few completely optically supported masks")
-    return ids[keep], points[keep], features[keep], fraction[keep]
+    receipt = {"cell_mask_source": segmentation, "nuclear_mask_source": nuclear_source}
+    progress(STAGES[3], name, "CellMaskNiche", "pooled", device, args.started,
+             cells=int(keep.sum()), **receipt)
+    return ids[keep], points[keep], features[keep], fraction[keep], receipt
 
 
 def cell_truth(args, v2, job, name, ids):
@@ -1410,7 +1767,8 @@ def cell_truth(args, v2, job, name, ids):
         barcodes = file["matrix/barcodes"][:].astype(str)
     if len(set(barcodes)) != len(barcodes):
         raise ValueError(f"{matrix}: duplicate cell assay IDs")
-    links = args.cell_mask_dir / name / "assay_crosswalk.json"
+    geometry, _ = cell_geometry_dir(args, name)
+    links = geometry / "assay_crosswalk.json"
     cell_to_assay = load_json(links) if links.is_file() else dict(zip(ids, ids))
     mapped = [cell_to_assay.get(cell, "") for cell in ids]
     if len({x for x in mapped if x}) != sum(bool(x) for x in mapped):
@@ -1425,7 +1783,7 @@ def cell_truth(args, v2, job, name, ids):
     return raw, rows, keep
 
 
-def cell_graph(points, state, area, seed, k=12):
+def cell_graph(points, state, area, seed, k=12, *, controls=True):
     distance, nearest = cKDTree(points).query(points, k=min(k + 1, len(points)))
     in_radius = (distance[:, 1:] <= 70.)
     dst = np.broadcast_to(np.arange(len(points))[:, None], in_radius.shape)[in_radius]
@@ -1434,6 +1792,8 @@ def cell_graph(points, state, area, seed, k=12):
     weight = tensor(np.exp(-distance[:, 1:][in_radius] / 24.), device)
     graph = tensor(src, device, torch.long), tensor(dst, device, torch.long), weight
     density = tensor(1 / np.maximum(distance[:, min(6, distance.shape[1] - 1)], 1.) ** 2, device)
+    if not controls:
+        return graph, None, density, None, None, {}
     area_strata = torch.bucketize(area, area.quantile(area.new_tensor([.33, .66])).contiguous())
     density_strata = torch.bucketize(density, density.quantile(density.new_tensor([.33, .66])).contiguous())
     rewired, audit = CellMaskNiche.local_constrained_rewire(
@@ -1442,12 +1802,15 @@ def cell_graph(points, state, area, seed, k=12):
     return graph, rewired, density, area_strata, density_strata, audit
 
 
-def cell_design(points, optical, project, device, seed):
+def cell_design(points, optical, project, seed, *, controls=True):
     area = optical[:, 257].contiguous()
     features = optical[:, :256] @ project
     intrinsic = torch.cat((features, (area.log())[:, None], optical[:, 258:]), dim=1)
-    g, rewire, density, area_bin, density_bin, stats = cell_graph(points, intrinsic, area, seed)
+    g, rewire, density, area_bin, density_bin, stats = cell_graph(points, intrinsic, area, seed,
+                                                                controls=controls)
     real = CellMaskNiche.encode(intrinsic, area, g, nuclear_density=density)
+    if not controls:
+        return intrinsic, (real,), stats
     fake = CellMaskNiche.encode(intrinsic, area, rewire, nuclear_density=density)
     shuffled = CellMaskNiche.stratified_sender_permutation(intrinsic, area_bin, density_bin, seed=seed)
     exposure = CellMaskNiche.exposure(shuffled, area, g)
@@ -1461,10 +1824,11 @@ def cell_stage(args, v2, device):
     job = {"inventory": str(args.inventory), "cache": str(args.work_root / "job3/highres")}
     source, *queries = XENIUM
     queries = [name for name in queries if args.donors[name] != args.donors[source]]
-    ids, xy, optical, support = cell_input(args, v2, job, source, device)
+    ids, xy, optical, support, receipt = cell_input(args, v2, job, source, device)
+    masks = {source: receipt}
     rng = np.random.default_rng(args.seed)
     projection = tensor(rng.standard_normal((256, 12)) / 16, device)
-    x, (real, _, _), _ = cell_design(xy, optical, projection, device, args.seed)
+    x, (real,), _ = cell_design(xy, optical, projection, args.seed, controls=False)
     raw, mapping, known = cell_truth(args, v2, job, source, ids)
     genes = sorted(g for g in raw.genes if g)
     if len(genes) > 256:
@@ -1486,8 +1850,9 @@ def cell_stage(args, v2, device):
     niche = ridge((real / scale)[known], response[known], .1)
     rows = []
     for name in queries:
-        ids, xy, optical, support = cell_input(args, v2, job, name, device)
-        x, exposures, audit = cell_design(xy, optical, projection, device, args.seed)
+        ids, xy, optical, support, receipt = cell_input(args, v2, job, name, device)
+        masks[name] = receipt
+        x, exposures, audit = cell_design(xy, optical, projection, args.seed)
         if audit["rewire_changed_fraction"] < .25 or audit["degree_l1_drift"] or audit["delta_exposure_rms"] <= 0.:
             raise RuntimeError(f"{name}: weak or invalid local rewire ({audit})")
         base = ridge_predict(intrinsic, x)
@@ -1500,12 +1865,15 @@ def cell_stage(args, v2, device):
         for arm, prediction in zip(CELL_ARMS, predictions):
             pred = prediction[keep].cpu().numpy()[:, measured]
             live = np.ptp(truth, axis=0) > 0
+            loss = float(np.square(pred - truth).mean())
+            progress(STAGES[3], name, arm, "scored", device, args.started, loss=loss)
             rows.append(dict(slide=name, donor=args.donors[name], arm=arm, cells=int(keep.sum()),
-                             measured_genes=int(measured.sum()), Log_MSE=float(np.square(pred - truth).mean()),
+                             measured_genes=int(measured.sum()), Log_MSE=loss, **receipt,
                              Gene_PCC=float(metrics.corr(pred, truth)[live].mean()) if live.any() else None,
                              mask_coverage_min=float(support.min()), **(audit if arm == CELL_ARMS[2] else {})))
     controls = [row for row in rows if row["arm"] == CELL_ARMS[2]]
     return rows, {"source": source, "donor": args.donors[source], "source_counts": summary_counts(y[known]),
+                  "mask_provenance": masks,
                   "minimum_rewire_fraction": min(row["rewire_changed_fraction"] for row in controls),
                   "minimum_delta_exposure_rms": min(row["delta_exposure_rms"] for row in controls),
                   "excluded_technical_replicates": [s for s in XENIUM[1:] if s not in queries]}
@@ -1661,9 +2029,10 @@ def real_inputs(args, stages):
     if STAGES[3] in stages:
         required = (XENIUM[0], *(name for name in XENIUM[1:] if args.donors[name] != args.donors[XENIUM[0]]))
         for name in required:
-            for path in ("cells.parquet", "nucleus_boundaries.parquet", "cell_boundaries.parquet"):
-                if not (args.cell_mask_dir / name / path).is_file():
-                    raise FileNotFoundError(f"Missing registered H&E mask input: {args.cell_mask_dir / name / path}")
+            geometry, _ = cell_geometry_dir(args, name)
+            for path in ("cells.parquet", "cell_boundaries.parquet"):
+                if not (geometry / path).is_file():
+                    raise FileNotFoundError(f"Missing cell mask input: {geometry / path}")
 
 
 def optical_inventory(job, internal):
@@ -1698,6 +2067,8 @@ def predict_only(plan_path, device):
     import h5py
 
     plan_path = plan_path.resolve()
+    if plan_path.suffix.lower() != ".json":
+        raise ValueError("Expected an optical prediction plan in JSON")
     plan = load_json(plan_path)
     internal = plan_path.parent
     inputs = prediction_inputs(plan, plan_path)
@@ -1764,10 +2135,10 @@ def run_predictions(args, jobs, device, internal):
     for original in jobs:
         fields = ("kind", "checkpoint", "panel", "queries")
         if original["kind"] == STAGES[0]:
-            job = {key: original[key] for key in (*fields, "family", "cache")}
+            job = {key: original[key] for key in (*fields, "family", "cache", "preload_ram", "smoke")}
             job["inventory"] = optical_inventory(original, internal)
         else:
-            job = {key: original[key] for key in (*fields, "anchors")}
+            job = {key: original[key] for key in (*fields, "anchors", "smoke")}
         recipes.append(job)
     plan_path = internal / "predict_plan.json"
     save_json(plan_path, {"jobs": recipes, "fit_score_pid": os.getpid(), "seed": args.seed})
@@ -1796,12 +2167,18 @@ def parse_args(argv=None):
                         help="Frozen v2.4 DualFM ridge selection, matched by panel and donor IDs")
     parser.add_argument("--boundary-dir", type=Path, help="Prespecified pathology GeoJSONs in registered um")
     parser.add_argument("--cell-mask-dir", type=Path, help="Registered H&E centroids and nuclear/outer polygons")
-    parser.add_argument("--max-cells", type=int, default=6000, help="Maximum H&E-selected cells per section")
+    parser.add_argument("--preload-ram", action=argparse.BooleanOptionalAction, default=None,
+                        help="Keep the active FP16 token slide in host RAM (default for measured runs)")
+    parser.add_argument("--max-cells", type=int, help="Maximum ROI cells per section (8000 measured, 200 smoke)")
     parser.add_argument("--seed", type=int, default=2026)
     parser.add_argument("--predict-only", type=Path, help=argparse.SUPPRESS)
     args = parser.parse_args(argv)
-    if not 24 <= args.max_cells <= 6000:
-        parser.error("--max-cells must be between 24 and 6000")
+    if args.preload_ram is None:
+        args.preload_ram = not args.smoke_synthetic
+    if args.max_cells is None:
+        args.max_cells = 200 if args.smoke_synthetic else 8000
+    if args.max_cells < 24:
+        parser.error("--max-cells must be at least 24")
     if args.output_dir is None:
         suffix = "paradigm_v3_smoke" if args.smoke_synthetic else "paradigm_v3_server"
         args.output_dir = ROOT / "results" / suffix
@@ -1854,13 +2231,17 @@ def report(args, summary):
         cell = summary["stages"][STAGES[3]]
         detail.extend((f"Minimum cell rewire fraction **{cell['minimum_rewire_fraction']:.6g}**.",
                        f"Minimum relative exposure change **{cell['minimum_delta_exposure_rms']:.6g}**.", ""))
+        detail.extend(f"- {slide} uses `{record['cell_mask_source']}` with "
+                      f"`nuclear_mask_source` set to `{record['nuclear_mask_source']}`."
+                      for slide, record in cell["mask_provenance"].items())
+        detail.append("")
     if "prediction_audit" in summary:
         detail.extend(("Prediction used a separate optical worker. RNA files opened **0**.", ""))
     if STAGES[0] in summary["stages"]:
         p1 = summary["stages"][STAGES[0]]
-        missing = [slide for slide, available in p1["boundary_annotations"].items() if not available]
-        if missing:
-            detail.extend((f"Prespecified pathology annotations unavailable for {', '.join(missing)}.", ""))
+        detail.extend(f"- {slide} boundary status is `{status}`."
+                      for slide, status in p1["boundary_status"].items())
+        detail.append("")
         detail.extend((f"Pathology boundary profile rows **{p1['boundary_rows']}**.",
                        f"Technical replicate diagnostics **{', '.join(p1['descriptive_technical_replicates']) or 'none'}**.",
                        ""))
@@ -1868,6 +2249,7 @@ def report(args, summary):
 
 
 def run(args, stages, internal, device, started):
+    args.started = started
     v2 = repository_v2()
     if args.smoke_synthetic:
         args.work_root = internal / "fixtures"
@@ -1896,7 +2278,7 @@ def run(args, stages, internal, device, started):
         if args.two_process_audit:
             save_json(args.output_dir / "zero_rna_leakage_audit.json", audit)
     for stage in stages:
-        print(f"Scoring {stage}", flush=True)
+        progress(stage, "all", "all", "scoring", device, started)
         if stage == STAGES[0]:
             rows, octave, diagnostics = score_p1(args, [job for job in jobs if job["kind"] == stage],
                                                   internal, v2, device)
@@ -1918,7 +2300,8 @@ def run(args, stages, internal, device, started):
         write_csv(args.output_dir / "fig_exports/octave_frequency_curves.csv", bands)
     summary = {"status": "complete", "evidence_mode": "synthetic_contract" if args.smoke_synthetic else "measured",
                "device": str(device), "seed": args.seed, "elapsed_seconds": time.perf_counter() - started,
-               "assumptions": {**ASSUMPTIONS, "Run seed": args.seed, "Cell ROI limit": args.max_cells},
+               "assumptions": {**ASSUMPTIONS, "Run seed": args.seed, "Cell ROI limit": args.max_cells,
+                               "Active slide RAM preload": args.preload_ram},
                "stages": details, **options}
     save_json(args.output_dir / "summary.json", summary)
     report(args, summary)
@@ -1932,7 +2315,12 @@ def main(argv=None):
     if args.device == "cuda" and not cuda:
         raise RuntimeError("CUDA requested but unavailable")
     device = torch.device("cuda" if cuda and args.device != "cpu" else "cpu")
-    torch.set_num_threads(1 if args.smoke_synthetic or args.predict_only else min(torch.get_num_threads(), 8))
+    if device.type == "cuda":
+        torch.set_float32_matmul_precision("high")
+        torch.backends.cuda.matmul.allow_tf32 = True
+        torch.backends.cudnn.benchmark = True
+        torch.backends.cudnn.benchmark_limit = 2
+    torch.set_num_threads(1 if args.smoke_synthetic or args.predict_only else min(torch.get_num_threads(), 16))
     torch.manual_seed(args.seed)
     if args.predict_only:
         predict_only(args.predict_only, device)

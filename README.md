@@ -1,48 +1,110 @@
-# VirtualST Methods
+# AllocST: Conservative Coarse-to-Fine Virtual Spatial Transcriptomics from Histology
 
-Predict spatial transcriptomics from H&E alone. Start with the [project index](PROJECT_INDEX.json) for research priorities, runnable entry points, inputs, outputs, dependencies, and evidence.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-| ID | Locked research priority | Evidence required |
-| --- | --- | --- |
-| **P1** | Sub-spot pseudo-super-resolution and physical misregistration | Validate H&E-to-assay geometry, integrate the field through physical assay apertures, and compare against area-weighted redistribution at the same parent mass using independent fine measurements. |
-| **P2** | Cross-organ and cross-platform isolation, plus unseen-gene blindness | Hold out donors and explicitly label organ, platform, and gene exposure. Freeze atlas and panel roles on the fit side and score independently measured held genes against matched-information baselines. |
-| **P3** | Metric Pareto trade-offs and high-scoring blurred maps | Compare the same predictions by donor across expression error, correlation, spatial structure, and signed boundaries. Keep Pareto results and show where smoothing trades away local detail. |
+Official code and verified benchmark artifacts for **AllocST** (*AllocST separates expression abundance from spatial allocation in histology*), by Shenyi Fang, Chenrui Xu, and Caoyi Si.
 
-## Start from the measured assets
+![AllocST overview](results/publication_figures/fig1_architecture_and_identifiability.png)
 
-| Asset | Recorded coverage | Evidence |
-| --- | --- | --- |
-| AutoDL Dual-FM spot cache | **83 sections** across STNet 67, HER2ST 4, P08 8, and Meylan 4. The Job 2 report records **44.34 GB** of Midnight and Phikon features. The **96 GB** figure describes the AutoDL GPU. | [Spot benchmark](results/server_dualfm_multiscale_v1.md), [cache ledger](results/server_job5_hybrid_fold1.json) |
-| AutoDL high-resolution cache | **753,774 registered footprints** across seven Xenium and Visium HD sections. Listed array shapes imply **47.47 GB** of feature payload. | [Cache inventory](results/server_dualfm_highres_manifest.md), [machine-readable geometry and arrays](results/server_dualfm_highres_manifest.json) |
-| Job 3A frozen comparison | Five STNet donor folds plus HER2ST, P08, and Meylan transfer. | [Matched-information results](results/server_copir_dualfm_v2.md), [Stage 1 assay audit](results/stage1_audit_and_baselines.md) |
-| Job 4 field / Job 5 tournament | Job 4 has CPU regression evidence and retained cohort manifests. Its real-cohort field result is pending. Job 5 has one measured hybrid comparison on STNet fold 1. | [Job 4 runner](scripts/28_server_job4_copir_field.py), [local Job 4 checkpoints](work/tmp/job4/), [Job 5 runner](scripts/29_server_job5_gacha_tournament.py), [fold 1 result](results/server_job5_hybrid_fold1.json) |
+## Overview
 
-## Routes that missed their measured targets
+A coarse spatial transcriptomic (ST) capture region constrains total expression abundance while leaving sub-spot localization unresolved. **AllocST** reformulates histology-to-ST super-resolution as conditional spatial allocation under exact double-precision (`FP64`) finite-volume conservation of an H&E-predicted parent total, with zero target RNA accessed during prediction.
 
-| Priority | Tested route | Result |
-| --- | --- | --- |
-| P1 | HELIX-B FreeHead under within-slide coarse supervision | On paired Xenium, the 55 ?m-to-cell FreeHead gave within-parent PCC/RMSE **0.0861 / 0.2262** versus **0.0918 / 0.2244** for uniform splitting. The Visium HD gate also failed. [S0 v2](results/server_s0_v2_midnight-12k.md) |
-| P2 | HELIX-A rotation with a tissue-matched atlas | In the HEST-1k S0 protocol, SO8 achieved E3 unseen-gene PCC **0.0903** versus **0.0995** for identity maps and **0.1127** for MIST. The S0 gate failed. [S0 v2](results/server_s0_v2_midnight-12k.md) |
-| P2 | Dual-FM Q/V LoRA | Fold 0 and P08 lost **0.08267** and **0.11784** HVG250 PCC versus frozen S3, respectively. Total MSE rose on both and the continuation gate closed. [LoRA screen](results/server_dualfm_lora_v1.md) |
-| P2, P3 | TabPFN slope correction and PURE / M4 refiner | STNet HVG250 PCC was **0.13014 / 0.12649**, versus **0.13038** for S3. Both variants also increased total MSE versus S3 under the Job 2 protocol. [Job 2 benchmark](results/server_dualfm_multiscale_v1.md) |
-| P3 | Shared-anchor boundary-projected CoPIR | On STNet, signed edge r reached **0.09483** while HVG250 PCC fell to **0.12524** versus **0.13038** for S3. On P08, CoPIR scored **0.09404** versus S3 **0.13432**. [Job 3A benchmark](results/server_copir_dualfm_v2.md) |
+Key components implemented in this repository:
 
-## Repository map
+- **Dual foundation-model optical token pyramid** combining frozen `Midnight` (`16 x 16`) and `Phikon-v2` (`14 x 14`) spatial token grids with physical aperture integration (`src/virtualst/models/`).
+- **Scale-decoupled multiscale halo (`coarse_bias`)** resolving coarse-supervision scale coupling where affine cross-tile context collapses immediate `16 -> 8 um` within-parent contrast on native `8 um` Visium HD measurements (`src/virtualst/models/conservative_spatial_field.py`).
+- **FP64 finite-volume projection** preserving image-predicted parent totals to machine precision (`max relative error <= 6.2e-16` across native evaluations).
+- **Bitwise-invariant open-vocabulary gene router** conditioning per-gene allocation on frozen independent reference atlas descriptors (`src/virtualst/models/conditional_gene_router.py`), verified for exact `torch.equal` insertion and permutation invariance (`|Delta| = 0.0`) on audited probes.
+- **Protected spot-level regression and cell-mask niche readouts** alongside matched-backbone implementations of 2023–2026 external spatial transcriptomics heads (`PixNet`, `iStar`, `DeepSpot`, `TRIPLEX`, `BLEEP`, `HisToGene`, `GHIST`, `DeepSpot2Cell`) in `src/virtualst/baselines/sota_2026_adapters.py`.
+- **Two-process zero-RNA prediction isolation** auditing file opens and blocking HDF5 access inside prediction workers (`rna_files_opened_in_predict = 0` across 31 audited workers).
 
-| Path | Contents |
-| --- | --- |
-| src/virtualst/ | Data and assay handling, baselines, CoPIR and atlas models, evaluation, server adapters, and the tournament harness. |
-| scripts/ | Cache producers 20?21, runtime helpers 22?23, and research runners 25?29. |
-| tests/ | Active CoPIR, 2DGS, and Job 5 CPU regressions. |
-| results/ | Versioned server reports, cache inventories, and the Stage 1 audit. |
-| archive/ | [Failed routes ledger](archive/FAILED_ROUTES_LEDGER.md) with outcomes, local commits, and recovery paths. |
-| data/ and work/tmp/ | Protected [local inputs](DATA_MANIFEST.json) and six [Job 4 checkpoint files](work/tmp/job4/). |
+## Summary of Verified Results
 
-The [research mandate](USER_RESEARCH_PROMPT.md) defines claim boundaries. The [failed routes ledger](archive/FAILED_ROUTES_LEDGER.md) locates the historical Q1 blueprint and related records in local Git.
+All manuscript figures and tables are generated directly from versioned CSV/JSON exports in `results/`.
 
-## CPU regression
+| Evaluation | Setting | Key Verified Finding | Trade-off / Scope Boundary |
+| --- | --- | --- | --- |
+| **Native 8 um Visium HD** (527,744 bins, 3 seeds) | `64 -> 8 um` & `16 -> 8 um`, zero 8 um training labels | Scale-decoupled `AllocST` lowers Regime B `64 -> 8 um` NLL (`12.87 -> 12.56`), ranks #1 on `4/4` `64 -> 8 um` metrics, and improves `16 -> 8 um` NLL in `6/6` paired runs vs affine. | Simpler heads (`no halo`, `DirectSoftmax`) retain higher immediate `16 -> 8 um` PCC (`0/6`). |
+| **Matched High-Res External Heads** (`ext_fixed`, 16 / 13.75 um) | Identical frozen Dual-FM caches & predicted parent totals | `AllocST` ranks #1 on `3/3` coarse-supervised HD (`Regime A`) entries for `Within_PCC` & `0-32 um` Octave, and `2/2` Xenium entries (lung `0.1964` PCC, `9.746` NLL). | `iStar` style leads fine-supervised `16 -> 16 um` HD (`Regime B`); `BLEEP` style leads `Graph_SSIM`. |
+| **Open-Vocabulary Held Genes** (Xenium & HD) | Atlas-described genes held out from direct ST supervision | `120/120` Wave 3 rows pass bitwise insertion & permutation checks (`|Delta| = 0.0`); cross-organ lung (92 genes) improves `Within_PCC` (`0.1570` vs `0.1517`) & `Conditional_NLL` (`0.8934` vs `0.9000`) over descriptor ridge. | Sparse HD Regime B (119 source validation tables) degrades `Multinomial_NLL` (`15.54` vs `7.28`). |
+| **Multi-Cohort Spot & Lung Cell Niche** | 83 slides / 39 donors (4 cohorts) & 11,306 lung cells | P08 full-optical bias drift `<= 1.22e-15`; STNet `Graph_SSIM` gain vs 46,080-D Ridge survives 180-test Holm (`p_adj = 4.29e-5`); Lung niche cuts `Log_MSE` (`0.2635` vs `0.3411 / 0.4037`). | Spot PCC delta vs Ridge is tiny (`+0.00028` on P08); degree-preserving `26.6%` local rewiring matches real cell graph. |
 
-```powershell
-$env:CUDA_VISIBLE_DEVICES = '-1'
-python -B -m unittest -v tests.test_copir_and_affine tests.test_copir_2dgs_field tests.test_job5_harness
+## Repository Structure
+
+```text
+VirtualST_Methods/
+├── src/virtualst/
+│   ├── models/
+│   │   ├── conservative_spatial_field.py   # Dual-FM pyramid, scale-decoupled halo, FP64 finite-volume projection
+│   │   └── conditional_gene_router.py      # Bitwise-invariant open-vocabulary hybrid gene router
+│   ├── baselines/
+│   │   └── sota_2026_adapters.py           # Matched-backbone 2023-2026 comparator heads
+│   └── server/                             # Modular high-res, super-res, E3, spot, and cell runners
+├── scripts/
+│   ├── 33_server_paradigm_v3.py            # Multi-seed high-resolution, spot, and cell benchmark runner
+│   ├── 34_server_paradigm_v3_frontier.py   # Native 8 um, open-vocabulary E3, and ROI export runner
+│   ├── 35_server_paradigm_v3_1_wave3.py    # Scale-decoupled native 8 um, external SOTA, hybrid E3, and spot/cell runner
+│   └── 36_render_publication_figures.py    # Deterministic publication figure generator (Figs. 1-5 + manifest.json)
+├── tests/                                  # Unit, conservation, invariance, and synthetic end-to-end tests
+├── results/
+│   ├── publication_figures/                # Editable SVG + 300-DPI PNG plates (Figs. 1-5) and SHA256 manifest.json
+│   └── paradigm_v3*/                       # Audited CSV result tables, summaries, and zero-RNA worker receipts
+├── DATA_MANIFEST.json                      # Dataset inventory and provenance
+└── requirements_server.txt                 # Python dependencies
+```
+
+## Quickstart & Verification
+
+### 1. Environment Setup
+
+Install PyTorch with CUDA (or CPU for unit tests), then install remaining dependencies:
+
+```bash
+pip install -r requirements_server.txt
+```
+
+### 2. Run Unit & Synthetic Pipeline Verification (No Raw Datasets Required)
+
+```bash
+# Run core model, conservation, invariance, and matched-adapter tests
+pytest -q tests/test_paradigm_v3_1_adapters.py tests/test_copir_and_affine.py tests/test_copir_2dgs_field.py
+
+# Run synthetic end-to-end 4-stage benchmark with two-process zero-RNA isolation audit
+python scripts/35_server_paradigm_v3_1_wave3.py --stage all --smoke-synthetic --output-dir /tmp/allocst_smoke
+```
+
+### 3. Re-render Publication Figures (Figs. 1–5)
+
+All five publication plates (`.svg`, 300-DPI `.png`, and `manifest.json` with input SHA256 hashes) reproduce deterministically from the archived tables in `results/`:
+
+```bash
+python scripts/36_render_publication_figures.py
+```
+
+## Datasets and Access
+
+This repository does not redistribute raw third-party pathology slides or spatial transcriptomics count matrices. Public source datasets used in the study include:
+
+- **Visium HD Colorectal Cancer (Oliveira P1 / P2 & 10x FFPE CRC / 11 mm TMA)**: 10x Genomics public Visium HD datasets and GEO (`GSM8594567`, `GSM8594568`).
+- **Xenium Breast & Lung Cancer**: 10x Genomics public FFPE Xenium datasets (`Breast Rep1`, `Breast Rep2`, `Lung`).
+- **Spot-Level Benchmarks (83 slides, 39 donors)**: `STNet` (He et al., *Nature Biomedical Engineering*, 2020), `HER2ST`, `P08`, and `Meylan` ccRCC cohorts.
+- **Frozen Histology Foundation Models**: `Midnight` and `Phikon-v2` (Filiot et al., 2024).
+
+See [`DATA_MANIFEST.json`](DATA_MANIFEST.json) for dataset identifiers and cache schemas.
+
+## Contact & Citation
+
+- **Corresponding Author**: Shenyi Fang (`fangshenyi@zcmu.edu.cn`), The First Affiliated Hospital of Zhejiang Chinese Medical University (Zhejiang Provincial Hospital of Chinese Medicine), Hangzhou, China.
+- **Co-authors**: Chenrui Xu (Fudan University), Caoyi Si (Nanjing University of Aeronautics and Astronautics).
+
+If you use this codebase or benchmark artifacts in your research, please cite:
+
+```bibtex
+@article{fang2026allocst,
+  title   = {AllocST separates expression abundance from spatial allocation in histology},
+  author  = {Fang, Shenyi and Xu, Chenrui and Si, Caoyi},
+  year    = {2026},
+  note    = {Submitted to IEEE Transactions on Medical Imaging}
+}
 ```

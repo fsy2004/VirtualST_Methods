@@ -90,30 +90,30 @@ YELLOW = "#F0E442"
 NEUTRAL = "#A2A9B0"
 STYLE = {
     GT: ("Ground truth", BLACK, "o"),
-    FULL: ("v3.1 scale-decoupled", BLUE, "o"),
-    AFFINE: ("v3 affine", RUST, "D"),
-    NO_HALO: ("v3 no halo", PURPLE, "P"),
+    FULL: ("AllocST", BLUE, "o"),
+    AFFINE: ("AllocST (affine)", RUST, "D"),
+    NO_HALO: ("AllocST (no halo)", PURPLE, "P"),
     UNIFORM: ("Uniform split", NEUTRAL, "x"),
     DIRECT: ("DirectSoftmax", GREEN, "^"),
-    PIXNET: ("PixNet-style", ORANGE, "s"),
-    "iStarStyle": ("iStar-style", PURPLE, "D"),
-    "DeepSpotStyle": ("DeepSpot-style", SKY, "v"),
-    "TRIPLEXStyle": ("TRIPLEX-style", RUST, "P"),
-    "BLEEPStyle": ("BLEEP-style", YELLOW, "X"),
-    "HisToGeneStyle": ("HisToGene-style", PURPLE, "D"),
-    HYBRID: ("v3.1 hybrid router", BLUE, "o"),
-    CALIBRATED: ("v3 calibrated router", RUST, "D"),
+    PIXNET: ("PixNet style", ORANGE, "s"),
+    "iStarStyle": ("iStar style", PURPLE, "D"),
+    "DeepSpotStyle": ("DeepSpot style", SKY, "v"),
+    "TRIPLEXStyle": ("TRIPLEX style", RUST, "P"),
+    "BLEEPStyle": ("BLEEP style", YELLOW, "X"),
+    "HisToGeneStyle": ("HisToGene style", PURPLE, "D"),
+    HYBRID: ("AllocST router", BLUE, "o"),
+    CALIBRATED: ("Calibrated router", RUST, "D"),
     RIDGE_QUERY: ("Linear ridge", GREEN, "^"),
     SHARED: ("Shared budget", NEUTRAL, "x"),
     SHUFFLED: ("Stratified shuffle", PURPLE, "P"),
-    ALPHA: ("Alpha v2.4", ORANGE, "s"),
-    SPOT: ("v3.1 spot", BLUE, "o"),
-    RIDGE_SPOT: ("Dual-FM ridge", NEUTRAL, "s"),
-    NICHE: ("v3.1 cell niche", BLUE, "o"),
+    ALPHA: ("Legacy set head", ORANGE, "s"),
+    SPOT: ("AllocST spot", BLUE, "o"),
+    RIDGE_SPOT: ("Dual FM ridge", NEUTRAL, "s"),
+    NICHE: ("AllocST niche", BLUE, "o"),
     "IntrinsicOnly": ("Intrinsic only", NEUTRAL, "s"),
     "StratifiedPermuted": ("Stratified permuted", GREEN, "^"),
-    "GHISTStyle": ("GHIST-style", RUST, "D"),
-    "DeepSpot2CellStyle": ("DeepSpot2Cell-style", PURPLE, "P"),
+    "GHISTStyle": ("GHIST style", RUST, "D"),
+    "DeepSpot2CellStyle": ("DeepSpot2Cell style", PURPLE, "P"),
 }
 METRIC = {
     PCC: "Within-parent PCC", NLL: "Multinomial NLL", COND: "Conditional NLL",
@@ -541,7 +541,7 @@ def figure1(files):
     p.text(12, 51, f"Oliveira P2 CRC · 16 µm bins · {len(parents)} complete parents · "
                     f"maximum predicted relative mass difference {error:.2g}", 5.5)
 
-    p.heading("b", 57, "MOSAIC paradigm v3.1")
+    p.heading("b", 57, "AllocST architecture")
     schematic(p.axis(10, 64, 160, 30))
 
     native = seed_index(files, NATIVE_FILES, ("regime", "arm"),
@@ -565,7 +565,7 @@ def figure1(files):
         y_ticks(ax, 3)
     before, after = means[NLL][1, 1], means[NLL][0, 1]
     p.text(179 - 5, 99.4, f"Regime B NLL {before:.2f} → {after:.2f} · "
-                           f"v3.1 ranks first {wins}/4", 5.5, ha="right")
+                           f"AllocST ranks first {wins}/4", 5.5, ha="right")
     p.key(NATIVE_ARMS, 12, 129, 6)
     p.text(174, 132.5, "Mean ± SD · 3 seeds", 5, ha="right")
     p.results.update(roi_complete_parents=len(parents), roi_max_parent_mass_relative_difference=error,
@@ -607,7 +607,7 @@ def figure2(files):
             mean.reshape(len(EXT_ARMS), len(tasks)), stars=stars)
     ax.set_ylabel(METRIC[PCC])
     p.key(EXT_ARMS, 12, 48, 7, kind="bar")
-    p.text(12, 54, "Paired spatial-block Wilcoxon vs v3.1 · nominal p · "
+    p.text(12, 54, "Paired spatial-block Wilcoxon vs AllocST · nominal p · "
                    "* < 0.05, ** < 0.01, *** < 0.001 · ns, p ≥ 0.05", 5.5)
 
     arms = (AFFINE, PIXNET, DIRECT)
@@ -622,7 +622,7 @@ def figure2(files):
         nll, _ = scores(wave1, [(*task, arm) for arm in (AFFINE, UNIFORM)], NLL)
         if nll[0] < nll[1]:
             nll_tasks.append(task_label(*task))
-    p.heading("b", 63, f"Wave 1 · v3 leads {wins}/{len(tasks8)} tasks")
+    p.heading("b", 63, f"Multi-seed benchmark · AllocST leads {wins}/{len(tasks8)} tasks")
     ax = p.axis(38, 72, 45, 46)
     y = np.arange(len(tasks8))
     for j, arm in enumerate(arms):
@@ -635,8 +635,8 @@ def figure2(files):
     ax.set_xlabel(METRIC[PCC])
     ax.xaxis.set_major_locator(MaxNLocator(4))
     p.key(arms, 8, 128, 3)
-    p.text(8, 133, "v3 NLL below uniform: " + (", ".join(nll_tasks) or "no task")
-           if len(nll_tasks) <= 2 else f"v3 NLL below uniform: {len(nll_tasks)}/{len(tasks8)} tasks",
+    p.text(8, 133, "AllocST NLL below uniform: " + (", ".join(nll_tasks) or "no task")
+           if len(nll_tasks) <= 2 else f"AllocST NLL below uniform: {len(nll_tasks)}/{len(tasks8)} tasks",
            5.5)
 
     p.heading("c", 63, "Native 8 µm octave spectrum", x=91)
@@ -729,10 +729,10 @@ def figure3(files):
     p.heading("c", 95, "Insertion invariance, prediction I/O and parent mass")
     n_equal, n_rows, delta, mass, opens, n_workers = e3_audit(files, e3)
     cards = (
-        ("Bitwise insertion", f"{n_equal / n_rows:.0%} ({n_equal}/{n_rows})", "Wave 2 exported rows"),
-        ("Maximum insertion |Δ|", f"{delta:#.2g}" if delta else f"{delta:.1f}", "Wave 2 · two seeds"),
-        ("Prediction RNA files", str(opens), f"Wave 3 · {n_workers} worker audits"),
-        ("Maximum relative mass error", f"{mass:.2e}", "Wave 2 · shared parent mass"),
+        ("Bitwise insertion", f"{n_equal / n_rows:.0%} ({n_equal}/{n_rows})", "Scaling probe rows"),
+        ("Maximum insertion |Δ|", f"{delta:#.2g}" if delta else f"{delta:.1f}", "Two-seed query audit"),
+        ("Prediction RNA files", str(opens), f"{n_workers} isolated E3 workers"),
+        ("Maximum relative mass error", f"{mass:.2e}", "Shared parent mass"),
     )
     ax = p.axis(8, 102, 164, 14)
     ax.axis("off")
@@ -811,7 +811,7 @@ def figure4(files):
         spot_p[metric] = entries
         p_grid(p, (8, 96)[i], 48, n, entries)
     p.key(SPOT_ARMS, 12, 40, 6, kind="bar")
-    p.text(8, 65, "Two-sided paired-donor Wilcoxon p versus v3.1 · n in parentheses", 5)
+    p.text(8, 65, "Two-sided paired-donor Wilcoxon p versus AllocST · n in parentheses", 5)
 
     p.heading("b", 72, f"P08 spot-level protection · {n['P08']} donors")
     selected = [row for row in rows if row["cohort"] == "P08" and row["arm"] == SPOT]
@@ -825,7 +825,7 @@ def figure4(files):
         ax.scatter(np.zeros_like(left), left, s=7, color=NEUTRAL, edgecolor=BLACK, lw=.25, zorder=3)
         ax.scatter(np.ones_like(right), right, s=9, color=BLUE, edgecolor=BLACK, lw=.25, zorder=3)
         ax.set_xlim(-.27, 1.27)
-        ax.set_xticks((0, 1), ("Ridge", "v3.1"))
+        ax.set_xticks((0, 1), ("Ridge", "AllocST"))
         ax.set_title(METRIC[metric], fontsize=6)
         y_ticks(ax, 3)
         entry = p_entry(record(tests, ("P08", metric, RIDGE_SPOT)), "Wilcoxon_p", "paired_donors")
@@ -856,7 +856,7 @@ def figure4(files):
     inset.set_xticks([])
     inset.set_title("Gene PCC", fontsize=6)
     y_ticks(inset, 3)
-    p.text(97, 119, f"v3.1 niche · Log MSE {x[0]:.3f} · Graph SSIM {g[0]:.3f}", 5.5)
+    p.text(97, 119, f"AllocST niche · Log MSE {x[0]:.3f} · Graph SSIM {g[0]:.3f}", 5.5)
     p.key(CELL_ARMS, 94, 123, 3)
     p.results.update(spot_slides=n_slides, spot_donors=n_donors, spot_cohort_donors=n,
                      spot_wilcoxon=spot_p, p08_max_abs_delta_bias_mse=bias, p08_vs_ridge=paired,
@@ -937,8 +937,8 @@ FIGURES = (
     ("fig5_pathology_roi_boundaries", figure5),
 )
 PANEL_MAP = (
-    ("CRC EPCAM identifiability", "MOSAIC v3.1 architecture", "Native 8 µm seed comparison"),
-    ("Matched external high-resolution heads", "Wave 1 full-HVG results", "Native 8 µm octave spectrum"),
+    ("CRC EPCAM identifiability", "AllocST architecture", "Native 8 µm seed comparison"),
+    ("Matched external high-resolution heads", "Multi-seed full-HVG results", "Native 8 µm octave spectrum"),
     ("Xenium unseen genes", "Visium HD query scaling", "Insertion, prediction I/O and mass"),
     ("Four-cohort donor-macro spot benchmark", "P08 paired donor results", "Lung cell-mask niche"),
     ("CRC 16 µm ROI", "Lung 13.75 µm ROI", "Marker-macro boundary metrics"),

@@ -1,0 +1,5 @@
+slide,donor,arm,cells,measured_genes,Log_MSE,cell_mask_source,nuclear_mask_source,Gene_PCC,mask_coverage_min,rewire_changed_fraction,acceptance_rate,delta_exposure_rms,degree_l1_drift
+xenium_lung,10x_Xenium_V1_humanLung,IntrinsicOnly,11306,13,0.2603271425327087,raw_xenium_assay_segmentation,inner_0.55_cell_polygon_proxy,0.19383388110378505,0.9999999999999684,,,,
+xenium_lung,10x_Xenium_V1_humanLung,CellMaskNiche_Real,11306,13,0.2635070249765654,raw_xenium_assay_segmentation,inner_0.55_cell_polygon_proxy,0.20933981304255544,0.9999999999999684,,,,
+xenium_lung,10x_Xenium_V1_humanLung,CellMaskNiche_LocalRewired,11306,13,0.26278260677785115,raw_xenium_assay_segmentation,inner_0.55_cell_polygon_proxy,0.21026952934876111,0.9999999999999684,0.26623032018397313,0.15355575961636567,0.1149303325698751,0
+xenium_lung,10x_Xenium_V1_humanLung,CellMaskNiche_StratifiedPermuted,11306,13,0.2648891924428858,raw_xenium_assay_segmentation,inner_0.55_cell_polygon_proxy,0.18591498473663842,0.9999999999999684,,,,

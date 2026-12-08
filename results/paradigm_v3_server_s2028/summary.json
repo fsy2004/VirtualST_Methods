@@ -1,0 +1,688 @@
+{
+  "status": "complete",
+  "evidence_mode": "measured",
+  "device": "cuda",
+  "seed": 2028,
+  "elapsed_seconds": 2007.7191482647322,
+  "assumptions": {
+    "Seed and optimization": "2026 by default. P1 uses 12 AdamW epochs with weight decay .01 and cosine decay from .003 to .0003. E3 uses 120 cosine-scheduled updates per objective with up to 256 source groups or informative tables per update. Smoke uses reduced models and steps with artificial expression.",
+    "P1 source validation": "Reserve the outer 20% of occupied source blocks ordered along the longer axis, with lattice coordinates breaking ties. The HD partition is shared between both regimes. Fit the panel, parent ridge, and heads on training counts. Select each candidate temperature by pooled source-validation multinomial NLL, breaking ties by grid order. Optical halo context can cross the split.",
+    "Native support": "Fixed assay-frame cache geometry. Legacy cache occupancy is assay-selected. CRC and P2 share one donor. TMA donor IDs are unresolved.",
+    "P1 family and supervision": "HD Regime A fits 256-to-64 um source blocks and transfers to 64-to-16 um. Regime B fits source 64-to-16 um. Xenium scores 4x4 subtiles per 55 um tile using registered cell centroids. Parent totals come from one optical ridge per family. The breast technical replicate is reported descriptively outside donor-held-out analysis.",
+    "P1 panel and scale": "Source-only log-count variance ranks the atlas-variable candidate set and retains eligible prespecified markers. Scores use raw UMI multinomial NLL and conditional fractions. Fixed 4x4 parent blocks support paired comparisons.",
+    "E3 gene roles": "Salted stable-ID ordering assigns up to 500 held genes before any source count access. Up to 100 measured source anchors. Query sizes are prefixes of the frozen held order. Independent atlas pseudobulk profiles supply descriptors. Only source anchor counts supervise odds. Exact source and score odds use count tables capped by deterministic table subsampling, with a per-table upper margin of 128 to bound exact enumeration.",
+    "Spot level and scale": "Five frozen STNet folds and external refit. Frozen 250/50 panel, native log1p(CP10k), full-width DualFM ridge with matched archived penalties when available, and FP64 zero-mean band projections. For missing-library rows the protection audit uses all optical rows; positive-library metrics also report the measured-support bias difference.",
+    "Compute layout": "Measured P1 windows group 4x4 fine HD, 2x2 coarse HD or 8x8 Xenium parents with four windows per step on CUDA devices with at least 48 GiB. FP16 optical slides can also reside on those GPUs when their payload fits within 40% of free VRAM. GPU convolutions and readouts use BF16 autocast when supported. cuDNN benchmarks up to two algorithms per shape.",
+    "Cell geometry and controls": "Prefer registered H&E exports with optional assay ID linkage. Raw Xenium segmentation is an assay-derived geometry fallback. Missing nuclei use cell polygons scaled by .55 about polygon centroids, retaining valid nested masks. Uses exponential contacts, local degree-preserving swaps and area/density strata.",
+    "Run seed": 2028,
+    "Cell ROI limit": 8000,
+    "Active slide RAM preload": true
+  },
+  "stages": {
+    "v3_highres_p1": {
+      "rows": 37236,
+      "donor_macro": [
+        {
+          "arm": "Uniform_Split",
+          "regime": "Regime_A",
+          "donors": 1,
+          "Graph_SSIM": 0.25015531989214357,
+          "Multinomial_NLL": 58.55710188829221,
+          "Multinomial_NLL_per_molecule": 0.8725099341055433,
+          "Parent_MSE": 1.9288149969263952,
+          "Parent_PCC": 0.5118105812701698,
+          "Within_PCC": 0.0,
+          "max_parent_mass_relative_error": 0.0,
+          "tau": 1.0
+        },
+        {
+          "arm": "UnbalancedDirectSoftmax",
+          "regime": "Regime_A",
+          "donors": 1,
+          "Graph_SSIM": 0.29928465167719753,
+          "Multinomial_NLL": 56.70437001138874,
+          "Multinomial_NLL_per_molecule": 0.8448460004807521,
+          "Parent_MSE": 1.9288149969263952,
+          "Parent_PCC": 0.5118105812701698,
+          "Within_PCC": 0.13630060342747605,
+          "max_parent_mass_relative_error": 4.4266391846093387e-16,
+          "tau": 1.0
+        },
+        {
+          "arm": "PixNetStyleDenseHead",
+          "regime": "Regime_A",
+          "donors": 1,
+          "Graph_SSIM": 0.31932610590554367,
+          "Multinomial_NLL": 58.712212265151194,
+          "Multinomial_NLL_per_molecule": 0.8747420325675158,
+          "Parent_MSE": 1.9288149969263952,
+          "Parent_PCC": 0.5118105812701698,
+          "Within_PCC": 0.1655650174618546,
+          "max_parent_mass_relative_error": 5.169340612002331e-16,
+          "tau": 1.0
+        },
+        {
+          "arm": "Paradigm_v2.4_Summary",
+          "regime": "Regime_A",
+          "donors": 1,
+          "Graph_SSIM": 0.3050467679331488,
+          "Multinomial_NLL": 56.84460060201919,
+          "Multinomial_NLL_per_molecule": 0.8469433928226767,
+          "Parent_MSE": 1.9288149969263952,
+          "Parent_PCC": 0.5118105812701698,
+          "Within_PCC": 0.1477672815047959,
+          "max_parent_mass_relative_error": 5.093845143346045e-16,
+          "tau": 1.0
+        },
+        {
+          "arm": "Paradigm_v3_NoHalo",
+          "regime": "Regime_A",
+          "donors": 1,
+          "Graph_SSIM": 0.3184218078679716,
+          "Multinomial_NLL": 78.73105911045788,
+          "Multinomial_NLL_per_molecule": 1.1730359229254037,
+          "Parent_MSE": 1.9288149969263952,
+          "Parent_PCC": 0.5118105812701698,
+          "Within_PCC": 0.1680019746686388,
+          "max_parent_mass_relative_error": 5.358251047158365e-16,
+          "tau": 1.0
+        },
+        {
+          "arm": "Paradigm_v3_Full",
+          "regime": "Regime_A",
+          "donors": 1,
+          "Graph_SSIM": 0.3191448258666633,
+          "Multinomial_NLL": 57.64735156901391,
+          "Multinomial_NLL_per_molecule": 0.8589480472488725,
+          "Parent_MSE": 1.9288149969263952,
+          "Parent_PCC": 0.5118105812701698,
+          "Within_PCC": 0.17228086990116814,
+          "max_parent_mass_relative_error": 4.889961774638947e-16,
+          "tau": 1.0
+        },
+        {
+          "arm": "Uniform_Split",
+          "regime": "Regime_B",
+          "donors": 1,
+          "Graph_SSIM": 0.25015531989214357,
+          "Multinomial_NLL": 58.55710188829221,
+          "Multinomial_NLL_per_molecule": 0.8725099341055433,
+          "Parent_MSE": 1.9288149969263952,
+          "Parent_PCC": 0.5118105812701698,
+          "Within_PCC": 0.0,
+          "max_parent_mass_relative_error": 0.0,
+          "tau": 1.0
+        },
+        {
+          "arm": "UnbalancedDirectSoftmax",
+          "regime": "Regime_B",
+          "donors": 1,
+          "Graph_SSIM": 0.2951776826915305,
+          "Multinomial_NLL": 44.052719316090574,
+          "Multinomial_NLL_per_molecule": 0.6563531553303241,
+          "Parent_MSE": 1.9288149969263952,
+          "Parent_PCC": 0.5118105812701698,
+          "Within_PCC": 0.1676152738968397,
+          "max_parent_mass_relative_error": 4.402833130922815e-16,
+          "tau": 1.0
+        },
+        {
+          "arm": "PixNetStyleDenseHead",
+          "regime": "Regime_B",
+          "donors": 1,
+          "Graph_SSIM": 0.3242720699584687,
+          "Multinomial_NLL": 43.68017552852916,
+          "Multinomial_NLL_per_molecule": 0.6507959521628595,
+          "Parent_MSE": 1.9288149969263952,
+          "Parent_PCC": 0.5118105812701698,
+          "Within_PCC": 0.20187482302989976,
+          "max_parent_mass_relative_error": 4.384207512825885e-16,
+          "tau": 1.0
+        },
+        {
+          "arm": "Paradigm_v2.4_Summary",
+          "regime": "Regime_B",
+          "donors": 1,
+          "Graph_SSIM": 0.30131106345300607,
+          "Multinomial_NLL": 42.971064612455365,
+          "Multinomial_NLL_per_molecule": 0.6402387489301863,
+          "Parent_MSE": 1.9288149969263952,
+          "Parent_PCC": 0.5118105812701698,
+          "Within_PCC": 0.17818651659031443,
+          "max_parent_mass_relative_error": 4.429777920902876e-16,
+          "tau": 1.0
+        },
+        {
+          "arm": "Paradigm_v3_NoHalo",
+          "regime": "Regime_B",
+          "donors": 1,
+          "Graph_SSIM": 0.3154745956626823,
+          "Multinomial_NLL": 39.95754887347468,
+          "Multinomial_NLL_per_molecule": 0.5953381126670755,
+          "Parent_MSE": 1.9288149969263952,
+          "Parent_PCC": 0.5118105812701698,
+          "Within_PCC": 0.20238865523030813,
+          "max_parent_mass_relative_error": 4.3980279904901e-16,
+          "tau": 1.25
+        },
+        {
+          "arm": "Paradigm_v3_Full",
+          "regime": "Regime_B",
+          "donors": 1,
+          "Graph_SSIM": 0.32501232015028914,
+          "Multinomial_NLL": 39.36835864033964,
+          "Multinomial_NLL_per_molecule": 0.5866004027590053,
+          "Parent_MSE": 1.9288149969263952,
+          "Parent_PCC": 0.5118105812701698,
+          "Within_PCC": 0.21740474247394198,
+          "max_parent_mass_relative_error": 4.419522534992325e-16,
+          "tau": 1.25
+        },
+        {
+          "arm": "Uniform_Split",
+          "regime": "Xenium",
+          "donors": 1,
+          "Graph_SSIM": 0.1206548227044314,
+          "Multinomial_NLL": 17.236960138729838,
+          "Multinomial_NLL_per_molecule": 1.1721913693738601,
+          "Parent_MSE": 1.1810364515408607,
+          "Parent_PCC": 0.4894858625907864,
+          "Within_PCC": 0.0,
+          "max_parent_mass_relative_error": 0.0,
+          "tau": 1.0
+        },
+        {
+          "arm": "UnbalancedDirectSoftmax",
+          "regime": "Xenium",
+          "donors": 1,
+          "Graph_SSIM": 0.17846990252337117,
+          "Multinomial_NLL": 15.924780674919681,
+          "Multinomial_NLL_per_molecule": 1.0829572219274166,
+          "Parent_MSE": 1.1810364515408607,
+          "Parent_PCC": 0.4894858625907864,
+          "Within_PCC": 0.19773823383115605,
+          "max_parent_mass_relative_error": 4.390262994563756e-16,
+          "tau": 1.0
+        },
+        {
+          "arm": "PixNetStyleDenseHead",
+          "regime": "Xenium",
+          "donors": 1,
+          "Graph_SSIM": 0.20240750923270637,
+          "Multinomial_NLL": 15.210394027690628,
+          "Multinomial_NLL_per_molecule": 1.034375693888939,
+          "Parent_MSE": 1.1810364515408607,
+          "Parent_PCC": 0.4894858625907864,
+          "Within_PCC": 0.25229066840197945,
+          "max_parent_mass_relative_error": 4.430624481880335e-16,
+          "tau": 1.0
+        },
+        {
+          "arm": "Paradigm_v2.4_Summary",
+          "regime": "Xenium",
+          "donors": 1,
+          "Graph_SSIM": 0.1206548227044314,
+          "Multinomial_NLL": 17.236960138729838,
+          "Multinomial_NLL_per_molecule": 1.1721913693738601,
+          "Parent_MSE": 1.1810364515408607,
+          "Parent_PCC": 0.4894858625907864,
+          "Within_PCC": 0.0,
+          "max_parent_mass_relative_error": 0.0,
+          "tau": 1.0
+        },
+        {
+          "arm": "Paradigm_v3_NoHalo",
+          "regime": "Xenium",
+          "donors": 1,
+          "Graph_SSIM": 0.19114705922134606,
+          "Multinomial_NLL": 15.320129598218356,
+          "Multinomial_NLL_per_molecule": 1.0418382097647458,
+          "Parent_MSE": 1.1810364515408607,
+          "Parent_PCC": 0.4894858625907864,
+          "Within_PCC": 0.23763584598243392,
+          "max_parent_mass_relative_error": 4.3875297004805744e-16,
+          "tau": 1.25
+        },
+        {
+          "arm": "Paradigm_v3_Full",
+          "regime": "Xenium",
+          "donors": 1,
+          "Graph_SSIM": 0.20089659235604912,
+          "Multinomial_NLL": 15.11382940743808,
+          "Multinomial_NLL_per_molecule": 1.0278088622935833,
+          "Parent_MSE": 1.1810364515408607,
+          "Parent_PCC": 0.4894858625907864,
+          "Within_PCC": 0.2597758212697345,
+          "max_parent_mass_relative_error": 4.396005782520294e-16,
+          "tau": 1.25
+        }
+      ],
+      "models": [
+        {
+          "family": "HD",
+          "source": "oliveira_p1",
+          "queries": [
+            "visium_hd_crc",
+            "oliveira_p2",
+            "visium_hd_11mm_tma"
+          ],
+          "panel": [
+            "ENSG00000108821",
+            "ENSG00000162896",
+            "ENSG00000233041",
+            "ENSG00000171747",
+            "ENSG00000170421",
+            "ENSG00000211895",
+            "ENSG00000089356",
+            "ENSG00000189143",
+            "ENSG00000211896",
+            "ENSG00000132465",
+            "ENSG00000163586",
+            "ENSG00000160180",
+            "ENSG00000211592",
+            "ENSG00000106541",
+            "ENSG00000165215",
+            "ENSG00000171345",
+            "ENSG00000166920",
+            "ENSG00000100453",
+            "ENSG00000165949",
+            "ENSG00000211897",
+            "ENSG00000145824",
+            "ENSG00000111341",
+            "ENSG00000169429",
+            "ENSG00000121966",
+            "ENSG00000118785",
+            "ENSG00000163734",
+            "ENSG00000211772",
+            "ENSG00000211751",
+            "ENSG00000227507",
+            "ENSG00000148671",
+            "ENSG00000164692",
+            "ENSG00000163220"
+          ],
+          "optical_support": "legacy_assay_selected_cache",
+          "source_counts": {
+            "coarse": {
+              "shape": [
+                332,
+                16,
+                32
+              ],
+              "zero_fraction": 0.43980021649096385,
+              "library_quantiles": [
+                2.0,
+                342.0,
+                1611.0,
+                3353.270000000014,
+                15156.0
+              ]
+            },
+            "fine": {
+              "shape": [
+                5863,
+                16,
+                32
+              ],
+              "zero_fraction": 0.811841407449258,
+              "library_quantiles": [
+                0.0,
+                17.0,
+                100.0,
+                368.0,
+                2060.0
+              ]
+            }
+          },
+          "source_validation": {
+            "coarse": {
+              "shape": [
+                83,
+                16,
+                32
+              ],
+              "zero_fraction": 0.6766283885542169,
+              "library_quantiles": [
+                0.0,
+                88.0,
+                1009.2999999999997,
+                2528.5400000000036,
+                20954.0
+              ]
+            },
+            "fine": {
+              "shape": [
+                1650,
+                16,
+                32
+              ],
+              "zero_fraction": 0.913688446969697,
+              "library_quantiles": [
+                0.0,
+                3.0,
+                44.0,
+                269.0099999999984,
+                2424.0
+              ]
+            }
+          },
+          "temperature_calibration": {
+            "coarse": {
+              "Paradigm_v3_NoHalo": {
+                "tau": 1.0,
+                "grid": [
+                  0.25,
+                  0.4,
+                  0.55,
+                  0.7,
+                  0.85,
+                  1.0,
+                  1.25
+                ],
+                "pooled_multinomial_nll": [
+                  592832.5243261436,
+                  326470.93804704,
+                  234236.35025577748,
+                  197201.06158538617,
+                  182656.89963919274,
+                  178393.8538462188,
+                  180935.11833850783
+                ],
+                "validation_molecules": 367860
+              },
+              "Paradigm_v3_Full": {
+                "tau": 1.0,
+                "grid": [
+                  0.25,
+                  0.4,
+                  0.55,
+                  0.7,
+                  0.85,
+                  1.0,
+                  1.25
+                ],
+                "pooled_multinomial_nll": [
+                  636775.781446279,
+                  343867.55467043794,
+                  241300.30625343753,
+                  199417.72498771863,
+                  182322.33440805692,
+                  176603.69426960556,
+                  177886.68156662025
+                ],
+                "validation_molecules": 367860
+              }
+            },
+            "fine": {
+              "Paradigm_v3_NoHalo": {
+                "tau": 1.25,
+                "grid": [
+                  0.25,
+                  0.4,
+                  0.55,
+                  0.7,
+                  0.85,
+                  1.0,
+                  1.25
+                ],
+                "pooled_multinomial_nll": [
+                  978583.0304689753,
+                  596105.669361987,
+                  463740.89834467706,
+                  409746.6937621193,
+                  386740.68549934647,
+                  377539.8984453402,
+                  375104.8593901944
+                ],
+                "validation_molecules": 418425
+              },
+              "Paradigm_v3_Full": {
+                "tau": 1.25,
+                "grid": [
+                  0.25,
+                  0.4,
+                  0.55,
+                  0.7,
+                  0.85,
+                  1.0,
+                  1.25
+                ],
+                "pooled_multinomial_nll": [
+                  1086685.0714213187,
+                  643821.4075521583,
+                  485038.0132513485,
+                  416863.3541144972,
+                  385545.912097735,
+                  371274.1348025402,
+                  364298.47657798824
+                ],
+                "validation_molecules": 418425
+              }
+            }
+          }
+        },
+        {
+          "family": "Xenium",
+          "source": "xenium_breast_rep1",
+          "queries": [
+            "xenium_breast_rep2",
+            "xenium_lung"
+          ],
+          "panel": [
+            "ENSG00000119888",
+            "ENSG00000168685",
+            "ENSG00000167286",
+            "ENSG00000135480",
+            "ENSG00000170421",
+            "ENSG00000184292",
+            "ENSG00000107485",
+            "ENSG00000010278",
+            "ENSG00000148513",
+            "ENSG00000189334",
+            "ENSG00000110092",
+            "ENSG00000163435",
+            "ENSG00000091986",
+            "ENSG00000106483",
+            "ENSG00000107562",
+            "ENSG00000107317",
+            "ENSG00000133110",
+            "ENSG00000081237",
+            "ENSG00000198851",
+            "ENSG00000240583",
+            "ENSG00000065534",
+            "ENSG00000139329",
+            "ENSG00000090382",
+            "ENSG00000277734",
+            "ENSG00000121966",
+            "ENSG00000087245",
+            "ENSG00000077942",
+            "ENSG00000186847",
+            "ENSG00000153563",
+            "ENSG00000261371",
+            "ENSG00000110799",
+            "ENSG00000113721"
+          ],
+          "optical_support": "legacy_assay_selected_cache",
+          "source_counts": {
+            "xenium": {
+              "shape": [
+                9913,
+                16,
+                32
+              ],
+              "zero_fraction": 0.7275101980984565,
+              "library_quantiles": [
+                0.0,
+                40.0,
+                173.0,
+                244.0,
+                643.0
+              ]
+            }
+          },
+          "source_validation": {
+            "xenium": {
+              "shape": [
+                1932,
+                16,
+                32
+              ],
+              "zero_fraction": 0.7179008152173914,
+              "library_quantiles": [
+                0.0,
+                44.0,
+                183.0,
+                249.0,
+                468.0
+              ]
+            }
+          },
+          "temperature_calibration": {
+            "xenium": {
+              "Paradigm_v3_NoHalo": {
+                "tau": 1.25,
+                "grid": [
+                  0.25,
+                  0.4,
+                  0.55,
+                  0.7,
+                  0.85,
+                  1.0,
+                  1.25
+                ],
+                "pooled_multinomial_nll": [
+                  3118984.6606001705,
+                  2035922.5469821934,
+                  1686420.4555263538,
+                  1551814.460890471,
+                  1498203.4955297792,
+                  1479352.5369085222,
+                  1479098.005946233
+                ],
+                "validation_molecules": 1812728
+              },
+              "Paradigm_v3_Full": {
+                "tau": 1.25,
+                "grid": [
+                  0.25,
+                  0.4,
+                  0.55,
+                  0.7,
+                  0.85,
+                  1.0,
+                  1.25
+                ],
+                "pooled_multinomial_nll": [
+                  2869687.193213827,
+                  1954711.7824858427,
+                  1651076.6672477582,
+                  1530016.7860189844,
+                  1479828.7134671444,
+                  1461136.0618596151,
+                  1459520.9085918097
+                ],
+                "validation_molecules": 1812728
+              }
+            }
+          }
+        }
+      ],
+      "boundary_rows": 0,
+      "boundary_status": {
+        "visium_hd_crc": "no_manual_geojson_skipped",
+        "oliveira_p2": "no_manual_geojson_skipped",
+        "visium_hd_11mm_tma": "no_manual_geojson_skipped",
+        "xenium_breast_rep2": "no_manual_geojson_skipped",
+        "xenium_lung": "no_manual_geojson_skipped"
+      },
+      "target_counts": {
+        "visium_hd_crc": {
+          "shape": [
+            8319,
+            16,
+            32
+          ],
+          "zero_fraction": 0.7684075985695397,
+          "library_quantiles": [
+            0.0,
+            25.0,
+            388.0,
+            1328.0,
+            5550.0
+          ]
+        },
+        "oliveira_p2": {
+          "shape": [
+            8246,
+            16,
+            32
+          ],
+          "zero_fraction": 0.7675598869906621,
+          "library_quantiles": [
+            0.0,
+            25.0,
+            392.0,
+            1333.0,
+            5550.0
+          ]
+        },
+        "visium_hd_11mm_tma": {
+          "shape": [
+            18564,
+            16,
+            32
+          ],
+          "zero_fraction": 0.8792961595695971,
+          "library_quantiles": [
+            0.0,
+            7.0,
+            57.0,
+            229.0,
+            1869.0
+          ]
+        },
+        "xenium_breast_rep2": {
+          "shape": [
+            8389,
+            16,
+            32
+          ],
+          "zero_fraction": 0.7335238109429014,
+          "library_quantiles": [
+            0.0,
+            37.0,
+            179.0,
+            251.0,
+            547.0
+          ]
+        },
+        "xenium_lung": {
+          "shape": [
+            5910,
+            16,
+            16
+          ],
+          "zero_fraction": 0.7749583597715736,
+          "library_quantiles": [
+            0.0,
+            9.0,
+            33.0,
+            51.0,
+            115.0
+          ]
+        }
+      },
+      "boundary_annotations": {
+        "visium_hd_crc": false,
+        "xenium_breast_rep2": false,
+        "xenium_lung": false
+      },
+      "descriptive_technical_replicates": [
+        "xenium_breast_rep2"
+      ]
+    }
+  },
+  "prediction_audit": {
+    "rna_files_opened_in_predict": 0,
+    "predict_pid": 6121
+  }
+}

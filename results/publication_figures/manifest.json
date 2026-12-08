@@ -1,0 +1,699 @@
+{
+  "script": "scripts/36_render_publication_figures.py",
+  "script_version": "1.0.0",
+  "backend": "Matplotlib Agg",
+  "preview_dpi": 300,
+  "assumptions_and_choices": {
+    "Seeds": "Complete seed-matched comparisons. Means and sample SD use ddof=1. Seeds repeat the same evaluation cohort and are not biological replicates.",
+    "ROI geometry": "Coordinates are relative to the stored physical bounds. Native pitch sets pixel size; the last Xenium grid cell is clipped at the ROI edge.",
+    "ROI display": "Masked native support, no interpolation or smoothing. Shared per-marker log1p mass scale includes all displayed arms; no quantile clipping.",
+    "ROI summary": "Equal-weight mean over the four exported markers within one 256 µm ROI, then equal-weight mean over available requested runs for that task. CRC 16 µm and lung use Wave 2 seeds 2026 and 2028. CRC 8 µm uses Wave 3 seed 2027 and the common exported arms.",
+    "External baselines": "Head adaptations fit on the matched optical setup; names ending in ‘style’ identify the implementations in the source tables.",
+    "High-res Wilcoxon": "Reported two-sided paired spatial macro-block tests versus v3.1 within each section. Stars reflect nominal source p-values.",
+    "Spot Wilcoxon": "Reported two-sided paired-donor tests versus v3.1. Section metrics are averaged within donor before averaging donors within cohort.",
+    "E3 audits": "Insertion and parent-mass rows use both Wave 2 seeds. RNA opens use the separate Wave 3 E3 prediction-worker ledger.",
+    "E3 scaling": "Conditional NLL is compared within matched Visium HD tasks and query sizes. The CRC/P2 sections share a recorded donor and are plotted separately.",
+    "Octave gain": "The 8–16 µm fold comparison uses the highest-scoring comparator in the displayed set at that wavelength."
+  },
+  "figures": [
+    {
+      "name": "fig1_architecture_and_identifiability",
+      "files": [
+        "fig1_architecture_and_identifiability.svg",
+        "fig1_architecture_and_identifiability.png"
+      ],
+      "dimensions_mm": [
+        180,
+        135
+      ],
+      "png_dimensions_px": [
+        2125,
+        1594
+      ],
+      "panels": {
+        "a": "CRC EPCAM identifiability",
+        "b": "AllocST architecture",
+        "c": "Native 8 µm seed comparison"
+      },
+      "inputs": [
+        {
+          "path": "results/paradigm_v3_frontier_s2026/fig_exports/oliveira_p2_256um_16um.npz",
+          "sha256": "678584685aa96f175f6a33afd5203ea500d68273bdab36b7022f1461c9f5fabe"
+        },
+        {
+          "path": "results/paradigm_v3_1_wave3_s2026/tables/table_v3_native_8um.csv",
+          "sha256": "3849460432277999ef3130109753146c2b4c502c10a6a200083eb390ea5e0444"
+        },
+        {
+          "path": "results/paradigm_v3_1_wave3_s2027/tables/table_v3_native_8um.csv",
+          "sha256": "98eb80e88d4d1378f27ace7fa6c9f69e4ad6fa447fb3e0b54cc284fdfdf66754"
+        },
+        {
+          "path": "results/paradigm_v3_1_wave3_s2028/tables/table_v3_native_8um.csv",
+          "sha256": "f2481405b1d8f94bcc08ff8168e1e715cf7cf753d6bc9dbc7b4b818d8d5bb2ee"
+        }
+      ],
+      "annotations_from_data": {
+        "roi_complete_parents": 16,
+        "roi_max_parent_mass_relative_difference": 7.82270625511879e-16,
+        "native_bins": 527744,
+        "regime_b_nll_affine": 12.867755199916184,
+        "regime_b_nll_v31": 12.560515192542049,
+        "v31_first_rank_count": 4
+      }
+    },
+    {
+      "name": "fig2_highres_sota_benchmark",
+      "files": [
+        "fig2_highres_sota_benchmark.svg",
+        "fig2_highres_sota_benchmark.png"
+      ],
+      "dimensions_mm": [
+        180,
+        140
+      ],
+      "png_dimensions_px": [
+        2125,
+        1653
+      ],
+      "panels": {
+        "a": "Matched external high-resolution heads",
+        "b": "Multi-seed full-HVG results",
+        "c": "Native 8 µm octave spectrum"
+      },
+      "inputs": [
+        {
+          "path": "results/paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv",
+          "sha256": "13503adbb05e9dc697141ab58f01df8485681fc3af19c29251b2940ea1f38dc5"
+        },
+        {
+          "path": "results/paradigm_v3_server/tables/table_v3_p1_highres.csv",
+          "sha256": "ab55098960e51725f33144cc62baeae38a3ac55494a09709ac5c4f11563581ec"
+        },
+        {
+          "path": "results/paradigm_v3_server_s2027/tables/table_v3_p1_highres.csv",
+          "sha256": "906678251c0fe9d045b551415ab752e8ff84d1f71c42dc34101e4a2411decbfc"
+        },
+        {
+          "path": "results/paradigm_v3_server_s2028/tables/table_v3_p1_highres.csv",
+          "sha256": "bb0122563938b03d061f3666237ca5c257e5936d24c987cb7e3656682547bb82"
+        },
+        {
+          "path": "results/paradigm_v3_1_wave3_s2026/tables/table_v3_8um_octave.csv",
+          "sha256": "d7ed47c980e17d832eb199b445a4578691829c59be8a70565e2b819ebebe4449"
+        },
+        {
+          "path": "results/paradigm_v3_1_wave3_s2027/tables/table_v3_8um_octave.csv",
+          "sha256": "59cb8403b59db1905f9a816e11c6b67d14e4a8dc425ab4f2059fdf7862be6caa"
+        },
+        {
+          "path": "results/paradigm_v3_1_wave3_s2028/tables/table_v3_8um_octave.csv",
+          "sha256": "bc4a00ee2cedbc4c9b5887f71c3b8a2f1f84da8a4ced76e7116d520f4e083702"
+        }
+      ],
+      "annotations_from_data": {
+        "external_wilcoxon": {
+          "HD CRC · Regime A": {
+            "PixNetStyleDenseHead": {
+              "p": "7.308150484544398e-38",
+              "n": 552,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "iStarStyle": {
+              "p": "3.9928687920083357e-78",
+              "n": 552,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "DeepSpotStyle": {
+              "p": "7.154801009881596e-59",
+              "n": 552,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "TRIPLEXStyle": {
+              "p": "3.423579694386013e-44",
+              "n": 552,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "BLEEPStyle": {
+              "p": "2.0084385056263778e-64",
+              "n": 552,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "DirectSoftmax": {
+              "p": "7.883199895742411e-61",
+              "n": 552,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            }
+          },
+          "Oliveira P2 · Regime A": {
+            "PixNetStyleDenseHead": {
+              "p": "2.550209514583155e-41",
+              "n": 550,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "iStarStyle": {
+              "p": "7.4410028985019e-79",
+              "n": 550,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "DeepSpotStyle": {
+              "p": "2.9570160975248824e-59",
+              "n": 550,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "TRIPLEXStyle": {
+              "p": "7.060132635911587e-44",
+              "n": 550,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "BLEEPStyle": {
+              "p": "4.9784913271401926e-67",
+              "n": 550,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "DirectSoftmax": {
+              "p": "1.894590117676292e-62",
+              "n": 550,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            }
+          },
+          "HD TMA · Regime A": {
+            "PixNetStyleDenseHead": {
+              "p": "5.648581767667494e-13",
+              "n": 1422,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "iStarStyle": {
+              "p": "1.51836461294772e-40",
+              "n": 1422,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "DeepSpotStyle": {
+              "p": "2.3482276721941714e-11",
+              "n": 1422,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "TRIPLEXStyle": {
+              "p": "5.892192495762778e-22",
+              "n": 1422,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "BLEEPStyle": {
+              "p": "2.9880106983532835e-42",
+              "n": 1422,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "DirectSoftmax": {
+              "p": "2.291987940911599e-12",
+              "n": 1422,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            }
+          },
+          "Xenium · breast rep. 2": {
+            "PixNetStyleDenseHead": {
+              "p": "1.167380862402832e-49",
+              "n": 664,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "iStarStyle": {
+              "p": "1.0152520633110747e-05",
+              "n": 664,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "DeepSpotStyle": {
+              "p": "4.1784220822099626e-23",
+              "n": 664,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "TRIPLEXStyle": {
+              "p": "8.719817800545976e-108",
+              "n": 664,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "BLEEPStyle": {
+              "p": "5.201608058343744e-85",
+              "n": 664,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "DirectSoftmax": {
+              "p": "4.0672959806802665e-80",
+              "n": 664,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            }
+          },
+          "Xenium · lung": {
+            "PixNetStyleDenseHead": {
+              "p": "9.237987442917143e-30",
+              "n": 435,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "iStarStyle": {
+              "p": "3.352675010397846e-13",
+              "n": 435,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "DeepSpotStyle": {
+              "p": "3.384235384046745e-59",
+              "n": 435,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "TRIPLEXStyle": {
+              "p": "2.1341862050182956e-71",
+              "n": 435,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "BLEEPStyle": {
+              "p": "2.253919718895889e-64",
+              "n": 435,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            },
+            "DirectSoftmax": {
+              "p": "4.218868396324204e-10",
+              "n": 435,
+              "source": "paradigm_v3_1_wave3_ext_fixed_s2026/tables/external_sota_highres.csv"
+            }
+          }
+        },
+        "wave1_pcc_tasks_led": 8,
+        "wave1_tasks_below_uniform_nll": [
+          "HD CRC · Regime A",
+          "HD CRC · Regime B",
+          "Oliveira P2 · Regime A",
+          "Oliveira P2 · Regime B",
+          "HD TMA · Regime A",
+          "HD TMA · Regime B",
+          "Xenium · breast rep. 2",
+          "Xenium · lung"
+        ],
+        "octave_8_16um_ratio": 1.1192494372341806,
+        "octave_8_16um_comparator": "PixNetStyleDenseHead"
+      }
+    },
+    {
+      "name": "fig3_open_vocabulary_e3",
+      "files": [
+        "fig3_open_vocabulary_e3.svg",
+        "fig3_open_vocabulary_e3.png"
+      ],
+      "dimensions_mm": [
+        180,
+        120
+      ],
+      "png_dimensions_px": [
+        2125,
+        1417
+      ],
+      "panels": {
+        "a": "Xenium unseen genes",
+        "b": "Visium HD query scaling",
+        "c": "Insertion, prediction I/O and mass"
+      },
+      "inputs": [
+        {
+          "path": "results/paradigm_v3_1_wave3_e3_s2026/tables/v31_highres_e3.csv",
+          "sha256": "1caaeb7039d2fbacdaf6d6cdf912a9734ea909b2684805897eaf830d47721b15"
+        },
+        {
+          "path": "results/paradigm_v3_frontier_s2026/tables/table_v3_highres_e3.csv",
+          "sha256": "efc2206276e54f9717e5767a278a82bfba60a9e693d94a717d60cc014f3b5695"
+        },
+        {
+          "path": "results/paradigm_v3_frontier_s2028/tables/table_v3_highres_e3.csv",
+          "sha256": "03e8a3ad5678896f762b0caeabab839f563dc06925fed73c480186ec4b8397b7"
+        },
+        {
+          "path": "results/paradigm_v3_1_wave3_e3_s2026/zero_rna_leakage_audit.json",
+          "sha256": "dfea00035f10ea9e9269b8947ee9f8b0baf9abb0eae2e34793f299f1d07dc165"
+        }
+      ],
+      "annotations_from_data": {
+        "measured_unseen_genes": {
+          "xenium_breast_rep2": 208,
+          "xenium_lung": 92
+        },
+        "e3_audit": {
+          "insertion_torch_equal_rows": 200,
+          "audited_rows": 200,
+          "max_absolute_insertion_delta": 0.0,
+          "rna_files_opened_in_predict": 0,
+          "prediction_worker_audits": 5,
+          "max_parent_mass_relative_error": 8.423318795117244e-16
+        }
+      }
+    },
+    {
+      "name": "fig4_multicohort_spot_and_cell_niche",
+      "files": [
+        "fig4_multicohort_spot_and_cell_niche.svg",
+        "fig4_multicohort_spot_and_cell_niche.png"
+      ],
+      "dimensions_mm": [
+        180,
+        130
+      ],
+      "png_dimensions_px": [
+        2125,
+        1535
+      ],
+      "panels": {
+        "a": "Four-cohort donor-macro spot benchmark",
+        "b": "P08 paired donor results",
+        "c": "Lung cell-mask niche"
+      },
+      "inputs": [
+        {
+          "path": "results/paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot.csv",
+          "sha256": "1dc5d27e7310fef604c960251d1873d7383118593e3a3853c10b360c050d39eb"
+        },
+        {
+          "path": "results/paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv",
+          "sha256": "f40bbe75c1e6e6a4be2374d186c1d5b0191715f34830d339a37327be20797e17"
+        },
+        {
+          "path": "results/paradigm_v3_1_wave3_spot_cell/tables/external_sota_cell.csv",
+          "sha256": "f9dcbe7dc858766ffb57f0d92c9bc5f7665661de5b88320ae220155baaf28f26"
+        }
+      ],
+      "annotations_from_data": {
+        "spot_slides": 83,
+        "spot_donors": 39,
+        "spot_cohort_donors": {
+          "STNet": 23,
+          "P08": 8,
+          "HER2ST": 4,
+          "Meylan": 4
+        },
+        "spot_wilcoxon": {
+          "HVG250_PCC": {
+            "STNet": {
+              "DualFM_Ridge": {
+                "p": "0.04152512550354004",
+                "n": 23,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "DeepSpotStyle": {
+                "p": "2.384185791015625e-07",
+                "n": 23,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "BLEEPStyle": {
+                "p": "2.384185791015625e-07",
+                "n": 23,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "TRIPLEXStyle": {
+                "p": "2.384185791015625e-07",
+                "n": 23,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "HisToGeneStyle": {
+                "p": "2.384185791015625e-07",
+                "n": 23,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              }
+            },
+            "P08": {
+              "DualFM_Ridge": {
+                "p": "0.0078125",
+                "n": 8,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "DeepSpotStyle": {
+                "p": "0.0078125",
+                "n": 8,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "BLEEPStyle": {
+                "p": "0.0078125",
+                "n": 8,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "TRIPLEXStyle": {
+                "p": "0.0078125",
+                "n": 8,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "HisToGeneStyle": {
+                "p": "0.0078125",
+                "n": 8,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              }
+            },
+            "HER2ST": {
+              "DualFM_Ridge": {
+                "p": "0.875",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "DeepSpotStyle": {
+                "p": "0.125",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "BLEEPStyle": {
+                "p": "0.125",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "TRIPLEXStyle": {
+                "p": "0.125",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "HisToGeneStyle": {
+                "p": "0.125",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              }
+            },
+            "Meylan": {
+              "DualFM_Ridge": {
+                "p": "0.875",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "DeepSpotStyle": {
+                "p": "0.125",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "BLEEPStyle": {
+                "p": "0.875",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "TRIPLEXStyle": {
+                "p": "0.25",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "HisToGeneStyle": {
+                "p": "0.625",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              }
+            }
+          },
+          "HVG50_PCC": {
+            "STNet": {
+              "DualFM_Ridge": {
+                "p": "0.7313888072967529",
+                "n": 23,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "DeepSpotStyle": {
+                "p": "2.384185791015625e-07",
+                "n": 23,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "BLEEPStyle": {
+                "p": "2.384185791015625e-07",
+                "n": 23,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "TRIPLEXStyle": {
+                "p": "2.384185791015625e-07",
+                "n": 23,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "HisToGeneStyle": {
+                "p": "2.384185791015625e-07",
+                "n": 23,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              }
+            },
+            "P08": {
+              "DualFM_Ridge": {
+                "p": "0.078125",
+                "n": 8,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "DeepSpotStyle": {
+                "p": "0.0078125",
+                "n": 8,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "BLEEPStyle": {
+                "p": "0.0078125",
+                "n": 8,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "TRIPLEXStyle": {
+                "p": "0.0078125",
+                "n": 8,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "HisToGeneStyle": {
+                "p": "0.0078125",
+                "n": 8,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              }
+            },
+            "HER2ST": {
+              "DualFM_Ridge": {
+                "p": "1.0",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "DeepSpotStyle": {
+                "p": "0.125",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "BLEEPStyle": {
+                "p": "0.125",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "TRIPLEXStyle": {
+                "p": "0.125",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "HisToGeneStyle": {
+                "p": "0.125",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              }
+            },
+            "Meylan": {
+              "DualFM_Ridge": {
+                "p": "0.625",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "DeepSpotStyle": {
+                "p": "0.125",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "BLEEPStyle": {
+                "p": "1.0",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "TRIPLEXStyle": {
+                "p": "0.25",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              },
+              "HisToGeneStyle": {
+                "p": "0.25",
+                "n": 4,
+                "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+              }
+            }
+          }
+        },
+        "p08_max_abs_delta_bias_mse": 1.2212453270876722e-15,
+        "p08_vs_ridge": {
+          "Graph_SSIM": {
+            "wins": 8,
+            "p": "0.0078125",
+            "n": 8,
+            "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+          },
+          "HVG250_PCC": {
+            "wins": 8,
+            "p": "0.0078125",
+            "n": 8,
+            "source": "paradigm_v3_1_wave3_spot_cell/tables/external_sota_spot_donor_wilcoxon.csv"
+          }
+        },
+        "lung_cells": 11306,
+        "cell_pareto_arms": [
+          "IntrinsicOnly"
+        ]
+      }
+    },
+    {
+      "name": "fig5_pathology_roi_boundaries",
+      "files": [
+        "fig5_pathology_roi_boundaries.svg",
+        "fig5_pathology_roi_boundaries.png"
+      ],
+      "dimensions_mm": [
+        180,
+        153
+      ],
+      "png_dimensions_px": [
+        2125,
+        1807
+      ],
+      "panels": {
+        "a": "CRC 16 µm ROI",
+        "b": "Lung 13.75 µm ROI",
+        "c": "Marker-macro boundary metrics"
+      },
+      "inputs": [
+        {
+          "path": "results/paradigm_v3_frontier_s2026/fig_exports/oliveira_p2_256um_16um.npz",
+          "sha256": "678584685aa96f175f6a33afd5203ea500d68273bdab36b7022f1461c9f5fabe"
+        },
+        {
+          "path": "results/paradigm_v3_frontier_s2026/fig_exports/xenium_lung_256um_13.75um.npz",
+          "sha256": "a10a632e261ede75f8fae2938218c7eb4437ad3994e0e713fd209b911c8709d9"
+        },
+        {
+          "path": "results/paradigm_v3_frontier_s2026/fig_exports/fig_roi_summary.csv",
+          "sha256": "44a22406ac1e2b0dd8ac77edf416849e52511e5bd982c46d4b7aa1cfb715e133"
+        },
+        {
+          "path": "results/paradigm_v3_frontier_s2028/fig_exports/fig_roi_summary.csv",
+          "sha256": "c736494a992715186f058530c678f2e40024384caa1ac3c7622d32c90e236a3f"
+        },
+        {
+          "path": "results/paradigm_v3_1_wave3_s2027/fig_exports/fig_roi_summary.csv",
+          "sha256": "6c88305f2a74e0cc15cb06d6c1cd90d9a05d49b47f4f1a7821ec05f4219a5f83"
+        }
+      ],
+      "annotations_from_data": {
+        "roi_markers": {
+          "CRC 16 µm": [
+            "EPCAM",
+            "CEACAM5",
+            "COL1A1",
+            "SPP1"
+          ],
+          "CRC 8 µm": [
+            "EPCAM",
+            "CEACAM5",
+            "COL1A1",
+            "SPP1"
+          ],
+          "Lung 13.75 µm": [
+            "EPCAM",
+            "IL7R",
+            "CD3D",
+            "KRT7"
+          ]
+        },
+        "figure5_rois_per_task": [
+          2,
+          1,
+          2
+        ]
+      }
+    }
+  ]
+}

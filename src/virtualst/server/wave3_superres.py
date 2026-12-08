@@ -44,6 +44,8 @@ class HighResAdapter(nn.Module):
         base = front.AllocationHead("Paradigm_v3_NoHalo", genes, mode, smoke)
         self.basis = base
         self.head = HEADS[arm](base.backbone.out_dim, genes, hidden=16 if smoke else 128)
+        if arm in ("TRIPLEXStyle", "DeepSpotStyle") and hasattr(self.head, "readout"):
+            nn.init.constant_(self.head.readout[-1].bias, -4.5)
 
     def masses(self, h):
         # h follows the same physical order as the Wave 2 allocation head.

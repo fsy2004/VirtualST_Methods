@@ -21,7 +21,8 @@ EXTERNAL_ARMS = (*COMMON, *external.HEADS)
 
 def allocation_head(front, arm, genes, mode, smoke):
     recipe = {FULL: AFFINE, DIRECT: "UnbalancedDirectSoftmax"}.get(arm, arm)
-    return front.AllocationHead(recipe, genes, mode, smoke, halo_mode="coarse_bias" if arm == FULL else "affine")
+    halo_mode = "coarse_bias" if (arm == FULL and mode != "xenium") else "affine"
+    return front.AllocationHead(recipe, genes, mode, smoke, halo_mode=halo_mode)
 
 
 def fit_allocation(front, args, optics, name, mode, layout, val, counts, panel, arms, stage):

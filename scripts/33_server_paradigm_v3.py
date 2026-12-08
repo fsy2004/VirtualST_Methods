@@ -338,7 +338,7 @@ def region_settings(mode, device, smoke):
     if smoke:
         return {"batch_blocks": 4 if mode == "xenium" else 1, "batch_windows": 1}
     large_gpu = device.type == "cuda" and torch.cuda.get_device_properties(device).total_memory >= 48 * 2**30
-    return {"batch_blocks": MACRO_BLOCKS[mode], "batch_windows": 4 if large_gpu else 1}
+    return {"batch_blocks": MACRO_BLOCKS[mode], "batch_windows": 8 if large_gpu else 1}
 
 
 def allocation_precision(device):
@@ -376,10 +376,11 @@ class ParentAllocation(nn.Module):
 
     def log_density(self, features, genes):
         head = self.pixnet.head if self.arm == "PixNetStyleDenseHead" else self.readout
+        hidden = features
         if isinstance(head, nn.Sequential):
-            features = head[1](head[0](features))
+            hidden = head[1](head[0](hidden))
             head = head[2]
-        raw = F.linear(features, head.weight[genes], head.bias[genes]).double()
+        raw = F.linear(hidden, head.weight[genes], head.bias[genes]).double()
         if self.arm == "PixNetStyleDenseHead":
             return F.softplus(raw).log()
         if hasattr(self, "field"):
